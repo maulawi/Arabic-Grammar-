@@ -1,8 +1,16 @@
 /* ==========================================================================
    QURRA Grammar — Progress (Phase 2: basic state model only)
-   Sequential unlocking across the whole curriculum, persisted to
-   LocalStorage. No analytics, no backend, no partial-lesson tracking —
-   just enough state to demonstrate locked → available → completed.
+   Completion tracking only, persisted to LocalStorage. No analytics, no
+   backend, no partial-lesson tracking.
+
+   All 88 lessons are reachable regardless of completion state — there is
+   no sequential unlocking. qgGetLessonStatus()/qgGetPartStatus() only ever
+   report "completed" or "available" now; the "locked" status value and
+   the prev-lesson-must-be-completed check that used to produce it were
+   removed here (the single source of all lesson/part gating in the app —
+   router.js's renderLessonPage(), render.js's renderLessonRow()/
+   renderCurriculumCard()/renderPartCard() all derive their locked/unlocked
+   UI purely from what these two functions return).
    ========================================================================== */
 
 const QG_LS_KEY = "qurra-grammar:progress:v1";
@@ -48,29 +56,24 @@ function qgResetProgress() {
 /**
  * A lesson is:
  *  - "completed" if it's in the completed set
- *  - "available" if it's the first lesson overall, or the lesson
- *    immediately before it (in curriculum order) is completed
- *  - "locked" otherwise
+ *  - "available" otherwise — every lesson is reachable regardless of
+ *    whether earlier lessons have been completed. `flatLessons` is kept
+ *    in the signature so every existing call site (router.js, render.js)
+ *    needs no changes, even though it's no longer read here.
  */
 function qgGetLessonStatus(lessonId, completedSet, flatLessons) {
-  if (completedSet.has(lessonId)) return "completed";
-  const idx = flatLessons.findIndex((l) => l.id === lessonId);
-  if (idx <= 0) return "available";
-  const prev = flatLessons[idx - 1];
-  return completedSet.has(prev.id) ? "available" : "locked";
+  return completedSet.has(lessonId) ? "completed" : "available";
 }
 
 /**
- * A part is "completed" once every lesson in it is completed,
- * "active" once at least one lesson in it is reachable or done,
- * and "locked" while its first lesson is still locked.
+ * A part is "completed" once every lesson in it is completed, "active"
+ * otherwise — every part is reachable regardless of completion elsewhere
+ * in the curriculum.
  */
 function qgGetPartStatus(part, completedSet, flatLessons) {
   const total = part.lessons.length;
   const completedCount = part.lessons.filter((l) => completedSet.has(l.id)).length;
-  if (completedCount === total) return "completed";
-  const firstStatus = qgGetLessonStatus(part.lessons[0].id, completedSet, flatLessons);
-  return firstStatus === "locked" ? "locked" : "active";
+  return completedCount === total ? "completed" : "active";
 }
 
 function qgGetPartProgressPercent(part, completedSet) {

@@ -218,20 +218,53 @@
 .hero {
   padding: var(--space-6) 0 var(--space-7);
   border-bottom: var(--border-cream-subtle);
-  margin-bottom: var(--space-7);
+  margin-bottom: var(--space-6);
 }
 
-.hero-wordmark {
-  font-family: var(--qg-font-serif);
-  font-size: clamp(2.25rem, 1.9rem + 1.6vw, 3rem);
-  margin-bottom: var(--space-2);
+/* Beta status pill — deliberately quiet: small, muted-gold outline, well
+   below the eyebrow/heading/desc in visual weight so it never competes
+   with them. Wraps naturally on narrow screens (inline-flex + flex-wrap). */
+.beta-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  row-gap: 2px;
+  column-gap: 7px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(184, 146, 63, 0.35);
+  background: rgba(184, 146, 63, 0.06);
+  margin-bottom: var(--space-4);
+  font-family: var(--qg-font-sans);
+  font-size: 0.6875rem;
+  line-height: 1.3;
 }
 
-.hero-tagline {
-  font-family: var(--qg-font-serif);
-  font-style: italic;
-  font-size: 1.25rem;
+.beta-badge-label {
+  font-weight: 700;
+  letter-spacing: 0.06em;
   color: var(--qg-gold-700);
+}
+
+.beta-badge-sep {
+  color: rgba(184, 146, 63, 0.45);
+}
+
+.beta-badge-status {
+  font-weight: 500;
+  color: var(--qg-text-onLight-muted);
+}
+
+.hero-eyebrow {
+  display: block;
+  margin-bottom: var(--space-3);
+}
+
+.hero-heading {
+  font-family: var(--qg-font-serif);
+  font-size: clamp(2rem, 1.65rem + 1.6vw, 2.75rem);
+  line-height: 1.15;
+  max-width: 20ch;
   margin-bottom: var(--space-3);
 }
 
@@ -261,11 +294,44 @@
   color: var(--qg-gold-400);
 }
 
+.continue-card-headline {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.continue-card-number {
+  font-family: var(--qg-font-serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--qg-text-onDark);
+  flex-shrink: 0;
+}
+
+.continue-card-divider {
+  width: 1px;
+  align-self: stretch;
+  background: rgba(212, 175, 106, 0.3);
+}
+
 .continue-card-lesson-ar {
   font-family: var(--qg-font-arabic);
   direction: rtl;
-  font-size: 1.75rem;
-  margin: var(--space-1) 0 var(--space-2);
+  font-size: 2rem;
+  margin: 0;
+}
+
+.continue-card-partlabel {
+  display: block;
+  font-family: var(--qg-font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--qg-text-onDark-faint);
+  margin: var(--space-2) 0 var(--space-3);
 }
 
 .continue-card-desc {
@@ -732,8 +798,8 @@ a.lesson-row:hover {
     justify-content: space-between;
   }
 
-  .hero-wordmark {
-    font-size: 2rem;
+  .hero-heading {
+    font-size: 1.75rem;
   }
 
   .lesson-preview-grid {
@@ -760,5 +826,18 @@ a.lesson-row:hover {
   .quran-card-arabic {
     font-size: 1.5rem;
     line-height: 1.9;
+  }
+
+  /* On the narrowest phones, a long Arabic lesson title beside the number
+     and divider can get tight — fall back to stacking them instead of
+     risking overflow or an awkward mid-word wrap next to the divider. */
+  .continue-card-headline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .continue-card-divider {
+    display: none;
   }
 }

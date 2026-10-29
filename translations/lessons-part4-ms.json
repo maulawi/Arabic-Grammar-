@@ -1,0 +1,2119 @@
+{
+  "4.1": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan muka surat permulaan bab, sejurus sebelum ms. 75, Mutammimat al-Ajurrumiyyah",
+      "detail": "المَرْفُوعَاتُ عَشَرَةٌ: وَهِيَ: الفَاعِلُ، وَالمَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ، وَالمُبْتَدَأُ، وَخَبَرُهُ، وَاسْمُ كَانَ وَأَخَوَاتِهَا، وَخَبَرُ (إِنَّ) وَأَخَوَاتِهَا، وَخَبَرُ (لَا) الَّتِي لِنَفْيِ الجِنْسِ، وَالتَّابِعُ لِلْمَرْفُوعِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالعَطْفُ، وَالتَّوْكِيدُ، وَالبَدَلُ. — ayat pembukaan asal Mutammimat al-Ajurrumiyyah bagi bab ini, menyenaraikan kesemua sepuluh kategori مرفوعات sekali gus."
+    },
+    "intro": {
+      "titleEn": "Marfu'at: Tinjauan Keseluruhan",
+      "statement": "Bahagian 2 mengajar anda رفع sebagai satu keadaan. Bahagian 3 mengajar anda tanda-tandanya. Kini: peranan nahu sebenar yang boleh dipegang oleh sesuatu perkataan sehingga ia menjadi مرفوع pada asalnya."
+    },
+    "objective": [
+      "nyatakan berapa banyak kategori مرفوعات yang disenaraikan dalam Mutammimat al-Ajurrumiyyah, dan namakan kesemuanya",
+      "terangkan logik tiga langkah: PERANAN → KEADAAN → TANDA",
+      "ketahui kategori mana yang dirangkumi oleh set pelajaran ini sekarang, dan mana yang disimpan untuk bahagian akan datang"
+    ],
+    "concept": {
+      "definitionEn": "Terdapat sepuluh peranan nahu yang meletakkan sesuatu isim dalam raf'.",
+      "lead": "Setiap peranan di bawah menjawab satu soalan: MENGAPA perkataan ini مرفوع؟ Sebaik sahaja anda tahu peranannya, anda sudah tahu keadaannya (Bahagian 2) dan, daripada situ, tandanya (Bahagian 3). فاعل، مثلاً: الفاعل ↓ مرفوع ↓ علامة الرفع بحسب نوعه — isim مفرد biasa mengambil الضمة, جمع مذكر سالم mengambil الواو, dan seterusnya, tepat seperti yang telah diajar oleh Bahagian 3."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Pelajaran 4.2",
+        "explanation": "Isim yang melakukan perbuatan kata kerjanya — قَامَ زَيْدٌ, زَيْدٌ ialah الفاعل."
+      },
+      {
+        "glossEn": "Pelajaran 4.3",
+        "explanation": "المَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ — apabila الفاعل digugurkan, satu isim lain naik mengambil tempat nahunya."
+      },
+      {
+        "glossEn": "Pelajaran 4.4",
+        "explanation": "Isim مرفوع yang membuka ayat nominal, bebas daripada sebarang عامل lisan — الْحَمْدُ dalam الْحَمْدُ لِلَّهِ."
+      },
+      {
+        "glossEn": "Pelajaran 4.5",
+        "explanation": "Apa yang melengkapkan ayat المبتدأ dan memberinya makna — لِلَّهِ dalam الْحَمْدُ لِلَّهِ."
+      },
+      {
+        "glossEn": "satu bahagian berasingan kemudian",
+        "explanation": "Huruf dan kata kerja yang MEMASUKI ayat مبتدأ/خبر dan mengubah bentuk pola i'rabnya — satu mekanisme yang benar-benar berbeza daripada empat peranan di atas, justeru ia diberikan bahagiannya sendiri berbanding dimasukkan di sini."
+      },
+      {
+        "glossEn": "satu pelajaran akan datang",
+        "explanation": "Empat cara sesuatu perkataan boleh sekadar MENIRU i'rab perkataan lain berbanding memperolehnya secara bebas — belum lagi dirangkumi oleh muka surat sumber yang ada setakat ini."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.2"
+        },
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.3"
+        },
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.4"
+        },
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.5"
+        },
+        {
+          "en": "النواسخ",
+          "note": "satu bahagian akan datang"
+        },
+        {
+          "en": "التوابع",
+          "note": "satu pelajaran akan datang"
+        }
+      ],
+      "root": {
+        "en": "10 kategori"
+      }
+    },
+    "example": {
+      "kindLabel": "Corak yang bakal datang",
+      "translation": "Zaid berdiri",
+      "explanation": "زَيْدٌ ialah الفاعل — isim yang melakukan perbuatan قَامَ. PERANAN itulah sebab ia مرفوع; Bahagian 3 telah mengajar anda BAGAIMANA رفع ditandakan (الضمة الظاهرة di sini, kerana زيد ialah isim مفرد biasa). Pelajaran 4.2 memberikan anda peranan itu sendiri secara terperinci.",
+      "contrast": {
+        "translation": "Saya melawat Zaid",
+        "explanation": "Nama yang sama, tugas yang sama sekali berbeza: di sini زَيْدًا menerima lawatan itu, justeru ia memainkan peranan yang berbeza — dan mengambil منصوب sebaliknya. Peranan menentukan keadaan; itulah keseluruhan idea di sebalik Bahagian ini."
+      }
+    },
+    "quranExample": {
+      "notice": "الْحَمْدُ dan لِلَّهِ kedua-duanya مرفوعات dalam ayat ini, tetapi atas dua sebab yang berbeza — الْحَمْدُ ialah المبتدأ (Pelajaran 4.4), dan لِلَّهِ berfungsi sebagai خبره (Pelajaran 4.5). Keadaan yang sama, peranan yang berbeza. Itulah tepatnya perbezaan yang cuba diajar oleh Bahagian ini.",
+      "translation": "Segala puji bagi Allah, Tuhan sekalian alam."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Mutammimat al-Ajurrumiyyah menyenaraikan tepat sepuluh kategori مرفوعات.",
+        "explanation": "Betul — الفاعل، نائب الفاعل، المبتدأ، خبره، اسم كان وأخواتها، خبر إن وأخواتها، خبر لا النافية للجنس، dan empat jenis التابع."
+      },
+      {
+        "id": "p2",
+        "prompt": "Apakah yang menentukan KEADAAN i'rab sesuatu isim, menurut model Bahagian ini?",
+        "explanation": "Betul — PERANAN (Bahagian ini) menentukan KEADAAN (Bahagian 2), yang kemudiannya ditandakan oleh TANDA (Bahagian 3).",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "PERANAN nahunya dalam ayat"
+          },
+          {
+            "id": "b",
+            "labelEn": "Panjang perkataan itu"
+          },
+          {
+            "id": "c",
+            "labelEn": "Sama ada ia muncul dalam ayat al-Quran"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "كان وأخواتها dan إن وأخواتها dirangkumi dalam set pelajaran ini.",
+        "explanation": "Tidak — kedua-duanya disimpan untuk satu bahagian berasingan kemudian, kerana ia berfungsi melalui mekanisme yang benar-benar berbeza (memasuki dan mengubah bentuk ayat مبتدأ/خبر yang sedia ada)."
+      },
+      {
+        "id": "p4",
+        "prompt": "Dalam ﴿الْحَمْدُ لِلَّهِ﴾, apakah peranan yang dimainkan oleh الْحَمْدُ؟",
+        "explanation": "Betul — الْحَمْدُ membuka ayat tanpa sebarang عامل lisan bertindak ke atasnya: itulah المبتدأ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "Mutammimat al-Ajurrumiyyah menyenaraikan sepuluh kategori مرفوعات kesemuanya. Set pelajaran ini merangkumi empat daripadanya: الفاعل، نائب الفاعل، المبتدأ، والخبر.",
+      "اسم كان/خبر إن/خبر لا النافية للجنس (النواسخ) disimpan untuk bahagiannya sendiri kemudian; التابع للمرفوع belum lagi dirangkumi oleh muka surat sumber yang ada setakat ini.",
+      "Mulai dari sini: PERANAN → KEADAAN → TANDA. Pelajari peranannya; anda sudah tahu selebihnya.",
+      "Seterusnya: الفاعل — yang pertama, dan paling asas, daripada keempat-empat peranan ini."
+    ],
+    "completion": {
+      "statement": "Anda sudah mempunyai peta bagi kumpulan ini. Kini: peranan-peranan itu sendiri, satu demi satu."
+    }
+  },
+  "4.2": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 75–76, Mutammimat al-Ajurrumiyyah",
+      "detail": "الفَاعِلُ: هُوَ الاسْمُ المَرْفُوعُ الَّذِي ذُكِرَ قَبْلَهُ فِعْلُهُ [-كـ\"قَامَ زَيْدٌ\"-] أَوْ مَا فِي تَأْوِيلِ الفِعْلِ (ms. 75), وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ، وَمُضْمَرٌ — berserta petikan ظاهر daripada Mutammimat al-Ajurrumiyyah sendiri (وَجَاءَ المُعَذِّرُونَ [التوبة:90]، قَالَ رَجُلَانِ [المائدة:23]، يَقُومُ النَّاسُ [المطففين:6]) dan contoh مضمر-nya sendiri pada ms. 76 (قَامَا / قَامُوا, ألف الاثنين dan واو الجماعة sebagai kata ganti فاعل yang bersambung; ضمير مستتر yang tersembunyi dalam قَامَ yang berdiri sendiri). أَحْكَامُ الفَاعِل (ms. 76) dirumuskan pada tahap kepala tajuk sahaja — sub-kes morfologinya yang lebih mendalam disimpan untuk bahagian akan datang yang lebih lanjut."
+    },
+    "intro": {
+      "titleEn": "Pelaku (Fa'il)",
+      "statement": "Yang pertama, dan paling asas, daripada sepuluh مرفوعات: isim yang melakukan perbuatan kata kerjanya sendiri."
+    },
+    "objective": [
+      "takrifkan الفاعل dan kenal pasti ia selepas kata kerjanya",
+      "bezakan ظاهر (isim yang jelas) daripada مضمر (kata ganti nama) bagi فاعل",
+      "nyatakan tiga hukum utama (أحكام) yang sentiasa terpakai bagi فاعل"
+    ],
+    "concept": {
+      "definitionEn": "الفاعل ialah isim مرفوع yang kata kerjanya disebut sebelumnya — atau apa-apa sahaja yang berfungsi seperti kata kerja.",
+      "lead": "Peranan: فاعل. Keadaan (Bahagian 2): مرفوع, sentiasa. Tanda (Bahagian 3): apa sahaja yang sesuai dengan bentuknya — isim biasa mengambil الضمة, isim مثنى mengambil الألف, dan seterusnya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "isim yang kelihatan melakukan perbuatan itu",
+        "explanation": "قَالَ رَجُلَانِ [المائدة:23] — رَجُلَانِ ialah فاعل مثنى. وَجَاءَ المُعَذِّرُونَ [التوبة:90] — فاعل جمع مذكر سالم. Dua bentuk perkataan yang berbeza, dua tanda yang berbeza (Bahagian 3), peranan yang sama."
+      },
+      {
+        "glossEn": "bersambung atau tersembunyi",
+        "explanation": "قَامَا — ألف الاثنين yang bersambung itulah الفاعل. قَامُوا — واو الجماعة yang bersambung itulah الفاعل. قَامَ yang berdiri sendiri pun tetap mempunyai فاعل — satu ضمير مستتر تقديره هو (\"dia\") yang tersembunyi. فاعل tidak pernah benar-benar tiada, walaupun tiada apa-apa yang kelihatan selepas kata kerja itu."
+      },
+      {
+        "glossEn": "sentiasa benar, apa jua ayatnya",
+        "explanation": "(١) لا يُحذف — فاعل tidak pernah digugurkan daripada ayatnya. (٢) لا يتقدّم على فعله — ia tidak pernah datang sebelum kata kerjanya sendiri (itu akan menjadikannya مبتدأ sebaliknya). (٣) يُؤنَّث الفعل إن كان الفاعل مؤنثًا — kata kerja itu sendiri mengambil tanda muannath apabila فاعلnya muannath."
+      }
+    ],
+    "example": {
+      "kindLabel": "Pasangan contoh asal buku",
+      "translation": "Zaid berdiri",
+      "explanation": "قَامَ: فعل ماضٍ. زَيْدٌ: فاعل مرفوع، وعلامة رفعه الضمة الظاهرة على آخره — tepat seperti yang diterangkan dalam bahagian أحكام Mutammimat al-Ajurrumiyyah sendiri.",
+      "contrast": {
+        "translation": "Dua orang Zaid itu berdiri",
+        "explanation": "Peranan yang sama, keadaan yang sama — tetapi bentuk yang berbeza bermakna tanda yang berbeza (Bahagian 3): فاعل مثنى mengambil الألف, bukan الضمة."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan asal buku rujukan (ms. 75) bagi فاعل ظاهر pada isim مفرد biasa dalam ayat مضارع. النَّاسُ melakukan perbuatan يَقُومُ — itulah الفاعل — dan ia مرفوع بالضمة, tepat tanda lalai yang diajar oleh Bahagian 3.",
+      "wordNotes": {
+        "83-6-w3": {
+          "conceptLabel": "فاعل مرفوع",
+          "explanation": "النَّاسُ — الفاعل, pelaku bagi يقوم itu sendiri, مرفوع بالضمة الظاهرة."
+        }
+      },
+      "translation": "Hari manusia berdiri di hadapan Tuhan sekalian alam."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Mutaffifin 83:6",
+      "question": "Ketik perkataan yang menjadi الفاعل di sini.",
+      "correctFeedback": "Betul — النَّاسُ melakukan perbuatan يَقُومُ, maka ia الفاعل, مرفوع بالضمة.",
+      "incorrectFeedback": "Belum tepat — semak perkataan mana yang datang SELEPAS kata kerja يَقُومُ dan melakukan perbuatannya.",
+      "wordNotes": {
+        "83-6-w2": {
+          "conceptLabel": "الفعل",
+          "explanation": "يَقُومُ — الفعل المضارع itu sendiri; kata kerja bukanlah فاعل bagi dirinya sendiri."
+        },
+        "83-6-w3": {
+          "conceptLabel": "فاعل مرفوع",
+          "explanation": "النَّاسُ — الفاعل, pelaku bagi يقوم itu sendiri, مرفوع بالضمة الظاهرة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "فاعل boleh datang sebelum kata kerjanya sendiri.",
+        "explanation": "Tidak — فاعل sentiasa mengikuti kata kerjanya. Isim yang mendahului kata kerja dan bertindak ke atasnya ialah مبتدأ sebaliknya."
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam قَامُوا, apakah الفاعل؟",
+        "explanation": "Betul — واو الجماعة yang bersambung itu ialah فاعل مضمر, mewakili \"mereka\".",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c",
+            "labelEn": "Tiada satu pun"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Kata kerja yang فاعلnya muannath mesti membawa tanda muannath pada dirinya sendiri.",
+        "explanation": "Betul — salah satu daripada tiga أحكام tetap: يُؤنَّث الفعل إن كان الفاعل مؤنثًا."
+      },
+      {
+        "id": "p4",
+        "prompt": "﴿قَالَ رَجُلَانِ﴾ [المائدة:23] — apakah bentuk فاعل ini؟",
+        "explanation": "Betul — رَجُلَانِ ialah مثنى; Bahagian 3 telah mengajar anda ia mengambil الألف, bukan الضمة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "رَجُلَانِ ialah الفاعل di sini. Tanda manakah yang menandakan رفعnya؟",
+      "explanation": "Betul — رَجُلَانِ ialah مثنى, maka ia mengambil الألف, tanda ganti رفع bagi مثنى, tepat seperti yang diajar oleh Bahagian 3.",
+      "translation": "Dua orang lelaki berkata…",
+      "options": [
+        {
+          "id": "alif"
+        },
+        {
+          "id": "damma"
+        },
+        {
+          "id": "waw"
+        }
+      ]
+    },
+    "summary": [
+      "الفاعل: الاسم المرفوع الذي ذُكر قبله فعله — isim yang melakukan perbuatan kata kerjanya, sentiasa selepasnya.",
+      "ظاهر (isim yang jelas, dalam apa jua bentuk رفع) atau مضمر (bersambung, seperti ألف الاثنين/واو الجماعة, atau tersembunyi, seperti هو yang berdiri sendiri).",
+      "Tiga hukum tetap: tidak pernah digugurkan, tidak pernah didahulukan, dan kata kerja itu sepadan dari segi jantina apabila الفاعل muannath.",
+      "Seterusnya: apa yang berlaku apabila الفاعل digugurkan daripada ayat sepenuhnya."
+    ],
+    "completion": {
+      "statement": "Satu peranan selesai. Seterusnya: apa yang mengisi tempat الفاعل apabila ia tiada."
+    }
+  },
+  "4.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 80–83, Mutammimat al-Ajurrumiyyah",
+      "detail": "المفعول الذي لم يسم فاعله (نائب الفاعل): الاسْمُ المَرْفُوعُ الَّذِي لَمْ يُذْكَرْ مَعَهُ فَاعِلُهُ، وَأُقِيمَ مَقَامَهُ، فَصَارَ مَرْفُوعًا بَعْدَ أَنْ كَانَ مَنْصُوبًا، وَصَارَ عُمْدَةً بَعْدَ أَنْ كَانَ فَضْلَةً (ms. 80), bersama \"لِمَا يَنُوبُ عَنِ الفَاعِلِ\" (ms. 83) yang menamakan empat kategori: المفعول به، الظرف، الجار والمجرور، والمصدر. Daripada petikan-petikan asal Mutammimat al-Ajurrumiyyah bagi keempat-empat ini, petikan المصدر — فَإِذَا نُفِخَ فِي الصُّورِ نَفْخَةً وَاحِدَةً [الحاقة:13] — adalah yang paling jelas dan paling yakin dapat dibaca dalam imej yang dibekalkan, justeru ia menjadi asas kepada contoh kerja dan Notis pelajaran ini. Cabaran جار والمجرور di bawah (الأعراف:149) merupakan petikan QURRA sendiri yang menggambarkan kategori yang sama yang dinyatakan dalam buku tersebut, bukan pengulangan contoh asal buku bagi kategori ini, yang tidak dapat dibaca dengan yakin pada muka surat tersebut — lihat nota petikan itu dalam Cabaran di bawah. Perincian morfologi yang lebih mendalam tentang BAGAIMANA sesuatu kata kerja diubah bentuk untuk pasif (ms. 81–82, تغيير الفعل الماضي/المضارع لبناء المجهول) sengaja ditinggalkan di sini — itu adalah Sarf (morfologi), bukan sistem peranan isim yang diajar oleh Bahagian ini."
+    },
+    "intro": {
+      "titleEn": "Pengganti Pelaku",
+      "statement": "Kadangkala sesuatu ayat menamakan PERBUATAN tanpa menamakan siapa yang melakukannya. Bahasa Arab tetap memerlukan satu perkataan مرفوع untuk menjadi sauh ayat itu — maka sesuatu yang lain melangkah masuk mengisi tempat kosong الفاعل."
+    },
+    "objective": [
+      "terangkan MENGAPA نائب الفاعل wujud (الفاعل yang digugurkan, dan kata kerja yang diubah bentuk sepadan dengannya)",
+      "namakan empat kategori yang boleh naik mengisi tempat الفاعل",
+      "kenal pasti نائب الفاعل dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Isim مرفوع yang فاعلnya sendiri tidak disebut, dan yang dinaikkan untuk mengambil tempatnya — menjadi مرفوع setelah sebelumnya منصوب.",
+      "lead": "Peranan: نائب الفاعل. Keadaan (Bahagian 2): مرفوع — secara literal dinaikkan pangkat ke tempat lama الفاعل. Tanda (Bahagian 3): sistem yang sama, terpakai pada apa jua perkataan yang kini menduduki tempat itu."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ayat itu tetap memerlukan satu sauh",
+        "explanation": "Pelaku itu mungkin tidak diketahui, jelas daripada konteks, atau sekadar tidak penting kepada maksud yang hendak disampaikan. Bahasa Arab tidak sekadar meninggalkan kekosongan — ia mengubah bentuk kata kerja (مبني للمجهول) dan menaikkan satu unsur lain ke dalam رفع supaya ayat itu tetap mempunyai sauhnya."
+      },
+      {
+        "glossEn": "ms. 83",
+        "explanation": "المفعول به الأول (objek langsung yang dinaikkan pangkat), الظرف (ungkapan masa/tempat), الجار والمجرور (frasa kata sendi), والمصدر (bentuk kata nama kata kerja itu sendiri). Mana-mana sahaja daripada ini yang hadir akan mengambil tempat itu — dan menjadi مرفوع pada saat ia berbuat demikian."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "objek langsung yang dinaikkan pangkat",
+          "note": "ms. 83"
+        },
+        {
+          "en": "ungkapan masa/tempat",
+          "note": "ms. 83"
+        },
+        {
+          "en": "frasa kata sendi",
+          "note": "ms. 83"
+        },
+        {
+          "en": "bentuk kata nama kata kerja itu sendiri",
+          "note": "ms. 83"
+        }
+      ],
+      "root": {
+        "en": "4 kategori"
+      }
+    },
+    "example": {
+      "kindLabel": "Pasangan sebelum-dan-selepas",
+      "translation": "Zaid memukul 'Amr",
+      "explanation": "Ayat biasa: زيدٌ ialah الفاعل (مرفوع), عَمْرًا ialah المفعول به (منصوب).",
+      "contrast": {
+        "translation": "'Amr telah dipukul",
+        "explanation": "Gugurkan زيدٌ, dan kata kerja itu berubah bentuk (ضَرَبَ → ضُرِبَ). عَمْرٌو — bekas المفعول به — dinaikkan pangkat ke tempat kosong itu: منصوبًا أصبح مرفوعًا, tepat seperti yang dinyatakan oleh takrif dalam Mutammimat al-Ajurrumiyyah."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan asal buku rujukan (ms. 83) bagi نائب الفاعل sebagai المصدر. نُفِخَ ialah مبني للمجهول (tiada peniup yang dinamakan); نَفْخَةً — bentuk kata nama kata kerja itu sendiri — dinaikkan pangkat ke dalam رفع untuk menjadi sauh ayat: نائب الفاعل مرفوع بالضمة.",
+      "wordNotes": {
+        "69-13-w5": {
+          "conceptLabel": "نائب الفاعل مرفوع",
+          "explanation": "نَفْخَةً — المصدر, dinaikkan pangkat ke dalam رفع kerana فاعل bagi نُفِخَ sendiri tidak disebut."
+        }
+      },
+      "translation": "Maka apabila sangkakala ditiup dengan sekali tiupan."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Haqqah 69:13",
+      "question": "Ketik perkataan yang menjadi نائب الفاعل di sini.",
+      "correctFeedback": "Betul — نَفْخَةً ialah المصدر, dinaikkan pangkat ke dalam رفع kerana pelaku bagi نُفِخَ sendiri tidak dinamakan.",
+      "incorrectFeedback": "Belum tepat — نُفِخَ itu sendiri ialah kata kerja yang diubah bentuk (مبني للمجهول), bukan نائب bagi dirinya sendiri. Lihat apa yang datang sejurus selepasnya.",
+      "wordNotes": {
+        "69-13-w2": {
+          "conceptLabel": "فعل مبني للمجهول",
+          "explanation": "نُفِخَ — kata kerja itu, diubah bentuk kerana فاعلnya (sesiapa yang meniup sangkakala) tidak dinamakan."
+        },
+        "69-13-w5": {
+          "conceptLabel": "نائب الفاعل مرفوع",
+          "explanation": "نَفْخَةً — المصدر, dinaikkan pangkat ke dalam رفع kerana فاعل bagi نُفِخَ sendiri tidak disebut."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "نائب الفاعل sentiasa منصوب, sama seperti objek yang ia dahulunya.",
+        "explanation": "Tidak — intipati utamanya ialah ia DINAIKKAN PANGKAT: ia menjadi مرفوع setelah sebelumnya منصوب (atau apa jua peranan lamanya)."
+      },
+      {
+        "id": "p2",
+        "prompt": "Berapa banyak kategori yang boleh naik menjadi نائب الفاعل, menurut Mutammimat al-Ajurrumiyyah؟",
+        "explanation": "Betul — المفعول به، الظرف، الجار والمجرور، والمصدر.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "4"
+          },
+          {
+            "id": "b",
+            "labelEn": "2"
+          },
+          {
+            "id": "c",
+            "labelEn": "6"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Dalam ﴿فَإِذَا نُفِخَ فِي الصُّورِ نَفْخَةً وَاحِدَةً﴾, نَفْخَةً ialah المصدر yang bertindak sebagai نائب الفاعل.",
+        "explanation": "Betul — tepat petikan asal buku rujukan bagi kategori itu."
+      },
+      {
+        "id": "p4",
+        "prompt": "Mengapakah bahasa Arab menaikkan pangkat sesuatu ke tempat الفاعل pada asalnya؟",
+        "explanation": "Betul — menggugurkan الفاعل tidak menghapuskan keperluan ayat itu akan satu sauh; sesuatu yang lain perlu mengisi tempat nahu itu.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Ayat itu tetap memerlukan satu sauh مرفوع"
+          },
+          {
+            "id": "b",
+            "labelEn": "Ia sekadar hiasan gaya bahasa yang pilihan"
+          },
+          {
+            "id": "c",
+            "labelEn": "Setiap kata kerja memerlukan dua perkataan berbentuk فاعل"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "سُقِطَ ialah مبني للمجهول di sini, tanpa pelaku yang dinamakan. Kategori manakah daripada senarai pelajaran ini yang digambarkan oleh في أَيْدِيهِمْ (satu frasa kata sendi)؟",
+      "explanation": "Betul — الجار والمجرور. (Petikan khusus ini ialah pilihan QURRA sendiri, bukan pengulangan contoh asal buku bagi kategori ini — lihat nota sumber pelajaran ini.)",
+      "translation": "Dan apabila penyesalan menguasai mereka…",
+      "options": [
+        {
+          "id": "jarr"
+        },
+        {
+          "id": "masdar"
+        },
+        {
+          "id": "zarf"
+        }
+      ]
+    },
+    "summary": [
+      "نائب الفاعل: satu isim مرفوع yang dinaikkan pangkat ke tempat kosong الفاعل, sebaik sahaja فاعل sebenar tidak disebut dan kata kerjanya berubah bentuk (مبني للمجهول).",
+      "Empat kategori boleh mengisi tempat itu: المفعول به، الظرف، الجار والمجرور، والمصدر.",
+      "KEADAAN yang sama seperti الفاعل (مرفوع) — TANDAnya mengikut sistem Bahagian 3 dengan tepat, berdasarkan apa jua perkataan yang kini menduduki peranan itu.",
+      "Seterusnya: المبتدأ — satu peranan مرفوع yang langsung tidak memerlukan kata kerja."
+    ],
+    "completion": {
+      "statement": "Dua peranan yang berkait dengan kata kerja selesai. Seterusnya: peranan-peranan ayat nominal — bermula dengan المبتدأ."
+    }
+  },
+  "4.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 84–85, Mutammimat al-Ajurrumiyyah",
+      "detail": "المُبْتَدَأُ: هُوَ الاسْمُ المَرْفُوعُ العَارِي عَنِ العَوَامِلِ اللَّفْظِيَّةِ (ms. 84) — رافعه عامل معنوي، هو الابتداء, pada dua jenis: 1) عامل في الاسم إلا أن يكون في موضع الابتداء (jenis مبتدأ زيد), 2) عامل في المضارع كذلك (jenis يضرب). وَهُوَ قِسْمَانِ: ظَاهِرٌ، وَمُضْمَرٌ (ms. 85), ditambah pula \"بعض مسوغات الابتداء بالنكرة\" (bilakah sesuatu نكرة masih boleh membuka ayat — senarai lapan syarat pada ms. 85) dirumuskan pada tahap kepala tajuk sahaja, kerana perincian kes demi kesnya tergolong dalam rawatan yang lebih lanjut berbanding keperluan pelajaran asas ini."
+    },
+    "intro": {
+      "titleEn": "Topik (Mubtada')",
+      "statement": "الفاعل dan نائب الفاعل kedua-duanya memerlukan kata kerja. المبتدأ pula tidak — ia membuka ayat sepenuhnya dengan sendirinya."
+    },
+    "objective": [
+      "takrifkan المبتدأ dan kenali sebab ia tidak memerlukan kata kerja untuk menjadi مرفوع",
+      "bezakan ظاهر daripada مضمر bagi مبتدأ",
+      "kenal pasti المبتدأ dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "المبتدأ ialah isim مرفوع yang bebas daripada sebarang pencetus nahu yang dituturkan (lisan).",
+      "lead": "Peranan: المبتدأ. Keadaan (Bahagian 2): مرفوع — tetapi atas sebab yang benar-benar berbeza daripada sebab bagi الفاعل. Tiada apa-apa yang dituturkan menjadikannya مرفوع; عامل yang menaikkannya di sini ialah معنوي — iaitu tindakan menggunakannya untuk membuka ayat itu sendiri (الابتداء)."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "الابتداء itu sendiri",
+        "explanation": "الفاعل menjadi مرفوع kerana satu kata kerja mendahuluinya — satu pencetus yang dituturkan (لفظي). المبتدأ tidak mempunyai perkataan sedemikian yang bertindak ke atasnya; apa yang menjadikannya مرفوع hanyalah TINDAKAN membuka ayat dengannya (الابتداء) — satu pencetus معنوي (konseptual), bukan yang kelihatan."
+      },
+      {
+        "glossEn": "pembahagian dua hala yang sama seperti الفاعل",
+        "explanation": "الْحَمْدُ لِلَّهِ — الْحَمْدُ ialah مبتدأ ظاهر. أَنْتَ مُجْتَهِدٌ — أَنْتَ ialah مبتدأ مضمر (kata ganti nama yang terpisah, berdiri sendiri)."
+      }
+    ],
+    "example": {
+      "kindLabel": "Satu pasangan contoh kerja",
+      "translation": "Zaid sedang berdiri",
+      "explanation": "زَيْدٌ membuka ayat tanpa sebarang kata kerja bertindak ke atasnya langsung — itulah المبتدأ, مرفوع بالضمة.",
+      "contrast": {
+        "translation": "Awak rajin",
+        "explanation": "Peranan yang sama, tetapi مضمر kali ini: أَنْتَ ialah kata ganti nama terpisah yang berfungsi sebagai المبتدأ, bukan isim yang jelas."
+      }
+    },
+    "quranExample": {
+      "notice": "الْحَمْدُ membuka ayat tanpa apa-apa yang dituturkan bertindak ke atasnya — itulah المبتدأ, مرفوع بالضمة, dinaikkan oleh الابتداء itu sendiri dan bukan oleh sebarang kata kerja.",
+      "wordNotes": {
+        "1-2-w1": {
+          "conceptLabel": "مبتدأ مرفوع",
+          "explanation": "الْحَمْدُ — المبتدأ, مرفوع بالضمة الظاهرة, dinaikkan oleh العامل المعنوي (الابتداء)، لا بفعل."
+        }
+      },
+      "translation": "Segala puji bagi Allah, Tuhan sekalian alam."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Fatihah 1:2",
+      "question": "Ketik perkataan yang menjadi المبتدأ di sini.",
+      "correctFeedback": "Betul — الْحَمْدُ membuka ayat tanpa sebarang kata kerja bertindak ke atasnya. Itulah المبتدأ.",
+      "incorrectFeedback": "Belum tepat — لِلَّهِ ialah جار ومجرور, bukan isim pembuka ayat. Lihat perkataan yang paling pertama.",
+      "wordNotes": {
+        "1-2-w1": {
+          "conceptLabel": "مبتدأ مرفوع",
+          "explanation": "الْحَمْدُ — المبتدأ, مرفوع بالضمة الظاهرة."
+        },
+        "1-2-w2": {
+          "conceptLabel": "جار ومجرور",
+          "explanation": "لِلَّهِ — bukan المبتدأ itu sendiri; ia akan ternyata menjadi الخبر, pelajaran seterusnya."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "المبتدأ adalah مرفوع kerana satu kata kerja mendahuluinya, sama seperti الفاعل.",
+        "explanation": "Tidak — رفع bagi المبتدأ datang daripada satu pencetus معنوي (tidak dituturkan), iaitu الابتداء itu sendiri, bukan daripada sebarang kata kerja."
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam أَنْتَ مُجْتَهِدٌ, apakah المبتدأ؟",
+        "explanation": "Betul — أَنْتَ ialah مبتدأ مضمر, satu kata ganti nama terpisah yang membuka ayat.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c",
+            "labelEn": "Tiada satu pun"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "المبتدأ boleh sama ada ظاهر atau مضمر, tepat seperti الفاعل.",
+        "explanation": "Betul — pembahagian isim-jelas/kata-ganti yang sama terpakai bagi kedua-dua peranan ini."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Perkataan manakah yang menjadi المبتدأ di sini؟",
+      "explanation": "Betul — اللَّهُ membuka ayat tanpa apa-apa yang dituturkan bertindak ke atasnya. الصَّمَدُ ialah خبرnya — peranan pelajaran seterusnya.",
+      "translation": "Allah, tempat bergantung segala sesuatu.",
+      "options": [
+        {
+          "id": "allah"
+        },
+        {
+          "id": "samad"
+        }
+      ]
+    },
+    "summary": [
+      "المبتدأ: الاسم المرفوع العاري عن العوامل اللفظية — مرفوع oleh pencetus معنوي (الابتداء itu sendiri), bukan oleh sebarang kata kerja.",
+      "ظاهر (isim yang jelas) atau مضمر (kata ganti nama terpisah) — pembahagian yang sama yang telah anda ketahui daripada الفاعل.",
+      "مبتدأ tidak pernah berdiri sendiri dari segi makna — ia sentiasa memerlukan خبر untuk melengkapkan ayatnya.",
+      "Seterusnya: الخبر — apa yang melengkapkan المبتدأ, dan pelbagai bentuk yang boleh diambilnya."
+    ],
+    "completion": {
+      "statement": "المبتدأ membuka ayat. Seterusnya: apa yang melengkapkannya."
+    }
+  },
+  "4.5": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 87–90, Mutammimat al-Ajurrumiyyah",
+      "detail": "الخَبَرُ: هُوَ الجُزْءُ الَّذِي تَتِمُّ بِهِ الفَائِدَةُ مَعَ المُبْتَدَأِ (ms. 87/88), terbahagi kepada الخبر المفرد (ms. 88) dan الخبر شبه الجملة / الجملة (ms. 88–89), berserta petikan al-Quran asal Mutammimat al-Ajurrumiyyah bagi jenis جملة/شبه الجملة: وَاللَّهُ يَقْبِضُ وَيَبْسُطُ [البقرة:245], اللَّهُ يَتَوَفَّى الأَنفُسَ [الزمر:42] (جملة فعلية), dan وَالرَّكْبُ أَسْفَلَ مِنكُمْ [الأنفال:42] (شبه جملة ظرف), kedua-duanya pada ms. 88–89. \"بعض أحكام خبر المبتدأ\" (ms. 90, hukum-hukum tentang bilakah خبر mesti mendahului مبتدأnya) dirumuskan pada tahap kepala tajuk sahaja — perincian kes demi kesnya tergolong dalam rawatan yang lebih lanjut."
+    },
+    "intro": {
+      "titleEn": "Komen (Khabar)",
+      "statement": "المبتدأ sahaja bukanlah satu fikiran yang lengkap. الخبر ialah apa yang menyempurnakannya — dan ia boleh mengambil tiga bentuk yang berbeza."
+    },
+    "objective": [
+      "takrifkan الخبر dan tugasnya berbanding المبتدأ",
+      "namakan dan kenali tiga bentuknya: مفرد، جملة، شبه جملة",
+      "kenal pasti الخبر dalam satu ayat al-Quran, apa jua bentuk yang diambilnya"
+    ],
+    "concept": {
+      "definitionEn": "الخبر ialah bahagian yang, bersama المبتدأ, menyempurnakan makna ayat.",
+      "lead": "Peranan: الخبر. Keadaan (Bahagian 2): مرفوع — tetapi hanya apabila ia satu perkataan tunggal (مفرد). Apabila ia satu جملة penuh atau satu شبه جملة (frasa kata sendi atau frasa keterangan), رفع terpakai pada KEDUDUKANnya dalam ayat (في محل رفع), bukan pada hujung perkataan yang kelihatan — kerana tiada satu perkataan tunggal pun yang tinggal untuk ditandakan."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "benar-benar مرفوع, dengan tanda yang kelihatan",
+        "explanation": "زَيْدٌ قَائِمٌ — قَائِمٌ ialah satu perkataan tunggal, مرفوع بالضمة tepat seperti mana-mana isim مرفوع yang lain. Inilah satu-satunya bentuk خبر yang tanda-tanda Bahagian 3 terpakai secara terus ke atasnya."
+      },
+      {
+        "glossEn": "ظرف atau جار ومجرور",
+        "explanation": "وَالرَّكْبُ أَسْفَلَ مِنكُمْ [الأنفال:42] — أَسْفَلَ (satu ظرف) mewakili tempat خبر. الْحَمْدُ لِلَّهِ — لِلَّهِ (جار ومجرور) melakukan tugas yang sama. Tiada satu pun daripadanya satu perkataan مرفوع tunggal — frasa itu secara keseluruhannya memegang kedudukan الخبر (في محل رفع خبر)."
+      },
+      {
+        "glossEn": "اسمية atau فعلية",
+        "explanation": "وَاللَّهُ يَقْبِضُ وَيَبْسُطُ [البقرة:245] — klausa kata kerja يَقْبِضُ وَيَبْسُطُ itu sendiri ialah الخبر (خبر جملة فعلية), berkedudukan في محل رفع secara keseluruhan."
+      }
+    ],
+    "example": {
+      "kindLabel": "Tiga bentuk, berdampingan",
+      "translation": "Zaid sedang berdiri",
+      "explanation": "قَائِمٌ — الخبر المفرد, satu perkataan مرفوع tunggal.",
+      "contrast": {
+        "translation": "Zaid bersama awak",
+        "explanation": "عِنْدَكَ — الخبر شبه الجملة (satu ظرف kali ini). Tiada apa-apa di sini yang kelihatan مرفوع; sebaliknya seluruh frasa itu MEMEGANG kedudukan رفع, في محل رفع خبر."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan asal buku rujukan (ms. 89) bagi الخبر شبه الجملة. الرَّكْبُ ialah المبتدأ; أَسْفَلَ مِنكُمْ (satu frasa ظرف) menyempurnakannya — في محل رفع خبر, tanpa satu perkataan pun yang kelihatan مرفوع.",
+      "wordNotes": {
+        "8-42-w2": {
+          "conceptLabel": "خبر شبه جملة",
+          "explanation": "أَسْفَلَ — ظرف, pemegang kedudukan الخبر, في محل رفع."
+        }
+      },
+      "translation": "…sedangkan kafilah itu berada lebih rendah [kedudukannya] daripada kamu."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Anfal 8:42",
+      "question": "Ketik perkataan yang membawa kedudukan الخبر di sini.",
+      "correctFeedback": "Betul — أَسْفَلَ (satu ظرف) ialah pemegang kedudukan الخبر, في محل رفع.",
+      "incorrectFeedback": "Belum tepat — الرَّكْبُ ialah المبتدأ itu sendiri, bukan apa yang menyempurnakannya. Lihat apa yang datang selepasnya.",
+      "wordNotes": {
+        "8-42-w1": {
+          "conceptLabel": "مبتدأ مرفوع",
+          "explanation": "الرَّكْبُ — المبتدأ, مرفوع بالضمة."
+        },
+        "8-42-w2": {
+          "conceptLabel": "خبر شبه جملة",
+          "explanation": "أَسْفَلَ — ظرف, pemegang kedudukan الخبر, في محل رفع."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Berapa banyak bentuk yang boleh diambil oleh الخبر, menurut Mutammimat al-Ajurrumiyyah؟",
+        "explanation": "Betul — الخبر المفرد، الخبر الجملة (اسمية أو فعلية)، والخبر شبه الجملة (ظرف أو جار ومجرور).",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "3 — مفرد, جملة, شبه جملة"
+          },
+          {
+            "id": "b",
+            "labelEn": "1 — sentiasa satu perkataan tunggal"
+          },
+          {
+            "id": "c",
+            "labelEn": "2 — مفرد dan جملة sahaja"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Setiap خبر mempunyai tanda رفع yang kelihatan padanya, tepat seperti الفاعل.",
+        "explanation": "Tidak — hanya الخبر المفرد sahaja yang sedemikian. خبر yang berbentuk جملة atau شبه جملة memegang KEDUDUKAN رفع (في محل رفع) tanpa satu perkataan pun untuk ditandakan."
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿وَاللَّهُ يَقْبِضُ وَيَبْسُطُ﴾ [البقرة:245] — يَقْبِضُ وَيَبْسُطُ bersama-sama ialah الخبر, satu جملة فعلية.",
+        "explanation": "Betul — tepat petikan asal buku rujukan bagi bentuk itu (ms. 88–89)."
+      },
+      {
+        "id": "p4",
+        "prompt": "﴿وَالرَّكْبُ أَسْفَلَ مِنكُمْ﴾ — apakah bentuk خبر ini؟",
+        "explanation": "Betul — أَسْفَلَ مِنكُمْ ialah satu frasa ظرف, memegang kedudukan الخبر.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "شبه جملة (satu ظرف)"
+          },
+          {
+            "id": "b",
+            "labelEn": "مفرد"
+          },
+          {
+            "id": "c",
+            "labelEn": "جملة اسمية"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "يَقْبِضُ وَيَبْسُطُ bersama-sama ialah الخبر di sini. Apakah bentuk itu؟",
+      "explanation": "Betul — satu klausa kata kerja penuh (جملة فعلية) ialah الخبر di sini, في محل رفع secara keseluruhan.",
+      "translation": "…padahal Allah jualah yang menyempitkan dan meluaskan (rezeki)…",
+      "options": [
+        {
+          "id": "verbal"
+        },
+        {
+          "id": "single"
+        },
+        {
+          "id": "phrase"
+        }
+      ]
+    },
+    "summary": [
+      "الخبر: bahagian yang, bersama المبتدأ, menyempurnakan makna ayat.",
+      "Tiga bentuk: الخبر المفرد (benar-benar مرفوع, tanda yang kelihatan), الخبر شبه الجملة (ظرف أو جار ومجرور, في محل رفع), dan الخبر الجملة (اسمية أو فعلية, في محل رفع).",
+      "Hanya الخبر المفرد sahaja yang mengambil salah satu tanda kelihatan Bahagian 3 secara terus — dua bentuk yang lain sebaliknya memegang KEDUDUKAN رفع.",
+      "Ini menutup kumpulan pertama الاسم المعرب — المرفوعات itu sendiri. Seterusnya: المنصوبات, sebaik sahaja muka surat sumber baginya diperoleh."
+    ],
+    "completion": {
+      "statement": "Empat peranan مرفوعات selesai — الفاعل، نائب الفاعل، المبتدأ، والخبر. المنصوبات seterusnya, sebaik sahaja muka surat sumbernya tiba."
+    }
+  },
+  "4.6": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 136–137, Mutammimat al-Ajurrumiyyah",
+      "detail": "المَنْصُوبَاتُ خَمْسَةَ عَشَرَ: وَهِيَ: المَفْعُولُ بِهِ، وَالمَصْدَرُ -وَيُسَمَّى المَفْعُولَ المُطْلَقَ-، وَظَرْفُ الزَّمَانِ، وَظَرْفُ المَكَانِ -وَيُسَمَّى المَفْعُولَ فِيهِ-، وَالحَالُ، وَالتَّمْيِيزُ، وَالمُسْتَثْنَى، وَاسْمُ (لَيْسَ)، وَخَبَرُ (كَانَ)، وَالمَفْعُولُ لِأَجْلِهِ، وَالمَفْعُولُ مَعَهُ، وَخَبَرُ (إِنَّ) وَأَخَوَاتِهَا، وَاسْمُ (لَا) الَّتِي لِنَفْيِ الجِنْسِ، وَالتَّابِعُ لِلْمَنْصُوبِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالعَطْفُ، وَالتَّوْكِيدُ، وَالبَدَلُ — ayat pembukaan asal Mutammimat al-Ajurrumiyyah, menyenaraikan kesemua lima belas kategori منصوبات sekali gus."
+    },
+    "intro": {
+      "titleEn": "Mansubat: Tinjauan Keseluruhan",
+      "statement": "Empat peranan مرفوعات selesai. Kini separuh yang jauh lebih besar daripada الاسم المعرب: peranan-peranan yang mengambil نصب."
+    },
+    "objective": [
+      "nyatakan berapa banyak kategori منصوبات yang disenaraikan dalam Mutammimat al-Ajurrumiyyah",
+      "namakan yang mana dirangkumi oleh set pelajaran ini sekarang, dan yang mana disimpan untuk kemudian",
+      "kenali bahawa نصب, sama seperti رفع, diperoleh melalui satu PERANAN tertentu, bukan ditetapkan secara rawak"
+    ],
+    "concept": {
+      "definitionEn": "Terdapat lima belas peranan nahu yang meletakkan sesuatu isim dalam nasb.",
+      "lead": "Logik yang sama seperti separuh pertama Bahagian 4: PERANAN → KEADAAN → TANDA. Lapan daripada lima belas ini ialah peranan baharu yang benar-benar akan dirangkumi oleh set pelajaran ini; selebihnya sama ada Nawasikh (disimpan untuk Bahagian 5) atau التابع (satu pelajaran akan datang)."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Pelajaran 4.7–4.14",
+        "explanation": "المفعول به، المفعول المطلق (المصدر)، المفعول فيه (ظرفا الزمان والمكان)، المفعول لأجله، المفعول معه، المنادى، الحال، والتمييز، ثم المستثنى — lapan peranan baharu, setiap satu menjawab MENGAPA yang berbeza bagi نصب."
+      },
+      {
+        "glossEn": "Bahagian 5 dan satu pelajaran akan datang",
+        "explanation": "اسم لَيْسَ، خَبَرُ كَانَ، خَبَرُ إِنَّ، واسم لا النافية للجنس هي النواسخ — جزء من Bahagian 5. التابع للمنصوب (النعت، العطف، التوكيد، البدل) تابعٌ أيضًا لنفس الدرس المستقبلي المذكور في خريطة المرفوعات."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.7–4.9"
+        },
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.10–4.11"
+        },
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.12–4.14"
+        },
+        {
+          "en": "النواسخ",
+          "note": "satu bahagian akan datang"
+        },
+        {
+          "en": "التوابع",
+          "note": "satu pelajaran akan datang"
+        }
+      ],
+      "root": {
+        "en": "15 kategori"
+      }
+    },
+    "example": {
+      "kindLabel": "Lapan peranan, satu keadaan",
+      "translation": "Saya memukul Zaid dengan pukulan yang kuat pada hari Jumaat",
+      "explanation": "Tiga peranan منصوبات yang berbeza dalam satu ayat: زَيْدًا (مفعول به — siapa yang dipukul), ضَرْبًا (مفعول مطلق — bentuk kata nama kata kerja itu sendiri, untuk penegasan), يَوْمَ (ظرف زمان — bila). Tiga MENGAPA yang berbeza, keadaan نصب yang sama.",
+      "contrast": {
+        "translation": "Zaid berdiri",
+        "explanation": "Bandingkan dengan contoh Pelajaran 4.2 sendiri: زَيْدٌ di sana adalah مرفوع (الفاعل). Nama yang sama, keluarga perbuatan yang sama — tetapi tugas nahu yang sama sekali berbeza mengubah segala-galanya."
+      }
+    },
+    "quranExample": {
+      "notice": "مُوسَىٰ (مفعول به) وتَكْلِيمًا (مفعول مطلق) كلاهما منصوبان — لكن لسببين مختلفين تمامًا. ستتعلم كل واحد منهما في درس مستقل.",
+      "translation": "…dan Allah berkata-kata kepada Musa dengan kata-kata, secara langsung."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Mutammimat al-Ajurrumiyyah menyenaraikan tepat lima belas kategori منصوبات.",
+        "explanation": "Betul — walaupun beberapa daripadanya (النواسخ، التوابع) disimpan untuk bahagian atau pelajaran kemudian."
+      },
+      {
+        "id": "p2",
+        "prompt": "Berapa banyak peranan baharu yang dirangkumi oleh set pelajaran INI؟",
+        "explanation": "Betul — المفعول به، المطلق، فيه، لأجله، معه، المنادى، الحال، والتمييز، ditambah المستثنى menjadikan sembilan pelajaran kesemuanya merangkumi lapan-lebih peranan.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "8"
+          },
+          {
+            "id": "b",
+            "labelEn": "15"
+          },
+          {
+            "id": "c",
+            "labelEn": "4"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "خبر كان dan خبر إن dirangkumi dalam set pelajaran ini.",
+        "explanation": "Tidak — kedua-duanya ialah Nawasikh, disimpan untuk bahagiannya sendiri kemudian, tepat seperti yang telah diberitahu oleh Pelajaran 4.1 bagi pihak مرفوعات."
+      }
+    ],
+    "summary": [
+      "المنصوبات: lima belas peranan yang meletakkan sesuatu isim dalam نصب. Set pelajaran ini merangkumi lapan daripadanya, dalam lapan pelajaran ringkas.",
+      "Kategori yang berkait dengan Nawasikh (اسم ليس، خبر كان، خبر إن، اسم لا) kekal disimpan untuk Bahagian 5; التابع kekal disimpan untuk satu pelajaran akan datang.",
+      "Model yang sama seperti biasa: PERANAN → KEADAAN → TANDA. Seterusnya: المفعول به, peranan منصوب yang paling asas."
+    ],
+    "completion": {
+      "statement": "Peta telah ditetapkan. Kini peranan-peranan itu sendiri, bermula dengan المفعول به."
+    }
+  },
+  "4.7": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 137–139, Mutammimat al-Ajurrumiyyah",
+      "detail": "المفعول به: هُوَ الِاسْمُ الَّذِي يَقَعُ عَلَيْهِ فِعْلُ الفَاعِلِ (ms. 137), berserta petikan asal Mutammimat al-Ajurrumiyyah sendiri وَيُقِيمُونَ الصَّلَاةَ [البقرة:3]، وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ، وَمُضْمَرٌ (ms. 138, pembahagian ظاهر/مضمر yang sama yang telah dikenali daripada الفاعل). باب الاشتغال (ms. 138) sengaja ditinggalkan daripada pelajaran ini — lihat nota pengepala kumpulan ini sendiri."
+    },
+    "intro": {
+      "titleEn": "Objek Langsung",
+      "statement": "Peranan منصوب yang paling asas: isim yang MENERIMA perbuatan kata kerjanya, bukannya melakukannya."
+    },
+    "objective": [
+      "takrifkan المفعول به dan bezakannya daripada الفاعل",
+      "kenali ظاهر berbanding مضمر bagi مفعول به",
+      "kenal pasti المفعول به dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "المفعول به ialah isim yang menjadi sasaran perbuatan فاعلnya.",
+      "lead": "Peranan: المفعول به. Keadaan (Bahagian 2): منصوب. Tanda (Bahagian 3): apa sahaja yang sesuai dengan bentuknya — الفتحة secara lalai."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "perbuatan yang sama, dua tugas yang berbeza",
+        "explanation": "ضَرَبَ زَيْدٌ عَمْرًا — زَيْدٌ melakukan pukulan itu (الفاعل، مرفوع); عَمْرًا menerimanya (المفعول به، منصوب). Kata kerja yang sama, dua peranan yang bertentangan."
+      },
+      {
+        "glossEn": "pembahagian yang sama seperti الفاعل",
+        "explanation": "عَمْرًا (di atas) ialah مفعول به ظاهر. ضَرَبَنِي زَيْدٌ — ـنِي (\"saya\") yang bersambung itu ialah مفعول به مضمر."
+      }
+    ],
+    "example": {
+      "kindLabel": "Satu pasangan contoh kerja",
+      "translation": "Saya menunggang kuda itu",
+      "explanation": "الْفَرَسَ menerima perbuatan رَكِبْتُ — المفعول به، منصوب بالفتحة.",
+      "contrast": {
+        "translation": "Zaid memukul saya",
+        "explanation": "Di sini المفعول به ialah مضمر — ـنِي yang bersambung. Tetap منصوب, hanya tiada apa-apa yang kelihatan berubah (kata ganti nama tidak membawa tanda نصب yang berasingan sebagaimana isim)."
+      }
+    },
+    "quranExample": {
+      "notice": "الصَّلَاةَ — المفعول به, menerima perbuatan يُقِيمُونَ (\"mendirikan\"), منصوبة بالفتحة الظاهرة. Petikan asal buku rujukan (ms. 137) bagi peranan ini.",
+      "wordNotes": {
+        "2-3-w2": {
+          "conceptLabel": "مفعول به منصوب",
+          "explanation": "الصَّلَاةَ — المفعول به, منصوبة بالفتحة الظاهرة."
+        }
+      },
+      "translation": "…dan mendirikan solat…"
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:3",
+      "question": "Ketik perkataan yang menjadi المفعول به di sini.",
+      "correctFeedback": "Betul — الصَّلَاةَ menerima perbuatan يُقِيمُونَ. Itulah المفعول به.",
+      "incorrectFeedback": "Belum tepat — يُقِيمُونَ ialah kata kerja itu sendiri (dengan فاعلnya sendiri yang bersambung, واو الجماعة). Lihat apa yang datang selepasnya.",
+      "wordNotes": {
+        "2-3-w1": {
+          "conceptLabel": "فعل وفاعل",
+          "explanation": "يُقِيمُونَ — الفعل, مع فاعله المتصل (واو الجماعة)."
+        },
+        "2-3-w2": {
+          "conceptLabel": "مفعول به منصوب",
+          "explanation": "الصَّلَاةَ — المفعول به, منصوبة بالفتحة الظاهرة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "المفعول به melakukan perbuatan kata kerjanya, sama seperti الفاعل.",
+        "explanation": "Tidak — المفعول به MENERIMA perbuatan itu. الفاعل yang melakukannya."
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam ﴿وَيُقِيمُونَ الصَّلَاةَ﴾, apakah peranan الصَّلَاةَ؟",
+        "explanation": "Betul — ia menerima perbuatan يُقِيمُونَ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "المفعول به boleh menjadi مضمر (kata ganti nama), sama seperti الفاعل.",
+        "explanation": "Betul — contohnya ـنِي yang bersambung dalam ضَرَبَنِي زَيْدٌ."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Tanda manakah yang menandakan نصب bagi الصَّلَاةَ di sini؟",
+      "explanation": "Betul — isim مفرد biasa mengambil tanda lalai نصب, الفتحة الظاهرة, tepat seperti yang diajar oleh Bahagian 3.",
+      "translation": "…dan mendirikan solat…",
+      "options": [
+        {
+          "id": "fatha"
+        },
+        {
+          "id": "kasra"
+        },
+        {
+          "id": "waw"
+        }
+      ]
+    },
+    "summary": [
+      "المفعول به: الاسم الذي يقع عليه فعل الفاعل — isim yang menerima perbuatan itu, bukan melakukannya.",
+      "ظاهر (isim yang jelas) atau مضمر (kata ganti nama yang bersambung) — pembahagian yang sama yang anda ketahui daripada الفاعل.",
+      "Seterusnya: المفعول المطلق — bentuk kata nama kata kerja itu sendiri, digunakan untuk menegaskan atau menerangkan dirinya sendiri."
+    ],
+    "completion": {
+      "statement": "Penerima perbuatan itu. Seterusnya: bentuk kata nama kata kerja itu sendiri."
+    }
+  },
+  "4.8": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 146–147, Mutammimat al-Ajurrumiyyah",
+      "detail": "المصدر -ويسمى المفعول المطلق-: هُوَ اسْمُ الحَدَثِ الصَّادِرُ مِنَ الفَاعِلِ، وَتَقْرِيبُهُ أَنْ يُقَالَ: هُوَ الَّذِي يَجِيءُ ثَالِثًا فِي تَصْرِيفِ الفِعْلِ (ms. 146), وَالمُؤَكِّدُ لِعَامِلِهِ ثَلَاثَةٌ: كَوْنُهُ مَصْدَرًا، وَاتِّحَادُهُ زَمَانُهُ وَعَامِلُهُ وَفَاعِلُهُ (ms. 146), berserta petikan asal Mutammimat al-Ajurrumiyyah sendiri وَكَلَّمَ اللَّهُ مُوسَىٰ تَكْلِيمًا [النساء:164]. Tiga tujuannya (توكيد لعامله، بيان نوعه، بيان عدده) diberikan pada tahap kepala tajuk sahaja."
+    },
+    "intro": {
+      "titleEn": "Objek Mutlak",
+      "statement": "Satu kata kerja yang menggunakan bentuk kata namanya SENDIRI, sejurus selepas dirinya — untuk penegasan, untuk menerangkan jenisnya, atau untuk mengira bilangannya."
+    },
+    "objective": [
+      "takrifkan المفعول المطلق sebagai مصدر kata kerja itu sendiri",
+      "namakan tiga tujuannya: توكيد، نوع، عدد",
+      "kenal pasti المفعول المطلق dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "المفعول المطلق (turut dipanggil المصدر) ialah bentuk kata nama bagi peristiwa yang dinamakan oleh kata kerja itu sendiri.",
+      "lead": "Peranan: المفعول المطلق. Keadaan (Bahagian 2): منصوب. Tanda (Bahagian 3): الفتحة secara lalai — ia hampir selalunya satu isim مفرد biasa."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "tujuan 1",
+        "explanation": "وَكَلَّمَ اللَّهُ مُوسَىٰ تَكْلِيمًا [النساء:164] — تَكْلِيمًا tidak menambah apa-apa makna baharu; ia hanya menegaskan bahawa pertuturan itu benar-benar berlaku, secara langsung."
+      },
+      {
+        "glossEn": "tujuan 2 dan 3",
+        "explanation": "ضَرَبْتُهُ ضَرْبَ الأَمِيرِ (JENIS pukulan yang bagaimana) أو ضَرَبْتُهُ ضَرْبَتَيْنِ (BERAPA KALI) — bentuk مصدر yang sama, kini membawa maklumat tambahan selain penegasan semata-mata."
+      }
+    ],
+    "example": {
+      "kindLabel": "Corak itu",
+      "translation": "Saya memahami pelajaran itu, [satu] kefahaman [yang benar]",
+      "explanation": "فَهْمًا ialah bentuk kata nama bagi فَهِمْتُ itu sendiri — akar kata yang sama, digunakan sejurus selepas kata kerja itu semata-mata untuk penegasan.",
+      "contrast": {
+        "translation": "Saya memahami pelajaran itu",
+        "explanation": "Lengkap dari segi nahu tanpanya — المفعول المطلق tidak pernah diperlukan untuk melengkapkan sesuatu ayat; ia hanya menambah penegasan, jenis, atau bilangan."
+      }
+    },
+    "quranExample": {
+      "notice": "تَكْلِيمًا ialah bentuk kata nama bagi كَلَّمَ itu sendiri, diletakkan sejurus selepas ayat itu untuk توكيد — menegaskan bahawa pertuturan itu benar dan langsung. Petikan asal buku rujukan (ms. 146) bagi peranan ini.",
+      "wordNotes": {
+        "4-164-w4": {
+          "conceptLabel": "مفعول مطلق منصوب",
+          "explanation": "تَكْلِيمًا — المفعول المطلق, مصدر كَلَّمَ نفسه, منصوب بالفتحة للتوكيد."
+        }
+      },
+      "translation": "…dan Allah berkata-kata kepada Musa dengan kata-kata, secara langsung."
+    },
+    "noticeInteraction": {
+      "promptContext": "An-Nisa 4:164",
+      "question": "Ketik perkataan yang menjadi المفعول المطلق di sini.",
+      "correctFeedback": "Betul — تَكْلِيمًا ialah bentuk kata nama bagi كَلَّمَ itu sendiri, diletakkan di situ semata-mata untuk penegasan.",
+      "incorrectFeedback": "Belum tepat — مُوسَىٰ ialah المفعول به (siapa yang diajak bercakap), satu peranan yang berbeza. Lihat perkataan yang paling akhir.",
+      "wordNotes": {
+        "4-164-w3": {
+          "conceptLabel": "مفعول به",
+          "explanation": "مُوسَىٰ — المفعول به, siapa yang diajak bercakap."
+        },
+        "4-164-w4": {
+          "conceptLabel": "مفعول مطلق منصوب",
+          "explanation": "تَكْلِيمًا — المفعول المطلق, مصدر كَلَّمَ نفسه, منصوب بالفتحة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "المفعول المطلق sentiasa mempunyai akar kata yang berbeza daripada kata kerjanya sendiri.",
+        "explanation": "Tidak — ia mempunyai akar kata yang SAMA seperti kata kerjanya, hanya dalam bentuk kata nama (contohnya كَلَّمَ / تَكْلِيمًا)."
+      },
+      {
+        "id": "p2",
+        "prompt": "Berapa banyak tujuan yang boleh dipenuhi oleh المفعول المطلق؟",
+        "explanation": "Betul — penegasan, menerangkan jenis, atau menyatakan bilangan.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "3 — توكيد, نوع, عدد"
+          },
+          {
+            "id": "b",
+            "labelEn": "1 — penegasan sahaja"
+          },
+          {
+            "id": "c",
+            "labelEn": "5"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Sesuatu ayat menjadi tidak lengkap dari segi nahu tanpa المفعول المطلق nya.",
+        "explanation": "Tidak — ia sentiasa maklumat tambahan yang pilihan, tidak pernah diperlukan untuk melengkapkan ayat itu."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Apakah tujuan yang dipenuhi oleh تَكْلِيمًا di sini؟",
+      "explanation": "Betul — penegasan semata-mata, mengesahkan bahawa pertuturan itu benar-benar berlaku secara langsung.",
+      "translation": "…dan Allah berkata-kata kepada Musa dengan kata-kata, secara langsung.",
+      "options": [
+        {
+          "id": "toukid"
+        },
+        {
+          "id": "naw"
+        },
+        {
+          "id": "adad"
+        }
+      ]
+    },
+    "summary": [
+      "المفعول المطلق (المصدر): bentuk kata nama kata kerja itu sendiri, diletakkan sejurus selepasnya.",
+      "Tiga tujuan: توكيد (penegasan), بيان النوع (jenis yang bagaimana), بيان العدد (berapa banyak).",
+      "Sentiasa pilihan — tidak pernah diperlukan untuk melengkapkan ayat.",
+      "Seterusnya: المفعول فيه — menamakan BILA atau DI MANA sesuatu perbuatan berlaku."
+    ],
+    "completion": {
+      "statement": "Gema kata kerja itu bagi dirinya sendiri. Seterusnya: menamakan bila atau di mana."
+    }
+  },
+  "4.9": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 148–149, Mutammimat al-Ajurrumiyyah",
+      "detail": "ظرف الزمان والمكان -ويسمى المفعول فيه-: هُوَ اسْمُ الزَّمَانِ أَوِ المَكَانِ المَنْصُوبُ بِتَقْدِيرِ \"فِي\" (ms. 148), terbahagi kepada المختص (jangka masa yang khusus dan terbatas: يَوْمَ) dan المبهم (yang kabur: حِين). Perincian yang lebih penuh bagi أسماء الجهات الست dan الظرفية بنزع الخافض (ms. 149–151) dirumuskan pada tahap kepala tajuk sahaja."
+    },
+    "intro": {
+      "titleEn": "Keterangan Masa dan Tempat",
+      "statement": "Dua lagi peranan منصوب yang berfungsi dengan cara yang sama: menamakan BILA (ظرف زمان) atau DI MANA (ظرف مكان) sesuatu berlaku."
+    },
+    "objective": [
+      "takrifkan ظرف الزمان والمكان sebagai \"في\" yang tersamar",
+      "bezakan isim masa/tempat المختص (terbatas) daripada المبهم (kabur)",
+      "kenal pasti satu ظرف dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Satu isim masa atau tempat, منصوب, mewakili \"في\" (pada/di/semasa) yang tersirat.",
+      "lead": "Peranan: ظرف زمان (BILA) atau ظرف مكان (DI MANA). Keadaan (Bahagian 2): منصوب. Tanda (Bahagian 3): الفتحة — hampir selalunya satu isim biasa."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "jangka masa yang khusus dan boleh dikira",
+        "explanation": "يَوْمَ الجُمُعَةِ، سَاعَةً — anda boleh menunjukkan dengan tepat bila ia bermula dan berakhir."
+      },
+      {
+        "glossEn": "tiada sempadan tetap",
+        "explanation": "حِينًا، وَقْتًا — satu jangka masa yang tiada hadnya yang khusus, melainkan dijelaskan oleh sesuatu yang lain dalam ayat itu."
+      }
+    ],
+    "example": {
+      "kindLabel": "Masa dan tempat, berdampingan",
+      "translation": "Saya mengasingkan diri selama seminggu",
+      "explanation": "أُسْبُوعًا — ظرف زمان, منصوب بتقدير \"في\" (\"selama seminggu\").",
+      "contrast": {
+        "translation": "Saya duduk di hadapan putera itu",
+        "explanation": "أَمَامَ — ظرف مكان kali ini (salah satu daripada أسماء الجهات الست, enam isim arah yang tetap), logik yang sama, tanda yang sama."
+      }
+    },
+    "quranExample": {
+      "notice": "اللَّيْلَ — ظرف زمان, منصوب بتقدير \"في\" (\"pada waktu malam\"), مختص (satu jangka masa yang terbatas dan boleh dinamakan).",
+      "wordNotes": {
+        "73-2-w2": {
+          "conceptLabel": "ظرف زمان منصوب",
+          "explanation": "اللَّيْلَ — ظرف زمان, منصوب بالفتحة, بتقدير في."
+        }
+      },
+      "translation": "Bangunlah (sembahyang) pada waktu malam, kecuali sedikit."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Muzzammil 73:2",
+      "question": "Ketik perkataan yang menjadi ظرف زمان di sini.",
+      "correctFeedback": "Betul — اللَّيْلَ menamakan BILA, mewakili \"في الليل\".",
+      "incorrectFeedback": "Belum tepat — قُمِ ialah kata kerja itu sendiri (فعل أمر). Lihat perkataan sejurus selepasnya.",
+      "wordNotes": {
+        "73-2-w1": {
+          "conceptLabel": "فعل أمر",
+          "explanation": "قُمِ — فعل أمر, وفاعله ضمير مستتر تقديره أنتَ."
+        },
+        "73-2-w2": {
+          "conceptLabel": "ظرف زمان منصوب",
+          "explanation": "اللَّيْلَ — ظرف زمان, منصوب بالفتحة، بتقدير في."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ظرف mewakili \"في\" (pada/di/semasa) yang tersirat.",
+        "explanation": "Betul — itulah tepatnya takrif asal buku rujukan."
+      },
+      {
+        "id": "p2",
+        "prompt": "أَمَامَ (\"di hadapan\") ialah contoh bagi kategori yang mana؟",
+        "explanation": "Betul — salah satu daripada enam isim arah yang tetap (أسماء الجهات الست).",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "ظرف مكان"
+          },
+          {
+            "id": "b",
+            "labelEn": "ظرف زمان"
+          },
+          {
+            "id": "c",
+            "labelEn": "مفعول به"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "يَوْمَ الجُمُعَةِ ialah المختص (terbatas) dan bukannya المبهم (kabur).",
+        "explanation": "Betul — anda boleh menunjukkan dengan tepat hari mana yang dinamakannya."
+      }
+    ],
+    "quranChallenge": {
+      "question": "اللَّيْلَ di sini ialah:",
+      "explanation": "Betul — \"malam\" ialah satu jangka masa yang khusus dan boleh dinamakan, bukan yang kabur.",
+      "translation": "Bangunlah (sembahyang) pada waktu malam, kecuali sedikit.",
+      "options": [
+        {
+          "id": "mukhtass"
+        },
+        {
+          "id": "mubham"
+        }
+      ]
+    },
+    "summary": [
+      "المفعول فيه = ظرف الزمان (BILA) أو ظرف المكان (DI MANA), منصوب بتقدير \"في\".",
+      "المختص (jangka masa yang terbatas) berbanding المبهم (yang kabur).",
+      "Seterusnya: المفعول لأجله والمفعول معه — dua lagi peranan منصوب yang lebih kecil."
+    ],
+    "completion": {
+      "statement": "Bila dan di mana, kedua-duanya telah dirangkumi. Seterusnya: mengapa, dan bersama siapa."
+    }
+  },
+  "4.10": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 152–154, Mutammimat al-Ajurrumiyyah",
+      "detail": "المفعول لأجله: المَنْصُوبُ الَّذِي يُذْكَرُ بَيَانًا لِسَبَبِ وُقُوعِ الفِعْلِ (ms. 152), berserta tiga شروطnya (كونه مصدرًا، قلبيًا، واتحاد زمانه وفاعله مع عامله — ms. 152) yang dirumuskan pada tahap kepala tajuk. المفعول معه: الِاسْمُ المَنْصُوبُ الَّذِي يُذْكَرُ بَعْدَ \"وَاو\" بِمَعْنَى \"مَعَ\"؛ لِبَيَانِ مَن فُعِلَ مَعَهُ الفِعْلُ (ms. 153), berserta contoh rekaan asal buku rujukan جَاءَ الأَمِيرُ وَالجَيْشَ. Petikan al-Quran asal bagi مفعول لأجله pada muka surat ini tidak dapat dibaca dengan yakin dalam imej yang dibekalkan, justeru widget al-Quran pelajaran ini menggunakan petikan QURRA sendiri yang disahkan secara bebas bagi kategori yang sama yang dinyatakan dalam buku tersebut — lihat nota pada ayatnya."
+    },
+    "intro": {
+      "titleEn": "Objek Kausatif & Objek Penyerta",
+      "statement": "Dua peranan منصوب yang lebih kecil, setiap satu menjawab soalannya sendiri: MENGAPA perbuatan itu berlaku, dan BERSAMA SIAPA ia berlaku؟"
+    },
+    "objective": [
+      "takrifkan المفعول لأجله (MENGAPA) dan kenal pastinya",
+      "takrifkan المفعول معه (BERSAMA SIAPA/APA) dan kenal pastinya",
+      "kenal pasti المفعول لأجله dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "المفعول لأجله menerangkan MENGAPA perbuatan itu berlaku. المفعول معه menamakan siapa atau apa yang BERSAMA perbuatan itu berlaku.",
+      "lead": "Dua soalan yang berbeza, keadaan yang sama (منصوب) dan biasanya tanda yang sama (الفتحة)."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "menjawab MENGAPA",
+        "explanation": "ابْتِغَاءَ مَرْضَاتِ اللَّهِ [البقرة:207] — \"[dia menjual dirinya] KERANA MENCARI keredaan Allah\": ابْتِغَاءَ menamakan sebab di sebalik perbuatan itu, منصوب."
+      },
+      {
+        "glossEn": "menjawab BERSAMA SIAPA/APA",
+        "explanation": "جَاءَ الأَمِيرُ وَالجَيْشَ — \"putera itu datang, BERSAMA-SAMA tentera itu\": الجَيْشَ bukanlah pelaku kedua (itu akan memerlukan وَ bermaksud \"dan\"); ia adalah siapa yang menyertai kedatangan itu, منصوب."
+      }
+    ],
+    "example": {
+      "kindLabel": "Dua peranan, satu ayat setiap satu",
+      "translation": "Saya datang kepada awak kerana mencari kebaikan awak",
+      "explanation": "ابْتِغَاءَ — المفعول لأجله, menerangkan MENGAPA قَصَدْتُكَ berlaku.",
+      "contrast": {
+        "translation": "Putera itu datang, bersama-sama tentera itu",
+        "explanation": "الجَيْشَ — المفعول معه kali ini, منصوب, menamakan siapa yang menyertai kedatangan itu (bukan فاعل kedua)."
+      }
+    },
+    "quranExample": {
+      "notice": "ابْتِغَاءَ — المفعول لأجله, menerangkan MENGAPA dia menjual dirinya: kerana mencari (ابتغاء) keredaan Allah. منصوب بالفتحة.",
+      "wordNotes": {
+        "2-207-w6": {
+          "conceptLabel": "مفعول لأجله منصوب",
+          "explanation": "ابْتِغَاءَ — المفعول لأجله, منصوب بالفتحة, يبيّن سبب الفعل."
+        }
+      },
+      "translation": "Dan di antara manusia ada orang yang menjual dirinya kerana mencari keredaan Allah…"
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:207",
+      "question": "Ketik perkataan yang menjadi المفعول لأجله di sini.",
+      "correctFeedback": "Betul — ابْتِغَاءَ menerangkan MENGAPA: kerana mencari keredaan Allah.",
+      "incorrectFeedback": "Belum tepat — نَفْسَهُ ialah المفعول به (siapa yang dijual), satu peranan yang berbeza. Lihat lebih jauh lagi.",
+      "wordNotes": {
+        "2-207-w5": {
+          "conceptLabel": "مفعول به",
+          "explanation": "نَفْسَهُ — المفعول به, siapa yang dijual."
+        },
+        "2-207-w6": {
+          "conceptLabel": "مفعول لأجله منصوب",
+          "explanation": "ابْتِغَاءَ — المفعول لأجله, منصوب بالفتحة, يبيّن سبب الفعل."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "المفعول لأجله menjawab soalan yang mana؟",
+        "explanation": "Betul — ia menamakan sebab di sebalik perbuatan itu.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "MENGAPA ia berlaku؟"
+          },
+          {
+            "id": "b",
+            "labelEn": "SIAPA yang melakukannya؟"
+          },
+          {
+            "id": "c",
+            "labelEn": "BILA ia berlaku؟"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam جَاءَ الأَمِيرُ وَالجَيْشَ, الجَيْشَ ialah فاعل kedua bersama الأَمِيرُ.",
+        "explanation": "Tidak — ia المفعول معه, منصوب, menamakan siapa yang menyertai perbuatan itu, bukan pelaku kedua."
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿ابْتِغَاءَ مَرْضَاتِ اللَّهِ﴾ [البقرة:207] menerangkan MENGAPA dia menjual dirinya.",
+        "explanation": "Betul — tepat apa yang dilakukan oleh المفعول لأجله."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Peranan ابْتِغَاءَ di sini ialah:",
+      "explanation": "Betul — ia menerangkan MENGAPA, ciri utama المفعول لأجله.",
+      "translation": "…kerana mencari keredaan Allah.",
+      "options": [
+        {
+          "id": "liajlihi"
+        },
+        {
+          "id": "bihi"
+        },
+        {
+          "id": "maah"
+        }
+      ]
+    },
+    "summary": [
+      "المفعول لأجله: منصوب, menjawab MENGAPA sesuatu perbuatan berlaku.",
+      "المفعول معه: منصوب, menamakan siapa atau apa yang bersama-sama perbuatan itu berlaku (selepas وَ yang bermaksud \"مع\").",
+      "Seterusnya: المنادى — isim yang anda panggil secara langsung."
+    ],
+    "completion": {
+      "statement": "Mengapa, dan bersama siapa. Seterusnya: memanggil seseorang secara langsung."
+    }
+  },
+  "4.11": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 140–141, 145, Mutammimat al-Ajurrumiyyah",
+      "detail": "المنادى: ومنها: المنادى، نحو: يا عبدَ الله (ms. 140), berserta خمسة أنواع (ms. 140–141): المفرد العلم، النكرة المقصودة، النكرة غير المقصودة، المضاف، والشبيه بالمضاف. وإعرابه: المفرد العلم والنكرة المقصودة مبنيان على الضم في محل نصب، والباقي منصوب لفظًا. Petikan asal Mutammimat al-Ajurrumiyyah يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ [لقمان:13, ms. 145] digunakan bagi pelajaran ini. Perincian yang lebih penuh bagi pelbagai sebutan yang diterima untuk نداء المضاف إلى ياء المتكلم (ms. 144–145) dirumuskan pada tahap kepala tajuk sahaja."
+    },
+    "intro": {
+      "titleEn": "Isim yang Dipanggil (Munada)",
+      "statement": "Satu jenis منصوب yang sama sekali berbeza: bukan peranan di dalam perbuatan sesuatu ayat, tetapi isim yang anda panggil, secara langsung."
+    },
+    "objective": [
+      "takrifkan المنادى dan kenali huruf يا yang memperkenalkannya",
+      "namakan lima jenisnya",
+      "nyatakan hukum إعراب utama: jenis mana yang مبني, jenis mana yang منصوب"
+    ],
+    "concept": {
+      "definitionEn": "المنادى ialah isim yang anda panggil, diperkenalkan oleh huruf seruan seperti يا.",
+      "lead": "Peranan: المنادى. Keadaan: sama ada منصوب ATAU مبني في محل نصب, bergantung kepada jenisnya — satu corak yang benar-benar berbeza daripada setiap peranan lain dalam Bahagian ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "مبني على الضم",
+        "explanation": "يَا مُحَمَّدُ (memanggil nama yang khusus) أو يَا رَجُلُ (memanggil seorang lelaki tertentu yang telah diketahui) — kedua-duanya مبنيان على الضم، في محل نصب. Tiada tanda نصب yang kelihatan langsung; بناء itu sendiri yang memegang kedudukan tersebut."
+      },
+      {
+        "glossEn": "منصوب لفظًا",
+        "explanation": "يَا رَجُلًا (memanggil tanpa seorang yang khusus), يَا بُنَيَّ (ms. 145 — dipanggil DAN dimiliki, \"anakku\"), يَا طَالِعًا جَبَلًا (\"wahai engkau, yang mendaki gunung\") — kesemuanya benar-benar منصوب, dengan tanda yang kelihatan."
+      }
+    ],
+    "example": {
+      "kindLabel": "Dua corak, berdampingan",
+      "translation": "Wahai 'Abdullah",
+      "explanation": "عَبْدَ ialah المضاف (dipanggil DAN dimiliki — \"hamba Allah\"), منصوب بالفتحة الظاهرة.",
+      "contrast": {
+        "translation": "Wahai lelaki",
+        "explanation": "رَجُلُ di sini ialah النكرة المقصودة (seorang lelaki tertentu yang telah diketahui) — مبني على الضم، في محل نصب. Tiada فتحة yang kelihatan langsung, tidak seperti عَبْدَ di atas."
+      }
+    },
+    "quranExample": {
+      "notice": "بُنَيَّ — المنادى, المضاف إلى ياء المتكلم (\"anak kecilku\"), منصوب. Petikan asal buku rujukan (ms. 145) bagi jenis ini.",
+      "wordNotes": {
+        "31-13-w2": {
+          "conceptLabel": "منادى منصوب",
+          "explanation": "بُنَيَّ — المنادى, مضاف إلى ياء المتكلم, منصوب."
+        }
+      },
+      "translation": "Dan (ingatlah) ketika Luqman berkata kepada anaknya, sewaktu dia menasihatinya, \"Wahai anakku, janganlah engkau mempersekutukan (sesuatu) dengan Allah…\""
+    },
+    "noticeInteraction": {
+      "promptContext": "Luqman 31:13",
+      "question": "Ketik perkataan yang menjadi المنادى di sini.",
+      "correctFeedback": "Betul — بُنَيَّ ialah siapa yang dipanggil oleh Luqman: anaknya sendiri.",
+      "incorrectFeedback": "Belum tepat — يَا ialah huruf seruan itu sendiri, bukan المنادى. Lihat perkataan sejurus selepasnya.",
+      "wordNotes": {
+        "31-13-w1": {
+          "conceptLabel": "حرف نداء",
+          "explanation": "يَا — حرف نداء, يطلب إقبال المنادى."
+        },
+        "31-13-w2": {
+          "conceptLabel": "منادى منصوب",
+          "explanation": "بُنَيَّ — المنادى, مضاف إلى ياء المتكلم, منصوب."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Setiap المنادى benar-benar منصوب, dengan tanda yang kelihatan.",
+        "explanation": "Tidak — المفرد العلم والنكرة المقصودة sebaliknya مبني على الضم في محل نصب, tanpa sebarang tanda yang kelihatan langsung."
+      },
+      {
+        "id": "p2",
+        "prompt": "Berapa banyak jenis المنادى yang disenaraikan dalam Mutammimat al-Ajurrumiyyah؟",
+        "explanation": "Betul — المفرد العلم، النكرة المقصودة، النكرة غير المقصودة، المضاف، والشبيه بالمضاف.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "5"
+          },
+          {
+            "id": "b",
+            "labelEn": "3"
+          },
+          {
+            "id": "c",
+            "labelEn": "7"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "بُنَيَّ dalam ﴿يَا بُنَيَّ﴾ ialah المضاف إلى ياء المتكلم, dan ia منصوب.",
+        "explanation": "Betul — tepat petikan asal buku rujukan (ms. 145)."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Apakah jenis المنادى bagi بُنَيَّ؟",
+      "explanation": "Betul — dipanggil DAN dimiliki (\"anakku\"), maka ia المضاف, benar-benar منصوب.",
+      "translation": "Wahai anakku…",
+      "options": [
+        {
+          "id": "mudaf"
+        },
+        {
+          "id": "alam"
+        },
+        {
+          "id": "nakira"
+        }
+      ]
+    },
+    "summary": [
+      "المنادى: isim yang anda panggil, diperkenalkan oleh يا.",
+      "Lima jenis — tetapi hanya dua kesudahan: المفرد العلم والنكرة المقصودة ialah مبني على الضم في محل نصب; tiga yang lain ialah منصوب لفظًا.",
+      "Seterusnya: الحال — menerangkan KEADAAN sesuatu isim semasa perbuatan itu berlaku."
+    ],
+    "completion": {
+      "statement": "Memanggil, telah dirangkumi. Seterusnya: menerangkan keadaan sesuatu isim."
+    }
+  },
+  "4.12": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 155–156, Mutammimat al-Ajurrumiyyah",
+      "detail": "الحال: هُوَ الاسْمُ المَنْصُوبُ المُفَسِّرُ لِمَا انْبَهَمَ مِنَ الهَيْئَاتِ (ms. 155), وضوابطه: أن يكون وصفًا منصوبًا بعد اسم معرفة، بشرط كون الاسم مشبهة فهو حال وإلا فهو تمييز (ms. 155). الحال يكون إما من الفاعل أو من المفعول، كما تقدم (ms. 156), berserta petikan asal Mutammimat al-Ajurrumiyyah sendiri فَخَرَجَ مِنْهَا خَائِفًا يَتَرَقَّبُ [القصص:21]. Perincian yang lebih penuh bagi وقوع الحال جملة أو شبه جملة (ms. 157–159) dirumuskan pada tahap kepala tajuk sahaja."
+    },
+    "intro": {
+      "titleEn": "Keadaan Sampingan (Hal)",
+      "statement": "Satu peranan منصوب yang menerangkan BAGAIMANA — keadaan sesuatu isim tepat semasa perbuatan itu berlaku."
+    },
+    "objective": [
+      "takrifkan الحال dan kenali soalan yang dijawabnya: كيف؟",
+      "nyatakan ضابط asasnya: satu keterangan نكرة, selepas isim معرفة",
+      "kenal pasti الحال dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "الحال ialah isim منصوب yang menjelaskan CARA atau keadaan yang sebelum ini kabur.",
+      "lead": "Peranan: الحال. Keadaan: منصوب. Ia menjawab: dalam KEADAAN yang bagaimanakah الفاعل (atau المفعول به) semasa perbuatan itu berlaku؟"
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "biasanya الفاعل atau المفعول به",
+        "explanation": "فَخَرَجَ مِنْهَا خَائِفًا [القصص:21] — خَائِفًا menerangkan الفاعل (\"dia\" yang tersembunyi dalam خَرَجَ): KEADAAN apakah dia semasa keluar؟ Dalam ketakutan."
+      },
+      {
+        "glossEn": "نكرة بعد معرفة",
+        "explanation": "الحال sentiasa نكرة, menerangkan isim معرفة (yang pasti, telah dikenal pasti) — tidak seperti التمييز, peranan pelajaran seterusnya, yang menjelaskan sesuatu yang masih kabur."
+      }
+    ],
+    "example": {
+      "kindLabel": "Satu pasangan contoh kerja",
+      "translation": "Zaid datang, sambil menunggang",
+      "explanation": "رَاكِبًا — الحال, menerangkan keadaan زَيْدٌ (صاحب الحال) tepat pada saat kedatangannya.",
+      "contrast": {
+        "translation": "Zaid datang",
+        "explanation": "Lengkap tanpanya — seperti المفعول المطلق, الحال hanya sekadar menambah keterangan tambahan; ia tidak pernah diperlukan untuk melengkapkan ayat itu."
+      }
+    },
+    "quranExample": {
+      "notice": "خَائِفًا — الحال, menerangkan صاحب الحال (\"dia\" yang tersembunyi dalam خَرَجَ): keadaan apakah dia semasa keluar؟ Petikan asal buku rujukan (ms. 156).",
+      "wordNotes": {
+        "28-21-w3": {
+          "conceptLabel": "حال منصوب",
+          "explanation": "خَائِفًا — الحال, منصوب بالفتحة, يصف هيئة الفاعل وقت الخروج."
+        }
+      },
+      "translation": "Maka dia keluar daripadanya dalam keadaan takut sambil menunggu-nunggu (apa yang akan berlaku)."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Qasas 28:21",
+      "question": "Ketik perkataan yang menjadi الحال di sini.",
+      "correctFeedback": "Betul — خَائِفًا menerangkan keadaannya pada saat dia keluar.",
+      "incorrectFeedback": "Belum tepat — مِنْهَا ialah جار ومجرور (daripadanya), bukan keterangan keadaannya. Lihat perkataan seterusnya.",
+      "wordNotes": {
+        "28-21-w2": {
+          "conceptLabel": "جار ومجرور",
+          "explanation": "مِنْهَا — جار ومجرور، متعلقان بـخَرَجَ."
+        },
+        "28-21-w3": {
+          "conceptLabel": "حال منصوب",
+          "explanation": "خَائِفًا — الحال, منصوب بالفتحة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "الحال menjawab soalan yang mana؟",
+        "explanation": "Betul — ia menjelaskan cara atau keadaan sesuatu itu.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Dalam KEADAAN/CARA yang bagaimana؟"
+          },
+          {
+            "id": "b",
+            "labelEn": "MENGAPA؟"
+          },
+          {
+            "id": "c",
+            "labelEn": "BILA؟"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "الحال sentiasa satu نكرة yang menerangkan isim معرفة (صاحب الحال).",
+        "explanation": "Betul — tepat ضابط asas buku rujukan (ms. 155)."
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿فَخَرَجَ مِنْهَا خَائِفًا يَتَرَقَّبُ﴾ — خَائِفًا menerangkan keadaan صاحب الحال semasa keluar.",
+        "explanation": "Betul — tepat petikan asal buku rujukan."
+      }
+    ],
+    "quranChallenge": {
+      "question": "صاحب الحال di sini (yang keadaannya diterangkan oleh خَائِفًا) ialah:",
+      "explanation": "Betul — فاعل bagi خَرَجَ di sini ialah ضمير مستتر yang tersembunyi (\"dia\"), dan خَائِفًا menerangkan keadaan pelaku tersembunyi itu.",
+      "translation": "Maka dia keluar daripadanya dalam keadaan takut…",
+      "options": [
+        {
+          "id": "hidden"
+        },
+        {
+          "id": "visible"
+        },
+        {
+          "id": "maf3ul"
+        }
+      ]
+    },
+    "summary": [
+      "الحال: satu نكرة منصوب yang menerangkan CARA atau KEADAAN sesuatu isim معرفة (صاحب الحال) pada saat perbuatan itu berlaku.",
+      "Sentiasa pilihan, seperti المفعول المطلق — tidak pernah diperlukan untuk melengkapkan ayat.",
+      "Seterusnya: التمييز — menjelaskan sesuatu yang masih benar-benar kabur, berbanding menerangkan keadaan isim yang telah diketahui."
+    ],
+    "completion": {
+      "statement": "Bagaimana sesuatu berlaku, telah dirangkumi. Seterusnya: menjelaskan apa yang kabur."
+    }
+  },
+  "4.13": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 160–161, Mutammimat al-Ajurrumiyyah",
+      "detail": "التمييز: هُوَ الِاسْمُ المَنْصُوبُ المُفَسِّرُ لِمَا انْبَهَمَ مِنَ الذَّوَاتِ (ms. 160), berserta petikan asal Mutammimat al-Ajurrumiyyah sendiri وَفَجَّرْنَا الأَرْضَ عُيُونًا [القمر:12]. ويسمى تمييز الذات، والذوات التي يفسرها هي المبهمة المفردة، نحو: عشرون، ورطل، ومثقال (ms. 160). تمييز النسبة (ms. 161–162, menjelaskan keseluruhan ayat berbanding satu perkataan sahaja) dirumuskan pada tahap kepala tajuk sahaja."
+    },
+    "intro": {
+      "titleEn": "Penjelas (Tamyiz)",
+      "statement": "Satu perkataan sebelum ini (الحال) menerangkan keadaan isim yang telah DIKETAHUI. التمييز pula menjelaskan sesuatu yang masih benar-benar kabur — selalunya, satu nombor atau kuantiti."
+    },
+    "objective": [
+      "takrifkan التمييز dan bezakannya daripada الحال",
+      "kenali pencetusnya yang paling biasa: satu perkataan nombor atau kuantiti",
+      "kenal pasti التمييز dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "التمييز ialah isim منصوب yang menjelaskan SESUATU yang sebelum ini kabur (bukan satu cara — itu tugas الحال).",
+      "lead": "Peranan: التمييز. Keadaan: منصوب. Pencetus klasik: satu nombor, berat, atau sukatan yang, dengan sendirinya, tidak menyatakan apa yang sedang dikira."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "selepas satu nombor atau sukatan",
+        "explanation": "عِشْرُونَ غُلَامًا — عِشْرُونَ dengan sendirinya hanya bermaksud \"dua puluh\"; غُلَامًا (التمييز) menyatakan dua puluh APA. Tanpanya, ayat itu kekal benar-benar kabur — tidak seperti الحال, yang hanya menambah warna yang pilihan."
+      },
+      {
+        "glossEn": "kekaburan berbanding keterangan",
+        "explanation": "الحال menerangkan isim yang telah anda ketahui (صاحب الحال adalah معرفة). التمييز menjelaskan sesuatu yang sebaliknya kekal tidak jelas — ayat itu benar-benar memerlukannya untuk difahami."
+      }
+    ],
+    "example": {
+      "kindLabel": "Pencetus klasik itu",
+      "translation": "Saya membeli dua puluh buah buku",
+      "explanation": "كِتَابًا — التمييز, menjelaskan apa yang sebenarnya dikira oleh عِشْرِينَ. Tanpanya, \"dua puluh\" APA kekal tidak diketahui.",
+      "contrast": {
+        "translation": "Zaid datang, sambil menunggang",
+        "explanation": "Bandingkan dengan contoh Pelajaran 4.12 sendiri: رَاكِبًا di sana (الحال) hanya menerangkan زَيْدٌ yang TELAH DIKETAHUI — menggugurkannya hanya menghilangkan warna, bukan kejelasan. Menggugurkan التمييز pula menghilangkan kejelasan itu sendiri."
+      }
+    },
+    "quranExample": {
+      "notice": "عُيُونًا — التمييز, menjelaskan BAGAIMANA bumi itu terpancar keluar — khususnya, menjadi mata air. Petikan asal buku rujukan (ms. 161).",
+      "wordNotes": {
+        "54-12-w3": {
+          "conceptLabel": "تمييز منصوب",
+          "explanation": "عُيُونًا — التمييز, منصوب بالفتحة, يفسر ما انبهم."
+        }
+      },
+      "translation": "Dan Kami pancarkan bumi (dengan) mata air-mata air…"
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Qamar 54:12",
+      "question": "Ketik perkataan yang menjadi التمييز di sini.",
+      "correctFeedback": "Betul — عُيُونًا menjelaskan apa sebenarnya pancaran itu.",
+      "incorrectFeedback": "Belum tepat — الْأَرْضَ ialah المفعول به (apa yang terpancar). Lihat perkataan terakhir.",
+      "wordNotes": {
+        "54-12-w2": {
+          "conceptLabel": "مفعول به",
+          "explanation": "الْأَرْضَ — المفعول به."
+        },
+        "54-12-w3": {
+          "conceptLabel": "تمييز منصوب",
+          "explanation": "عُيُونًا — التمييز, منصوب بالفتحة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "التمييز secara klasiknya mengikuti perkataan jenis apa؟",
+        "explanation": "Betul — عشرون، رطل، مثقال dan perkataan seumpamanya ialah pencetus klasiknya.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Satu nombor, berat, atau sukatan"
+          },
+          {
+            "id": "b",
+            "labelEn": "Satu kata kerja pergerakan"
+          },
+          {
+            "id": "c",
+            "labelEn": "Satu huruf seruan"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Menggugurkan التمييز meninggalkan ayat yang sama jelasnya seperti menggugurkan الحال.",
+        "explanation": "Tidak — menggugurkan التمييز benar-benar menghilangkan kejelasan (apa yang sedang dikira); menggugurkan الحال hanya menghilangkan warna keterangan yang pilihan."
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿وَفَجَّرْنَا الْأَرْضَ عُيُونًا﴾ — عُيُونًا ialah التمييز, menjelaskan apa yang bumi itu terpancar menjadi.",
+        "explanation": "Betul — tepat petikan asal buku rujukan (ms. 161)."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Apakah yang akan kekal kabur tanpa عُيُونًا؟",
+      "explanation": "Betul — tanpa التمييز, \"Kami memancarkan bumi\" akan membiarkan APA kekal benar-benar tidak jelas.",
+      "translation": "Dan Kami pancarkan bumi (dengan) mata air-mata air…",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "APA yang bumi itu terpancar menjadi"
+        },
+        {
+          "id": "b",
+          "labelEn": "SIAPA yang menyebabkan pancaran itu"
+        },
+        {
+          "id": "c",
+          "labelEn": "BILA ia berlaku"
+        }
+      ]
+    },
+    "summary": [
+      "التمييز: منصوب, menjelaskan SESUATU yang sebelum ini kabur — secara klasik selepas satu nombor, berat, atau sukatan.",
+      "Berbeza daripada الحال: التمييز menyelesaikan kekaburan yang sebenar; الحال menambah keterangan pilihan kepada isim yang telah diketahui.",
+      "Seterusnya: المستثنى — isim yang dikecualikan daripada sesuatu pernyataan oleh إلا."
+    ],
+    "completion": {
+      "statement": "Kekaburan telah diselesaikan. Seterusnya: apa yang dikecualikan."
+    }
+  },
+  "4.14": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 163–166, Mutammimat al-Ajurrumiyyah",
+      "detail": "أدوات الاستثناء ثمانية: إلا، وغير، وسوى، وخلا، وعدا، وحاشا، وليس، ولا يكون (ms. 163). حكم المستثنى بـ«إلا» (ms. 166): إِنْ كَانَ الكَلَامُ تَامًّا مُوجَبًا وَجَبَ نَصْبُ مَا بَعْدَ «إِلَّا»، berserta petikan asal Mutammimat al-Ajurrumiyyah sendiri فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِّنْهُمْ [البقرة:249]. Perincian kes demi kes yang lebih penuh bagi تام منفي، ناقص (مفرّغ), serta bagi غير/سوى/خلا/عدا/حاشا/ليس/لا يكون (ms. 163–168) dirumuskan pada tahap kepala tajuk sahaja — satu rawatan yang lebih lanjut berbanding keperluan pelajaran asas ini."
+    },
+    "intro": {
+      "titleEn": "Isim yang Dikecualikan",
+      "statement": "Peranan منصوب yang terakhir dalam kumpulan ini: isim yang ditarik KELUAR daripada sesuatu pernyataan am, biasanya oleh إلا."
+    },
+    "objective": [
+      "takrifkan المستثنى dan namakan إلا sebagai alatnya yang utama",
+      "nyatakan hukum terasnya: ayat تام موجب mewajibkan نصب selepas إلا",
+      "kenal pasti المستثنى dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Lapan alat boleh memperkenalkan satu pengecualian; إلا jauh paling biasa digunakan.",
+      "lead": "Peranan: المستثنى. Keadaan: منصوب — sekurang-kurangnya dalam kes yang paling jelas, satu ayat تام موجب (satu pernyataan yang lengkap dan POSITIF dengan مستثنى منه yang penuh sebelum إلا)."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "kes yang paling jelas dan paling asas",
+        "explanation": "فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِّنْهُمْ [البقرة:249] — ayat itu lengkap dan positif (\"mereka minum\"), maka قَلِيلًا selepas إلا MESTI menjadi منصوب. Inilah satu-satunya hukum yang menjadi fokus pelajaran ini."
+      },
+      {
+        "glossEn": "kes-kes yang lebih lanjut",
+        "explanation": "Ayat yang منفي (dinafikan) atau ناقص (tidak lengkap) mengubah hukum itu — المستثنى boleh menjadi نصب-pilihan, atau mengambil apa jua peranan yang sepatutnya dipegang oleh perkataan yang hilang itu. Kes-kes tersebut, dan غير/سوى/خلا/عدا/حاشا sebagai alat yang berasingan, disimpan untuk rawatan yang lebih lanjut."
+      }
+    ],
+    "example": {
+      "kindLabel": "Hukum teras itu",
+      "translation": "Para pelajar hadir, kecuali Zaid",
+      "explanation": "تام موجب (lengkap, positif) — maka زَيْدًا selepas إلا adalah واجب النصب, tiada pilihan lain.",
+      "contrast": {
+        "translation": "Hanya Zaid yang hadir",
+        "explanation": "Satu corak yang berbeza (منفي ناقص) — di sini زَيْدٌ sebaliknya menjadi مرفوع, mengisi tempat الفاعل sendiri. Kes yang lebih lanjut ini disimpan untuk kemudian; hukum pelajaran ini hanya merangkumi corak تام موجب sahaja."
+      }
+    },
+    "quranExample": {
+      "notice": "قَلِيلًا — المستثنى, منصوب بالفتحة. الجملة تامة (فيها مستثنى منه محذوف يفهم من السياق: \"منهم\") وموجبة، فوجب النصب. Petikan asal buku rujukan (ms. 166).",
+      "wordNotes": {
+        "2-249-w4": {
+          "conceptLabel": "مستثنى منصوب",
+          "explanation": "قَلِيلًا — المستثنى بإلا, منصوب بالفتحة وجوبًا."
+        }
+      },
+      "translation": "…lalu mereka meminumnya, kecuali sedikit (sahaja) dari kalangan mereka."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:249",
+      "question": "Ketik perkataan yang menjadi المستثنى di sini.",
+      "correctFeedback": "Betul — قَلِيلًا dikecualikan daripada pernyataan am itu, منصوب بإلا.",
+      "incorrectFeedback": "Belum tepat — إِلَّا ialah alat itu sendiri (أداة الاستثناء), bukan المستثنى. Lihat perkataan sejurus selepasnya.",
+      "wordNotes": {
+        "2-249-w3": {
+          "conceptLabel": "أداة استثناء",
+          "explanation": "إِلَّا — أداة الاستثناء."
+        },
+        "2-249-w4": {
+          "conceptLabel": "مستثنى منصوب",
+          "explanation": "قَلِيلًا — المستثنى, منصوب بالفتحة وجوبًا."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "إلا ialah satu-satunya alat yang disenaraikan dalam Mutammimat al-Ajurrumiyyah bagi الاستثناء.",
+        "explanation": "Tidak — lapan alat kesemuanya: إلا، غير، سوى، خلا، عدا، حاشا، ليس، ولا يكون. إلا hanyalah yang paling biasa digunakan."
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam ayat تام موجب (lengkap, positif), apakah yang berlaku selepas إلا؟",
+        "explanation": "Betul — tepat hukum yang dirangkumi oleh pelajaran ini.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "نصب diwajibkan (واجب)"
+          },
+          {
+            "id": "b",
+            "labelEn": "رفع diwajibkan"
+          },
+          {
+            "id": "c",
+            "labelEn": "Kedua-duanya boleh digunakan secara bebas"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِّنْهُمْ﴾ ialah ayat تام موجب, maka قَلِيلًا adalah واجب النصب.",
+        "explanation": "Betul — tepat petikan asal buku rujukan (ms. 166)."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Mengapakah قَلِيلًا واجب النصب di sini؟",
+      "explanation": "Betul — corak تام موجب itu secara khususlah yang menjadikan نصب wajib di sini, bukan satu hukum sejagat untuk setiap jenis ayat.",
+      "translation": "…lalu mereka meminumnya, kecuali sedikit (sahaja) dari kalangan mereka.",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "Ayat itu تام موجب (lengkap dan positif)"
+        },
+        {
+          "id": "b",
+          "labelEn": "قَلِيلًا ialah satu nama khas"
+        },
+        {
+          "id": "c",
+          "labelEn": "إلا sentiasa mewajibkan نصب, dalam setiap jenis ayat"
+        }
+      ]
+    },
+    "summary": [
+      "المستثنى: isim yang dikecualikan daripada sesuatu pernyataan am, biasanya oleh إلا — lapan alat wujud kesemuanya.",
+      "Hukum teras yang dirangkumi di sini: dalam ayat تام موجب, المستثنى selepas إلا adalah واجب النصب.",
+      "Ini menutup kumpulan kedua الاسم المعرب — المنصوبات. المجرورات seterusnya, sebaik sahaja muka surat sumbernya tiba, dan ظن وأخواتها sebaik sahaja dihantar."
+    ],
+    "completion": {
+      "statement": "Sembilan peranan منصوبات selesai. المجرورات seterusnya, sebaik sahaja muka surat sumbernya tiba."
+    }
+  },
+  "4.15": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 169, Mutammimat al-Ajurrumiyyah",
+      "detail": "المَخْفُوضَاتُ ثَلَاثَةٌ: مَخْفُوضٌ بِالحَرْفِ، وَمَخْفُوضٌ بِالإِضَافَةِ، وَتَابِعٌ لِلْمَخْفُوضِ (ms. 169) — ayat pembukaan asal Mutammimat al-Ajurrumiyyah bagi bab ini, mencerminkan tepat pembahagian tiga hala yang sama yang telah dikenali daripada المرفوعات dan المنصوبات."
+    },
+    "intro": {
+      "titleEn": "Majrurat: Tinjauan Keseluruhan",
+      "statement": "Dua bab keadaan selesai. Kini yang ketiga dan terakhir: cara-cara sesuatu isim menjadi مجرور (خفض)."
+    },
+    "objective": [
+      "nyatakan tiga cara sesuatu isim menjadi مجرور, menurut Mutammimat al-Ajurrumiyyah",
+      "namakan yang mana dirangkumi oleh set pelajaran ini sekarang, dan yang mana disimpan untuk kemudian",
+      "kenali bahawa خفض, sama seperti رفع dan نصب, diperoleh melalui satu PERANAN tertentu"
+    ],
+    "concept": {
+      "definitionEn": "Sesuatu isim menjadi مجرور dengan tepat tiga cara: melalui kata sendi, melalui idafah (pemilikan), atau dengan mengikuti perkataan مجرور yang lain sebagai تابعnya.",
+      "lead": "Logik yang sama sekali lagi: PERANAN → KEADAAN → TANDA. Dua daripada tiga ini ialah peranan baharu yang benar-benar dirangkumi oleh set pelajaran ini; yang ketiga (تابع) ialah kategori yang sama yang telah disimpan dalam peta مرفوعات dan منصوبات."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Pelajaran 4.16–4.17",
+        "explanation": "مخفوض بالحرف — satu kata sendi meletakkan isim selepasnya dalam خفض. مخفوض بالإضافة — sesuatu isim menjadi خفض semata-mata dengan ditambah (أُضيف) kepada isim sejurus sebelumnya, tanpa kata sendi langsung."
+      },
+      {
+        "glossEn": "pelajaran akan datang yang sama seperti التوابع",
+        "explanation": "النعت، والعطف، والتوكيد، والبدل — apabila mana-mana satu daripada ini mengikuti perkataan مجرور, ia turut menjadi مجرور, melalui persamaan berbanding kata sendi atau idafahnya sendiri. Kategori تابع empat bahagian yang sama tepat yang telah disisihkan dalam peta مرفوعات dan منصوبات (Pelajaran 4.1, 4.6) — satu pelajaran akan datang akan merangkumi ketiga-tiga keadaannya bersama-sama."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.16"
+        },
+        {
+          "en": "set pelajaran ini",
+          "note": "Pelajaran 4.17"
+        },
+        {
+          "en": "التوابع",
+          "note": "satu pelajaran akan datang"
+        }
+      ],
+      "root": {
+        "en": "3 kategori"
+      }
+    },
+    "example": {
+      "kindLabel": "Kedua-dua jalan, satu ayat",
+      "translation": "Saya berjalan ke rumah Zaid",
+      "explanation": "بَيْتِ ialah مخفوض بالحرف (إِلَى meletakkannya dalam خفض). زَيْدٍ sejurus selepasnya ialah مخفوض بالإضافة — ditambah terus kepada بَيْتِ, tanpa kata sendi yang diperlukan. Dua jalan yang berbeza, keadaan خفض yang sama, satu ayat.",
+      "contrast": {
+        "translation": "Zaid seorang lelaki yang pemurah",
+        "explanation": "Nama yang sama, tugas yang sama sekali berbeza di sini: زَيْدٌ membuka ayat ini sebagai المبتدأ — مرفوع, bukan مجرور langsung. Peranan menentukan keadaan, tepat seperti yang ditunjukkan oleh setiap pelajaran Bahagian 4."
+      }
+    },
+    "quranExample": {
+      "notice": "Satu frasa, kedua-dua peranan baharu sekali gus: بِسْمِ (بِ + اسْمِ) ialah مخفوض بالحرف — مجرور بالباء. اللَّهِ sejurus selepasnya ialah مخفوض بالإضافة — مضاف إليه لـ(اسْمِ)، مجرور بالإضافة لا بحرف. Anda akan bertemu setiap satunya dalam pelajarannya sendiri seterusnya.",
+      "translation": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Mutammimat al-Ajurrumiyyah menyenaraikan tepat tiga cara sesuatu isim menjadi مجرور.",
+        "explanation": "Betul — بالحرف، بالإضافة، وبالتبعية (mengikuti perkataan مجرور sebagai تابعnya)."
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam ﴿بِسْمِ اللَّهِ﴾, bagaimanakah اللَّهِ menjadi مجرور؟",
+        "explanation": "Betul — اللَّهِ ialah مضاف إليه kepada اسْمِ, tanpa kata sendi yang diperlukan.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Melalui idafah — ia مضاف إليه"
+          },
+          {
+            "id": "b",
+            "labelEn": "Melalui satu kata sendi sejurus sebelumnya"
+          },
+          {
+            "id": "c",
+            "labelEn": "Dengan mengikuti satu تابع"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "تابع للمخفوض (النعت، العطف، التوكيد، البدل) dirangkumi dalam set pelajaran ini.",
+        "explanation": "Tidak — ia kategori تابع yang sama yang telah disimpan untuk satu pelajaran akan datang dalam peta مرفوعات dan منصوبات."
+      }
+    ],
+    "summary": [
+      "المجرورات: tiga cara sesuatu isim menjadi مجرور. Set pelajaran ini merangkumi dua daripadanya.",
+      "تابع للمخفوض kekal disimpan untuk pelajaran تابع merentasi-keadaan yang sama yang telah ditandakan dalam Pelajaran 4.1 dan 4.6.",
+      "Model yang sama seperti biasa: PERANAN → KEADAAN → TANDA. Seterusnya: المخفوض بالحرف, yang paling biasa."
+    ],
+    "completion": {
+      "statement": "Tiga cara untuk memperoleh خفض. Seterusnya: المخفوض بالحرف."
+    }
+  },
+  "4.16": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 169–172, Mutammimat al-Ajurrumiyyah",
+      "detail": "المخفوض بالحرف: هُوَ مَا يُخْفَضُ بِـ«مِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي» (ms. 169), dengan senarai yang lebih panjang pada ms. 170 menambah «الباء، واللام، والكاف، وحتى، والواو، والتاء، ورُبَّ، ومُذْ، ومُنذُ». Pelajaran ini merangkumi huruf kata sendi perkataan-berasingan yang biasa (من، إلى، عن، على، في) dan yang sentiasa bergabung huruf tunggal (الباء، اللام، الكاف) pada tahap kepala tajuk. Shawahid huruf sumpah dan perincian tentang huruf mana yang تختص بالظاهر (ms. 170–173), ditambah زيادة \"ما\" selepas huruf tertentu (ms. 174–176), merupakan kandungan sebenar buku tersebut tetapi sub-perincian yang sempit melangkaui skop pelajaran asas ini — dirumuskan di sini hanya sebagai nota ringkas, tidak dilatih secara mendalam. Petikan asal Mutammimat al-Ajurrumiyyah bagi peranan ini ialah serpihan-serpihan sumpah yang ringkas (تَاللَّهِ، وَرَبِّ الكَعْبَةِ، dan seumpamanya) yang tidak membentuk satu contoh pengajaran tunggal yang bersih, justeru widget al-Quran pelajaran ini menggunakan petikan QURRA sendiri yang disahkan secara bebas sebaliknya — lihat nota pada ayatnya."
+    },
+    "intro": {
+      "titleEn": "Objek Kata Sendi",
+      "statement": "Cara yang paling biasa sesuatu isim menjadi مجرور: satu kata sendi — حرف جر — diletakkan sejurus sebelumnya."
+    },
+    "objective": [
+      "takrifkan المخفوض بالحرف dan namakan huruf-hurufnya yang paling biasa",
+      "bezakan huruf perkataan-berasingan (من، إلى، عن، على، في) daripada yang sentiasa bergabung (الباء، اللام، الكاف)",
+      "kenal pasti المخفوض بالحرف dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Satu isim yang diletakkan dalam خفض oleh satu kata sendi yang diletakkan terus sebelumnya.",
+      "lead": "Peranan: مخفوض بالحرف (objek kata sendi). Keadaan (Bahagian 2): مجرور. Tanda (Bahagian 3): apa sahaja yang sesuai dengan bentuknya — الكسرة secara lalai."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "berdiri sendiri sebelum isim itu",
+        "explanation": "ذَهَبْتُ إِلَى الْمَسْجِدِ — إِلَى ialah satu perkataan yang berdiri sendiri, dan الْمَسْجِدِ sejurus selepasnya ialah مجرور."
+      },
+      {
+        "glossEn": "bergabung terus, tanpa jarak",
+        "explanation": "مَرَرْتُ بِزَيْدٍ — بِ bukan satu perkataan yang berasingan; ia ditulis bergabung dengan زَيْدٍ, sama seperti بِ bergabung dengan اسْمِ dalam بِسْمِ اللَّهِ."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh nahu tradisional — ilustrasi standard yang digunakan oleh tradisi ini sendiri, bukan daripada al-Quran",
+      "translation": "Saya pergi ke masjid",
+      "explanation": "إِلَى — satu حرف جر perkataan-berasingan. الْمَسْجِدِ sejurus selepasnya ialah مخفوض, بالكسرة الظاهرة.",
+      "contrast": {
+        "translation": "Saya lalu di sisi Zaid",
+        "explanation": "بِ kali ini — bergabung terus dengan زَيْدٍ, tanpa jarak antara keduanya. Tetap tugas yang sama tepat: زَيْدٍ ialah مخفوض بالحرف."
+      }
+    },
+    "quranExample": {
+      "notice": "دِينِ — المخفوض بالحرف, مجرورة بـ«في» (satu huruf perkataan-berasingan), بالكسرة الظاهرة. اللَّهِ dalam frasa yang sama ialah satu peranan مجرورات yang sama sekali berbeza — anda akan bertemu dengannya dalam pelajaran seterusnya.",
+      "wordNotes": {
+        "110-2-w5": {
+          "conceptLabel": "مخفوض بالحرف",
+          "explanation": "دِينِ — مجرورة بحرف الجر «في»، وعلامة جرها الكسرة الظاهرة."
+        }
+      },
+      "translation": "Dan engkau melihat manusia masuk ke dalam agama Allah dengan berpuak-puak (beramai-ramai)."
+    },
+    "noticeInteraction": {
+      "promptContext": "An-Nasr 110:2",
+      "question": "Ketik perkataan yang menjadi المخفوض بالحرف di sini.",
+      "correctFeedback": "Betul — في ialah kata sendi itu; دِينِ ialah apa yang diletakkannya dalam خفض.",
+      "incorrectFeedback": "Belum tepat — cari perkataan terus selepas في, kata sendi itu sendiri.",
+      "wordNotes": {
+        "110-2-w4": {
+          "conceptLabel": "حرف جر",
+          "explanation": "في — حرف جر، كلمة منفصلة لا محل لها من الإعراب."
+        },
+        "110-2-w5": {
+          "conceptLabel": "مخفوض بالحرف",
+          "explanation": "دِينِ — مجرورة بحرف الجر «في»، وعلامة جرها الكسرة الظاهرة."
+        },
+        "110-2-w6": {
+          "conceptLabel": "مخفوض بالإضافة",
+          "explanation": "اللَّهِ — مضاف إليه لـ(دِينِ)، مجرورة بالإضافة لا بحرف الجر. Peranan Pelajaran 4.17 sendiri."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "الباء، اللام، dan الكاف ditulis sebagai perkataan berasingan sebelum isim yang ditadbirnya.",
+        "explanation": "Tidak — ia sentiasa bergabung terus dengan perkataan berikutnya, seperti بِ dalam بِسْمِ."
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam ﴿فِي دِينِ اللَّهِ﴾, apakah yang menjadikan دِينِ مجرورة؟",
+        "explanation": "Betul — في ialah kata sendi yang meletakkan دِينِ dalam خفض.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "من، إلى، عن، على، dan في ialah satu-satunya kata sendi yang disenaraikan dalam Mutammimat al-Ajurrumiyyah.",
+        "explanation": "Tidak — Mutammimat al-Ajurrumiyyah menyenaraikan beberapa lagi (الباء، اللام، الكاف، حتى، الواو، التاء، رُبَّ، مُذْ، مُنذُ), dirumuskan di sini pada tahap kepala tajuk sahaja."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Tanda manakah yang menandakan خفض bagi دِينِ di sini؟",
+      "explanation": "Betul — isim مفرد biasa mengambil tanda lalai خفض, الكسرة الظاهرة, tepat seperti yang diajar oleh Bahagian 3.",
+      "translation": "Dan engkau melihat manusia masuk ke dalam agama Allah dengan berpuak-puak (beramai-ramai).",
+      "options": [
+        {
+          "id": "kasra"
+        },
+        {
+          "id": "fatha"
+        },
+        {
+          "id": "ya"
+        }
+      ]
+    },
+    "summary": [
+      "المخفوض بالحرف: satu isim yang diletakkan dalam خفض oleh satu kata sendi sejurus sebelumnya — sama ada perkataan berasingan (من، إلى، عن، على، في) atau yang sentiasa bergabung (الباء، اللام، الكاف).",
+      "Senarai huruf yang penuh adalah lebih panjang lagi (ms. 169–176); pelajaran ini kekal kepada yang biasa sahaja.",
+      "Seterusnya: المخفوض بالإضافة — خفض tanpa kata sendi langsung."
+    ],
+    "completion": {
+      "statement": "Jalan yang paling biasa ke arah خفض. Seterusnya: خفض tanpa kata sendi langsung."
+    }
+  },
+  "4.17": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 179–180, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَأَمَّا المَخْفُوضُ بِالْإِضَافَةِ، فَنَحْوُ: «غُلَامُ زَيْدٍ»، وَيَجِبُ تَجْرِيدُ المُضَافِ مِنَ التَّنْوِينِ، وَمِنْ نُونَيِ التَّثْنِيَةِ وَالجَمْعِ (ms. 179), berserta أقسام الإضافة من حيث تقدير حرف الجر (باللام، وبِمن، وبِفي) dan أنواعها من حيث الفائدة (لفظية ومعنوية) (ms. 180) yang dirumuskan pada tahap kepala tajuk. Sambungan ms. 181 sendiri beralih kepada المراد بالصفة — permulaan التابع للمخفوض (النعت) — sengaja tidak dibina di sini; lihat nota pengepala kumpulan ini sendiri."
+    },
+    "intro": {
+      "titleEn": "Genitif melalui Idafah",
+      "statement": "Satu jalan yang sama sekali berbeza ke arah خفض: tanpa kata sendi langsung — hanya satu isim ditambah terus kepada isim yang lain."
+    },
+    "objective": [
+      "takrifkan الإضافة dan kenali المضاف إليه",
+      "nyatakan satu-satunya hukum yang mesti dipatuhi oleh setiap مضاف: menggugurkan تنوينnya (atau نونnya)",
+      "kenal pasti المخفوض بالإضافة dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Satu isim yang dijadikan مجرور semata-mata dengan ditambah (أُضيف) sejurus selepas isim yang lain — tanpa sebarang kata sendi kelihatan.",
+      "lead": "Peranan: مضاف إليه. Keadaan (Bahagian 2): مجرور. Tanda (Bahagian 3): biasanya الكسرة — atau الياء bagi مثنى atau جمع مذكر سالم, tepat seperti yang telah diajar oleh علامات الخفض Bahagian 3, menggunakan اللَّهِ dalam frasa yang sama ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "tiada تنوين, tiada نون",
+        "explanation": "غُلَامُ زَيْدٍ — غُلَامٌ menggugurkan تنوينnya sebaik sahaja ia menjadi مضاف. Dalam مثنى/jamak: غُلَامَا زَيْدٍ (menggugurkan نون التثنية), كَاتِبُو عَمْرٍو (menggugurkan نون الجمع)."
+      },
+      {
+        "glossEn": "berdasarkan apa yang sebenarnya dilakukan oleh idafah itu",
+        "explanation": "معنوية (paling biasa) — المضاف إليه menjadikan keseluruhan frasa itu تعريفًا (pasti, jika المضاف إليه adalah pasti) atau تخصيصًا (lebih sempit, jika tidak pasti). لفظية — المضاف itu sendiri adalah satu صفة (ضَارِبُ زَيْدٍ، \"orang yang memukul Zaid\"), dan frasa itu kekal pasti atau tidak pasti tepat sepertimana صفة itu sahaja."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh asal buku rujukan",
+      "translation": "Budak Zaid / Hamba Zaid",
+      "explanation": "غُلَامُ (مضاف — tiada تنوين) + زَيْدٍ (مضاف إليه، مجرور بالكسرة). Idafah sahaja menjadikan زَيْدٍ مجرور — tiada kata sendi langsung dalam frasa itu.",
+      "contrast": {
+        "translation": "\"seorang budak / seorang hamba\" (dengan sendirinya)",
+        "explanation": "Tanpa مضاف إليه, غُلَامٌ mengekalkan تنوينnya sendiri dan kekal tidak pasti. Menambah زَيْدٍ sejurus selepasnya itulah yang menanggalkan تنوين dan menjadikan keseluruhan frasa itu pasti."
+      }
+    },
+    "quranExample": {
+      "notice": "اللَّهِ — المخفوض بالإضافة, مضاف إليه لـ(دِينِ)، مجرورة بالكسرة. دِينِ dalam frasa yang sama ialah peranan Pelajaran 4.16 sendiri — مخفوض بالحرف. Dua jalan yang berbeza ke arah خفض, satu frasa.",
+      "wordNotes": {
+        "110-2-w6": {
+          "conceptLabel": "مخفوض بالإضافة",
+          "explanation": "اللَّهِ — مضاف إليه لـ(دِينِ)، مجرورة بالكسرة الظاهرة."
+        }
+      },
+      "translation": "Dan engkau melihat manusia masuk ke dalam agama Allah dengan berpuak-puak (beramai-ramai)."
+    },
+    "noticeInteraction": {
+      "promptContext": "An-Nasr 110:2",
+      "question": "Ketik perkataan yang menjadi المخفوض بالإضافة di sini.",
+      "correctFeedback": "Betul — اللَّهِ ditambah terus kepada دِينِ, tanpa kata sendi antara keduanya. Itulah الإضافة.",
+      "incorrectFeedback": "Belum tepat — دِينِ juga مخفوض, tetapi melalui satu kata sendi (في), bukan melalui idafah. Lihat perkataan yang ditambah terus selepasnya.",
+      "wordNotes": {
+        "110-2-w5": {
+          "conceptLabel": "مخفوض بالحرف",
+          "explanation": "دِينِ — مجرورة بحرف الجر «في». Peranan Pelajaran 4.16 sendiri, bukan yang ini."
+        },
+        "110-2-w6": {
+          "conceptLabel": "مخفوض بالإضافة",
+          "explanation": "اللَّهِ — مضاف إليه لـ(دِينِ)، مجرورة بالكسرة الظاهرة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "المضاف mengekalkan تنوينnya walaupun setelah menjadi مضاف.",
+        "explanation": "Tidak — satu-satunya hukum tegas: مضاف menggugurkan تنوينnya (atau نونnya, dalam مثنى/jamak)."
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam ﴿غُلَامُ زَيْدٍ﴾, mengapakah زَيْدٍ مجرورة؟",
+        "explanation": "Betul — idafah sahaja menjadikannya مجرور, tanpa kata sendi langsung dalam frasa itu.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "اللَّهِ dalam ﴿فِي دِينِ اللَّهِ﴾ ialah مجرورة melalui kata sendi yang sama yang menjadikan دِينِ مجرورة.",
+        "explanation": "Tidak — دِينِ ialah مخفوض بحرف الجر «في»; اللَّهِ sejurus selepasnya ialah مخفوض بالإضافة, satu jalan yang sama sekali berbeza."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Apakah peranan yang dimainkan oleh اللَّهِ di sini؟",
+      "explanation": "Betul — اللَّهِ ialah مضاف إليه bagi دِينِ, مخفوض بالإضافة.",
+      "translation": "Dan engkau melihat manusia masuk ke dalam agama Allah dengan berpuak-puak (beramai-ramai).",
+      "options": [
+        {
+          "id": "mudafilayh"
+        },
+        {
+          "id": "mafulbih"
+        },
+        {
+          "id": "fail"
+        }
+      ]
+    },
+    "summary": [
+      "المخفوض بالإضافة: satu isim yang dijadikan مجرور semata-mata dengan ditambah sejurus selepas isim yang lain — غُلَامُ زَيْدٍ, tanpa sebarang kata sendi kelihatan.",
+      "Satu hukum tegas: المضاف menggugurkan تنوينnya (atau نونnya dalam مثنى/jamak). Dua jenis: لفظية dan معنوية.",
+      "Kesemua enam belas peranan Bahagian 4 sendiri kini telah diajar — مرفوعات، منصوبات، ومجرورات. تابع للمخفوض kekal disimpan untuk satu pelajaran akan datang, dan النواسخ untuk Bahagian 5, tepat seperti yang dinyatakan oleh peta dalam Pelajaran 4.1, 4.6, dan 4.15 sejak awal lagi."
+    ],
+    "completion": {
+      "statement": "Bahagian 4 selesai — المرفوعات، المنصوبات، والمجرورات, setiap peranan kini telah diajar. التوابع seterusnya, dalam Bahagian 5."
+    }
+  }
+}

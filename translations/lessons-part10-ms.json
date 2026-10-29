@@ -1,0 +1,1266 @@
+{
+  "10.1": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Rujukan silang kepada Pelajaran 1.6 (ms. 14) dan Pelajaran 2.4 / 9.5 (ms. 20) — tiada muka surat baharu",
+      "detail": "Definisi الحرف sendiri — الحَرْفُ: مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ — adalah milik Mutammimat al-Ajurrumiyyah sendiri, ms. 14, yang telah dibina dalam Pelajaran 1.6. Peraturan penutup وَأَمَّا الْحُرُوفُ فَمَبْنِيَّةٌ كُلُّهَا turut milik Mutammimat al-Ajurrumiyyah sendiri, ms. 20, yang telah dibina dalam Pelajaran 2.4 dan diaktifkan semula dalam baris penutup Pelajaran 9.5 sendiri. Pelajaran ini tidak memperkenalkan sebarang bahan baharu daripada teks — ia adalah jambatan yang telah ditunjukkan oleh baris ms. 20 dan baris penutup Pelajaran 9.5, kini akhirnya diikuti."
+    },
+    "intro": {
+      "titleEn": "Apakah Itu Huruf?",
+      "statement": "Anda telah mengenali الاسم dan الفعل sepenuhnya. Satu lagi jenis كلمة daripada Pelajaran 1.3 masih menunggu — dan anda sudah mengetahui dua perkara tentangnya."
+    },
+    "objective": [
+      "mengingat semula الحرف sebagai jenis ketiga كلمة daripada Bahagian 1, yang ditentukan melalui pengecualian",
+      "menyatakan semula satu-satunya fakta yang telah diberikan oleh Bahagian 9 tentang setiap حرف: وأما الحروف فمبنية كلها",
+      "melihat mengapa makna الحرف hanya terserlah melalui apa yang mengelilinginya, bukan daripada كلمة itu sendiri"
+    ],
+    "concept": {
+      "definitionEn": "Huruf ialah apa sahaja yang tidak menerima tanda isim mahupun tanda fi'il (ms. 14) — dan setiap satunya adalah مبني, tanpa sebarang kekecualian (ms. 20).",
+      "lead": "Dua fakta, kedua-duanya sudah menjadi milik anda. Pelajaran 1.6: الحرف ditakrifkan melalui apa yang BUKAN dirinya. Baris penutup Pelajaran 9.5: apa jua pun ia, hujungnya tidak pernah berubah. Bahagian ini membincangkan apa yang mengisi ruang kosong yang ditinggalkan oleh kedua-dua fakta itu — apa yang sebenarnya DILAKUKAN oleh حرف di dalam sesuatu ayat."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "هَلْ، فِي، لَمْ",
+        "explanation": "الاسم mempunyai dalil positifnya sendiri; begitu juga الفعل. الحرف tidak mempunyai dalil sedemikian — ia hanya sentiasa menjadi apa yang tertinggal apabila kedua-dua dalil itu gagal dipenuhi."
+      },
+      {
+        "glossEn": "وأما الحروف فمبنية كلها",
+        "explanation": "الاسم boleh menjadi مبني atau معرب (Bahagian 8 menunjukkan kepada anda golongan minoriti yang مبني). الفعل juga boleh begitu (Bahagian 9: الماضي والأمر مبنيان، والمضارع معرب في الأصل). الحرف tidak pernah berpecah sedemikian — setiap satunya, sentiasa, مبني."
+      },
+      {
+        "glossEn": "فِي، لَنْ، إِنَّ، الواو...",
+        "explanation": "Bentuk yang tetap dan takrif yang negatif memberitahu anda apa yang BUKAN حرف dan bahawa ia TIDAK PERNAH berubah — tiada satu pun daripada kedua-duanya memberitahu anda apa yang DILAKUKANNYA sebaik sahaja ia berada di dalam sesuatu ayat. Itulah Bahagian 10, pelajaran demi pelajaran."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh Pelajaran 1.6 sendiri, diaktifkan semula (ms. 14)",
+      "translation": "\"di dalam\" (kata sendi nama)",
+      "explanation": "فِي tidak bermaksud apa-apa dengan sendirinya — \"di dalam\" apa? Gandingkan ia dengan الْمَسْجِدِ dan ia tiba-tiba melakukan kerja nahu yang sebenar: ia meletakkan isim selepasnya ke dalam خفض. Kerja itulah subjek Bahagian ini.",
+      "contrast": {
+        "translation": "Adakah…? (kata tanya)",
+        "explanation": "هَلْ juga tidak bermaksud apa-apa dengan sendirinya, dan ia melekat pada keseluruhan ayat dan bukan satu isim sahaja — tetapi berbeza daripada فِي, ia tidak mengubah apa-apa pun pada إعراب ayat itu. Kategori yang sama, iaitu حرف, tetapi dua tugas yang sama sekali berbeza. Pelajaran 10.2 menamakan perbezaan itu."
+      }
+    },
+    "quranExample": {
+      "notice": "Anda telah bertemu ayat ini tepat sama dalam Pelajaran 1.6 — لَمْ ialah contoh Mutammimat al-Ajurrumiyyah sendiri bagi sesuatu حرف (ms. 14). Kini lihat semula dengan peraturan Bahagian 9 dalam fikiran: لَمْ tidak pernah berubah bentuk, apa jua yang dilekatinya. Itulah وأما الحروف فمبنية كلها, disahkan dalam ayat yang sama tempat anda mula-mula bertemu dengannya.",
+      "translation": "Dia tiada beranak dan tidak pula diperanakkan."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "الحرف mempunyai dalil positifnya sendiri, sama seperti الاسم dan الفعل.",
+        "explanation": "Tidak — Pelajaran 1.6, ms. 14: الحرف ditakrifkan melalui pengecualian, iaitu apabila KEDUA-DUA dalil yang lain gagal dipenuhi. Ia tiada dalilnya sendiri."
+      },
+      {
+        "id": "p2",
+        "prompt": "Yang manakah antara berikut benar bagi setiap حرف, tanpa sebarang kekecualian?",
+        "explanation": "Betul — وأما الحروف فمبنية كلها (ms. 20). Berbeza daripada الاسم dan الفعل, tiada sebarang pembahagian مبني/معرب bagi حرف langsung.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "فِي dan هَلْ melakukan jenis kerja nahu yang sama tepat, kerana kedua-duanya adalah حروف.",
+        "explanation": "Tidak — berkongsi kategori yang sama (حرف) tidak bermaksud berkongsi fungsi yang sama. فِي mengubah إعراب sesuatu isim; هَلْ tidak mengubah apa-apa pun. Itulah tepatnya yang akan diselesaikan oleh selebihnya Bahagian ini."
+      }
+    ],
+    "summary": [
+      "الحرف: مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ — ditakrifkan melalui pengecualian (Pelajaran 1.6, ms. 14).",
+      "وأما الحروف فمبنية كلها — setiap حرف adalah مبني, tanpa sebarang kekecualian (Pelajaran 2.4 / 9.5, ms. 20).",
+      "Tiada satu pun daripada kedua-dua fakta ini menyatakan apa yang DILAKUKAN oleh sesuatu حرف sebaik sahaja ia memasuki ayat — sesetengahnya mengubah إعراب sesuatu كلمة, sesetengahnya tidak. Itulah keseluruhan Bahagian ini.",
+      "Seterusnya: satu-satunya pembezaan yang menyusun segala-galanya yang selebihnya dalam Bahagian 10 — حروف عاملة berbanding حروف غير عاملة."
+    ],
+    "completion": {
+      "statement": "Takrif dan بناء, kedua-duanya sudah menjadi milik anda. Seterusnya: apa yang sebenarnya dilakukan oleh حرف."
+    }
+  },
+  "10.2": {
+    "intro": {
+      "titleEn": "Huruf Beramal Berbanding Huruf Tidak Beramal",
+      "statement": "Satu-satunya pembezaan yang menyusun setiap pelajaran yang masih berbaki dalam Bahagian ini."
+    },
+    "objective": [
+      "mentakrifkan حرف عامل: huruf yang memasuki sesuatu ayat dan mengubah إعراب كلمة yang lain",
+      "mentakrifkan حرف غير عامل: huruf yang tidak berbuat demikian — walaupun ia menghubungkan, seperti حرف عطف",
+      "mengelakkan perangkap mentafsirkan عامل sebagai \"penting\" dan غير عامل sebagai \"tidak penting\""
+    ],
+    "concept": {
+      "definitionEn": "عامل ialah apa sahaja yang memasuki sesuatu struktur dan mengubah keadaan nahu كلمة yang lain — memaksanya ke dalam رفع، نصب، خفض، atau جزم yang sebaliknya tidak akan dimilikinya. Sesetengah حروف melakukan tepat demikian. Yang lain — sama nyata, sama bermakna — tidak.",
+      "lead": "Anda sudah PERNAH melihat pembahagian ini; cuma anda belum menamakannya lagi. إنّ memaksa اسمها ke dalam نصب — iaitu عامل. الواو dalam جَاءَ زَيْدٌ وَعَمْرٌو hanya menghubungkan عَمْرٌو kepada زَيْدٌ, yang sudah مرفوع dengan sendirinya — bukan عامل, walaupun ia melakukan kerja nahu yang sebenar."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "لَنْ، إنّ، مِنْ...",
+        "explanation": "Memasuki → كلمة selepasnya mengambil keadaan yang sebaliknya tidak akan dimilikinya. لَنْ يَكْتُبَ: يكتب asalnya مرفوع; لن memaksanya ke dalam نصب. Paksaan itulah عمل."
+      },
+      {
+        "glossEn": "الواو (عطف)، هَلْ...",
+        "explanation": "جَاءَ زَيْدٌ وَعَمْرٌو: عَمْرٌو adalah مرفوع — tetapi bukan kerana الواو memaksanya ke situ. Ia mengikut رفع زَيْدٌ yang sudah sedia ada melalui التبعية (istilah Bahagian 5 sendiri untuknya), bukan melalui عامل baharu yang menjangkau masuk."
+      },
+      {
+        "glossEn": "kedua-duanya membawa makna yang sebenar",
+        "explanation": "عامل ≠ \"penting\"; غير عامل ≠ \"tidak penting.\" حروف العطف (غير عاملة) menghubungkan keseluruhan idea bersama-sama — jauh daripada remeh. Pembahagian ini semata-mata tentang satu perkara: adakah ia memaksa satu keadaan إعراب yang BAHARU, atau tidak?"
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "memaksa satu keadaan إعراب yang baharu",
+          "note": "حروف الجر (تخفض) · نواصب المضارع (تنصب) · جوازم المضارع (تجزم) · إنّ وأخواتها (تنصب الاسم، ترفع الخبر) · لا النافية للجنس (نفس عمل إنّ) — Pelajaran 10.3–10.7."
+        },
+        {
+          "en": "tiada perubahan إعراب yang dipaksa",
+          "note": "حروف العطف (تربط فقط، Pelajaran 10.8) وحروف أخرى تحمل معنى بلا عمل إعرابي (Pelajaran 10.9)."
+        }
+      ],
+      "root": {
+        "en": "berdasarkan fungsi, bukan bentuk"
+      }
+    },
+    "example": {
+      "kindLabel": "Bentuk ayat yang sama, dua حروف yang berbeza, dua kesan yang berbeza",
+      "translation": "Zaid datang, dan 'Amr",
+      "explanation": "الواو menghubungkan عَمْرٌو kepada زَيْدٌ — عَمْرٌو kekal مرفوع kerana ia mengikut رفع زَيْدٌ sendiri, yang sudah ditetapkan sebelum الواو pun memasuki ayat. غير عامل: tiada apa-apa yang dipaksa.",
+      "contrast": {
+        "translation": "Sesungguhnya Zaid sedang berdiri",
+        "explanation": "إنّ memasuki jenis ayat yang tepat sama dan memaksa زَيْدًا daripada رفع asasnya ke dalam نصب. عامل: sesuatu TELAH dipaksa. Jenis كلمة yang sama (حرف), tingkah laku yang bertentangan."
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ما الذي يميّز الحرف العامل عن الحرف غير العامل؟",
+        "explanation": "Betul — semata-mata tentang memaksa satu keadaan إعراب yang baharu atau tidak. Tiada kaitan dengan kepentingan atau sebutan.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "حرف العطف (مثل الواو) يُعدّ حرفًا عاملًا لأنه يربط كلمتين.",
+        "explanation": "Tidak — menghubungkan adalah kerja yang sebenar, tetapi ia bukan عمل إعرابي. المعطوف mengikut حالة المعطوف عليه yang SEDIA ADA melalui التبعية, bukan kerana حرف العطف memaksa satu حالة baharu."
+      },
+      {
+        "id": "p3",
+        "prompt": "في «لَنْ يَكْتُبَ»، ما الذي يجعل «لن» حرفًا عاملًا؟",
+        "explanation": "Betul — يكتب asalnya مرفوع; لن memaksa satu keadaan BAHARU, iaitu نصب. Paksaan itu tepatnya makna عامل.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "عامل: huruf yang memasuki ayat dan memaksa كلمة yang lain ke dalam satu keadaan إعراب BAHARU yang sebaliknya tidak akan dimilikinya.",
+      "غير عامل: huruf yang tidak berbuat demikian — walaupun ia melakukan kerja yang sebenar, seperti menghubungkan (حروف العطف).",
+      "عامل dan غير عامل bukan satu penilaian nilai — kedua-duanya membawa bobot nahu atau makna yang sebenar.",
+      "Pelajaran 10.3–10.7 meliputi حروف عاملة yang telah anda temui — حروف الجر، نواصب، جوازم، إنّ وأخواتها، لا النافية. Pelajaran 10.8–10.9 meliputi selebihnya."
+    ],
+    "completion": {
+      "statement": "Satu lensa, setiap pelajaran seterusnya disusun olehnya. Seterusnya: عامل حرف pertama — حروف الجر."
+    }
+  },
+  "10.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Rujukan silang kepada Pelajaran 4.16 (ms. 169–172) — tiada muka surat baharu",
+      "detail": "المخفوض بالحرف: هُوَ مَا يُخْفَضُ بِـ«مِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي»، وَ«الْبَاءِ، وَاللَّامِ، وَالْكَافِ»، وَغَيْرِهَا (ms. 169–170) — petikan yang tepat sama yang telah dibina sepenuhnya oleh Pelajaran 4.16, termasuk contoh al-Qurannya (An-Nasr 110:2). Pelajaran ini tidak mengajar semula bahan itu; ia meninjaunya semula melalui lensa Bahagian 10 sendiri — حرف الجر sebagai عامل — dan menamakan secara eksplisit rantaian عامل → معمول → أثر, yang mana Pelajaran 4.16 (ditulis sebelum Bahagian 10 wujud) belum lagi mempunyai kosa kata untuknya."
+    },
+    "intro": {
+      "titleEn": "Kata Sendi Nama sebagai عوامل",
+      "statement": "Anda telah bertemu peranan ini sejak Bahagian 4. Kini lihat ia mengikut struktur sebenarnya: عامل حرف pertama dalam kursus ini."
+    },
+    "objective": [
+      "menyatakan semula من، إلى، عن، على، في، الباء، اللام، الكاف sebagai حروف جر daripada Pelajaran 4.16",
+      "menyatakan rantaian secara eksplisit: حرف الجر (العامل) يدخل على اسم (المعمول) فيخفضه (الأثر)",
+      "mengenal pasti حرف الجر sebagai عامل dalam satu frasa al-Quran, mengaktifkan semula ayat Pelajaran 4.16 sendiri"
+    ],
+    "concept": {
+      "definitionEn": "حرف جر memasuki tepat sebelum sesuatu isim dan meletakkannya ke dalam خفض — bahan Pelajaran 4.16 sendiri, kini dinamakan mengikut peranannya dalam rangka kerja Pelajaran 10.2.",
+      "lead": "العامل: حرف الجر (في، من، الباء...). المعمول: الاسم tepat selepasnya. الأثر: خفض. Setiap satu contoh Pelajaran 4.16 sudah menunjukkan kepada anda rantaian ini — pelajaran ini hanya memberikan nama kepada ketiga-tiga mata rantai itu."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "من، إلى، عن، على، في، الباء، اللام، الكاف...",
+        "explanation": "Senarai penuh Pelajaran 4.16, ms. 169–170 — huruf berkata berasingan dan yang sentiasa bercantum, sama-sama عاملة."
+      },
+      {
+        "glossEn": "الاسم الواقع بعده مباشرة",
+        "explanation": "Isim tepat selepas حرف itu — tidak pernah sesuatu فعل, tidak pernah حرف yang lain. حروف الجر hanya sentiasa beramal ke atas أسماء."
+      },
+      {
+        "glossEn": "خفض — بالكسرة غالبًا",
+        "explanation": "حالة isim itu beralih kepada مجرور (خفض), tanda Bahagian 3 sendiri untuknya — biasanya الكسرة الظاهرة, melainkan bentuk isim itu sendiri memerlukan tanda ganti."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh terperinci Pelajaran 4.16 sendiri, diaktifkan semula",
+      "translation": "Aku telah pergi ke masjid",
+      "explanation": "العامل: إِلَى. المعمول: الْمَسْجِدِ. الأثر: خفض, بالكسرة الظاهرة.",
+      "contrast": {
+        "translation": "(tanpa إلى — bukan cara ayat ini sebenarnya berjalan)",
+        "explanation": "Gugurkan إلى, dan tiada apa-apa lagi yang memaksa الْمَسْجِدِ ke dalam خفض. العامل melakukan kerja yang sebenar — buang ia, dan أثرnya turut lenyap bersamanya."
+      }
+    },
+    "quranExample": {
+      "notice": "Ayat Pelajaran 4.16 sendiri. في ialah العامل; دِينِ ialah المعمول; خفض بالكسرة الظاهرة ialah الأثر. Rantaian yang sama, setiap kali حرف جر muncul.",
+      "wordNotes": {
+        "110-2-w4": {
+          "conceptLabel": "العامل — حرف جر",
+          "explanation": "في — دخل فخفض ما بعده."
+        },
+        "110-2-w5": {
+          "conceptLabel": "المعمول، والأثر: خفض",
+          "explanation": "دِينِ — مجرورة بـ«في»، وعلامة جرها الكسرة الظاهرة."
+        }
+      },
+      "translation": "Dan engkau melihat manusia masuk ke dalam agama Allah dengan berpuak-puak,"
+    },
+    "noticeInteraction": {
+      "promptContext": "An-Nasr 110:2",
+      "question": "Ketik المعمول — isim yang menjadi sasaran sebenar أثر حرف الجر.",
+      "correctFeedback": "Betul — دِينِ ialah المعمول; في ialah العامل yang menjangkau kepadanya.",
+      "incorrectFeedback": "Belum tepat — المعمول ialah isim tepat selepas العامل, bukan العامل itu sendiri.",
+      "wordNotes": {
+        "110-2-w4": {
+          "conceptLabel": "العامل",
+          "explanation": "في — حرف جر، كلمة منفصلة لا محل لها من الإعراب."
+        },
+        "110-2-w5": {
+          "conceptLabel": "المعمول",
+          "explanation": "دِينِ — مجرورة بحرف الجر «في»، وعلامة جرها الكسرة الظاهرة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "حرف الجر يدخل على الأفعال كما يدخل على الأسماء.",
+        "explanation": "Tidak — المعمول لحرف الجر دائمًا اسم، لا فعل ولا حرف آخر."
+      },
+      {
+        "id": "p2",
+        "prompt": "في «ذَهَبْتُ إِلَى الْمَسْجِدِ»، ما الأثر الذي تركه العامل «إلى»؟",
+        "explanation": "Betul — satu-satunya tugas حرف الجر: خفض ke atas isim tepat selepasnya.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "جميع حروف الجر كلمات منفصلة، لا تتصل بما بعدها كتابةً.",
+        "explanation": "Tidak — Pelajaran 4.16: الباء، اللام، الكاف تُكتب متصلة دائمًا بالاسم بعدها، خلافًا لـ من، إلى، عن، على، في."
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما العامل، وما أثره، في هذه الآية؟",
+      "explanation": "Betul — في ialah عامل حرف جر; أثرnya ialah خفض ke atas دِينِ, tepat selepasnya.",
+      "translation": "Dan engkau melihat manusia masuk ke dalam agama Allah dengan berpuak-puak,",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "حرف الجر: أول عامل حرف في هذا الباب — يدخل على اسم (المعمول) فيخفضه (الأثر).",
+      "القائمة كاملة من Pelajaran 4.16: من، إلى، عن، على، في (منفصلة) — الباء، اللام، الكاف (متصلة) — وغيرها (ms. 169–176).",
+      "العامل ← المعمول ← الأثر: في ← دِينِ ← خفض (An-Nasr 110:2).",
+      "Seterusnya: عامل من نوع مختلف — يدخل على الفعل المضارع لا على الاسم."
+    ],
+    "completion": {
+      "statement": "أول عامل مفهوم بإطار Bahagian 10. Seterusnya: نواصب المضارع."
+    }
+  },
+  "10.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Rujukan silang kepada Pelajaran 7.3 (ms. 183) — tiada muka surat baharu",
+      "detail": "النَّوَاصِبُ الَّتِي تَنْصِبُهُ قِسْمَانِ: قِسْمٌ يَنْصِبُ بِنَفْسِهِ... فَالْأَوَّلُ أَرْبَعَةٌ: «أَنْ»، وَ«لَنْ»، وَ«كَيْ»، وَ«إِذَنْ» (ms. 183) — petikan tepat yang telah dibina oleh Pelajaran 7.3, termasuk kesemua empat contohnya daripada al-Quran/teks (An-Nisa 4:28, Taha 20:91, Al-Hadid 57:23, dan contoh إذن milik teks itu sendiri). Pelajaran ini tidak menerbitkan semula bahan itu; ia menamakan apa yang belum dapat dinamakan oleh Pelajaran 7.3 (ditulis sebelum Bahagian 10 wujud): keempat-empat huruf ini adalah حروف — subjek keseluruhan Bahagian ini — dan secara khusus, عاملة."
+    },
+    "intro": {
+      "titleEn": "Huruf Nasab bagi Mudari'",
+      "statement": "Bahagian 7 mengajar apa yang berlaku kepada المضارع. Pelajaran ini menamakan حروف yang menyebabkannya."
+    },
+    "objective": [
+      "menyatakan semula أنْ، لنْ، كيْ، إذنْ sebagai empat نواصب yang melakukan نصب ke atas المضارع dengan sendirinya (Pelajaran 7.3)",
+      "menyatakan rantaian: الحرف الناصب (العامل) يدخل على المضارع (المعمول) فينصبه (الأثر)",
+      "mengenal pasti satu ناصب melakukan tepat perkara ini dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Empat huruf meletakkan المضارع ke dalam نصب dengan sendirinya — bahan Pelajaran 7.3 sendiri, kini dilihat mengikut struktur sebenarnya: عامل حرف yang beramal ke atas فعل dan bukannya اسم.",
+      "lead": "عامل Pelajaran 10.3 ialah حرف جر, dan معمولnya sentiasa sesuatu اسم. Di sini المعمول pula ialah فعل مضارع — rantaian yang sama, sasaran yang berbeza: الحرف الناصب ← المضارع ← نصب."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "النساء:28، طه:91، الحديد:23، مثال الكتاب",
+        "explanation": "Keempat-empatnya adalah حروف (مبنية، بلا استثناء، كما تقرر Pelajaran 10.1) — dan keempat-empatnya عاملة: setiap satu daripadanya sahaja memaksa المضارع keluar daripada رفع lalainya."
+      },
+      {
+        "glossEn": "لَنْ يَكْتُبَ",
+        "explanation": "معمول حرف الجر sentiasa اسم. معمول ناصب pula sentiasa فعل مضارع — bentuk rantaian adalah sama, hanya kelas sasarannya yang berubah."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "النساء:28"
+        },
+        {
+          "en": "طه:91"
+        },
+        {
+          "en": "الحديد:23"
+        },
+        {
+          "en": "مثال الكتاب (ms. 184)"
+        }
+      ],
+      "root": {
+        "en": "4 حروف عاملة"
+      }
+    },
+    "example": {
+      "kindLabel": "Model Pelajaran 7.3 sendiri, diaktifkan semula dengan label Bahagian 10 sendiri",
+      "translation": "dia menulis — مرفوع، لا عامل بعد",
+      "explanation": "الحالة الافتراضية — belum ada عامل yang memasuki.",
+      "contrast": {
+        "translation": "dia tidak akan menulis — منصوب",
+        "explanation": "العامل (لن) ← المعمول (يكتب) ← الأثر (نصب، بالفتحة). Tepat rantaian Pelajaran 7.3 sendiri, kini dinamakan dengan kosa kata Bahagian 10 sendiri: لن ialah حرف ناصب عامل."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan Pelajaran 7.3 sendiri (ms. 183). لن ialah العامل; نَّبْرَحَ ialah المعمول; نصب بالفتحة ialah الأثر.",
+      "wordNotes": {
+        "20-91-w2": {
+          "conceptLabel": "العامل — حرف ناصب",
+          "explanation": "لَن — حرف نصب مبني، يدخل على المضارع فينصبه."
+        },
+        "20-91-w3": {
+          "conceptLabel": "المعمول، والأثر: نصب",
+          "explanation": "نَّبْرَحَ — منصوب بـ«لن»، علامة نصبه الفتحة."
+        }
+      },
+      "translation": "Mereka berkata: Kami akan sentiasa tekun menyembahnya."
+    },
+    "noticeInteraction": {
+      "promptContext": "Taha 20:91",
+      "question": "Ketik المعمول — فعل yang menjadi sasaran sebenar عمل لن.",
+      "correctFeedback": "Betul — نَّبْرَحَ ialah المعمول, منصوب بالفتحة tepat selepas لن.",
+      "incorrectFeedback": "Belum tepat — لن ialah العامل itu sendiri. المعمول ialah فعل مضارع tepat selepasnya.",
+      "wordNotes": {
+        "20-91-w2": {
+          "conceptLabel": "العامل",
+          "explanation": "لَن — حرف نصب مبني."
+        },
+        "20-91-w3": {
+          "conceptLabel": "المعمول",
+          "explanation": "نَّبْرَحَ — منصوب بـ«لن»، علامة نصبه الفتحة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ما نوع الكلمة التي يدخل عليها الحرف الناصب دائمًا؟",
+        "explanation": "Betul — نواصب المضارع تدخل على المضارع تحديدًا، لا على الاسم ولا على الماضي.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "أنْ، لنْ، كيْ، إذنْ كلها حروف غير عاملة، تشبه حروف العطف.",
+        "explanation": "Tidak — كل واحدة منها عاملة: تدخل على المضارع فتنصبه، تمامًا كما فعلت حروف الجر بالاسم."
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿قَالُوا لَن نَّبْرَحَ عَلَيْهِ عَاكِفِينَ﴾ — ما الأثر الذي تركه العامل «لن»؟",
+        "explanation": "Betul — لن ناصب، فأثره نصب، وعلامته هنا الفتحة الظاهرة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "حدّد العامل، المعمول، والأثر في هذه الآية.",
+      "explanation": "Betul — أنْ (العامل) دخلت على يُخَفِّفَ (المعمول) فنصبته (الأثر) بالفتحة. Petikan Pelajaran 7.3 sendiri, ms. 183.",
+      "translation": "Allah hendak meringankan (beban) daripada kamu.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "نواصب المضارع: أربعة حروف عاملة تدخل على الفعل المضارع (لا الاسم) فتنصبه: أنْ، لنْ، كيْ، إذنْ.",
+      "العامل ← المعمول ← الأثر: لن ← نَّبْرَحَ ← نصب بالفتحة (طه:91).",
+      "نفس شكل السلسلة من Pelajaran 10.3 — لكن المعمول هنا فعل، لا اسم.",
+      "Seterusnya: عامل آخر يدخل على المضارع — لكن أثره مختلف تمامًا: الجزم، لا النصب."
+    ],
+    "completion": {
+      "statement": "عامل يدخل على الفعل، لا الاسم. Seterusnya: الجوازم."
+    }
+  },
+  "10.5": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Rujukan silang kepada Pelajaran 7.4 (ms. 190–192) dan 7.5 (ms. 193–198) — tiada muka surat baharu",
+      "detail": "وَالجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ نَوْعَانِ: جَازِمٌ لِفِعْلٍ وَاحِدٍ، وَجَازِمٌ لِفِعْلَيْنِ (ms. 190, 193) — petikan Pelajaran 7.4 dan 7.5 sendiri, digunakan semula secara terus. Satu pembezaan yang dijelaskan secara eksplisit oleh pelajaran ini, yang penting khusus untuk satu Bahagian tentang حروف: rumusan penutup ms. 198 sendiri menyatakan وَهَذِهِ الأَدَوَاتُ الإِحْدَى عَشَرَ كُلُّهَا أَسْمَاءٌ، إِلَّا «إِنْ» وَ«إِذْمَا»، فَإِنَّهُمَا حَرْفَانِ — bermaksud majoriti جوازم dua-fi'il (kumpulan شرط) secara nahunya adalah أسماء, bukan حروف, dan oleh itu berada di luar subjek Bahagian ini walaupun ia berkongsi kesan جزم yang sama. Pelajaran ini mengikut sempadan yang dinyatakan oleh teks itu sendiri, dan bukannya menganggap \"semua جوازم\" sebagai حروف secara seragam."
+    },
+    "intro": {
+      "titleEn": "Huruf Jazam bagi Mudari'",
+      "statement": "عامل kedua ke atas المضارع — dan satu sempadan yang dilukis oleh Mutammimat al-Ajurrumiyyah sendiri, yang penting khusus di sini."
+    },
+    "objective": [
+      "menyatakan semula لم، لمّا، ألم/ألمّا، لام الأمر، لا الناهية sebagai جوازم satu-fi'il (Pelajaran 7.4) — kesemuanya حروف",
+      "menyatakan semula إنْ sebagai satu-satunya جازم شرط dua-fi'il yang merupakan حرف itu sendiri (Pelajaran 7.5) — berbeza daripada ما، مَنْ، أينَ, yang merupakan أسماء",
+      "menyatakan sebab Bahagian ini hanya meliputi sepenuhnya جوازم yang benar-benar حروف"
+    ],
+    "concept": {
+      "definitionEn": "Lapan belas جوازم kesemuanya: tujuh beramal ke atas satu fi'il, sebelas beramal ke atas dua (kumpulan الشرط). Baris penutup Mutammimat al-Ajurrumiyyah sendiri (ms. 198) melukis satu sempadan yang perlu dihormati oleh Bahagian ini: daripada sebelas alat شرط itu, hanya إنْ dan إذما adalah حروف — sembilan yang lain (ما، مَنْ، أينَ، مهما...) secara nahunya adalah أسماء, walaupun ia menjزم tepat sepertimana إنْ.",
+      "lead": "Bahagian ini secara khusus tentang الحروف — maka subjeknya di sini ialah: kesemua tujuh جوازم satu-fi'il (kesemuanya حروف) ditambah إنْ sahaja daripada kumpulan شرط. ما، مَنْ، أينَ melakukan kerja yang sebenar dalam Pelajaran 7.5, tetapi ia adalah أسماء, bukan bahan Bahagian ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "لم، لمّا، ألم، ألمّا، لام الأمر، لا الناهية",
+        "explanation": "Setiap جازم satu-fi'il yang disenaraikan oleh Mutammimat al-Ajurrumiyyah adalah حرف — kesemuanya mabni, kesemuanya عاملة. لَمْ يَلِدْ: لم (العامل) ← يَلِدْ (المعمول) ← جزم بالسكون (الأثر)."
+      },
+      {
+        "glossEn": "إنْ، إذما (حرفان) — ما، مَنْ، أينَ ومعظم الباقي (أسماء)",
+        "explanation": "إِن يَشَأْ يُذْهِبْكُمْ: إنْ هو العامل، حرف شرط جازم. لكن مَن يَعْمَلْ سُوءًا يُجْزَ بِهِ: مَنْ هنا اسم شرط جازم — نفس الأثر (جزم)، نوع كلمة مختلف تمامًا."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "7 — كلها حروف",
+          "children": [
+            {
+              "en": "الإخلاص:3"
+            },
+            {
+              "en": "عبس:23"
+            },
+            {
+              "en": "الشرح:1"
+            },
+            {
+              "en": "الطلاق:7"
+            },
+            {
+              "en": "التوبة:40"
+            }
+          ]
+        },
+        {
+          "en": "11 — حرفان فقط",
+          "children": [
+            {
+              "en": "النساء:133 — subjek Bahagian ini"
+            },
+            {
+              "en": "Pelajaran 7.5 — di luar Bahagian ini"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "18 إجمالًا — هذا الباب يغطي ما كان حرفًا منها فقط"
+      }
+    },
+    "example": {
+      "kindLabel": "Dua جوازم, kedua-duanya حروف, rantaian yang sama",
+      "translation": "dia tidak menulis — مجزوم",
+      "explanation": "العامل (لم، حرف) ← المعمول (يكتب) ← الأثر (جزم بالسكون).",
+      "contrast": {
+        "translation": "Jika Dia menghendaki, Dia akan menghapuskan kamu",
+        "explanation": "العامل (إنْ، حرف أيضًا) ← المعمول (يَشَأْ ويُذْهِبْكُمْ، فعلان معًا) ← الأثر (جزمهما). Jenis عامل yang sama seperti لم — tetapi satu حرف melakukan جزم ke atas dua fi'il sekali gus, bukan satu fi'il sahaja."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan Pelajaran 7.4 sendiri (ms. 192). أَلَمْ (حرف جزم + استفهام) هو العامل؛ نَشْرَحْ هو المعمول؛ جزم بالسكون هو الأثر.",
+      "wordNotes": {
+        "94-1-w1": {
+          "conceptLabel": "العامل — حرف جزم",
+          "explanation": "أَلَمْ — الهمزة للاستفهام + لم الجازمة، مبني."
+        },
+        "94-1-w2": {
+          "conceptLabel": "المعمول، والأثر: جزم",
+          "explanation": "نَشْرَحْ — مجزوم بـ«ألم»، علامة جزمه السكون."
+        }
+      },
+      "translation": "Bukankah Kami telah melapangkan untukmu [wahai Muhammad] dadamu?"
+    },
+    "noticeInteraction": {
+      "promptContext": "Ash-Sharh 94:1",
+      "question": "Ketik المعمول — فعل yang menjadi sasaran عمل ألم.",
+      "correctFeedback": "Betul — نَشْرَحْ ialah المعمول, مجزوم بالسكون tepat selepas ألم.",
+      "incorrectFeedback": "Belum tepat — أَلَمْ ialah العامل itu sendiri. المعمول ialah فعل مضارع tepat selepasnya.",
+      "wordNotes": {
+        "94-1-w1": {
+          "conceptLabel": "العامل",
+          "explanation": "أَلَمْ — حرف جزم مبني."
+        },
+        "94-1-w2": {
+          "conceptLabel": "المعمول",
+          "explanation": "نَشْرَحْ — مجزوم بـ«ألم»، علامة جزمه السكون."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "جميع أدوات الشرط الجازمة الإحدى عشر حروف.",
+        "explanation": "Tidak — كتابك نفسه (ms. 198) يذكر أن تسعًا منها أسماء؛ حرفان فقط: إنْ وإذما."
+      },
+      {
+        "id": "p2",
+        "prompt": "لماذا يقتصر هذا الدرس على إنْ من بين أدوات الشرط الجازمة الإحدى عشر؟",
+        "explanation": "Betul — ما، مَنْ، أينَ وغيرها تجزم تمامًا مثل إنْ، لكنها أسماء — خارج موضوع هذا الباب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ﴾ — ما الأثر الذي تركه العامل «ألم»؟",
+        "explanation": "Betul — ألم جازم، فأثره جزم، وعلامته السكون.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "حدّد العامل، المعمول، والأثر لـ«لا تحزن» هنا.",
+      "explanation": "Betul — لا الناهية (العامل) دخلت على تَحْزَنْ (المعمول) فجزمته (الأثر) بالسكون. (الإنّ بعدها عامل مختلف تمامًا — subjek Pelajaran 10.6 sendiri.)",
+      "translation": "[Ingatlah] ketika dia berkata kepada sahabatnya, \"Janganlah engkau bersedih; sesungguhnya Allah bersama kita.\"",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "جوازم لفعل واحد: سبعة، كلها حروف عاملة — لم، لمّا، ألم، ألمّا، لام الأمر، لا الناهية.",
+      "جوازم لفعلين (الشرط): أحد عشر إجمالًا، لكن حرفان فقط — إنْ وإذما؛ الباقي أسماء شرط (Pelajaran 7.5), خارج موضوع هذا الباب.",
+      "العامل ← المعمول ← الأثر: ألم ← نَشْرَحْ ← جزم بالسكون (الشرح:1).",
+      "Seterusnya: عامل من نوع مختلف تمامًا — لا يدخل على فعل، بل على جملة اسمية كاملة."
+    ],
+    "completion": {
+      "statement": "جزم مفهوم، وحدود الباب واضحة. Seterusnya: إنّ وأخواتها."
+    }
+  },
+  "10.6": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Rujukan silang kepada Pelajaran 6.4 (ms. 108) — tiada muka surat baharu",
+      "detail": "وَأَمَّا 'إِنَّ' وَأَخَوَاتُهَا: فَتَنْصِبُ الْمُبْتَدَأَ، وَيُسَمَّى اسْمَهَا، وَتَرْفَعُ الْخَبَرَ، وَيُسَمَّى خَبَرَهَا، وَهِيَ سِتَّةُ أَحْرُفٍ (ms. 108) — petikan Pelajaran 6.4 sendiri, digunakan semula secara terus, termasuk contoh al-Qurannya (Al-Baqarah 2:192). Pelajaran ini tidak menambah apa-apa yang baharu kepada nahu; ia menamakan apa yang telah ditunjukkan oleh Pelajaran 6.4 (ditulis sebelum Bahagian 10 wujud) tanpa kosa kata itu: kesemua enam — إنّ، أنّ، كأنّ، لكنّ، ليت، لعلّ — adalah حروف, dan kesemua enam عاملة, beramal ke atas satu جملة اسمية yang lengkap dan bukannya satu كلمة sahaja."
+    },
+    "intro": {
+      "titleEn": "Inna dan Saudara-Saudarinya, sebagai عوامل",
+      "statement": "Setiap عامل sebelum ini beramal ke atas SATU كلمة. Yang ini beramal ke atas satu جملة اسمية yang lengkap serentak."
+    },
+    "objective": [
+      "menyatakan semula kesan إنّ وأخواتها: تنصب المبتدأ (اسمها)، وترفع الخبر (خبرها) — Pelajaran 6.4",
+      "menyatakan rantaian pada skala ayat: الحرف الناسخ (العامل) يدخل على المبتدأ والخبر معًا (المعمولان) فيعيد تشكيل حالتيهما (الأثر)",
+      "mengenal pasti إنّ beramal ke atas satu جملة اسمية yang lengkap dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Enam حروف — إنّ/أنّ، كأنّ، لكنّ، ليت، لعلّ — setiap satunya memasuki satu جملة اسمية yang lengkap (مبتدأ + خبر) dan membentuk semula KEDUA-DUA bahagiannya serentak: اسمها ke dalam نصب, خبرها kekal مرفوعًا.",
+      "lead": "عوامل Pelajaran 10.3–10.5 masing-masing menjangkau satu كلمة. إنّ menjangkau dua — المبتدأ والخبر — dalam satu kemasukan. Rantaian yang sama, jangkauan yang lebih luas."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "حرف ناسخ، واحد من ستة",
+        "explanation": "إنّ/أنّ (توكيد) · كأنّ (تشبيه) · لكنّ (استدراك) · ليت (تمنٍّ) · لعلّ (ترجٍّ) — Kesemua enam adalah حروف — مبنية بلا استثناء (Pelajaran 10.1) — dan kesemua enam عاملة: setiap satunya sahaja membentuk semula ayat yang dimasukinya."
+      },
+      {
+        "glossEn": "kedua-dua bahagian ayat itu",
+        "explanation": "المبتدأ (يصبح اسمها) والخبر (يصبح خبرها) — Berbeza daripada 10.3–10.5, yang masing-masing menyentuh SATU كلمة sahaja, عمل إنّ mendarat pada DUA كلمة daripada ayat yang sama, serentak."
+      },
+      {
+        "glossEn": "dua kesan yang berbeza, satu عامل",
+        "explanation": "اسمها: نصب — خبرها: يبقى مرفوعًا — Satu kemasukan, dua hasil: المبتدأ beralih daripada رفع kepada نصب; الخبر kekal tepat di tempat ia sudah berada, مرفوعًا — cuma dengan nama yang baharu."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh berjalan Pelajaran 6.4 sendiri, diaktifkan semula",
+      "translation": "Zaid sedang berdiri — جملة اسمية، لا عامل بعد",
+      "explanation": "مبتدأ مرفوع + خبر مرفوع — keadaan lalai, sebelum sebarang عامل memasuki.",
+      "contrast": {
+        "translation": "Sesungguhnya Zaid sedang berdiri",
+        "explanation": "العامل (إنّ) ← المعمولان (زيد والخبر قائم معًا) ← الأثر (زيدًا: نصب؛ قائمٌ: يبقى رفعًا). Satu حرف, dua كلمة yang dibentuk semula dalam satu kemasukan sahaja."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan Pelajaran 6.4 sendiri (ms. 108). إنّ هي العامل؛ اللَّهَ (اسمها) وغَفُورٌ (خبرها) هما المعمولان؛ الأثر: اللَّهَ منصوب، غَفُورٌ يبقى مرفوعًا.",
+      "wordNotes": {
+        "2-192-w2": {
+          "conceptLabel": "المعمول الأول — اسم إنّ",
+          "explanation": "اللَّهَ — منصوب، أثر دخول إنّ."
+        },
+        "2-192-w3": {
+          "conceptLabel": "المعمول الثاني — خبر إنّ",
+          "explanation": "غَفُورٌ — يبقى مرفوعًا."
+        }
+      },
+      "translation": "Maka sesungguhnya Allah Maha Pengampun, lagi Maha Mengasihani."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:192",
+      "question": "Ketik المعمول yang ditolak oleh إنّ ke dalam keadaan BAHARU — نصب.",
+      "correctFeedback": "Betul — اللَّهَ ialah اسم إنّ, dipaksa ke dalam نصب. غَفُورٌ tepat selepasnya kekal tepat di tempat ia sudah berada.",
+      "incorrectFeedback": "Belum tepat — cari كلمة yang BERUBAH keadaannya kerana إنّ, bukan yang kekal رفع.",
+      "wordNotes": {
+        "2-192-w2": {
+          "conceptLabel": "اسم إنّ — تغيّرت حالته",
+          "explanation": "اللَّهَ — منصوب."
+        },
+        "2-192-w3": {
+          "conceptLabel": "خبر إنّ — بقيت حالته",
+          "explanation": "غَفُورٌ — مرفوع، كما كان قبل دخول إنّ."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "إنّ وأخواتها تدخل على كلمة واحدة فقط، تمامًا مثل حرف الجر.",
+        "explanation": "Tidak — إنّ تدخل على جملة اسمية كاملة: مبتدأ وخبر معًا، فتعيد تشكيل حالتيهما في آن واحد."
+      },
+      {
+        "id": "p2",
+        "prompt": "ما الأثر الذي يتركه العامل «إنّ» على المبتدأ والخبر معًا؟",
+        "explanation": "Betul — نصب على اسمها، ورفع يبقى على خبرها — عاملٌ واحد، أثران مختلفان.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "جميع أخوات إنّ الستة حروف مبنية.",
+        "explanation": "Betul — peraturan Pelajaran 10.1 sendiri terpakai di sini tepat seperti di mana-mana sahaja: وأما الحروف فمبنية كلها."
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما إعراب «رَحِيمٌ» هنا، وكيف يرتبط بالعامل «إنّ»؟",
+      "explanation": "Betul — غَفُورٌ ورَحِيمٌ خبران لإنّ، كلاهما مرفوع — نفس الأثر الذي تركه العامل على الخبر، مكررًا.",
+      "translation": "Maka sesungguhnya Allah Maha Pengampun, lagi Maha Mengasihani.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "إنّ وأخواتها: ستة حروف عاملة — إنّ/أنّ، كأنّ، لكنّ، ليت، لعلّ — تدخل على جملة اسمية كاملة.",
+      "الأثر المزدوج: تنصب المبتدأ (اسمها)، وترفع الخبر (خبرها) — عامل واحد، معمولان.",
+      "العامل ← المعمولان ← الأثر: إنّ ← اللَّهَ + غَفُورٌ ← نصب + رفع (البقرة:192).",
+      "Seterusnya: عامل آخر يعمل نفس عمل إنّ بالضبط — لكنه ليس إنّ."
+    ],
+    "completion": {
+      "statement": "عامل يدخل على جملة كاملة، لا كلمة واحدة. Seterusnya: لا النافية للجنس."
+    }
+  },
+  "10.7": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Rujukan silang kepada Pelajaran 6.6 (ms. 120, 124) — tiada muka surat baharu",
+      "detail": "وَأَمَّا (لَا) الَّتِي لِنَفْيِ الْجِنْسِ: ...تَعْمَلُ عَمَلَ 'إِنَّ': تَنْصِبُ الِاسْمَ، وَتَرْفَعُ الْخَبَرَ (ms. 120) — petikan Pelajaran 6.6 sendiri, digunakan semula secara terus, termasuk kedua-dua contoh al-Qurannya (Saba 34:51، Ash-Shu'ara 26:50). Satu-satunya tambahan pelajaran ini ialah menamakan apa yang telah ditunjukkan oleh Pelajaran 6.6: لا النافية للجنس adalah حرف, dan — berbeza daripada إنّ (Pelajaran 10.6) — satu laluan kedua yang bebas kepada عمل yang TEPAT SAMA."
+    },
+    "intro": {
+      "titleEn": "La Penafi Jenis, sebagai عامل",
+      "statement": "Satu حرف yang kedua, makna yang sama sekali berbeza — dan عمل yang tepat sama seperti إنّ."
+    },
+    "objective": [
+      "menyatakan semula kesan لا النافية للجنس: تنصب الاسم، وترفع الخبر — sama seperti عمل إنّ sendiri (Pelajaran 6.6)",
+      "menyatakan bahawa عمل boleh berulang merentasi حروف yang berbeza — أثر yang sama, dicapai oleh lebih daripada satu عامل",
+      "mengenal pasti لا النافية للجنس beramal ke atas اسمها dalam satu frasa al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "لا ini menafikan keseluruhan sesuatu jenis secara terus — dan dari segi nahu, ia beramal tepat seperti إنّ: تنصب الاسم، وترفع الخبر. Dua حروف yang berbeza, dua makna yang sama sekali berbeza (توكيد berbanding penafian jenis), أثر yang tepat sama.",
+      "lead": "Inilah kali pertama dalam Bahagian 10 anda melihat أثر yang SAMA dua kali, daripada dua عوامل yang tidak berkaitan. عمل tidak terikat kepada identiti satu-satu huruf — ia adalah satu corak yang sama ada dihasilkan oleh sesuatu حرف, atau tidak."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "اسمها وخبرها نكرتان؛ اسمها متصل بها مباشرة",
+        "explanation": "لا النافية للجنس hanya mencetuskan عمل ini di bawah dua syarat yang telah diberikan oleh Pelajaran 6.6 — tanpanya, ia adalah لا yang sama sekali berbeza (إهمالها)."
+      },
+      {
+        "glossEn": "اسمها: معرب منصوب (مضاف) أو مبني على الفتح (مفرد)",
+        "explanation": "لَا صَاحِبَ عِلْمٍ مَمْقُوتٌ: صَاحِبَ مضاف، فمعرب منصوب. لَا رَجُلَ حَاضِرٌ: رَجُلَ مفرد، فمبني على الفتح. Walau apa pun caranya — jenis أثر نصب yang sama yang dihasilkan oleh إنّ, tetapi oleh حرف yang sama sekali berbeza."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "Pelajaran 10.6 — توكيد ومعانٍ أخرى"
+        },
+        {
+          "en": "هذا الدرس — نفي الجنس، بشرطين"
+        }
+      ],
+      "root": {
+        "en": "dihasilkan oleh dua عوامل yang berasingan"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh dwi-corak Mutammimat al-Ajurrumiyyah sendiri (ms. 120)",
+      "translation": "Tiada pemilik ilmu yang dibenci",
+      "explanation": "العامل: لا. المعمول: صَاحِبَ (مضاف). الأثر: معرب منصوب بالفتحة الظاهرة — عين ما فعلته إنّ بـ زيدًا في Pelajaran 10.6.",
+      "contrast": {
+        "translation": "Tiada seorang lelaki pun yang hadir",
+        "explanation": "رَجُلَ هنا مفرد، لا مضافًا — فالأثر يظهر بشكل مختلف: مبني على الفتح، لا معربًا منصوبًا. نفس العامل، شكل آخر لنفس نوع الأثر."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan Pelajaran 6.6 sendiri. لا هي العامل؛ فَوْتَ (مفرد) هي المعمول؛ الأثر: مبني على الفتح في محل نصب — خبرها محذوف هنا، تقديره: لهم.",
+      "wordNotes": {
+        "34-51-w2": {
+          "conceptLabel": "المعمول، والأثر: نصب (بناءً)",
+          "explanation": "فَوْتَ — مبني على الفتح في محل نصب، اسم لا."
+        }
+      },
+      "translation": "Dan tiada lagi jalan untuk terlepas."
+    },
+    "noticeInteraction": {
+      "promptContext": "Saba 34:51",
+      "question": "Ketik المعمول — اسم لا yang menjadi sasaran عمل.",
+      "correctFeedback": "Betul — فَوْتَ ialah المعمول, مبني على الفتح في محل نصب — tepat jenis أثر yang turut dihasilkan oleh إنّ.",
+      "incorrectFeedback": "Belum tepat — المعمول ialah isim tepat selepas لا itu sendiri.",
+      "wordNotes": {
+        "34-51-w2": {
+          "conceptLabel": "المعمول",
+          "explanation": "فَوْتَ — مبني على الفتح في محل نصب."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "لا النافية للجنس تعمل عملًا مختلفًا تمامًا عن إنّ.",
+        "explanation": "Tidak — نفس العمل بالضبط: تنصب الاسم، وترفع الخبر. ما يختلف هو المعنى (نفي جنس، لا توكيد) والشروط، لا الأثر الإعرابي."
+      },
+      {
+        "id": "p2",
+        "prompt": "في «لَا رَجُلَ حَاضِرٌ»، لماذا كان «رَجُلَ» مبنيًا على الفتح لا معربًا منصوبًا؟",
+        "explanation": "Betul — نوع اسمها (مفرد مقابل مضاف) هو ما يحدد شكل الأثر: بناء على الفتح، أو إعراب بالنصب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "يمكن لعاملين مختلفين (مثل إنّ ولا النافية للجنس) أن ينتجا نفس الأثر الإعرابي.",
+        "explanation": "Betul — هذا بالضبط ما يُظهره هذا الدرس: عاملان، حرفان مختلفان تمامًا بالمعنى، نفس الأثر: نصب الاسم ورفع الخبر."
+      }
+    ],
+    "quranChallenge": {
+      "question": "حدّد العامل، المعمول، والأثر هنا.",
+      "explanation": "Betul — لا (العامل) دخلت على ضَيْرَ (المعمول، مفرد) فبنته على الفتح في محل نصب (الأثر)؛ خبرها محذوف هنا، تقديره: علينا.",
+      "translation": "Tiada kemudaratan.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "لا النافية للجنس تعمل عمل إنّ بالضبط: تنصب الاسم، وترفع الخبر — بشرط النكرة والاتصال المباشر.",
+      "اسمها: مضاف/شبيه بالمضاف ← معرب منصوب؛ مفرد ← مبني على الفتح في محل نصب.",
+      "العامل ← المعمول ← الأثر: لا ← فَوْتَ ← بناء على الفتح، في محل نصب (سبأ:51).",
+      "Seterusnya: حروف غير عاملة — تربط بلا أن تفرض حالة إعرابية جديدة."
+    ],
+    "completion": {
+      "statement": "نفس أثر إنّ، من عامل مختلف تمامًا. Seterusnya: حروف العطف."
+    }
+  },
+  "10.8": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Rujukan silang kepada Pelajaran 5.5 (ms. 208–211) dan 5.6 (ms. 211–215) — tiada muka surat baharu",
+      "detail": "وَأَمَّا عَطْفُ النَّسَقِ: فَهُوَ التَّابِعُ الَّذِي يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ حَرْفٌ مِنْ حُرُوفِ الْعَشَرَةِ (ms. ~211) — petikan Pelajaran 5.5 sendiri, digunakan semula secara terus, berserta contoh al-Qurannya (Al-Ahzab 33:22) dan penjelasan makna Pelajaran 5.6 sendiri bagi setiap huruf. Fokus pelajaran ini secara khusus ialah apa yang belum dirangka secara eksplisit oleh Pelajaran 5.5–5.6 (ditulis sebelum pembezaan عامل/غير عامل Bahagian 10 wujud): حروف العطف adalah contoh pertama — dan paling jelas — dalam Bahagian ini bagi عاملة الحروف وليست غير عاملة: huraian teks itu sendiri ialah يَتَوَسَّطُ (menjadi perantara/menghubungkan), tidak pernah يَنْصِبُ atau يَرْفَعُ atau يَخْفِضُ."
+    },
+    "intro": {
+      "titleEn": "Kata Hubung — Menghubungkan, Bukan Beramal",
+      "statement": "Setiap عامل setakat ini memaksa satu حالة yang BAHARU. Kumpulan حرف ini melakukan kerja nahu yang sebenar — dan tidak memaksa apa-apa."
+    },
+    "objective": [
+      "menyatakan semula sepuluh حروف العطف daripada Pelajaran 5.5: و، ف، ثم، حتى، أو، أم، إما، لا، بل، لكن",
+      "menyatakan sebab حروف العطف adalah غير عاملة: المعطوف mengikut حالة المعطوف عليه yang SEDIA ADA, melalui التبعية — bukan satu حالة baharu yang dipaksa oleh حرف itu",
+      "mengenal pasti المعطوف mengikut حالة المعطوف عليه yang sudah sedia ada dalam satu ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Sepuluh huruf berdiri di antara المعطوف dan المعطوف عليه dan menghubungkan kedua-duanya — hubungan تابع/متبوع Bahagian 5 sendiri (Pelajaran 5.1), diaktifkan semula di sini sebagai contoh bernama Pelajaran 10.2 sendiri bagi حرف غير عامل.",
+      "lead": "تابع mengikut متبوع — idea utama Bahagian 5 sendiri. Inilah sebab ia penting khusus untuk Bahagian ini: حالة المعطوف bukanlah BAHARU. Ia dipinjam — melalui التبعية — daripada حالة yang sudah dimiliki oleh المعطوف عليه, sebelum حرف العطف pun memasuki ayat."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ms. ~211",
+        "explanation": "Kesemua sepuluh adalah حروف — مبنية بلا استثناء (Pelajaran 10.1) — tetapi TIADA SATU PUN memaksa satu keadaan إعراب yang baharu, berbeza daripada setiap عامل dalam Pelajaran 10.3–10.7."
+      },
+      {
+        "glossEn": "المعطوف يتبع المعطوف عليه",
+        "explanation": "المعطوف عليه sudah memiliki حالةnya sebelum الحرف tiba. المعطوف hanya menyalinnya — bukan kerana الحرف memaksa apa-apa, tetapi kerana عطف berfungsi melalui تبعية, tepat seperti tiga jenis تابع Bahagian 5 yang lain."
+      },
+      {
+        "glossEn": "هل تغيّرت الحالة، أم انتقلت فقط؟",
+        "explanation": "Buang حرف العطف daripada جَاءَ زَيْدٌ وَعَمْرٌو, dan رفع عَمْرٌو sendiri tidak lenyap — ia hanya kehilangan pautannya kepada زيد. Bandingkan dengan membuang إنّ daripada إِنَّ زَيْدًا قَائِمٌ: زيدًا serta-merta kembali kepada رفع. Pembalikan itulah maksud عامل; ketiadaannya itulah maksud غير عامل."
+      }
+    ],
+    "example": {
+      "kindLabel": "Perbandingan Pelajaran 5.5 sendiri, diaktifkan semula dengan ujian Bahagian 10 sendiri",
+      "translation": "Zaid datang, dan 'Amr",
+      "explanation": "الواو تربط عَمْرٌو بـ زَيْدٌ. عَمْرٌو مرفوع — لكن ليس لأن الواو \"رفعته\"؛ هو تابعٌ لحالة زَيْدٌ المرفوعة أصلًا.",
+      "contrast": {
+        "translation": "Sesungguhnya Zaid sedang berdiri",
+        "explanation": "هنا العامل (إنّ) هو ما فرض النصب على زَيْدًا — لم تكن حالته الأصلية. الفرق هو بالضبط الفرق بين عامل وغير عامل."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan Pelajaran 5.5 sendiri. الواو هنا حرف عطف غير عامل؛ وَرَسُولُهُ معطوف، تبع رفع اللَّهُ الموجود أصلًا — لم تُنشئ الواو حالة جديدة، بل مددت حالة قائمة.",
+      "wordNotes": {
+        "33-22-w2": {
+          "conceptLabel": "المعطوف عليه — حالته الأصلية",
+          "explanation": "اللَّهُ — مرفوع، فاعل لـ«صدق»."
+        },
+        "33-22-w3": {
+          "conceptLabel": "المعطوف — تابع، لا معمول جديد",
+          "explanation": "وَرَسُولُهُ — معطوف على اللَّهُ بالواو، تبعه في رفعه، لا بعملٍ جديد من الواو."
+        }
+      },
+      "translation": "...dan benarlah (apa yang dijanjikan) Allah dan Rasul-Nya."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ahzab 33:22",
+      "question": "Ketik المعطوف — كلمة yang mengikut, bukannya memperoleh, حالةnya sendiri.",
+      "correctFeedback": "Betul — وَرَسُولُهُ hanya mengikut رفع اللَّهُ yang sudah sedia ada. الواو menghubungkan kedua-duanya; ia tidak memaksa apa-apa yang baharu.",
+      "incorrectFeedback": "Belum tepat — cari كلمة tepat selepas الواو.",
+      "wordNotes": {
+        "33-22-w2": {
+          "conceptLabel": "المعطوف عليه",
+          "explanation": "اللَّهُ — مرفوع، فاعل لـ«صدق»."
+        },
+        "33-22-w3": {
+          "conceptLabel": "المعطوف",
+          "explanation": "وَرَسُولُهُ — معطوف على اللَّهُ بالواو، مرفوع مثله، بالتبعية لا بعملٍ."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "حرف العطف عامل، لأنه يحدد إعراب المعطوف.",
+        "explanation": "Tidak — المعطوف يأخذ إعراب المعطوف عليه بالتبعية، لا لأن حرف العطف فرض حالة جديدة عليه. ليس عاملًا."
+      },
+      {
+        "id": "p2",
+        "prompt": "لو حذفنا الواو من «جَاءَ زَيْدٌ وَعَمْرٌو»، ماذا يحدث لرفع «عَمْرٌو»؟",
+        "explanation": "Betul — بخلاف إنّ (التي يعيد غيابها زيدًا فورًا إلى حالته الأصلية بتغيّر الحالة)، غياب الواو هنا لا يُسقط رفع عمرو — لأنه لم يكن \"مفروضًا\" بالواو من الأساس.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "جميع حروف العطف العشرة غير عاملة.",
+        "explanation": "Betul — وظيفتها الربط بالتبعية، لا فرض حالة إعرابية جديدة — نفس الأمر لكل العشرة."
+      }
+    ],
+    "quranChallenge": {
+      "question": "لماذا تُعدّ الواو هنا حرفًا غير عامل، رغم أنها فعّلت رفع «وَرَسُولُهُ»؟",
+      "explanation": "Betul — بالضبط: رفع التبعية، لا رفع العمل. هذا هو الفرق الذي بناه Pelajaran 10.2 كله.",
+      "translation": "...dan benarlah (apa yang dijanjikan) Allah dan Rasul-Nya.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "حروف العطف العشرة (و، ف، ثم، حتى، أو، أم، إما، لا، بل، لكن) كلها حروف غير عاملة.",
+      "المعطوف يتبع حالة المعطوف عليه الموجودة أصلًا (التبعية، daripada Bahagian 5) — لا حالة جديدة يفرضها الحرف.",
+      "الاختبار: أزِل الحرف — إن عادت الكلمة إلى حالتها الأصلية فورًا، فهو عامل؛ إن بقيت كما هي، فهو غير عامل.",
+      "Seterusnya: حروف أخرى غير عاملة — لكن تحمل معنى لا تحمله حروف العطف إطلاقًا."
+    ],
+    "completion": {
+      "statement": "أول مثال واضح على حرف غير عامل. Seterusnya: حروف الاستفهام والنفي والشرط."
+    }
+  },
+  "10.9": {
+    "intro": {
+      "titleEn": "Kategori Makna — Bukan Setiap حرف Itu عامل",
+      "statement": "Satu lagi pembetulan penting, sebelum peta terakhir: bukan setiap حرف yang bermakna itu عامل — dan bukan setiap huruf عامل itu pun sesuatu حرف."
+    },
+    "objective": [
+      "mengenal pasti هَلْ sebagai حرف استفهام yang membawa makna yang sebenar sedangkan ia sepenuhnya غير عامل",
+      "melihat bahawa لم ولن, yang sudah diketahui sebagai عاملة (جزم/نصب), JUGA merupakan حروف نفي dari segi makna — kedua-dua label ini bertindih, bukan saling menggantikan",
+      "mengingat semula daripada Pelajaran 10.5 bahawa kebanyakan أدوات الشرط bukan pun حروف — satu kategori makna boleh merangkumi عامل dan أسماء serentak"
+    ],
+    "concept": {
+      "definitionEn": "Fungsi nahu (عامل/غير عامل, Pelajaran 10.2) dan fungsi makna (apa yang DIMAKSUDKAN oleh sesuatu huruf — satu soalan, satu penafian, satu syarat) adalah dua paksi yang berasingan. Sesuatu huruf boleh berada di mana-mana pada kedua-dua paksi itu serentak — dan bahan Bahagian 10 sendiri sudah membuktikannya.",
+      "lead": "Jika anda meninggalkan Bahagian ini dengan fikiran \"setiap حرف yang penting itu عامل,\" anda telah terlepas sesuatu yang telah ditunjukkan oleh pelajaran anda sendiri sebanyak dua kali. Pelajaran ini menjelaskan kedua-dua pembetulan itu secara eksplisit."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Pelajaran 1.6, ms. 14",
+        "explanation": "هَلْ melekat pada keseluruhan ayat dan menanyakan satu soalan yang sebenar — makna yang tulen — tetapi tidak mengubah إعراب mana-mana كلمة. Penting dari segi makna; tetapi dari segi nahu, غير عامل."
+      },
+      {
+        "glossEn": "Pelajaran 10.4–10.5",
+        "explanation": "Anda sudah mengelaskan لم ولن mengikut عملnya (جزم ونصب). Ia JUGA, dari segi makna, أداتا نفي. Satu huruf, dua label yang benar — pengelasan nahu dan pengelasan makna semata-mata menjawab soalan yang berbeza."
+      },
+      {
+        "glossEn": "Pelajaran 10.5, ms. 198",
+        "explanation": "إنْ adalah kedua-duanya: satu حرف, dan عامل (جازم). Tetapi ما، مَنْ، أينَ، مهما، أيّ، متى، أيّان، أنّى — selebihnya keluarga شرط — secara nahunya adalah أسماء, bukan حروف langsung, walaupun ia berkongsi kesan جزم إنْ yang tepat sama."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "هَلْ",
+          "note": "غير عامل"
+        },
+        {
+          "en": "لم، لن",
+          "note": "عاملان (جزم، نصب) — ونافيان بالمعنى في آن"
+        },
+        {
+          "en": "إنْ",
+          "note": "حرف وعامل — بخلاف معظم أدوات الشرط الأخرى، وهي أسماء"
+        }
+      ],
+      "root": {
+        "en": "dua paksi yang bebas"
+      }
+    },
+    "example": {
+      "kindLabel": "Dua huruf pelajaran ini sendiri, keluarga makna yang sama, status عمل yang bertentangan",
+      "translation": "huruf tanya — غير عامل",
+      "explanation": "Membawa makna yang sebenar (menukar satu kenyataan menjadi satu soalan) dan tidak mengubah إعراب apa-apa pun. Makna tanpa عمل.",
+      "contrast": {
+        "translation": "huruf nafi — عامل (جازم)",
+        "explanation": "Turut membawa makna yang sebenar (menafikan masa lalu) — tetapi JUGA memaksa جزم ke atas المضارع selepasnya. Makna DAN عمل, bersama, dalam huruf yang sama."
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "كل حرف يحمل معنى واضحًا (كالاستفهام أو النفي) لا بد أن يكون عاملًا.",
+        "explanation": "Tidak — هَلْ تحمل معنى استفهام واضحًا وهي غير عاملة تمامًا. المعنى والعمل محوران مستقلان."
+      },
+      {
+        "id": "p2",
+        "prompt": "لم ولن — كيف تُصنَّفان، بحسب هذا الدرس؟",
+        "explanation": "Betul — العمل (من Pelajaran 10.4–10.5) والمعنى (النفي) تصنيفان مختلفان، وكلاهما صحيح لنفس الحرف في آن واحد.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "جميع أدوات الشرط — بما فيها ما، مَنْ، أينَ — حروف.",
+        "explanation": "Tidak — Pelajaran 10.5 وكتابك (ms. 198) كلاهما واضح: إنْ وإذما فقط حرفان؛ الباقي أسماء شرط، رغم مشاركتها نفس عمل الجزم."
+      }
+    ],
+    "summary": [
+      "المعنى والعمل محوران مستقلان: هَلْ تحمل معنى بلا عمل؛ لم تحمل معنى وعملًا معًا.",
+      "النفي كفئة دلالية يشمل عاملَين تعرفهما (لم، لن) — التصنيف الدلالي والتصنيف النحوي يتقاطعان، لا يتطابقان.",
+      "الشرط كفئة دلالية يضم حرفًا عاملًا واحدًا (إنْ) وسط غالبية هي أسماء، لا حروف — sempadan Pelajaran 10.5 sendiri، مؤكَّد هنا مجددًا.",
+      "Seterusnya, dan yang terakhir: كل ما تعلمته في هذا الباب، في خريطة واحدة."
+    ],
+    "completion": {
+      "statement": "لا كل حرف عامل — ولا كل عامل حرف. Seterusnya: الخريطة الكاملة للحروف."
+    }
+  },
+  "10.10": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Sintesis ms. 14, 20, 93, 108, 120, 124, 169–172, 183, 190–198, 208–215 — tiada muka surat baharu",
+      "detail": "Setiap peraturan dalam peta penutup ini sudah direkodkan, diambil daripada Pelajaran 10.1–10.9 dan, melaluinya, secara terus daripada muka surat teks yang dipetik oleh pelajaran-pelajaran itu sendiri (disenaraikan di atas). Pelajaran ini tidak menambah sebarang dakwaan nahu yang baharu — ia adalah peta sintesis QURRA sendiri ke atas bahan yang telah disahkan sumbernya, mengikut preseden yang sama yang telah digunakan untuk pelajaran penutup Pelajaran 7.7, 8.8, dan 9.5 sendiri."
+    },
+    "intro": {
+      "titleEn": "Peta Lengkap Huruf",
+      "statement": "Setiap pelajaran dalam Bahagian ini, dan setiap Bahagian yang dirujuknya kembali, di satu tempat."
+    },
+    "objective": [
+      "menyatakan satu-satunya rantaian yang menyusun keseluruhan Bahagian ini: الحرف → العامل / غير عامل → المعمول → الأثر",
+      "meletakkan setiap kumpulan حرف daripada Pelajaran 10.3–10.9 dengan betul pada peta عاملة/غير عاملة",
+      "melihat kesemua tiga sisi segi tiga الكلمة sendiri — اسم، فعل، حرف — lengkap akhirnya, dan struktur keseluruhan kurikulum ini sendiri dalam satu baris"
+    ],
+    "concept": {
+      "definitionEn": "Sesuatu huruf tidak memenuhi kedua-dua dalil yang lain (ms. 14) dan sentiasa مبني (ms. 20). Sesetengah huruf adalah عامل — ia memaksa satu keadaan إعراب yang baharu ke atas apa yang mengikutinya; yang lain tidak. Setiap pelajaran dalam Bahagian ini meletakkan satu lagi kumpulan حرف pada peta itu.",
+      "lead": "الحرف → العامل / غير عامل → المعمول → الأثر — satu rantaian, diulang sembilan kali, merentasi sembilan kumpulan huruf yang berbeza dan lima Bahagian sebelumnya yang berbeza."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ms. 14, ms. 20",
+        "explanation": "Melalui pengecualian, sentiasa مبني — dua fakta yang menjadi asas setiap pelajaran lain dalam Bahagian ini."
+      },
+      {
+        "glossEn": "تخفض / تنصب / تجزم / تنصب وترفع معًا",
+        "explanation": "حروف الجر (تخفض الاسم) · نواصب المضارع (تنصب الفعل) · جوازم المضارع (تجزمه) · إنّ وأخواتها ولا النافية للجنس (تنصبان الاسم وترفعان الخبر معًا)."
+      },
+      {
+        "glossEn": "تربط / تحمل معنى بلا عمل",
+        "explanation": "حروف العطف (تربط بالتبعية) · حروف الاستفهام والنفي والشرط (معنى حقيقي، عمل متفاوت — أحيانًا موجود كما في لم ولن، وأحيانًا غائب كما في هَلْ)."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "تفرض حالة إعرابية جديدة",
+          "children": [
+            {
+              "en": "تخفض — Pelajaran 10.3 / Bahagian 4 (ms. 169)"
+            },
+            {
+              "en": "تنصب — Pelajaran 10.4 / Bahagian 7 (ms. 183)"
+            },
+            {
+              "en": "تجزم — Pelajaran 10.5 / Bahagian 7 (ms. 190–198)"
+            },
+            {
+              "en": "تنصب الاسم، ترفع الخبر — Pelajaran 10.6 / Bahagian 6 (ms. 108)"
+            },
+            {
+              "en": "نفس عمل إنّ — Pelajaran 10.7 / Bahagian 6 (ms. 120)"
+            }
+          ]
+        },
+        {
+          "en": "لا تفرض حالة جديدة",
+          "children": [
+            {
+              "en": "تربط بالتبعية — Pelajaran 10.8 / Bahagian 5 (ms. 211)"
+            },
+            {
+              "en": "معنى حقيقي، عمل متفاوت — Pelajaran 10.9"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "peta lengkap — Bahagian 10"
+      }
+    },
+    "example": {
+      "kindLabel": "Rumusan penutup",
+      "translation": "حرف جر، عامل — Pelajaran 10.3",
+      "explanation": "يدخل على اسم فيخفضه — الأثر الكلاسيكي لحرف عامل، ثابت منذ Pelajaran 10.3.",
+      "contrast": {
+        "translation": "حرف عطف، غير عامل — Pelajaran 10.8",
+        "explanation": "يربط كلمتين بالتبعية، بلا أن يفرض على أيهما حالة جديدة. نفس الفئة الكبرى (حرف)، الطرف الآخر تمامًا من هذه الخريطة."
+      }
+    },
+    "quranExample": {
+      "notice": "Satu ayat, dua عاملة حروف — keseluruhan rantaian, dua kali. لَا (Pelajaran 10.5): العامل → تَحْزَنْ (المعمول) → جزم بالسكون (الأثر). إِنَّ (Pelajaran 10.6): العامل → اللَّهَ ومَعَنَا (المعمولان) → نصب الاسم ورفع الخبر (الأثر). Dua عوامل yang sama sekali berbeza, beriringan, masing-masing melakukan tepat apa yang diterangkan oleh pelajarannya sendiri dalam Bahagian ini.",
+      "wordNotes": {
+        "9-40-w4": {
+          "conceptLabel": "عامل — حرف جزم (Pelajaran 10.5)",
+          "explanation": "لَا الناهية — تجزم ما بعدها."
+        },
+        "9-40-w5": {
+          "conceptLabel": "معمول لا — الأثر: جزم",
+          "explanation": "تَحْزَنْ — مجزوم بالسكون."
+        },
+        "9-40-w6": {
+          "conceptLabel": "عامل — حرف ناسخ (Pelajaran 10.6)",
+          "explanation": "إِنَّ — تنصب الاسم وترفع الخبر."
+        },
+        "9-40-w7": {
+          "conceptLabel": "معمول إنّ الأول — الأثر: نصب",
+          "explanation": "اللَّهَ — اسم إنّ، منصوب."
+        }
+      },
+      "translation": "[Ingatlah] ketika dia berkata kepada sahabatnya, \"Janganlah engkau bersedih; sesungguhnya Allah bersama kita.\""
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ما السلسلة الواحدة التي نظّمت كل درس في هذا الباب؟",
+        "explanation": "Betul — هذه السلسلة بالذات تكررت من Pelajaran 10.2 حتى 10.9، على تسع مجموعات حروف مختلفة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "في 9:40، كل من «لا» و«إنّ» تؤدي نفس الأثر الإعرابي بالضبط.",
+        "explanation": "Tidak — لا تجزم الفعل بعدها؛ إنّ تنصب الاسم وترفع الخبر. عاملان مختلفان تمامًا بالأثر، مجتمعان في آية واحدة."
+      },
+      {
+        "id": "p3",
+        "prompt": "بعد Bahagian 10، ما الذي اكتمل من خريطة أقسام الكلمة (Pelajaran 1.3)؟",
+        "explanation": "Betul — Pelajaran 1.3 قسّمت الكلمة إلى ثلاثة؛ كل قسم أخذ أبوابه الخاصة عبر هذا المنهج، و Bahagian 10 يغلق آخرها.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "كل حرف غير عامل عديم المعنى أو عديم الأهمية.",
+        "explanation": "Tidak — Pelajaran 10.2 و Pelajaran 10.9 كلاهما أوضح هذا صراحة: حروف العطف تربط أفكارًا كاملة؛ هَلْ تطرح سؤالًا حقيقيًا. غير عامل لا يعني عديم المعنى."
+      }
+    ],
+    "summary": [
+      "السلسلة الواحدة لهذا الباب كله: الحرف → عامل أو غير عامل → المعمول (إن وُجد) → الأثر (إن وُجد).",
+      "عاملة: حروف الجر (تخفض) · نواصب (تنصب الفعل) · جوازم (تجزمه) · إنّ وأخواتها ولا النافية للجنس (تنصبان الاسم وترفعان الخبر).",
+      "غير عاملة: حروف العطف (تربط بالتبعية) · حروف أخرى (معنى حقيقي، عمل متفاوت).",
+      "بإكمال Bahagian 10، أقسام الكلمة الثلاثة من Pelajaran 1.3 — الاسم، الفعل، الحرف — مكتملة جميعًا عبر هذا المنهج.",
+      "هذا هو المنهج الحالي لـQURRA Grammar، كاملًا."
+    ],
+    "completion": {
+      "statement": "الاسم، الفعل، والحرف — ثلاثتها مكتملة الآن. هذا هو منهج QURRA Grammar الحالي، كاملًا."
+    }
+  }
+}

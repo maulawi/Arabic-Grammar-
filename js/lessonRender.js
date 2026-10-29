@@ -12,7 +12,8 @@
 /* ---------------------------------------------------------------------- */
 
 function renderLessonProgress(part, lesson, stepIndex) {
-  const lessonPos = `Lesson ${parseInt(lesson.number, 10)} of ${part.lessons.length}`;
+  const lessonNum = parseInt(lesson.number, 10);
+  const lessonPos = qgT("lessonRender.lessonProgress.positionLabel", `Lesson ${lessonNum} of ${part.lessons.length}`, { num: lessonNum, total: part.lessons.length });
   const steps = qgLessonSession.steps;
   const activeSegment = QG_STEP_SEGMENT[steps[stepIndex]];
 
@@ -23,7 +24,8 @@ function renderLessonProgress(part, lesson, stepIndex) {
   const usedSegments = [...new Set(steps.map((s) => QG_STEP_SEGMENT[s]))];
 
   const segments = usedSegments.map((segIndex) => {
-    const label = QG_LESSON_SEGMENTS[segIndex];
+    const englishLabel = QG_LESSON_SEGMENTS[segIndex];
+    const label = qgT(`lessonRender.lessonProgress.segments.${englishLabel}`, englishLabel);
     const cls = segIndex < activeSegment ? "is-done" : segIndex === activeSegment ? "is-current" : "";
     return `<span class="lesson-progress-segment ${cls}"><span class="lesson-progress-dot"></span>${label}</span>`;
   }).join("");
@@ -69,20 +71,25 @@ function renderSourceNote(sourceNote) {
 /* ---------------------------------------------------------------------- */
 
 function renderLessonIntroStep(part, lesson, content) {
+  const partNumPadded = String(part.id).padStart(2, "0");
+  const eyebrowLabel = qgT("lessonRender.introStep.eyebrowLessonNum", `Lesson ${lesson.number}`, { num: lesson.number });
+  const durationMeta = qgT("lessonRender.introStep.durationMeta", `~${lesson.durationMin} min &middot; estimate`, { min: lesson.durationMin });
+  const partMeta = qgT("lessonRender.introStep.partMetaLabel", `Part ${partNumPadded} &middot; ${part.titleEn}`, { num: partNumPadded, partTitle: qgLocalizedPartTitle(part) });
+
   return `
     <div class="lesson-step lesson-step-intro">
-      <span class="eyebrow">Lesson ${lesson.number}</span>
+      <span class="eyebrow">${eyebrowLabel}</span>
       <p class="lesson-step-ar ar-display">${content.intro.titleAr}</p>
       <h1 class="lesson-step-title">${content.intro.titleEn}</h1>
       <p class="lesson-step-statement">${content.intro.statement}</p>
 
       <div class="lesson-meta-row">
-        <span class="lesson-meta-item">~${lesson.durationMin} min &middot; estimate</span>
-        <span class="lesson-meta-item">Part ${String(part.id).padStart(2, "0")} &middot; ${part.titleEn}</span>
+        <span class="lesson-meta-item">${durationMeta}</span>
+        <span class="lesson-meta-item">${partMeta}</span>
       </div>
 
       <div class="objective-card">
-        <h4>By the end of this lesson, you should be able to:</h4>
+        <h4>${qgT("lessonRender.introStep.objectiveCardHeading", "By the end of this lesson, you should be able to:")}</h4>
         <ul class="objective-list">
           ${content.objective.map((o) => `<li>${o}</li>`).join("")}
         </ul>
@@ -110,7 +117,7 @@ function renderConceptStep(content) {
 
   return `
     <div class="lesson-step">
-      <span class="eyebrow">Concept</span>
+      <span class="eyebrow">${qgT("lessonRender.conceptStep.eyebrow", "Concept")}</span>
       <h2>${concept.termAr}</h2>
       ${renderSourceNote(content.sourceNote)}
 
@@ -204,8 +211,8 @@ function renderExampleStep(content) {
   const ex = content.example;
   return `
     <div class="lesson-step">
-      <span class="eyebrow">Example</span>
-      <h2>Seeing it in practice</h2>
+      <span class="eyebrow">${qgT("lessonRender.exampleStep.eyebrow", "Example")}</span>
+      <h2>${qgT("lessonRender.exampleStep.heading", "Seeing it in practice")}</h2>
       <span class="example-kind-label">${ex.kindLabel}</span>
 
       <div class="example-card">
@@ -235,7 +242,7 @@ function renderQuranConnectionStep(content) {
   // dedicated Qur'an data file rather than a static card. If a future
   // lesson's ayahRef hasn't been added to js/quranData.js yet, fall back
   // to the original Phase 3 static card so nothing breaks.
-  const verseData = qgGetQuranVerse(q.ayahRef);
+  const verseData = qgGetLocalizedQuranVerse(q.ayahRef);
   let quranVerseHtml;
   if (verseData) {
     const instanceId = `${content.id}-quran-connection`;
@@ -257,13 +264,13 @@ function renderQuranConnectionStep(content) {
 
   return `
     <div class="lesson-step">
-      <span class="eyebrow">Qur'an Connection</span>
-      <h2>Where this shows up in the Qur'an</h2>
+      <span class="eyebrow">${qgT("lessonRender.quranConnectionStep.eyebrow", "Qur'an Connection")}</span>
+      <h2>${qgT("lessonRender.quranConnectionStep.heading", "Where this shows up in the Qur'an")}</h2>
 
       ${quranVerseHtml}
 
       <div class="notice-callout">
-        <h4>What should you notice?</h4>
+        <h4>${qgT("lessonRender.quranConnectionStep.noticeCalloutHeading", "What should you notice?")}</h4>
         <p>${q.notice}</p>
       </div>
     </div>
@@ -323,8 +330,8 @@ function renderNoticeStepChoice(content) {
 
   return `
     <div class="lesson-step">
-      <span class="eyebrow">Notice</span>
-      <h2>Look at this expression.</h2>
+      <span class="eyebrow">${qgT("lessonRender.noticeStep.eyebrow", "Notice")}</span>
+      <h2>${qgT("lessonRender.noticeStep.choiceHeading", "Look at this expression.")}</h2>
       <p class="notice-context">${n.promptContext}</p>
       <p class="notice-prompt-ar ar-display">${n.promptAr}</p>
       <p class="lesson-step-lead">${n.question}</p>
@@ -350,7 +357,7 @@ function renderNoticeStepChoice(content) {
  */
 function renderNoticeStepWordTap(content) {
   const n = content.noticeInteraction;
-  const verseData = qgGetQuranVerse(n.ayahRef);
+  const verseData = qgGetLocalizedQuranVerse(n.ayahRef);
   const instanceId = n.instanceId;
 
   // Starts straight in Explore mode — tapping words IS the task here,
@@ -374,7 +381,7 @@ function renderNoticeStepWordTap(content) {
 
   return `
     <div class="lesson-step">
-      <span class="eyebrow">Notice</span>
+      <span class="eyebrow">${qgT("lessonRender.noticeStep.eyebrow", "Notice")}</span>
       <h2>${n.question}</h2>
       <p class="notice-context">${n.promptContext}</p>
 
@@ -391,10 +398,12 @@ function renderNoticeStepWordTap(content) {
 function renderPracticeQuestion(q, index) {
   const given = qgLessonSession.practiceAnswers[q.id];
 
+  const questionNumberLabel = qgT("lessonRender.practiceQuestion.questionNumberLabel", `Question ${index + 1}`, { num: index + 1 });
+
   if (q.type === "true-false") {
     const options = [
-      { id: "true", label: "True", value: true },
-      { id: "false", label: "False", value: false }
+      { id: "true", label: qgT("lessonRender.practiceQuestion.trueFalseOptions.true", "True"), value: true },
+      { id: "false", label: qgT("lessonRender.practiceQuestion.trueFalseOptions.false", "False"), value: false }
     ];
     const optsHtml = options.map((opt) => {
       let cls = "";
@@ -412,7 +421,7 @@ function renderPracticeQuestion(q, index) {
 
     return `
       <div class="practice-question">
-        <p class="practice-question-number">Question ${index + 1}</p>
+        <p class="practice-question-number">${questionNumberLabel}</p>
         <p class="practice-question-prompt ar-mixed">${q.prompt}</p>
         <div class="answer-options answer-options-row">${optsHtml}</div>
         ${feedback}
@@ -439,7 +448,7 @@ function renderPracticeQuestion(q, index) {
 
   return `
     <div class="practice-question">
-      <p class="practice-question-number">Question ${index + 1}</p>
+      <p class="practice-question-number">${questionNumberLabel}</p>
       <p class="practice-question-prompt ar-mixed">${q.prompt}</p>
       <div class="answer-options">${optsHtml}</div>
       ${feedback}
@@ -449,11 +458,16 @@ function renderPracticeQuestion(q, index) {
 
 function renderPracticeStep(content) {
   const questions = content.practiceQuestions.map((q, i) => renderPracticeQuestion(q, i)).join("");
+  const instructionLead = qgT(
+    "lessonRender.practiceStep.instructionLead",
+    `Answer all ${content.practiceQuestions.length} questions to continue. Getting one wrong just shows you the reasoning — there's no penalty.`,
+    { n: content.practiceQuestions.length }
+  );
   return `
     <div class="lesson-step">
-      <span class="eyebrow">Quick Practice</span>
-      <h2>Let's check your understanding</h2>
-      <p class="lesson-step-lead">Answer all ${content.practiceQuestions.length} questions to continue. Getting one wrong just shows you the reasoning — there's no penalty.</p>
+      <span class="eyebrow">${qgT("lessonRender.practiceStep.eyebrow", "Quick Practice")}</span>
+      <h2>${qgT("lessonRender.practiceStep.heading", "Let's check your understanding")}</h2>
+      <p class="lesson-step-lead">${instructionLead}</p>
       ${questions}
     </div>
   `;
@@ -492,8 +506,8 @@ function renderChallengeStep(content) {
 
   return `
     <div class="lesson-step">
-      <span class="eyebrow">Qur'an Challenge</span>
-      <h2>One more — a verse you haven't seen yet.</h2>
+      <span class="eyebrow">${qgT("lessonRender.challengeStep.eyebrow", "Qur'an Challenge")}</span>
+      <h2>${qgT("lessonRender.challengeStep.heading", "One more — a verse you haven't seen yet.")}</h2>
 
       <div class="quran-card">
         <div class="quran-card-ref">${c.surahEn} &middot; ${c.ayahRef}</div>
@@ -516,8 +530,8 @@ function renderSummaryStep(content) {
   const items = content.summary.map((s, i) => `<li><span class="summary-number">${i + 1}</span>${s}</li>`).join("");
   return `
     <div class="lesson-step">
-      <span class="eyebrow">Summary</span>
-      <h2>Today you learned</h2>
+      <span class="eyebrow">${qgT("lessonRender.summaryStep.eyebrow", "Summary")}</span>
+      <h2>${qgT("lessonRender.summaryStep.heading", "Today you learned")}</h2>
       <ol class="summary-list">${items}</ol>
     </div>
   `;
@@ -541,23 +555,28 @@ function renderCompletionStep(part, lesson, content) {
   let secondaryBtn = "";
 
   if (nextLesson) {
-    primaryBtn = `<a class="btn btn-primary" href="#/lesson/${part.slug}/${nextLesson.number}">Continue to Lesson ${nextLesson.number} &rarr;</a>`;
-    secondaryBtn = `<a class="btn btn-tertiary" href="#/learn/${part.slug}">Back to ${part.titleEn}</a>`;
+    const continueLabel = qgT("lessonRender.completionStep.continueToLesson", `Continue to Lesson ${nextLesson.number} &rarr;`, { num: nextLesson.number });
+    const backLabel = qgT("lessonRender.completionStep.backToPartTitle", `Back to ${part.titleEn}`, { partTitle: qgLocalizedPartTitle(part) });
+    primaryBtn = `<a class="btn btn-primary" href="#/lesson/${part.slug}/${nextLesson.number}">${continueLabel}</a>`;
+    secondaryBtn = `<a class="btn btn-tertiary" href="#/learn/${part.slug}">${backLabel}</a>`;
   } else {
     const nextPart = QG_CURRICULUM.parts.find((p) => p.id === part.id + 1);
     if (nextPart) {
-      primaryBtn = `<a class="btn btn-primary" href="#/learn/${nextPart.slug}">Continue to Part ${nextPart.id} &rarr;</a>`;
-      secondaryBtn = `<a class="btn btn-tertiary" href="#/learn/${part.slug}">Back to Part ${part.id}</a>`;
+      const continuePartLabel = qgT("lessonRender.completionStep.continueToPart", `Continue to Part ${nextPart.id} &rarr;`, { num: nextPart.id });
+      const backPartLabel = qgT("lessonRender.completionStep.backToPartNum", `Back to Part ${part.id}`, { num: part.id });
+      primaryBtn = `<a class="btn btn-primary" href="#/learn/${nextPart.slug}">${continuePartLabel}</a>`;
+      secondaryBtn = `<a class="btn btn-tertiary" href="#/learn/${part.slug}">${backPartLabel}</a>`;
     } else {
       // Last lesson of the entire (currently authored) curriculum.
-      primaryBtn = `<a class="btn btn-primary" href="#/learn/${part.slug}">Back to ${part.titleEn} &rarr;</a>`;
+      const backLabel = qgT("lessonRender.completionStep.backToPartTitle", `Back to ${part.titleEn} &rarr;`, { partTitle: qgLocalizedPartTitle(part) });
+      primaryBtn = `<a class="btn btn-primary" href="#/learn/${part.slug}">${backLabel}</a>`;
     }
   }
 
   return `
     <div class="lesson-step lesson-step-completion">
       <div class="completion-badge">${QG_ICON_CHECK}</div>
-      <span class="eyebrow">Lesson Complete</span>
+      <span class="eyebrow">${qgT("lessonRender.completionStep.eyebrow", "Lesson Complete")}</span>
       <p class="lesson-step-ar ar-display">${content.completion.titleAr}</p>
       <p class="completion-statement">${content.completion.statement}</p>
       <div class="completion-actions">
@@ -574,7 +593,9 @@ function renderCompletionStep(part, lesson, content) {
 
 function renderAnswerFeedback(isCorrect, correctText, incorrectText) {
   const cls = isCorrect ? "is-correct" : "is-incorrect";
-  const lead = isCorrect ? "&#10003; Exactly." : "Not quite.";
+  const lead = isCorrect
+    ? qgT("lessonRender.answerFeedback.correctLead", "&#10003; Exactly.")
+    : qgT("lessonRender.answerFeedback.incorrectLead", "Not quite.");
   const text = isCorrect ? correctText : incorrectText;
   return `
     <div class="answer-feedback ${cls}">
@@ -608,10 +629,12 @@ function qgAdvanceHint() {
       (q) => qgLessonSession.practiceAnswers[q.id] !== undefined
     ).length;
     const remaining = total - answered;
-    return `Answer ${remaining} more question${remaining === 1 ? "" : "s"} above to continue — scroll up if you skipped one.`;
+    const englishFallback = `Answer ${remaining} more question${remaining === 1 ? "" : "s"} above to continue — scroll up if you skipped one.`;
+    return qgT("lessonRender.advanceHint.practiceRemaining", englishFallback, { remaining });
   }
-  if (step === "notice") return "Choose an answer above to continue.";
-  if (step === "challenge") return "Choose an answer above to continue.";
+  if (step === "notice" || step === "challenge") {
+    return qgT("lessonRender.advanceHint.chooseAnswer", "Choose an answer above to continue.");
+  }
   return "";
 }
 
@@ -639,12 +662,12 @@ function qgLessonStepHTML() {
   const advanceHint = canAdvance ? "" : qgAdvanceHint();
 
   const prevControl = isFirst
-    ? `<a class="btn btn-tertiary" href="#/learn/${part.slug}">${QG_ICON_ARROW_LEFT} ${part.titleEn}</a>`
-    : `<button class="btn btn-tertiary" data-action="lesson-prev">${QG_ICON_ARROW_LEFT} Previous</button>`;
+    ? `<a class="btn btn-tertiary" href="#/learn/${part.slug}">${QG_ICON_ARROW_LEFT} ${qgLocalizedPartTitle(part)}</a>`
+    : `<button class="btn btn-tertiary" data-action="lesson-prev">${QG_ICON_ARROW_LEFT} ${qgT("lessonRender.navControls.previous", "Previous")}</button>`;
 
   const nextControl = isLast
     ? ""
-    : `<button class="btn btn-primary" data-action="lesson-next" ${canAdvance ? "" : "disabled"}>Next</button>`;
+    : `<button class="btn btn-primary" data-action="lesson-next" ${canAdvance ? "" : "disabled"}>${qgT("lessonRender.navControls.next", "Next")}</button>`;
 
   return `
     ${renderLessonProgress(part, lesson, stepIndex)}

@@ -1,0 +1,1374 @@
+{
+  "8.1": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 16, Mutammimat al-Ajurrumiyyah",
+      "detail": "Senarai lengkap kategori مبني, serta kedua-dua contoh كم (مبني على السكون) dan أين (مبني على الفتح) berserta rujukan al-Quran dalam nota kaki masing-masing, adalah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 16, teks utama dan nota kaki 3–8). Rujukan كم telah disemak semula terhadap muka surat cetakan selepas tersilap transkripsi awal oleh QURRA — rujukan cetakan asal Mutammimat al-Ajurrumiyyah (قَالَ كَمْ لَبِثْتُمْ [23:112]) adalah betul. Bahagian ini mengembangkan secara mendalam tiga daripada enam kategori yang disenaraikan dalam teks tersebut — الضمائر، أسماء الإشارة، الأسماء الموصولة — kerana itulah yang dikembangkan secara terperinci dalam muka surat sumber yang dibekalkan; أسماء الشرط، أسماء الأفعال، dan selebihnya daripada أسماء الاستفهام dinamakan dalam senarai gambaran keseluruhan ini tetapi tidak dikembangkan secara berasingan dalam muka surat yang dibekalkan, maka kursus ini menamakannya tanpa mengajarnya dengan lebih lanjut (didokumentasikan di bawah, bukan dianggarkan)."
+    },
+    "intro": {
+      "titleEn": "Daripada Mu'rab kepada Mabni",
+      "statement": "Setiap pelajaran sejak Bahagian 2 telah membincangkan hujung kalimah yang berubah-ubah. Kini, kenali pula isim yang hujungnya langsung tidak pernah berubah."
+    },
+    "objective": [
+      "mengaktifkan semula perbezaan معرب/مبني daripada Pelajaran 2.1, kini diterapkan sepenuhnya kepada isim",
+      "melihat peta lengkap kategori isim مبني daripada Mutammimat al-Ajurrumiyyah",
+      "mengenali كم dan أين sebagai contoh مبني daripada Mutammimat al-Ajurrumiyyah, masing-masing dibina atas baris yang berbeza"
+    ],
+    "concept": {
+      "definitionEn": "Perkataan mabni: perkataan yang hujungnya tidak pernah berubah, tidak kira عامل apa pun yang memasukinya.",
+      "lead": "Dalam Pelajaran 2.1 dahulu, anda telah bertemu persoalan yang terpakai kepada setiap كلمة: معرب أم مبني؟ Sejak itu, setiap pelajaran telah membincangkan hujung معرب — hujung yang berubah mengikut العوامل. Kini tiba masanya untuk mengenali bahagian yang satu lagi: isim yang hujungnya langsung tidak pernah bergerak."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "hujung berubah",
+        "explanation": "Berubah bergantung pada عامل — زَيْدٌ، زَيْدًا، زَيْدٍ. Segala-galanya daripada Bahagian 2 hingga 7 adalah tentang jenis perkataan INI."
+      },
+      {
+        "glossEn": "hujung tetap",
+        "explanation": "Kekal sama sepenuhnya tidak kira عامل apa pun. مَنْ — contoh daripada Mutammimat al-Ajurrumiyyah dalam Pelajaran 2.1 — tidak pernah berubah, apa jua peranan yang dimainkannya. Keseluruhan Bahagian ini membincangkan isim مبني secara khusus."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "kata ganti nama",
+          "note": "Dibincangkan secara mendalam: Pelajaran 8.2–8.4."
+        },
+        {
+          "en": "kata tunjuk",
+          "note": "Dibincangkan secara mendalam: Pelajaran 8.5."
+        },
+        {
+          "en": "isim mawsul",
+          "note": "Dibincangkan secara mendalam: Pelajaran 8.6–8.7."
+        },
+        {
+          "en": "kata tanya",
+          "note": "Hanya كم dan أين — contoh daripada Mutammimat al-Ajurrumiyyah di bawah. Sumber tidak mengembangkan selebihnya kategori ini dalam muka surat yang dibekalkan."
+        },
+        {
+          "en": "kata syarat",
+          "note": "Dinamakan dalam senarai Mutammimat al-Ajurrumiyyah (ms. 16); tidak dikembangkan secara berasingan dalam muka surat yang dibekalkan untuk Bahagian ini."
+        },
+        {
+          "en": "isim fi'il",
+          "note": "Dinamakan dalam senarai Mutammimat al-Ajurrumiyyah (ms. 16); tidak dikembangkan secara berasingan dalam muka surat yang dibekalkan untuk Bahagian ini."
+        }
+      ],
+      "root": {
+        "en": "isim mabni — peta daripada Mutammimat al-Ajurrumiyyah (ms. 16)"
+      }
+    },
+    "example": {
+      "kindLabel": "Mengaktifkan Semula Pelajaran 2.1 (ms. 16)",
+      "translation": "satu isim معرب",
+      "explanation": "زَيْدٌ (pelaku), زَيْدًا (objek), زَيْدٍ (selepas huruf jar) — tiga peranan, tiga hujung yang berbeza. Anda telah menyaksikan perubahan ini sepanjang Bahagian 2.",
+      "contrast": {
+        "translation": "“ini” — satu isim مبني",
+        "explanation": "هذا طالبٌ، رأيتُ هذا، مررتُ بهذا — perkataan itu sendiri tidak pernah berubah bentuk, apa jua peranan yang dimainkannya. Bentuk tetap itu, tanpa mengira العامل, itulah البناء."
+      }
+    },
+    "quranExample": {
+      "notice": "كَمْ di sini ialah kata tanya — “berapa lama / berapa banyak.” Perhatikan apa yang berlaku kepadanya: walau bagaimana pun ia digunakan, dalam soalan seperti ini atau di mana-mana sahaja, bentuknya tidak pernah berubah. Itulah sebenarnya maksud مبني.",
+      "wordNotes": {
+        "23-112-w1": {
+          "conceptLabel": "فعل",
+          "explanation": "قَالَ — “dia berkata.” Hanya فعل ماضٍ biasa, bukan fokus kita di sini."
+        },
+        "23-112-w2": {
+          "conceptLabel": "اسم استفهام، مبني على السكون",
+          "explanation": "كَمْ — contoh daripada Mutammimat al-Ajurrumiyyah (ms. 16): sebuah اسم استفهام مبني على السكون. Hujungnya tidak pernah berubah."
+        },
+        "23-112-w3": {
+          "conceptLabel": "فعل",
+          "explanation": "لَبِثْتُمْ — “kamu tinggal.” Sebuah kata kerja, bukan fokus kita di sini."
+        }
+      },
+      "translation": "Dia berfirman: “Berapa lamakah kamu tinggal...”"
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Mu'minun 23:112",
+      "question": "Ketik isim مبني yang disebut dalam ayat ini oleh Mutammimat al-Ajurrumiyyah — iaitu yang hujungnya kekal tetap.",
+      "correctFeedback": "Betul — كَمْ. Mutammimat al-Ajurrumiyyah menamakannya secara langsung (ms. 16): اسم استفهام مبني على السكون.",
+      "incorrectFeedback": "Belum tepat — cari kata tanya. Bentuknya tidak pernah berubah, dalam ayat ini atau di mana-mana sahaja.",
+      "wordNotes": {
+        "23-112-w1": {
+          "conceptLabel": "فعل",
+          "explanation": "قَالَ — “dia berkata.”"
+        },
+        "23-112-w2": {
+          "conceptLabel": "اسم استفهام، مبني على السكون",
+          "explanation": "كَمْ — tetap, apa jua peranannya."
+        },
+        "23-112-w3": {
+          "conceptLabel": "فعل",
+          "explanation": "لَبِثْتُمْ — “kamu tinggal.”"
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Setiap isim مبني dibina atas baris yang sama.",
+        "explanation": "Tidak — كَمْ adalah مبني على السكون manakala أَيْنَ adalah مبني على الفتح. Kategori sama (اسم استفهام), بناء yang berbeza."
+      },
+      {
+        "id": "p2",
+        "prompt": "Apakah yang menyebabkan hujung perkataan معرب berubah?",
+        "explanation": "Betul — العوامل الداخلة عليه هي ما يغيّر آخر الكلمة المعربة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "البناء bermaksud sesuatu perkataan itu tidak mempunyai sebarang peranan nahu dalam ayatnya.",
+        "explanation": "Belum tepat — anda akan lihat dalam Pelajaran 8.3 bahawa perkataan مبني masih boleh menduduki satu kedudukan dalam ayat. مبني menggambarkan BENTUKnya, bukan sama ada ia mempunyai peranan atau tidak."
+      },
+      {
+        "id": "p4",
+        "prompt": "Yang manakah مبني?",
+        "explanation": "Betul — هذا tidak pernah berubah bentuk, berbeza dengan زَيْدٌ atau الكتابُ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "Senarai Mutammimat al-Ajurrumiyyah (ms. 16) turut menyenaraikan المُضمَرَات antara kategori مبني. Apakah maksud perkataan itu?",
+        "explanation": "Betul — المضمرات ialah nama lain bagi الضمائر, iaitu kata ganti nama — kategori pertama yang akan dibincangkan seterusnya.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "أَيْنَ ialah contoh daripada Mutammimat al-Ajurrumiyyah (ms. 16) bagi isim مبني yang dibina atas baris yang berbeza daripada كَمْ. Yang manakah baris itu?",
+      "explanation": "Betul — أَيْنَ adalah مبني على الفتح (ms. 16), manakala كَمْ adalah مبني على السكون. Kategori sama (اسم استفهام), بناء yang berbeza — satu peringatan bahawa مبني bukan satu baris yang tetap sahaja.",
+      "translation": "Di manakah sekutu-sekutu (yang kamu dakwakan) itu?",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "معرب: hujung berubah mengikut العوامل. مبني: hujung kekal tetap. Semuanya setakat ini adalah معرب; keseluruhan Bahagian ini membincangkan مبني.",
+      "Peta daripada Mutammimat al-Ajurrumiyyah (ms. 16): المضمرات، أسماء الشرط، أسماء الاستفهام، أسماء الإشارة، أسماء الأفعال، الأسماء الموصولة.",
+      "كَمْ (مبني على السكون) dan أَيْنَ (مبني على الفتح) — contoh daripada Mutammimat al-Ajurrumiyyah — menunjukkan بناء bukan satu baris sahaja.",
+      "Seterusnya: kategori penuh yang pertama — الضمائر, bermula dengan yang langsung tidak kelihatan."
+    ],
+    "completion": {
+      "statement": "Anda kini faham mengapa bab ini wujud. Masanya untuk mengenali kategori pertama."
+    }
+  },
+  "8.2": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 55, Mutammimat al-Ajurrumiyyah",
+      "detail": "Definisi الضمير, perbezaan مستتر وجوبًا/جوازًا, setiap contoh (اضرب، قُمْ، تقومُ، تضربُ، أقومُ، أضربُ، نقومُ، نضربُ، زيدٌ يقومُ، هندٌ تقومُ), dan kaedah “رفع فقط” adalah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 55). Mengaitkan kaedah ini dengan قُلْ (Pelajaran 1.5) dan نَشْرَحْ (Pelajaran 7.4) adalah penerapan QURRA sendiri terhadap kaedah yang dinyatakan dalam teks tersebut kepada ayat-ayat yang telah dipelajari dalam kursus ini — bukan rujukan asal teks tersebut bagi perkara ini."
+    },
+    "intro": {
+      "titleEn": "Kata Ganti Tersembunyi",
+      "statement": "Kenali kategori isim مبني yang pertama — dan yang terbesar: perkataan yang mewakili seorang penutur, seorang pendengar, atau seseorang yang diperkatakan. Sebahagian daripadanya langsung tidak akan anda lihat tertulis."
+    },
+    "objective": [
+      "mentakrifkan الضمير dan mengenali bahawa setiap satunya adalah مبني",
+      "membezakan مستتر وجوبًا daripada مستتر جوازًا, berserta pola pencetus daripada Mutammimat al-Ajurrumiyyah",
+      "menyatakan kaedah bahawa ضمير مستتر sentiasa رفع, tidak pernah selainnya"
+    ],
+    "concept": {
+      "definitionEn": "Damir — isim yang mewakili seorang penutur (أنا), seorang pendengar (أنتَ), atau seseorang/sesuatu yang diperkatakan (هو).",
+      "lead": "Setiap ضمير adalah مبني, tanpa pengecualian — kategori مبني yang terbesar dalam bahasa Arab. Mutammimat al-Ajurrumiyyah membahagikannya kepada dua jenis: مستتر (tersembunyi — tiada huruf kelihatan) dan بارز (kelihatan). Pelajaran ini membincangkan yang tersembunyi."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "4 pola tetap",
+        "explanation": "فعل أمر للواحد المذكر (اضرب، قُمْ → tersembunyi أنتَ) · مضارع يبدأ بتاء الخطاب للمذكر (تقومُ، تضربُ → tersembunyi أنتَ) · مضارع يبدأ بالهمزة (أقومُ، أضربُ → tersembunyi أنا) · مضارع يبدأ بالنون (نقومُ، نضربُ → tersembunyi نحن)."
+      },
+      {
+        "glossEn": "boleh digantikan dengan isim",
+        "explanation": "زيدٌ يقومُ، هندٌ تقومُ — هو/هي yang tersembunyi BOLEH ditukar dengan isim yang nyata tanpa merosakkan ayat. Kebolehgantian itulah yang menjadikannya جوازًا, bukan وجوبًا."
+      },
+      {
+        "glossEn": "tidak pernah نصب atau جر",
+        "explanation": "ولا يكون المستتر إلا ضمير رفع؛ إما فاعلًا، أو نائب الفاعل — kaedah daripada Mutammimat al-Ajurrumiyyah. Ganti nama tersembunyi TIDAK PERNAH boleh menjadi مفعول به tersembunyi atau مضاف إليه tersembunyi."
+      }
+    ],
+    "example": {
+      "kindLabel": "Daripada contoh Mutammimat al-Ajurrumiyyah sendiri (ms. 55)",
+      "translation": "Pukul! (arahan, kepada seorang lelaki)",
+      "explanation": "Tiada perkataan berasingan untuk “awak/kamu” di sini — namun arahan itu jelas ditujukan kepada seseorang. فاعله ضمير مستتر وجوبًا تقديره: أنتَ. Inilah pola pertama daripada Mutammimat al-Ajurrumiyyah sendiri.",
+      "contrast": {
+        "translation": "“Zaid sedang berdiri.”",
+        "explanation": "فاعل bagi يقومُ juga tersembunyi — تقديره: هو — tetapi kali ini جوازًا: anda boleh menyebut هو يقومُ atau menggantikannya dengan isim lain, dan ayat itu masih berfungsi."
+      }
+    },
+    "quranExample": {
+      "notice": "Anda telah bertemu ayat ini dalam Pelajaran 1.5, mempelajari bahawa قُلْ ialah فعل أمر. Kini perhatikan dengan lebih teliti: siapakah yang diarahkan untuk mengatakan ini? Tiada perkataan berasingan untuk “awak/kamu” di mana-mana dalam قُلْ — namun arahan itu jelas ditujukan kepada seseorang. Itulah ضمير yang tersembunyi.",
+      "wordNotes": {
+        "112-1-w1": {
+          "conceptLabel": "فيه ضمير مستتر وجوبًا",
+          "explanation": "قُلْ — فعل أمر للواحد المذكر. فاعله ضمير مستتر وجوبًا تقديره: أنتَ — pola pertama daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 55)."
+        },
+        "112-1-w2": {
+          "conceptLabel": "اسم (ضمير بارز)",
+          "explanation": "هُوَ — satu ضمير yang KELIHATAN, bukan fokus kita di sini (anda akan mengenalinya dengan lebih mendalam dalam Pelajaran 8.4)."
+        },
+        "112-1-w3": {
+          "conceptLabel": "اسم",
+          "explanation": "اللَّهُ — satu nama."
+        },
+        "112-1-w4": {
+          "conceptLabel": "اسم",
+          "explanation": "أَحَدٌ — satu sifat/keterangan."
+        }
+      },
+      "translation": "Katakanlah: Dialah Allah, Yang Maha Esa."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ikhlas 112:1",
+      "question": "Ketik perkataan yang menyembunyikan ضمير فاعل yang tidak tertulis di dalamnya.",
+      "correctFeedback": "Betul — قُلْ. فاعلnya ialah أَنْتَ yang tersembunyi: مستتر وجوبًا, kerana ia فعل أمر للواحد المذكر — tepat seperti pola pertama daripada Mutammimat al-Ajurrumiyyah (ms. 55).",
+      "incorrectFeedback": "Belum tepat — cari perkataan arahan. فاعلnya tidak tertulis di mana-mana, tetapi ia jelas wujud.",
+      "wordNotes": {
+        "112-1-w1": {
+          "conceptLabel": "ضمير مستتر وجوبًا: أنتَ",
+          "explanation": "قُلْ — فعل أمر للمذكر."
+        },
+        "112-1-w2": {
+          "conceptLabel": "ضمير بارز",
+          "explanation": "هُوَ — kelihatan, bukan fokus kita di sini."
+        },
+        "112-1-w3": {
+          "conceptLabel": "اسم",
+          "explanation": "اللَّهُ."
+        },
+        "112-1-w4": {
+          "conceptLabel": "اسم",
+          "explanation": "أَحَدٌ."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ضمير مستتر yang tersembunyi boleh menjadi مفعول به yang tersembunyi.",
+        "explanation": "Tidak — ولا يكون المستتر إلا ضمير رفع؛ إما فاعلًا، أو نائب الفاعل — kaedah daripada Mutammimat al-Ajurrumiyyah (ms. 55)."
+      },
+      {
+        "id": "p2",
+        "prompt": "اضْرِبْ (arahan kepada seorang lelaki) menyembunyikan ضمير yang mana؟",
+        "explanation": "Betul — فعل الأمر للواحد المذكر يخفي أنتَ وجوبًا.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "تَقُومُ (مضارع يبدأ بتاء الخطاب, tiada subjek dinyatakan) — مستتر وجوبًا أم جوازًا؟",
+        "explanation": "Betul — المضارع المبدوء بتاء خطاب الواحد المذكر من مواضع الاستتار الوجوبي الأربعة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "زيدٌ يقومُ — هو yang tersembunyi di sini adalah مستتر جوازًا, kerana زيدٌ boleh dijadikan nyata.",
+        "explanation": "Betul — kebolehgantian dengan isim yang nyata itulah yang menjadikan ganti nama tersembunyi itu جوازًا dan bukan وجوبًا."
+      },
+      {
+        "id": "p5",
+        "prompt": "Pola yang manakah sentiasa menyembunyikan أنا؟",
+        "explanation": "Betul — أقومُ، أضربُ: مضارع مبدوء بالهمزة يخفي أنا وجوبًا.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "نَشْرَحْ bermula dengan ن daripada مضارع. Apakah فاعلnya yang tersembunyi؟",
+      "explanation": "Betul — مضارع yang bermula dengan ن sentiasa menyembunyikan نحن sebagai فاعلnya: مستتر وجوبًا, kaedah daripada Mutammimat al-Ajurrumiyyah (ms. 55).",
+      "translation": "Bukankah Kami telah melapangkan dadamu (wahai Muhammad)?",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "الضمير: isim bagi seorang penutur (أنا), seorang pendengar (أنتَ), atau seseorang yang diperkatakan (هو) — setiap satunya مبني.",
+      "مستتر: langsung tiada huruf kelihatan. وجوبًا dalam 4 pola tetap (أمر للمذكر، مضارع بالتاء، بالهمزة، بالنون) — جوازًا apabila sesuatu isim boleh menggantikan tempatnya (زيدٌ يقومُ).",
+      "ولا يكون المستتر إلا ضمير رفع — sentiasa فاعل أو نائب فاعل, tidak pernah menjadi مفعول به yang tersembunyi.",
+      "Seterusnya: jenis ضمير yang LAIN — yang BOLEH anda lihat, bersambung pada hujung sesuatu perkataan."
+    ],
+    "completion": {
+      "statement": "Anda kini boleh mengesan ganti nama yang sememangnya wujud sejak awal, walaupun tiada apa yang tertulis."
+    }
+  },
+  "8.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 56, Mutammimat al-Ajurrumiyyah",
+      "detail": "Senarai أقسام المتصل (مرفوع/منصوب/مجرور) berserta contohnya, nota kaki terperinci bagi أكرمكم (مبني على الضم في محل نصب مفعول به), dan nota kaki قاعدة umum (“الضمير المتصل يأتي في محل رفع، وفي محل نصب، وفي محل جر... فإذا اتصل بالأفعال أعربته مفعولًا... وإذا اتصل بالأسماء أعربته مضافًا إليه”) adalah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 56). أعطيناك dalam langkah al-Quran merupakan penerapan QURRA sendiri terhadap kaedah ini kepada ayat yang telah dikenali, bukan rujukan asal teks tersebut bagi perkara ini."
+    },
+    "intro": {
+      "titleEn": "Kata Ganti Bersambung",
+      "statement": "ضمير ini pasti pernah anda lihat — bersambung pada hujung sesuatu fi'il atau isim. Dan ia akan mengajar anda satu idea paling penting dalam keseluruhan Bahagian ini."
+    },
+    "objective": [
+      "mengenal pasti tiga kedudukan yang boleh diduduki oleh ضمير متصل: رفع, نصب, جر",
+      "menerapkan pola teras مبني + في محل kepada contoh terperinci daripada Mutammimat al-Ajurrumiyyah",
+      "menyatakan kaedah bagi محل ضمير متصل apabila ia bersambung dengan فعل berbanding اسم"
+    ],
+    "concept": {
+      "definitionEn": "Kata ganti bersambung muncul dalam kedudukan raf', kedudukan nasab, atau kedudukan jar — bergantung pada apa yang disambungkannya.",
+      "lead": "Inilah idea di sebalik keseluruhan Bahagian ini, dinyatakan dengan sejelas-jelasnya sebagaimana Mutammimat al-Ajurrumiyyah pernah menyatakan apa-apa pun: perkataan مبني mempunyai BENTUK yang tetap (مبني على كذا) dan, secara berasingan, sebuah KEDUDUKAN (في محل كذا). Kedua-duanya bukan persoalan yang sama."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "tidak pernah berubah",
+        "explanation": "Menggambarkan bentuk tetap sesuatu perkataan. كاف pada أَكْرَمَكُمْ adalah مبني على الضم — dan ia kekal begitu tidak kira apa jua peranan yang dimainkannya."
+      },
+      {
+        "glossEn": "bergantung pada peranannya",
+        "explanation": "Menggambarkan apa yang sedang DILAKUKAN oleh perkataan itu dalam ayat. Di sini, كاف yang sama bertindak sebagai مفعول به — peranan berjenis نصب — walaupun hujungnya yang sebenar langsung tidak menunjukkan sebarang tanda نصب, kerana ia مبني, bukan معرب."
+      }
+    ],
+    "example": {
+      "kindLabel": "Daripada contoh terperinci Mutammimat al-Ajurrumiyyah sendiri (ms. 56)",
+      "translation": "Dia memuliakan kamu (jamak).",
+      "explanation": "الكاف di sini ialah ضمير متصل. Huraian daripada Mutammimat al-Ajurrumiyyah sendiri: مبني على الضم (bentuk tetapnya) في محل نصب مفعول به (peranannya — yang dimuliakan). والميم علامة الجمع — hanya penanda “jamak,” bukan sebahagian daripada kes ضمير itu sendiri.",
+      "contrast": {
+        "translation": "“rumahnya”",
+        "explanation": "Sambungkan ضمير متصل kepada sebuah ISIM dan bukannya فعل, maka محلnya berubah: في محل جر مضاف إليه — kaedah umum daripada Mutammimat al-Ajurrumiyyah (ms. 56): اتصالها بالأفعال → مفعول، واتصالها بالأسماء → مضاف إليه."
+      }
+    },
+    "quranExample": {
+      "notice": "أَعْطَيْنَاكَ membawa bukan satu tetapi dua ضمير متصل sekali gus: نَا (“Kami”) dan كَ (“kamu”). Kedua-duanya مبني. Kedua-duanya tetap mempunyai peranan — sama seperti أَكْرَمَكُمْ.",
+      "translation": "Sesungguhnya Kami telah mengurniakan kepadamu al-Kawthar."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Kawthar 108:1",
+      "question": "Dalam أَعْطَيْنَاكَ, كَ yang bersambung itu ialah pihak yang diberikan sesuatu. Apakah محلnya؟",
+      "correctFeedback": "Betul — كَ adalah مبني (tetap bentuknya) و في محل نصب مفعول به (pihak yang menerima الكوثر). Pola yang sama persis seperti أَكْرَمَكُمْ.",
+      "incorrectFeedback": "Belum tepat — كَ bersambung dengan فعل di sini, menerima perbuatan itu. Itu peranan berjenis نصب: مفعول به.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ضمير متصل yang bersambung dengan فعل sentiasa في محل نصب مفعول به, tanpa sebarang pengecualian.",
+        "explanation": "Tidak — ia juga boleh menjadi في محل رفع (فاعل أو نائب فاعل), contohnya تاء dalam ضَرَبْتُ. Senarai daripada Mutammimat al-Ajurrumiyyah (ms. 56) turut mengandungi satu lajur مرفوع yang lengkap."
+      },
+      {
+        "id": "p2",
+        "prompt": "Sambungkan ضمير متصل kepada sebuah ISIM dan bukannya فعل, seperti دَارُهُ — apakah محلnya؟",
+        "explanation": "Betul — اتصالها بالأسماء أعربته مضافًا إليه، kaedah daripada Mutammimat al-Ajurrumiyyah (ms. 56).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "مبني menggambarkan BENTUK tetap sesuatu perkataan; في محل menggambarkan KEDUDUKAN nahunya — dua persoalan yang berasingan.",
+        "explanation": "Betul — inilah idea teras keseluruhan pelajaran ini, terus daripada contoh terperinci Mutammimat al-Ajurrumiyyah sendiri."
+      },
+      {
+        "id": "p4",
+        "prompt": "Dalam أَكْرَمَكُمْ, كاف adalah مبني على...",
+        "explanation": "Betul — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 56): مبني على الضم.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "مَرَّ بِي — ياء yang bersambung di sini, selepas sebuah حرف جر, adalah في محل...",
+        "explanation": "Betul — ضمير متصل selepas حرف جر adalah في محل جر. مَرَّ بِي ialah contoh daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 56).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "عَنكُمْ — كُمْ yang bersambung di sini, selepas حرف جر عَنْ, adalah في محل...",
+      "explanation": "Betul — bersambung selepas حرف جر, كُمْ adalah في محل جر, sama persis seperti الياء dalam مَرَّ بِي.",
+      "translation": "Allah hendak meringankan (keadaan) kamu.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "الضمير المتصل يأتي في محل رفع، وفي محل نصب، وفي محل جر — kaedah daripada Mutammimat al-Ajurrumiyyah (ms. 56).",
+      "أَكْرَمَكُمْ: الكاف مبني على الضم (الشكل) في محل نصب مفعول به (الوظيفة) — pola dua bahagian di sebalik setiap perkataan مبني.",
+      "اتصالها بالأفعال → مفعول به. اتصالها بالأسماء → مضاف إليه. اتصالها بحرف الجر → في محل جر.",
+      "Seterusnya: kata ganti terpisah — tidak bersambung dengan apa-apa, berdiri sepenuhnya secara bersendirian."
+    ],
+    "completion": {
+      "statement": "Mabni + fi mahall — kini anda telah menguasai pola di sebalik setiap pelajaran yang masih berbaki dalam Bahagian ini."
+    }
+  },
+  "8.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 57, Mutammimat al-Ajurrumiyyah",
+      "detail": "Senarai lengkap مرفوع (12 perkataan) dan منصوب (12 perkataan), kaedah “وليس في المنفصل مجرورًا”, serta keempat-empat contoh al-Quran yang dihuraikan secara terperinci (أَنَا رَبُّكُمُ، نَحْنُ الْوَارِثُونَ، أَنتَ مَوْلَانَا، إِيَّاكُمْ كَانُوا يَعْبُدُونَ) berserta huraian إعراب penuhnya adalah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 57). Rujukan إِيَّاكُمْ كَانُوا يَعْبُدُونَ telah disemak semula perkataan demi perkataan terhadap muka surat cetakan selepas transkripsi awal QURRA tertinggal كَانُوا — rujukan cetakan asal teks tersebut adalah betul sepenuhnya."
+    },
+    "intro": {
+      "titleEn": "Kata Ganti Terpisah",
+      "statement": "Tidak bersambung dengan apa-apa — kata ganti ini berdiri sepenuhnya secara bersendirian. Mutammimat al-Ajurrumiyyah memberikan empat contoh al-Quran yang dihuraikan secara terperinci untuk membuktikan setiap dakwaan mengenainya."
+    },
+    "objective": [
+      "menyenaraikan 12 ضمير منفصل مرفوع dan 12 منصوب serta apa yang boleh menjadi peranan setiap set",
+      "menyatakan sebab ضمير منفصل langsung tidak mempunyai lajur جر",
+      "menghuraikan secara penuh مبني + في محل bagi sebuah ضمير منفصل daripada al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Kata ganti terpisah terbahagi kepada dua: 12 perkataan dikhaskan untuk raf', dan 12 lagi dikhaskan untuk nasab — dan langsung tiada untuk jar.",
+      "lead": "24 perkataan kesemuanya, terbahagi sama rata kepada dua. Setiap bahagian mempunyai tepat satu peranan."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "sentiasa مبتدأ apabila membuka ayat",
+        "explanation": "أنا، نحن، أنتَ، أنتِ، أنتما، أنتم، أنتنَّ، هو، هي، هما، هم، هنَّ — kaedah daripada Mutammimat al-Ajurrumiyyah: yang mana sahaja membuka ayat adalah مبتدأnya."
+      },
+      {
+        "glossEn": "sentiasa مفعول به",
+        "explanation": "إيّايَ، إيّانا، إيّاكَ، إيّاكِ، إيّاكما، إيّاكم، إيّاكنّ، إيّاهُ، إيّاها، إيّاهما، إيّاهم، إيّاهنّ — kaedah daripada Mutammimat al-Ajurrumiyyah: ini HANYA boleh menjadi مفعول به, tidak lain."
+      },
+      {
+        "glossEn": "24 perkataan, sifar جر",
+        "explanation": "Mutammimat al-Ajurrumiyyah menyatakan ini secara langsung. Kata ganti terpisah tidak pernah مجرور — bahasa Arab menggunakan jenis متصل sebaliknya apabila جر diperlukan."
+      }
+    ],
+    "example": {
+      "kindLabel": "Daripada Mutammimat al-Ajurrumiyyah (ms. 57)",
+      "translation": "Akulah Tuhan kamu.",
+      "explanation": "أَنَا: sebuah ضمير منفصل مرفوع. Membuka ayat, maka — mengikut kaedah daripada Mutammimat al-Ajurrumiyyah — ia adalah مبتدأ. رَبُّكُمُ, sejurus selepasnya, adalah خبرnya.",
+      "contrast": {
+        "translation": "“Hanya Engkaulah yang kami sembah.”",
+        "explanation": "إِيَّاكَ ialah pasangan منصوبnya, dan ia HANYA boleh menjadi مفعول به, tidak pernah menjadi مبتدأ — bandingkan: أنا (مرفوع، مبتدأ) berbanding إيّاكَ (منصوب، مفعول به)."
+      }
+    },
+    "quranExample": {
+      "notice": "أَنْتَ: sebuah ضمير منفصل مرفوع — مبني على الفتح، في محل رفع مبتدأ. مَوْلَانَا adalah خبرnya. Mutammimat al-Ajurrumiyyah turut mencatatkan: ت di sini hanyalah حرف خطاب (menandakan “kamu, lelaki”) — ia langsung tiada محل tersendiri.",
+      "translation": "Engkaulah Pelindung kami."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:286",
+      "question": "أَنْتَ membuka ungkapan ini. Apakah محلnya؟",
+      "correctFeedback": "Betul — kaedah daripada Mutammimat al-Ajurrumiyyah: mana-mana daripada 12 ضمير منفصل مرفوع, apabila ia membuka ayat, adalah مبتدأ. أَنْتَ: مبني على الفتح في محل رفع مبتدأ.",
+      "incorrectFeedback": "Belum tepat — أَنْتَ daripada set مرفوع, dan ia membuka ungkapan ini. Itu menjadikannya مبتدأ.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Kata ganti terpisah mempunyai lajur جر, sama seperti jenis متصل.",
+        "explanation": "Tidak — وليس في المنفصل مجرورًا، kata-kata daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 57). Hanya ضمير متصل yang boleh menjadi في محل جر."
+      },
+      {
+        "id": "p2",
+        "prompt": "Berapakah bilangan ضمير منفصل مرفوع yang ada؟",
+        "explanation": "Betul — dua belas, senarai daripada Mutammimat al-Ajurrumiyyah (ms. 57).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "إيّاكَ boleh menjadi مبتدأ, sama seperti أنتَ.",
+        "explanation": "Tidak — إيّاكَ tergolong dalam set منصوب. Kaedah daripada Mutammimat al-Ajurrumiyyah: ia hanya boleh menjadi مفعول به."
+      },
+      {
+        "id": "p4",
+        "prompt": "وَنَحْنُ الْوَارِثُونَ — apakah محل bagi نَحْنُ؟",
+        "explanation": "Betul — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 57): نحن: ضمير منفصل مبني على الضم في محل رفع مبتدأ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "إِيَّاكُمْ كَانُوا يَعْبُدُونَ — apakah محل bagi إيّاكم؟",
+        "explanation": "Betul — set منصوب hanya boleh menjadi مفعول به, di mana jua ia muncul dalam ayat.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "إِيَّاكُمْ — ia tergolong dalam set yang mana؟",
+      "explanation": "Betul — إيّا + ضمير sentiasa daripada set منصوب yang 12 perkataan, dan sentiasa مفعول به, tidak pernah menjadi subjek.",
+      "translation": "Adakah kamu yang mereka sembah dahulu?",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        }
+      ]
+    },
+    "summary": [
+      "12 ضمير منفصل مرفوع (أنا...هنَّ) — sentiasa مبتدأ apabila membuka ayat. 12 منصوب (إيّايَ...إيّاهنّ) — sentiasa مفعول به. Langsung tiada lajur جر.",
+      "أنتَ مولانا: أنتَ مبني على الفتح في محل رفع مبتدأ — satu contoh terperinci penuh daripada Mutammimat al-Ajurrumiyyah (ms. 57).",
+      "نَحْنُ الْوَارِثُونَ dan إِيَّاكُمْ كَانُوا يَعْبُدُونَ mengesahkan pola yang sama pada dua lagi ضمير daripada al-Quran.",
+      "Seterusnya: kategori pertama di luar الضمائر — أسماء الإشارة, perkataan “penunjuk”."
+    ],
+    "completion": {
+      "statement": "24 ضمير منفصل, dua peranan yang tetap. Anda kini mengenali setiap satunya."
+    }
+  },
+  "8.5": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 61–62, Mutammimat al-Ajurrumiyyah",
+      "detail": "Definisi اسم الإشارة, bentuk-bentuk teras (ذا، ذي/ذه/تي/ته، ذان/ذين، تان/تين، أولاء), tambahan ها التنبيه / كاف الخطاب / لام البعد, ungkapan مكان (هنا، هنالك), dan nota kaki terperinci bagi ثَمَّ (مبني على الفتح في محل نصب ظرف مكان) adalah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 61–62). Berdasarkan nota pada imej yang dilampirkan, variasi dialek المد/القصر bagi أولاء serta paradigma kes/bilangan yang lengkap hanya disebut secara ringkas di sini, tidak dilatih secara mendalam — selaras dengan cara teks tersebut sendiri memperlakukannya sebagai catatan sepintas lalu, bukan jadual untuk dihafal. ذَلِكَ الْكِتَابُ (2:2) ialah contoh tambahan QURRA, dilabel dengan jelas sedemikian, bagi menggambarkan ذلك, kerabat dekat هذا."
+    },
+    "intro": {
+      "titleEn": "Kata Tunjuk (Isim Isyarah)",
+      "statement": "Kenali perkataan “penunjuk” — definisi paling ringkas setakat ini daripada Mutammimat al-Ajurrumiyyah, dan satu kategori yang sudah anda gunakan setiap hari."
+    },
+    "objective": [
+      "mentakrifkan اسم الإشارة dan mengenali bentuk terasnya bagi mufrad, muthanna, dan jamak",
+      "mengenali ها التنبيه dan لام البعد sebagai penanda dekat/jauh yang bersambung dengan perkataan ini",
+      "menghuraikan secara penuh مبني + في محل bagi sebuah isim isyarah daripada al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Kata tunjuk: perkataan yang diletakkan untuk menunjuk kepada sesuatu.",
+      "lead": "Definisi paling ringkas dalam keseluruhan Bahagian ini — dan setiap satu bentuknya adalah مبني."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ذا (مذكر) · ذي/ذه/تي/ته (مؤنث)",
+        "explanation": "هذا dan هذه hanyalah bentuk-bentuk ini dengan ها التنبيه bersambung padanya — bentuk harian yang sudah anda kenali."
+      },
+      {
+        "glossEn": "ذان/ذين (مذكر) · تان/تين (مؤنث)",
+        "explanation": "ذان رفعًا، ذَيْن نصبًا وجرًّا (مذكر) — تان رفعًا، تَيْن نصبًا وجرًّا (مؤنث)."
+      },
+      {
+        "glossEn": "أولاء",
+        "explanation": "هؤلاء. Mutammimat al-Ajurrumiyyah mencatatkan satu variasi dialek dari segi panjang-pendek (بالمد عند الحجازيين، بالقصر عند التميميين) — disebut di sini, tidak dilatih secara mendalam."
+      },
+      {
+        "glossEn": "ها التنبيه، كاف الخطاب، لام البعد",
+        "explanation": "هَذَا (dekat, dengan ها) berbanding ذَاكَ / ذَلِكَ (jauh, dengan كاف dan kadangkala لام) — tambahan daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 62). للمكان: هُنَا/هَاهُنَا (قريب) مقابل هُنَالِكَ (بعيد)."
+      }
+    ],
+    "example": {
+      "kindLabel": "Daripada contoh terperinci Mutammimat al-Ajurrumiyyah sendiri (ms. 62)",
+      "translation": "Dan apabila engkau melihat ke sana...",
+      "explanation": "ثَمَّ di sini ialah اسم إشارة — menunjuk kepada suatu tempat, “di sana.” Huraian daripada Mutammimat al-Ajurrumiyyah sendiri: مبني على الفتح (bentuk tetapnya) في محل نصب ظرف مكان (peranannya — peranan berjenis نصب untuk مكان, berkait dengan رأيت). Pola dua bahagian yang sama seperti setiap perkataan مبني: bentuk + kedudukan.",
+      "contrast": {
+        "translation": "“ini”",
+        "explanation": "Kata tunjuk harian yang sudah anda kenali, menunjuk kepada sesuatu yang dekat — membawa محلnya sendiri bergantung pada peranannya dalam ayat mana sekalipun ia berada."
+      }
+    },
+    "quranExample": {
+      "notice": "ثَمَّ ialah kata tunjuk yang menunjuk kepada TEMPAT, bukan kepada sesuatu benda — “di sana.” Perhatikan محلnya: ia berkait dengan رَأَيْتَ sebagai ظرف مكان, dalam محل نصب, walaupun — kerana ia مبني — hujungnya sendiri langsung tidak menunjukkan sebarang tanda نصب.",
+      "wordNotes": {
+        "76-20-w1": {
+          "conceptLabel": "",
+          "explanation": "وَإِذَا — “dan apabila.”"
+        },
+        "76-20-w2": {
+          "conceptLabel": "فعل",
+          "explanation": "رَأَيْتَ — “engkau melihat / memandang.”"
+        },
+        "76-20-w3": {
+          "conceptLabel": "اسم إشارة، مبني على الفتح في محل نصب ظرف مكان",
+          "explanation": "ثَمَّ — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 62): menunjuk kepada tempat, berkait dengan رأيت."
+        }
+      },
+      "translation": "Dan apabila engkau melihat ke sana..."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Insan 76:20",
+      "question": "Ketik اسم إشارة dalam ayat ini — contoh daripada Mutammimat al-Ajurrumiyyah sendiri bagi مبني على الفتح في محل نصب ظرف مكان.",
+      "correctFeedback": "Betul — ثَمَّ. Huraian daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 62): مبني على الفتح في محل نصب ظرف مكان متعلق بـ”رأيت”.",
+      "incorrectFeedback": "Belum tepat — cari perkataan yang menunjuk kepada sebuah TEMPAT, bukan sesuatu perbuatan.",
+      "wordNotes": {
+        "76-20-w1": {
+          "conceptLabel": "",
+          "explanation": "وَإِذَا."
+        },
+        "76-20-w2": {
+          "conceptLabel": "فعل",
+          "explanation": "رَأَيْتَ."
+        },
+        "76-20-w3": {
+          "conceptLabel": "اسم إشارة، مبني على الفتح في محل نصب ظرف مكان",
+          "explanation": "ثَمَّ."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "اسم الإشارة ditakrifkan oleh Mutammimat al-Ajurrumiyyah sebagai “perkataan yang diletakkan untuk menunjuk kepada sesuatu.”",
+        "explanation": "Betul — ما وُضِع لمشار إليه, perkataan demi perkataan (ms. 61)."
+      },
+      {
+        "id": "p2",
+        "prompt": "هؤلاء menunjuk kepada...",
+        "explanation": "Betul — أولاء (هؤلاء) ialah bentuk jamak daripada Mutammimat al-Ajurrumiyyah sendiri.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "ذَلِكَ menunjuk kepada sesuatu yang lebih jauh berbanding هَذَا.",
+        "explanation": "Betul — لام البعد (dan كاف الخطاب) menandakan jarak; هَذَا (dekat) berbanding ذَلِكَ (jauh) — tambahan daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 62)."
+      },
+      {
+        "id": "p4",
+        "prompt": "ثَمَّ dalam وَإِذَا رَأَيْتَ ثَمَّ adalah مبني على...",
+        "explanation": "Betul — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 62): مبني على الفتح.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "هُنَا menunjuk kepada tempat yang...",
+        "explanation": "Betul — هُنَا / هَاهُنَا untuk dekat, هُنَالِكَ untuk jauh — pasangan daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 62).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ذَلِكَ membuka ayat ini. Apakah محلnya؟",
+      "explanation": "Betul — seperti mana-mana اسم إشارة yang membuka ayat, ذَلِكَ adalah مبني في محل رفع مبتدأ. الكِتَابُ adalah خبرnya.",
+      "translation": "Inilah Kitab yang tiada keraguan padanya.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "اسم الإشارة: ما وُضِع لمشار إليه — setiap bentuknya مبني, daripada هذا hingga هؤلاء.",
+      "ها التنبيه menandakan “dekat” (هَذَا), كاف الخطاب + لام البعد menandakan “jauh” (ذَلِكَ) — tambahan daripada Mutammimat al-Ajurrumiyyah sendiri.",
+      "ثَمَّ: مبني على الفتح في محل نصب ظرف مكان — satu contoh مبني + في محل yang lengkap bagi tempat, bukan sekadar bagi orang atau benda.",
+      "Seterusnya: satu kategori yang memerlukan sesuatu yang tambahan untuk lengkap — الاسم الموصول."
+    ],
+    "completion": {
+      "statement": "Anda kini boleh menunjuk, menentukan tempat, dan menghuraikan — dekat atau jauh, mufrad atau jamak."
+    }
+  },
+  "8.6": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 63–65, Mutammimat al-Ajurrumiyyah",
+      "detail": "Definisi اسم موصول (“ما افتقر إلى صلة وعائد”), senarai lengkap الخاص (الذي، التي، اللذان/اللذين، اللتان/اللتين، الذين، اللاتي), dan contoh nota kaki terperinci bagi التي (المجادلة:1) serta اللذان (النساء:16) adalah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 63–64). Contoh الذين (الحشر:10) berserta nota kaki terperincinya juga daripada teks tersebut sendiri (ms. 65)."
+    },
+    "intro": {
+      "titleEn": "Isim Mawsul — Bentuk Khusus",
+      "statement": "Lapan perkataan, setiap satunya terikat kepada satu jantina dan bilangan yang tepat — dan tiada satu pun daripadanya boleh berdiri sendiri."
+    },
+    "objective": [
+      "mentakrifkan اسم موصول dan menjelaskan mengapa ia sentiasa memerlukan صلة dan عائد",
+      "menyenaraikan lapan isim mawsul الخاص dan jantina/bilangan yang terikat kepada setiap satunya",
+      "mengenali bahawa pertukaran ا/ي pada اللذان/اللذين adalah البناء, bukan إعراب, walaupun kelihatan seperti pola مثنى daripada Pelajaran 4"
+    ],
+    "concept": {
+      "definitionEn": "Isim mawsul: perkataan yang memerlukan sila (klausa yang mengikutinya) dan 'a'id (pautan kembali kepadanya) untuk menyempurnakan maknanya.",
+      "lead": "الموصول terbahagi kepada ضربان — خاص (hari ini) ومشترك (pelajaran seterusnya). الخاص bermaksud: setiap perkataan di sini terikat kepada tepat satu jantina dan bilangan."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "الذي (مذكر) · التي (مؤنث)",
+        "explanation": "Dua bentuk yang paling lazim — “dia/yang (lelaki)” dan “dia/yang (perempuan).”"
+      },
+      {
+        "glossEn": "ا للرفع، ي للنصب والجر",
+        "explanation": "Pertukaran ini kelihatan sama persis seperti pola مثنى daripada Pelajaran 4 (di mana ا/ي menandakan إعراب). Tetapi موصول adalah مبني — ini hanyalah cara bentuk tetapnya dibina, bukan penanda kes yang berubah-ubah. Contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri mengesahkannya secara langsung: اللذان: اسم موصول مبني على الألف في محل رفع مبتدأ (النساء:16)."
+      },
+      {
+        "glossEn": "الذين",
+        "explanation": "Jauh lebih lazim berbanding bentuk jamak yang lain — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (الحشر:10) menggunakannya."
+      },
+      {
+        "glossEn": "اللاتي",
+        "explanation": "Turut disebut اللواتي, dengan ياءnya kadangkala digugurkan — Mutammimat al-Ajurrumiyyah menyebut ini secara ringkas, tanpa melatih setiap variasi."
+      }
+    ],
+    "example": {
+      "kindLabel": "Daripada contoh terperinci Mutammimat al-Ajurrumiyyah sendiri (ms. 63–64)",
+      "translation": "perkataan perempuan yang mengadu kepadamu...",
+      "explanation": "التي: اسم موصول — مبني على السكون، في محل جر مضاف إليه. Namun موصول tidak pernah lengkap bersendirian: تُجَادِلُكَ sejurus selepasnya adalah صلتها (klausa yang menyempurnakan maknanya), dan فاعل tersembunyi di dalam تُجَادِلُ — مستتر جوازًا تقديره: هي, tepat seperti yang anda pelajari dalam Pelajaran 8.2 — adalah عائدnya, mengaitkan صلة itu kembali kepada التي.",
+      "contrast": {
+        "translation": "“dia yang” (مفرد مذكر)",
+        "explanation": "Pasangan مفرد مذكر kepada التي — kaedah yang sama: مبني, dan memerlukan صلة serta عائدnya sendiri untuk lengkap."
+      }
+    },
+    "quranExample": {
+      "notice": "Perhatikan الَّتِي: ia مبني على السكون, في محل جر مضاف إليه. Tetapi perhatikan apa yang datang sejurus selepasnya — تُجَادِلُكَ — ia BUKAN pilihan. موصول tanpa صلة adalah tidak lengkap; inilah maksud “افتقر إلى صلة وعائد” pada praktiknya.",
+      "wordNotes": {
+        "58-1-w1": {
+          "conceptLabel": "",
+          "explanation": "قَدْ."
+        },
+        "58-1-w2": {
+          "conceptLabel": "فعل",
+          "explanation": "سَمِعَ."
+        },
+        "58-1-w3": {
+          "conceptLabel": "اسم",
+          "explanation": "اللَّهُ — فاعل."
+        },
+        "58-1-w4": {
+          "conceptLabel": "اسم، مضاف",
+          "explanation": "قَوْلَ — مفعول به، مضاف."
+        },
+        "58-1-w5": {
+          "conceptLabel": "اسم موصول، مبني على السكون في محل جر مضاف إليه",
+          "explanation": "الَّتِي — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 63–64)."
+        },
+        "58-1-w6": {
+          "conceptLabel": "صلة الموصول",
+          "explanation": "تُجَادِلُكَ — فعل وفاعل مستتر (العائد) ومفعول؛ لا محل لها من الإعراب."
+        },
+        "58-1-w7": {
+          "conceptLabel": "",
+          "explanation": "فِي."
+        },
+        "58-1-w8": {
+          "conceptLabel": "اسم، مضاف إليه",
+          "explanation": "زَوْجِهَا."
+        }
+      },
+      "translation": "Sesungguhnya Allah telah mendengar perkataan perempuan yang mengadu kepadamu tentang suaminya."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Mujadilah 58:1",
+      "question": "Ketik اسم موصول dalam ayat ini — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri bagi مبني على السكون في محل جر مضاف إليه.",
+      "correctFeedback": "Betul — الَّتِي. صلتnya (تُجَادِلُكَ) dan عائدnya (هي yang tersembunyi di dalam تُجَادِلُ) menyempurnakannya, tepat sebagaimana yang dituntut oleh definisi daripada Mutammimat al-Ajurrumiyyah sendiri.",
+      "incorrectFeedback": "Belum tepat — cari perkataan yang bermaksud “perempuan yang” atau “orang yang.”",
+      "wordNotes": {
+        "58-1-w1": {
+          "conceptLabel": "",
+          "explanation": "قَدْ."
+        },
+        "58-1-w2": {
+          "conceptLabel": "فعل",
+          "explanation": "سَمِعَ."
+        },
+        "58-1-w3": {
+          "conceptLabel": "اسم",
+          "explanation": "اللَّهُ."
+        },
+        "58-1-w4": {
+          "conceptLabel": "اسم، مضاف",
+          "explanation": "قَوْلَ."
+        },
+        "58-1-w5": {
+          "conceptLabel": "اسم موصول، مبني على السكون في محل جر مضاف إليه",
+          "explanation": "الَّتِي."
+        },
+        "58-1-w6": {
+          "conceptLabel": "صلة الموصول",
+          "explanation": "تُجَادِلُكَ."
+        },
+        "58-1-w7": {
+          "conceptLabel": "",
+          "explanation": "فِي."
+        },
+        "58-1-w8": {
+          "conceptLabel": "اسم، مضاف إليه",
+          "explanation": "زَوْجِهَا."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "اسم موصول boleh berdiri sendiri tanpa صلة.",
+        "explanation": "Tidak — ما افتقر إلى صلة وعائد: definisi daripada Mutammimat al-Ajurrumiyyah sendiri. Ia MEMERLUKAN kedua-duanya untuk lengkap."
+      },
+      {
+        "id": "p2",
+        "prompt": "اللذان ialah موصول bagi...",
+        "explanation": "Betul — اللذان رفعًا، اللذين نصبًا وجرًّا، للمثنى المذكر.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Perubahan bentuk اللذان ⟷ اللذين antara ا dan ي adalah jenis perubahan yang SAMA seperti معرب المثنى dalam Pelajaran 4.",
+        "explanation": "Tidak — ini penting: اللذان/اللذين tetap مبني. Pertukaran ا/ي hanyalah cara bentuk tetapnya dibina, bukan penanda إعراب yang berubah-ubah, walaupun ia kelihatan sama persis dengan pola مثنى pada zahirnya."
+      },
+      {
+        "id": "p4",
+        "prompt": "Dalam قَوْلَ الَّتِي تُجَادِلُكَ, apakah نama bagi تُجَادِلُكَ؟",
+        "explanation": "Betul — klausa penyempurna selepas موصول adalah صلتnya.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "اللاتي ialah موصول bagi...",
+        "explanation": "Betul — اللاتي (و اللواتي) bagi jamak muannath — bentuk daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 64).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "الَّذِينَ — ia untuk kumpulan yang mana؟",
+      "explanation": "Betul — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 65): اسم موصول لجمع المذكر.",
+      "translation": "Dan orang-orang yang datang selepas mereka...",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "اسم موصول: مبني, dan tidak pernah lengkap bersendirian — ia sentiasa memerlukan صلة (klausa penyempurna) dan عائد (pautan kembali, selalunya ganti nama tersembunyi).",
+      "الخاص: 8 perkataan, setiap satunya terikat kepada jantina/bilangan — الذي، التي، اللذان/اللذين، اللتان/اللتين، الذين، اللاتي.",
+      "اللذان ⟷ اللذين KELIHATAN seperti مثنى إعراب (Pelajaran 4) tetapi sebenarnya bukan — ia مبني; pertukaran ا/ي hanyalah bentuk tetapnya, contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri mengesahkan perkara ini.",
+      "Seterusnya: enam lagi perkataan موصول — kali ini, yang berfungsi untuk semua, sama ada mufrad, muthanna, atau jamak, tanpa berubah bentuk langsung."
+    ],
+    "completion": {
+      "statement": "Lapan perkataan, lapan padanan yang tepat — dan anda kini faham mengapa tiada satu pun boleh berdiri sendiri."
+    }
+  },
+  "8.7": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 65–68, Mutammimat al-Ajurrumiyyah",
+      "detail": "Senarai المشترك (مَنْ، مَا، أَيّ، أَلْ، ذُو، ذَا) dan kaedah “من غير تغيّر” adalah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 65). Pasangan مَنْ/مَا (termasuk nota penggunaan songsangnya) adalah daripada teks tersebut sendiri (ms. 66). Contoh terperinci ما خلقتُ بيدي dan kaedah أل الموصولة adalah daripada teks tersebut sendiri (ms. 67); ذو/ذا الموصولتان sebagai bentuk dialek/sempit adalah daripada teks tersebut sendiri (ms. 68), disebut di sini tanpa dilatih. PEMBETULAN RUJUKAN PENTING: Mutammimat al-Ajurrumiyyah sendiri pada muka surat 67 mencetak [الأحزاب:٣٥] bagi ﴿إِنَّ الْمُصَّدِّقِينَ وَالْمُصَّدِّقَاتِ﴾ — telah disemak semula sebanyak tiga kali terhadap imej muka surat asal bagi menolak kemungkinan salah baca. Pengesahan bebas menunjukkan Al-Ahzab 33:35 ialah ayat lain yang terkenal, langsung tidak mengandungi المصدقين/المصّدّقين, manakala Al-Hadid 57:18 adalah padanan tepat huruf demi huruf bagi teks yang dipetik ini (termasuk syaddahnya). Ini kelihatan seperti kesilapan percetakan/rujukan dalam sumber; pelajaran ini merujuknya sebagai الحديد:18, dengan pembetulan ini didedahkan dan bukan dibawa secara senyap."
+    },
+    "intro": {
+      "titleEn": "Isim Mawsul — Bentuk Kongsi",
+      "statement": "Enam lagi isim mawsul — tetapi kali ini langsung tidak berubah bentuk untuk jantina atau bilangan. Salah satunya malah tersembunyi di dalam huruf yang sudah anda kenali dengan baik: أل."
+    },
+    "objective": [
+      "menyenaraikan enam isim mawsul المشترك dan kaedah “tiada perubahan bentuk” di sebaliknya",
+      "membezakan مَنْ (bagi العاقل) daripada مَا (bagi غير العاقل), termasuk apabila Mutammimat al-Ajurrumiyyah mencatatkan satu pengecualian",
+      "mengenali أل sebagai موصول apabila ia memasuki sebuah اسم فاعل atau اسم مفعول"
+    ],
+    "concept": {
+      "definitionEn": "Enam perkataan — man, ma, ayy, al, dhu, dha — masing-masing digunakan untuk mufrad, muthanna, atau jamak, مذكر atau مؤنث, tanpa berubah bentuk langsung.",
+      "lead": "Jika lapan perkataan الخاص sebelum ini masing-masing terikat kepada satu kedudukan sahaja, enam perkataan ini pula berfungsi di mana-mana, tanpa berubah."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "عادة للعاقل",
+        "explanation": "“Dia/mereka yang” — bagi makhluk berakal, secara lazimnya. Mutammimat al-Ajurrumiyyah mencatatkan ia BOLEH bertukar kepada غير العاقل dalam konteks tertentu (النور:45) — satu penggunaan sekunder, disebut secara sepintas lalu sahaja di sini."
+      },
+      {
+        "glossEn": "عادة لغير العاقل",
+        "explanation": "“Yang” — bagi benda yang tidak berakal, secara lazimnya. Mutammimat al-Ajurrumiyyah turut mencatatkan ia BOLEH bertukar kepada العاقل juga (ص:75, di bawah) — sekali lagi satu penggunaan sekunder, bukan padanan lazim."
+      },
+      {
+        "glossEn": "أل yang BERBEZA daripada التعريف",
+        "explanation": "أَمَّا «أَلْ» فَإِنَّهَا تَكُونُ مَوْصُولًا اسْمِيًّا إِذَا دَخَلَتْ عَلَى اسْمِ الفَاعِلِ أَوِ اسْمِ المَفْعُولِ — kaedah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 67). الضَّارِب = الَّذِي ضَرَبَ. Mudah disilap dengan أل التعريف yang biasa; konteksnya (duduk pada اسم فاعل/مفعول, bermaksud “orang yang...”) itulah yang mendedahkannya."
+      },
+      {
+        "glossEn": "disebut, tidak dilatih",
+        "explanation": "ذو الموصولة: خاصة بلغة طيّئ — secara jelas dialek, catatan daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 68). ذَا الموصولة mempunyai syarat sempitnya tersendiri. Kedua-duanya benar wujud, tetapi jarang — disebut di sini demi kelengkapan, bukan untuk dihafal."
+      }
+    ],
+    "example": {
+      "kindLabel": "Daripada contoh terperinci Mutammimat al-Ajurrumiyyah sendiri (ms. 67)",
+      "translation": "...kepada apa yang Aku ciptakan dengan kedua tangan-Ku?",
+      "explanation": "ما هنا اسم موصول بمعنى «الذي» — في محل جر باللام. خلقتُ (فعل وفاعل) هي صلة الموصول, والعائد محذوف (تقديره: خلقتُه). Dua unsur yang sama seperti setiap موصول — sebuah صلة dan sebuah عائد — walaupun, di sini, عائد itu digugurkan dan hanya difahami sahaja.",
+      "contrast": {
+        "translation": "“dia/mereka yang” (موصول، للعاقل عادة)",
+        "explanation": "Pasangannya yang biasa digunakan bagi makhluk berakal — perilaku مشترك yang sama: tiada perubahan bentuk untuk mufrad, muthanna, atau jamak."
+      }
+    },
+    "quranExample": {
+      "notice": "Ayat ini sebenarnya mempunyai DUA ما — tetapi hanya satu sahaja اسم موصول. Yang pertama (مَا مَنَعَكَ) ialah اسم استفهام — “apakah yang menghalangmu?” Yang kedua, di dalam لِمَا, ialah موصول — “apa yang.” Perkataan yang sama, dua peranan yang berbeza — konteks yang menentukan, tepat seperti yang anda lihat pada مَنْ.",
+      "wordNotes": {
+        "38-75-w1": {
+          "conceptLabel": "اسم استفهام",
+          "explanation": "مَا — “apa?” Kata tanya, bukan موصول, di sini."
+        },
+        "38-75-w2": {
+          "conceptLabel": "فعل",
+          "explanation": "مَنَعَكَ — “menghalangmu.”"
+        },
+        "38-75-w3": {
+          "conceptLabel": "",
+          "explanation": "أَن."
+        },
+        "38-75-w4": {
+          "conceptLabel": "فعل",
+          "explanation": "تَسْجُدَ."
+        },
+        "38-75-w5": {
+          "conceptLabel": "اسم موصول بمعنى الذي، في محل جر باللام",
+          "explanation": "لِمَا — contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 67). ما INI adalah موصولnya."
+        },
+        "38-75-w6": {
+          "conceptLabel": "فعل وفاعل، صلة الموصول",
+          "explanation": "خَلَقْتُ."
+        },
+        "38-75-w7": {
+          "conceptLabel": "",
+          "explanation": "بِيَدَيَّ."
+        }
+      },
+      "translation": "Apakah yang menghalangmu daripada sujud kepada apa yang Aku ciptakan dengan kedua tangan-Ku?"
+    },
+    "noticeInteraction": {
+      "promptContext": "Sad 38:75",
+      "question": "Ayat ini mempunyai dua ما. Ketik perkataan yang mengandungi ما موصول — bukan yang istifham.",
+      "correctFeedback": "Betul — لِمَا. ما yang PERTAMA (مَا مَنَعَكَ) adalah استفهامية. Yang KEDUA ini, di dalam لِمَا, adalah موصول: “apa yang aku ciptakan.”",
+      "incorrectFeedback": "Belum tepat — perhatikan ما yang KEDUA dalam ayat ini, iaitu yang bermaksud “apa yang.” ما yang pertama ialah kata tanya.",
+      "wordNotes": {
+        "38-75-w1": {
+          "conceptLabel": "اسم استفهام",
+          "explanation": "مَا — bukan sasaran kita."
+        },
+        "38-75-w2": {
+          "conceptLabel": "فعل",
+          "explanation": "مَنَعَكَ."
+        },
+        "38-75-w3": {
+          "conceptLabel": "",
+          "explanation": "أَن."
+        },
+        "38-75-w4": {
+          "conceptLabel": "فعل",
+          "explanation": "تَسْجُدَ."
+        },
+        "38-75-w5": {
+          "conceptLabel": "اسم موصول بمعنى الذي",
+          "explanation": "لِمَا — sasarannya."
+        },
+        "38-75-w6": {
+          "conceptLabel": "صلة الموصول",
+          "explanation": "خَلَقْتُ."
+        },
+        "38-75-w7": {
+          "conceptLabel": "",
+          "explanation": "بِيَدَيَّ."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "مَنْ، مَا، أيّ، أل، ذو، ذا — kesemua enam perkataan مشترك ini berubah bentuk untuk muthanna dan jamak.",
+        "explanation": "Tidak — من غير تغيّر: langsung tiada perubahan bentuk, sama ada mufrad, muthanna, atau jamak. Itulah sebenarnya maksud “مشترك”."
+      },
+      {
+        "id": "p2",
+        "prompt": "مَا مَنَعَكَ أن تسجد لِمَا خَلَقْتُ — ما yang PERTAMA ialah...",
+        "explanation": "Betul — “apakah yang menghalangmu?” ialah satu soalan, bukan klausa relatif.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Dalam ayat yang sama, ما yang KEDUA (di dalam لِمَا) ialah...",
+        "explanation": "Betul — “kepada apa yang Aku ciptakan” — sebuah isim mawsul, contoh terperinci daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 67).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "أل kadangkala boleh bermaksud «الذي», apabila ia memasuki sebuah اسم فاعل atau اسم مفعول.",
+        "explanation": "Betul — kaedah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 67). المُصَّدِّقِين = الذين صدّقوا."
+      },
+      {
+        "id": "p5",
+        "prompt": "ذو الموصولة, menurut Mutammimat al-Ajurrumiyyah, tergolong dalam...",
+        "explanation": "Betul — Mutammimat al-Ajurrumiyyah menamakannya sebagai khusus kepada dialek طيّئ (ms. 68), bukan penggunaan umum.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "المُصَّدِّقِينَ bermula dengan أل yang bersambung dengan اسم فاعل (الذي صدّق). Apakah jenis أل ini؟",
+      "explanation": "Betul — kaedah daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 67): أل تكون موصولًا اسميًّا إذا دخلت على اسم الفاعل أو اسم المفعول. المُصَّدِّقِين = الذين صدّقوا. (Teks asal merujuk petikan ini sebagai الأحزاب:35 — kursus ini menggunakan rujukan yang telah disahkan, iaitu الحديد:18, di mana teksnya sepadan secara tepat; lihat nota sumber pelajaran ini.)",
+      "translation": "Sesungguhnya lelaki-lelaki yang bersedekah dan perempuan-perempuan yang bersedekah...",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        }
+      ]
+    },
+    "summary": [
+      "المشترك: 6 perkataan — مَنْ، مَا، أيّ، أل، ذو، ذا — tiada satu pun daripadanya berubah bentuk untuk jantina atau bilangan.",
+      "مَنْ عادة للعاقل، ما عادة لغير العاقل — walaupun Mutammimat al-Ajurrumiyyah mencatatkan kedua-duanya BOLEH bertukar mengikut konteks (ms. 66).",
+      "أل boleh bermaksud «الذي» itu sendiri, apabila ia bersambung dengan اسم فاعل atau اسم مفعول — المُصَّدِّقِين = الذين صدّقوا.",
+      "ذو وذا الموصولتان: benar wujud, tetapi sempit dan berdialek — disebut di sini, tidak dilatih. Seterusnya: segala-galanya dalam Bahagian ini, dalam satu peta."
+    ],
+    "completion": {
+      "statement": "Enam perkataan, sifar perubahan bentuk — dan anda kini boleh membezakan ما موصول daripada ما استفهامية hanya dengan konteks sahaja."
+    }
+  },
+  "8.8": {
+    "intro": {
+      "titleEn": "Peta Lengkap Isim Mabni",
+      "statement": "Empat kategori, lebih daripada 24 perkataan individu, satu idea yang mendasari: hujung yang tetap tidak bermaksud perkataan yang pasif."
+    },
+    "objective": [
+      "mengingat kembali kesemua empat kategori isim مبني yang dibincangkan dalam Bahagian ini dan pelajaran mana yang mengajarnya",
+      "menyatakan semula model teras: مبني (الشكل) + في محل (الوظيفة)",
+      "mengaitkan Bahagian ini kembali kepada perbezaan معرب/مبني dalam Pelajaran 2.1 dan ke hadapan kepada إعراب penuh bagi sebuah ayat yang lengkap"
+    ],
+    "concept": {
+      "definitionEn": "Hujung yang tetap — tetapi, sebagaimana yang telah anda saksikan berulang kali, hujung tetap yang masih melakukan kerja nahu yang sebenar.",
+      "lead": "مبني (الشكل) + في محل (الوظيفة) — pola dua bahagian yang berjalan sepanjang setiap pelajaran dalam Bahagian ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "مستتر، متصل، منفصل",
+        "explanation": "مستتر (وجوبًا أو جوازًا، دائمًا رفع) · متصل (في محل رفع/نصب/جر بحسب ما اتصل به) · منفصل (12 مرفوع دائمًا مبتدأ، 12 منصوب دائمًا مفعول به)."
+      },
+      {
+        "glossEn": "هذا، هذه، هؤلاء، ذلك...",
+        "explanation": "تأخذ محلها بحسب موقعها، كـ ثَمَّ: مبني على الفتح في محل نصب ظرف مكان."
+      },
+      {
+        "glossEn": "8 ألفاظ",
+        "explanation": "كل منها مقيّد بجنس وعدد — ولا تكتمل إلا بصلة وعائد."
+      },
+      {
+        "glossEn": "6 ألفاظ",
+        "explanation": "مَنْ، ما، أيّ، أل، ذو، ذا — بلا تغيّر شكل مهما اختلف الجنس أو العدد."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "8.2–8.4",
+          "children": [
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "en": "8.5"
+        },
+        {
+          "en": "8.6–8.7",
+          "children": [
+            {
+              "en": "8 ألفاظ"
+            },
+            {
+              "en": "6 ألفاظ"
+            }
+          ]
+        },
+        {
+          "en": "كم، أين — 8.1"
+        },
+        {
+          "en": "مذكورة في خريطة كتابك (ص 16) فقط"
+        }
+      ],
+      "root": {
+        "en": "peta lengkap"
+      }
+    },
+    "example": {
+      "kindLabel": "Pola di sebalik setiap pelajaran dalam Bahagian ini",
+      "translation": "Ini seorang pelajar.",
+      "explanation": "هَذَا: اسم إشارة — مبني (bentuknya tidak pernah berubah) — في محل رفع مبتدأ (peranannya: memulakan ayat). طَالِبٌ: معرب — خبر مرفوع بالضمة. Satu مبني, satu معرب, bersebelahan, masing-masing melakukan kerja nahu yang sebenar.",
+      "contrast": {
+        "translation": "“dia memukulnya”",
+        "explanation": "الهاء: ضمير متصل — مبني — في محل نصب مفعول به. Pola dua bahagian yang sama: bentuk tetap, dan محل yang ditentukan semata-mata oleh kedudukan — tepat seperti yang anda saksikan sepanjang Bahagian ini."
+      }
+    },
+    "quranExample": {
+      "notice": "الَّذِينَ: اسم موصول — مبني — جمع مذكر (Pelajaran 8.6). أَنْعَمْتَ عَلَيْهِمْ adalah صلتnya, dan هم di dalam عَلَيْهِمْ adalah عائدnya. Satu penutup yang sesuai: سورة yang sama yang baris pembukaannya anda temui dalam Pelajaran 1.1 kini menunjukkan kepada anda satu kategori مبني secara namanya.",
+      "translation": "Jalan orang-orang yang Engkau telah kurniakan nikmat kepada mereka."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "هذا طالبٌ — apakah محل bagi هذا؟",
+        "explanation": "Betul — هذا membuka ayat, maka ia في محل رفع مبتدأ, tepat seperti setiap ضمير منفصل مرفوع atau kata tunjuk yang anda temui dalam Bahagian ini.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "مبني bermaksud sesuatu perkataan tidak mempunyai sebarang peranan nahu dalam ayatnya.",
+        "explanation": "Tidak — inilah idea pembetulan teras bagi keseluruhan Bahagian ini. مبني menggambarkan BENTUK sesuatu perkataan; ia masih boleh menduduki محل yang sebenar."
+      },
+      {
+        "id": "p3",
+        "prompt": "Set ضمير منفصل yang manakah boleh menjadi مبتدأ؟",
+        "explanation": "Betul — set مرفوع yang 12 perkataan; set منصوب yang 12 perkataan hanya boleh menjadi مفعول به.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "اسم موصول boleh lengkap tanpa صلة dan عائد.",
+        "explanation": "Tidak — ما افتقر إلى صلة وعائد: kedua-duanya diperlukan, bagi setiap موصول, خاصًّا كان أو مشتركًا."
+      },
+      {
+        "id": "p5",
+        "prompt": "كم و أين (Pelajaran 8.1) tergolong dalam kategori yang mana؟",
+        "explanation": "Betul — dua contoh daripada Mutammimat al-Ajurrumiyyah sendiri bagi مبني أسماء استفهام (ms. 16).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "مبني: ما لا يتغيّر آخره بسبب العوامل — لكنه، كما رأيت مرارًا، لا يزال يشغل محلًّا إعرابيًّا حقيقيًّا.",
+      "أربع فئات غطّاها هذا الباب من مصدرك: الضمائر (مستتر/متصل/منفصل)، أسماء الإشارة، والأسماء الموصولة (الخاصة والمشتركة) — إضافة إلى كم وأين من أسماء الاستفهام.",
+      "هذا طالبٌ: هذا مبني في محل رفع مبتدأ — النموذج الذي تكرر، بصورة أو بأخرى، في كل درس من دروس هذا الباب.",
+      "Bahagian 8 selesai. Seterusnya: Bahagian 9."
+    ],
+    "completion": {
+      "statement": "Bahagian 8 selesai — أربع فئات من الأسماء المبنية، ومبدأ واحد يربطها جميعًا: الشكل الثابت لا يعني غياب الوظيفة. Bahagian 9 seterusnya."
+    }
+  }
+}

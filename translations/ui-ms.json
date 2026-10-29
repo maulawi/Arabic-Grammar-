@@ -1,0 +1,339 @@
+{
+  "_meta": {
+    "purpose": "All hardcoded learner-facing UI strings found in index.html, js/router.js, js/render.js, js/quranRender.js, and js/lessonRender.js, translated into Malay. Each entry pairs the exact source English string (\"en\") with its Malay translation (\"ms\") so Claude Code can find-and-replace with confidence. Tokens like {n}, {total}, {partTitle} mark dynamic values interpolated at render time — keep them in the same relative position when integrating. Grouped by source file and component for traceability.",
+    "doNotTranslate": "Brand name 'QURRA Grammar' / 'QURRA' is a proper noun and is NOT translated anywhere."
+  },
+
+  "indexHtml": {
+    "metaDescription": { "en": "Arabic Grammar Through the Qur'an", "ms": "Nahu Bahasa Arab Menerusi al-Quran" },
+    "sidebarBrandSub": { "en": "Grammar", "ms": "Nahu", "note": "Appears under the 'Q' mark as 'Grammar' beneath 'QURRA'. Optional to translate — 'QURRA' itself must stay untranslated." },
+    "navHome": { "en": "Home", "ms": "Laman Utama" },
+    "navLearningPath": { "en": "Learning Path", "ms": "Laluan Pembelajaran" },
+    "navQuran": { "en": "Qur'an", "ms": "Al-Quran" },
+    "navPractice": { "en": "Practice", "ms": "Latihan" },
+    "navProgress": { "en": "Progress", "ms": "Kemajuan" },
+    "navSettings": { "en": "Settings", "ms": "Tetapan" },
+    "mobileNavLearnShort": { "en": "Learn", "ms": "Belajar", "note": "Mobile bottom-nav short label for the Learning Path link (desktop sidebar uses the full 'Learning Path' label)." }
+  },
+
+  "router": {
+    "staticRouteTitles": {
+      "home": { "en": "Home", "ms": "Laman Utama" },
+      "learningPath": { "en": "Learning Path", "ms": "Laluan Pembelajaran" },
+      "quran": { "en": "Qur'an", "ms": "Al-Quran" },
+      "practice": { "en": "Practice", "ms": "Latihan" },
+      "progress": { "en": "Progress", "ms": "Kemajuan" },
+      "settings": { "en": "Settings", "ms": "Tetapan" }
+    },
+    "comingSoonQuran": {
+      "title": { "en": "Qur'an Explorer", "ms": "Penjelajah al-Quran" },
+      "desc": { "en": "Browse the Qur'an alongside grammar notes.", "ms": "Telusuri al-Quran bersama nota nahu." }
+    },
+    "comingSoonPractice": {
+      "title": { "en": "Practice", "ms": "Latihan" },
+      "desc": { "en": "Targeted exercises for each grammar concept.", "ms": "Latihan tersasar untuk setiap konsep nahu." }
+    },
+    "comingSoonProgress": {
+      "title": { "en": "Progress", "ms": "Kemajuan" },
+      "desc": { "en": "Track mastery across all nine parts of the curriculum.", "ms": "Jejaki penguasaan anda merentasi semua sembilan bahagian kurikulum.", "flag": "Source English says 'nine parts' though the curriculum now has 10 Parts (see README section 'Content issues found but not changed'). Translated faithfully to match the existing English rather than silently correcting the count." }
+    },
+    "comingSoonSettings": {
+      "title": { "en": "Settings", "ms": "Tetapan" },
+      "desc": { "en": "Preferences for QURRA Grammar.", "ms": "Keutamaan untuk QURRA Grammar." }
+    },
+    "notFoundFallbackTitle": { "en": "Not found", "ms": "Tidak Dijumpai" },
+    "homePage": {
+      "betaLabel": { "en": "BETA VERSION", "ms": "VERSI BETA", "note": "ADDED for the 'Add Beta Status to Home Screen' task — exact phrases as supplied by the user." },
+      "betaStatus": { "en": "Verification in progress", "ms": "Pengesahan sedang dijalankan", "note": "ADDED for the 'Add Beta Status to Home Screen' task — exact phrases as supplied by the user." },
+      "heroWordmark": { "en": "QURRA Grammar", "ms": "QURRA Grammar", "note": "Brand name — not translated." },
+      "heroTagline": { "en": "Arabic Grammar Through the Qur'an", "ms": "Tatabahasa Arab Melalui al-Quran", "note": "Malay realigned to the approved eyebrow copy from the 'Correct Home Screen Positioning' task — previously 'Nahu Bahasa Arab Menerusi al-Quran'." },
+      "heroHeading": { "en": "Understand the Structure of Arabic Sentences.", "ms": "Fahami Struktur Ayat Bahasa Arab.", "note": "Updated to the approved copy from the 'Correct Home Screen Positioning' task — both EN and MS explicitly supplied by the user for this task, not implementer-proposed. Previously 'Understand the Qur'an, one concept at a time.' / 'Fahami al-Quran, satu konsep pada satu masa.' (implementer-proposed during the earlier Home screen UI refinement)." },
+      "heroDesc": { "en": "Learn how Arabic words work together to form sentences through real Qur'anic examples.", "ms": "Pelajari bagaimana perkataan bahasa Arab membentuk ayat melalui contoh daripada al-Quran.", "note": "Updated to the approved copy from the 'Correct Home Screen Positioning' task — both EN and MS explicitly supplied by the user. Previously 'Learn the grammar of the Qur'an the traditional way — one concept at a time, always grounded in a real verse.' / 'Pelajari nahu al-Quran mengikut kaedah tradisional — satu konsep pada satu masa, sentiasa berasaskan ayat yang sebenar.'" },
+      "yourLearningPath": { "en": "Your Learning Path", "ms": "Laluan Pembelajaran Anda" },
+      "viewFullPath": { "en": "View full path →", "ms": "Lihat laluan penuh →" },
+      "quranConnectionHeading": { "en": "Qur'an Connection", "ms": "Hubungan dengan al-Quran" }
+    },
+    "learningPathPage": {
+      "eyebrowCurriculum": { "en": "Curriculum", "ms": "Kurikulum" },
+      "heading": { "en": "Your Learning Path", "ms": "Laluan Pembelajaran Anda" },
+      "intro": { "en": "Nine parts, moving from the foundation of a sentence to the smallest particles that shape its meaning. Complete each part in order to unlock the next.", "ms": "Sembilan bahagian, bermula daripada asas sesuatu ayat sehingga ke huruf terkecil yang membentuk maknanya. Selesaikan setiap bahagian mengikut urutan untuk membuka bahagian seterusnya.", "flag": "Source English says 'Nine parts' though the curriculum now has 10 Parts — same pre-existing count issue as comingSoonProgress above. Translated faithfully, not corrected." },
+      "overallProgressLine": { "en": "Overall progress: {completed} / {total} lessons", "ms": "Jumlah kemajuan: {completed} / {total} pelajaran" },
+      "provisionalNote": { "en": "(lesson counts provisional — final counts land as each part is authored)", "ms": "(bilangan pelajaran bersifat sementara — bilangan akhir ditetapkan setelah setiap bahagian selesai disediakan)" }
+    },
+    "partPage": {
+      "backLinkLabel": { "en": "Learning Path", "ms": "Laluan Pembelajaran", "note": "Used in the back-link '← Learning Path' on the Part page." },
+      "eyebrowPart": { "en": "Part {num}", "ms": "Bahagian {num}" },
+      "lessonsCompleteLine": { "en": "{completed} / {total} lessons complete", "ms": "{completed} / {total} pelajaran selesai" },
+      "yourLessonsHeading": { "en": "Your Lessons", "ms": "Pelajaran Anda" }
+    },
+    "lessonPreview": {
+      "_note": "This fallback preview screen renders only when QG_LESSON_CONTENT has no entry for a lesson id. Currently all 88 lessons have content, so this path is unreachable in production — translated anyway for completeness/safety per spec, and flagged in README.",
+      "lockedEyebrow": { "en": "Locked", "ms": "Berkunci" },
+      "lockedDesc": { "en": "Complete the earlier lessons in {partTitle} to unlock this one.", "ms": "Selesaikan pelajaran-pelajaran awal dalam {partTitle} untuk membuka kunci pelajaran ini." },
+      "eyebrowLessonNum": { "en": "Lesson {num}", "ms": "Pelajaran {num}" },
+      "whatYoullLearn": { "en": "What you'll learn", "ms": "Apa yang akan anda pelajari" },
+      "learningObjective": { "en": "Learning objective", "ms": "Objektif Pembelajaran" },
+      "placeholderPhase3": { "en": "[Placeholder — added in Phase 3]", "ms": "[Ruang letak — akan ditambah pada Fasa 3]" },
+      "quranConnection": { "en": "Qur'an connection", "ms": "Hubungan dengan al-Quran" },
+      "placeholderPhase4": { "en": "[Placeholder — added in Phase 4]", "ms": "[Ruang letak — akan ditambah pada Fasa 4]" },
+      "estimatedTime": { "en": "Estimated time", "ms": "Anggaran Masa" },
+      "durationEstimate": { "en": "~{min} min · estimate", "ms": "~{min} minit · anggaran" },
+      "startLessonButton": { "en": "Start Lesson", "ms": "Mula Pelajaran" },
+      "startLessonTooltip": { "en": "The real lesson experience arrives in Phase 3", "ms": "Pengalaman pelajaran sebenar akan disediakan pada Fasa 3" },
+      "markCompleteButton": { "en": "Mark lesson complete (demo)", "ms": "Tandakan pelajaran selesai (demo)" },
+      "demoNote": { "en": "The Start Lesson button is disabled on purpose — this screen only proves the navigation flow. \"Mark complete\" is a Phase 2 demo control standing in for real lesson completion, so you can see the sequential unlock behavior.", "ms": "Butang Mula Pelajaran sengaja dinyahaktifkan — skrin ini hanya menunjukkan aliran navigasi semata-mata. \"Tandakan selesai\" ialah kawalan demo Fasa 2 yang mewakili penyelesaian pelajaran sebenar, supaya anda dapat melihat cara tingkah laku buka kunci berurutan berfungsi." }
+    },
+    "comingSoonPageGeneric": {
+      "eyebrow": { "en": "Coming soon", "ms": "Akan Datang" },
+      "placardNote": { "en": "This screen is planned for a later build phase and isn't part of the current shell.", "ms": "Skrin ini dirancang untuk fasa pembinaan akan datang dan bukan sebahagian daripada kerangka semasa." }
+    },
+    "notFoundPage": {
+      "eyebrow": { "en": "Not found", "ms": "Tidak Dijumpai" },
+      "heading": { "en": "That page doesn't exist", "ms": "Halaman ini tidak wujud" },
+      "backHomeLink": { "en": "Back to Home →", "ms": "Kembali ke Laman Utama →" }
+    }
+  },
+
+  "render": {
+    "statusBadge": {
+      "completed": { "en": "Completed", "ms": "Selesai" },
+      "locked": { "en": "Locked", "ms": "Berkunci" },
+      "notStarted": { "en": "Not started", "ms": "Belum Bermula" }
+    },
+    "curriculumCard": {
+      "lessonCount": { "en": "{n} lessons", "ms": "{n} pelajaran" }
+    },
+    "partCard": {
+      "lessonsCompleteLine": { "en": "{completed} / {total} lessons complete", "ms": "{completed} / {total} pelajaran selesai" },
+      "viewPart": { "en": "View Part", "ms": "Lihat Bahagian" },
+      "startPart": { "en": "Start Part →", "ms": "Mula Bahagian →" }
+    },
+    "lessonRow": {
+      "durationEstimate": { "en": "~{min} min · estimate", "ms": "~{min} minit · anggaran" }
+    },
+    "continueCard": {
+      "eyebrowStartHere": { "en": "Start Here", "ms": "Mula di Sini" },
+      "eyebrowContinueLearning": { "en": "Continue Learning", "ms": "Teruskan Pembelajaran" },
+      "buttonStartLearning": { "en": "Start Learning", "ms": "Mula Belajar" },
+      "buttonContinueLearning": { "en": "Continue Learning", "ms": "Teruskan Pembelajaran" },
+      "freshDesc": { "en": "Start your journey into Arabic grammar through the Qur'an.", "ms": "Mulakan perjalanan anda mempelajari nahu bahasa Arab menerusi al-Quran." },
+      "partProgressDesc": { "en": "Part {num} · {partTitle}", "ms": "Bahagian {num} · {partTitle}" },
+      "lessonNumLabel": { "en": "Lesson {num}", "ms": "Pelajaran {num}" }
+    },
+    "completedCard": {
+      "eyebrow": { "en": "Curriculum Complete", "ms": "Kurikulum Selesai" },
+      "desc": { "en": "You've completed all {total} lessons in the QURRA Grammar V1 path. Real lesson content and review tools arrive in later phases.", "ms": "Anda telah menyelesaikan kesemua {total} pelajaran dalam laluan QURRA Grammar V1. Kandungan pelajaran sebenar dan alat ulang kaji akan disediakan pada fasa akan datang." }
+    }
+  },
+
+  "quranRender": {
+    "modeToggleAriaLabel": { "en": "Verse display mode", "ms": "Mod paparan ayat" },
+    "modeReadButton": { "en": "Read", "ms": "Baca" },
+    "modeExploreButton": { "en": "Explore", "ms": "Terokai" },
+    "wordTapAriaLabel": { "en": "{word} — tap to explore this word", "ms": "{word} — ketik untuk meneroka perkataan ini" },
+    "exploreHelperText": { "en": "Tap a word to explore it.", "ms": "Ketik mana-mana perkataan untuk meneroka." },
+    "wordDetailAriaLabel": { "en": "Word detail", "ms": "Butiran perkataan" },
+    "whyDoesThisMatter": { "en": "Why does this matter?", "ms": "Mengapa ini penting?" }
+  },
+
+  "lessonRender": {
+    "lessonProgress": {
+      "positionLabel": { "en": "Lesson {num} of {total}", "ms": "Pelajaran {num} daripada {total}" },
+      "segments": {
+        "Learn": "Pelajari",
+        "See": "Lihat",
+        "Notice": "Perhatikan",
+        "Practice": "Latihan",
+        "Apply": "Gunakan",
+        "Complete": "Selesai"
+      }
+    },
+    "introStep": {
+      "eyebrowLessonNum": { "en": "Lesson {num}", "ms": "Pelajaran {num}" },
+      "partMetaLabel": { "en": "Part {num} · {partTitle}", "ms": "Bahagian {num} · {partTitle}" },
+      "durationMeta": { "en": "~{min} min · estimate", "ms": "~{min} minit · anggaran" },
+      "objectiveCardHeading": { "en": "By the end of this lesson, you should be able to:", "ms": "Pada akhir pelajaran ini, anda seharusnya dapat:" }
+    },
+    "conceptStep": {
+      "eyebrow": { "en": "Concept", "ms": "Konsep" }
+    },
+    "exampleStep": {
+      "eyebrow": { "en": "Example", "ms": "Contoh" },
+      "heading": { "en": "Seeing it in practice", "ms": "Melihat penerapannya dalam amalan" }
+    },
+    "quranConnectionStep": {
+      "eyebrow": { "en": "Qur'an Connection", "ms": "Hubungan dengan al-Quran" },
+      "heading": { "en": "Where this shows up in the Qur'an", "ms": "Di mana ini muncul dalam al-Quran" },
+      "noticeCalloutHeading": { "en": "What should you notice?", "ms": "Apakah yang patut anda perhatikan?" }
+    },
+    "noticeStep": {
+      "eyebrow": { "en": "Notice", "ms": "Perhatikan" },
+      "choiceHeading": { "en": "Look at this expression.", "ms": "Perhatikan ungkapan ini." }
+    },
+    "practiceQuestion": {
+      "questionNumberLabel": { "en": "Question {num}", "ms": "Soalan {num}" },
+      "trueFalseOptions": {
+        "true": { "en": "True", "ms": "Benar" },
+        "false": { "en": "False", "ms": "Palsu" }
+      }
+    },
+    "practiceStep": {
+      "eyebrow": { "en": "Quick Practice", "ms": "Latihan Ringkas" },
+      "heading": { "en": "Let's check your understanding", "ms": "Mari semak kefahaman anda" },
+      "instructionLead": { "en": "Answer all {n} questions to continue. Getting one wrong just shows you the reasoning — there's no penalty.", "ms": "Jawab kesemua {n} soalan untuk meneruskan. Jawapan yang salah hanya akan menunjukkan sebab sebenar — tiada sebarang penalti." }
+    },
+    "challengeStep": {
+      "eyebrow": { "en": "Qur'an Challenge", "ms": "Cabaran al-Quran" },
+      "heading": { "en": "One more — a verse you haven't seen yet.", "ms": "Satu lagi — ayat yang belum pernah anda lihat." }
+    },
+    "summaryStep": {
+      "eyebrow": { "en": "Summary", "ms": "Rumusan" },
+      "heading": { "en": "Today you learned", "ms": "Hari ini anda telah mempelajari" }
+    },
+    "completionStep": {
+      "eyebrow": { "en": "Lesson Complete", "ms": "Pelajaran Selesai" },
+      "continueToLesson": { "en": "Continue to Lesson {num} →", "ms": "Teruskan ke Pelajaran {num} →" },
+      "backToPartTitle": { "en": "Back to {partTitle}", "ms": "Kembali ke {partTitle}" },
+      "continueToPart": { "en": "Continue to Part {num} →", "ms": "Teruskan ke Bahagian {num} →" },
+      "backToPartNum": { "en": "Back to Part {num}", "ms": "Kembali ke Bahagian {num}" }
+    },
+    "answerFeedback": {
+      "correctLead": { "en": "✓ Exactly.", "ms": "✓ Tepat sekali." },
+      "incorrectLead": { "en": "Not quite.", "ms": "Belum tepat." }
+    },
+    "advanceHint": {
+      "practiceRemaining": { "en": "Answer {remaining} more question(s) above to continue — scroll up if you skipped one.", "ms": "Jawab {remaining} lagi soalan di atas untuk meneruskan — tatal ke atas jika anda terlepas satu soalan." },
+      "chooseAnswer": { "en": "Choose an answer above to continue.", "ms": "Pilih jawapan di atas untuk meneruskan." }
+    },
+    "navControls": {
+      "previous": { "en": "Previous", "ms": "Sebelumnya" },
+      "next": { "en": "Next", "ms": "Seterusnya" },
+      "backToPartTitle": { "en": "{partTitle}", "ms": "{partTitle}", "note": "Used as the back-link label on the first step, prefixed by an arrow icon — the part title itself is dynamic and comes from curriculum.parts[].titleMs." }
+    }
+  },
+
+  "curriculum": {
+    "_note": "Translations of js/data.js QG_CURRICULUM part and lesson titles/descriptions, shown on Home, Learning Path, and Part pages. titleAr (Arabic) is never touched. titleEn is translated into natural Malay (titleMs) rather than transliterated 1:1 — established Arabic/transliterated grammatical terms inside each title are preserved per the terminology glossary.",
+    "parts": [
+      { "id": 1, "titleEn": "Foundations", "titleMs": "Asas-Asas", "descEn": "Build the foundation of Arabic grammar and identify the three types of words.", "descMs": "Bina asas nahu bahasa Arab dan kenal pasti tiga jenis perkataan." },
+      { "id": 2, "titleEn": "I'rab & Bina'", "titleMs": "I'rab & Bina'", "descEn": "Understand why some words change their ending and others never do.", "descMs": "Fahami sebab sesetengah perkataan berubah hujungnya, manakala yang lain tidak sama sekali." },
+      { "id": 3, "titleEn": "Signs of I'rab", "titleMs": "Tanda-Tanda I'rab", "descEn": "Learn how each i'rab state is actually marked on a word — and when the usual marker is replaced by a substitute sign.", "descMs": "Pelajari bagaimana setiap keadaan i'rab ditandakan pada sesuatu perkataan — dan bila tanda biasa itu digantikan dengan tanda ganti." },
+      { "id": 4, "titleEn": "Ism Mu'rab", "titleMs": "Isim Mu'rab", "descEn": "Every major noun role in a Qur'anic sentence, grouped by case: المرفوعات، المنصوبات، والمجرورات.", "descMs": "Setiap peranan utama isim dalam ayat al-Quran, dikumpulkan mengikut kes i'rab-nya: المرفوعات، المنصوبات، والمجرورات." },
+      { "id": 5, "titleEn": "Tawabi' (Dependent Words)", "titleMs": "Tawabi' (Perkataan Bergantung)", "descEn": "A new kind of relationship: a تابع follows its متبوع's grammatical state rather than earning one of its own. Four categories: النعت، العطف، التوكيد، والبدل.", "descMs": "Satu jenis hubungan baharu: sesuatu تابع mengikut keadaan nahu متبوع-nya dan bukannya memperoleh keadaannya sendiri. Empat kategori: النعت، العطف، التوكيد، والبدل." },
+      { "id": 6, "titleEn": "Nawasikh", "titleMs": "Nawasikh", "descEn": "The particles and verbs that enter a nominal sentence and reshape its case pattern.", "descMs": "Huruf dan kata kerja yang memasuki ayat nominal (جملة اسمية) dan mengubah corak kesnya." },
+      { "id": 7, "titleEn": "Fi'l Mu'rab", "titleMs": "Fi'il Mu'rab", "descEn": "The one verb form that takes i'rab, and what changes its ending.", "descMs": "Satu-satunya bentuk kata kerja yang menerima i'rab, dan apa yang mengubah hujungnya." },
+      { "id": 8, "titleEn": "Asma' Mabni", "titleMs": "Asma' Mabni", "descEn": "Pronouns, demonstratives, and the relative nouns — every noun whose ending stays fixed, and the grammatical position it can still carry.", "descMs": "Kata ganti nama, kata tunjuk, dan isim moussul — setiap isim yang hujungnya tetap, serta kedudukan nahu yang masih boleh dibawanya." },
+      { "id": 9, "titleEn": "Af'al Mabni", "titleMs": "Af'al Mabni", "descEn": "The madi and amr verbs, always mabni — and the two situations where even the mudari' loses its i'rab.", "descMs": "Kata kerja madi dan amr, yang sentiasa mabni — serta dua keadaan apabila kata kerja mudari' turut kehilangan i'rab-nya." },
+      { "id": 10, "titleEn": "Huruf", "titleMs": "Huruf", "descEn": "The final Part: what particles are, which ones act as grammatical operators, and how every حرف group from Parts 4–9 fits one single chain — الحرف → العامل → المعمول → الأثر.", "descMs": "Bahagian terakhir: apakah itu huruf, yang mana bertindak sebagai عامل (operator nahu), dan bagaimana setiap kumpulan حرف daripada Bahagian 4–9 bertaut dalam satu rantaian — الحرف → العامل → المعمول → الأثر." }
+    ],
+    "lessons": [
+      { "id": "1.1", "titleEn": "What is al-Kalam?", "titleMs": "Apakah Itu al-Kalam?", "descEn": "The building block of every Arabic sentence: what makes a group of words a complete utterance.", "descMs": "Unsur asas setiap ayat bahasa Arab: apa yang menjadikan sekumpulan perkataan satu ungkapan yang lengkap." },
+      { "id": "1.2", "titleEn": "What is al-Kalimah?", "titleMs": "Apakah Itu al-Kalimah?", "descEn": "A single word, and how it differs from Kalam.", "descMs": "Satu perkataan tunggal, dan bagaimana ia berbeza daripada Kalam." },
+      { "id": "1.3", "titleEn": "The Three Word Types", "titleMs": "Tiga Jenis Perkataan", "descEn": "Every Arabic word is an ism, a fi'l, or a harf — and everything else follows from knowing which.", "descMs": "Setiap perkataan Arab adalah sama ada isim, fi'il, atau huruf — dan segala-galanya bergantung pada mengenal pasti yang mana satu." },
+      { "id": "1.4", "titleEn": "The Noun (Ism)", "titleMs": "Isim (Kata Nama)", "descEn": "Recognizing nouns and what sets them apart from the other word types.", "descMs": "Mengenal pasti isim dan apa yang membezakannya daripada jenis perkataan yang lain." },
+      { "id": "1.5", "titleEn": "The Verb (Fi'l)", "titleMs": "Fi'il (Kata Kerja)", "descEn": "Recognizing verbs and the three verb forms.", "descMs": "Mengenal pasti fi'il dan tiga bentuk kata kerja." },
+      { "id": "1.6", "titleEn": "The Particle (Harf)", "titleMs": "Huruf", "descEn": "Particles carry no meaning alone — only in relation to other words.", "descMs": "Huruf tidak membawa makna dengan sendirinya — ia hanya bermakna apabila berkait dengan perkataan lain." },
+      { "id": "1.7", "titleEn": "Signs of a Noun", "titleMs": "Tanda-Tanda Isim", "descEn": "The tests that identify a noun: tanwin, al-, and more.", "descMs": "Tanda-tanda yang mengenal pasti sesuatu isim: tanwin, al-, dan beberapa lagi." },
+      { "id": "1.8", "titleEn": "Signs of a Verb", "titleMs": "Tanda-Tanda Fi'il", "descEn": "The tests that identify a verb, and how they differ from a noun's.", "descMs": "Tanda-tanda yang mengenal pasti sesuatu fi'il, dan bagaimana ia berbeza daripada tanda isim." },
+
+      { "id": "2.1", "titleEn": "Mu'rab or Mabni?", "titleMs": "Mu'rab atau Mabni?", "descEn": "Every kalimah is one of two kinds: one whose ending changes, and one whose ending never does.", "descMs": "Setiap kalimah tergolong dalam salah satu daripada dua jenis: yang hujungnya berubah, dan yang hujungnya tidak pernah berubah." },
+      { "id": "2.2", "titleEn": "I'rab and the Mu'rab Word", "titleMs": "I'rab dan Perkataan Mu'rab", "descEn": "Why a word's ending changes, and what makes a word mu'rab.", "descMs": "Sebab hujung sesuatu perkataan berubah, dan apa yang menjadikan sesuatu perkataan itu mu'rab." },
+      { "id": "2.3", "titleEn": "Bina' and the Mabni Word", "titleMs": "Bina' dan Perkataan Mabni", "descEn": "Why some words never change, and the fixed marks a mabni word can carry.", "descMs": "Sebab sesetengah perkataan tidak pernah berubah, dan tanda-tanda tetap yang boleh dibawa oleh perkataan mabni." },
+      { "id": "2.4", "titleEn": "Telling Mu'rab from Mabni", "titleMs": "Membezakan Mu'rab daripada Mabni", "descEn": "Comparing changeable and fixed words side by side — including the one word type that's always mabni.", "descMs": "Membandingkan perkataan yang berubah dan yang tetap secara bersebelahan — termasuk satu jenis perkataan yang sentiasa mabni." },
+      { "id": "2.5", "titleEn": "The States of I'rab", "titleMs": "Keadaan-Keadaan I'rab", "descEn": "Raf', nasb, khafd, and jazm — the four states a mu'rab word's ending can take.", "descMs": "Raf', nasab, khafad, dan jazam — empat keadaan yang boleh dibawa oleh hujung perkataan mu'rab." },
+      { "id": "2.6", "titleEn": "I'rab States of the Noun", "titleMs": "Keadaan I'rab bagi Isim", "descEn": "Which of the four states a mu'rab noun can actually take — and the one it can't.", "descMs": "Antara empat keadaan tersebut, yang mana boleh dibawa oleh isim mu'rab — dan yang mana tidak boleh." },
+      { "id": "2.7", "titleEn": "I'rab States of the Verb", "titleMs": "Keadaan I'rab bagi Fi'il", "descEn": "Which states a mu'rab verb can take, and why only the mudari' verb takes them at all.", "descMs": "Keadaan yang boleh dibawa oleh fi'il mu'rab, dan sebab hanya fi'il mudari' sahaja yang membawanya." },
+
+      { "id": "3.1", "titleEn": "What Are the Signs of I'rab?", "titleMs": "Apakah Tanda-Tanda I'rab?", "descEn": "The map: four states, each with an original sign — and substitutes for the words that can't take it.", "descMs": "Peta keseluruhan: empat keadaan, setiap satu dengan tanda asalnya — serta tanda ganti bagi perkataan yang tidak boleh membawa tanda asal itu." },
+      { "id": "3.2", "titleEn": "Signs of Raf': the Damma", "titleMs": "Tanda Raf': Dhommah", "descEn": "The original sign of raf', and the four word-positions where it appears.", "descMs": "Tanda asal bagi raf', serta empat kedudukan perkataan tempat ia muncul." },
+      { "id": "3.3", "titleEn": "Raf's Substitute Signs", "titleMs": "Tanda Ganti bagi Raf'", "descEn": "When damma can't be used, waw, alif, or nun stand in for it — each for its own word type.", "descMs": "Apabila dhommah tidak boleh digunakan, waw, alif, atau nun akan menggantikannya — masing-masing untuk jenis perkataannya sendiri." },
+      { "id": "3.4", "titleEn": "Signs of Nasb: the Fatha", "titleMs": "Tanda Nasab: Fathah", "descEn": "The original sign of nasb, and the three word-positions where it appears.", "descMs": "Tanda asal bagi nasab, serta tiga kedudukan perkataan tempat ia muncul." },
+      { "id": "3.5", "titleEn": "Nasb's Substitute Signs", "titleMs": "Tanda Ganti bagi Nasab", "descEn": "Alif, kasra, ya', and a dropped nun — nasb's four substitute signs, each for its own word type.", "descMs": "Alif, kasrah, ya', dan nun yang digugurkan — empat tanda ganti bagi nasab, masing-masing untuk jenis perkataannya sendiri." },
+      { "id": "3.6", "titleEn": "Signs of Khafd", "titleMs": "Tanda-Tanda Khafad", "descEn": "The original sign of khafd, the kasra, and its two substitutes: ya' and fatha.", "descMs": "Tanda asal bagi khafad iaitu kasrah, serta dua tanda gantinya: ya' dan fathah." },
+      { "id": "3.7", "titleEn": "Signs of Jazm", "titleMs": "Tanda-Tanda Jazam", "descEn": "Sukun, the original sign of jazm — and when a weak final letter is dropped instead.", "descMs": "Sukun, tanda asal bagi jazam — dan bila huruf akhir yang lemah digugurkan sebagai gantinya." },
+      { "id": "3.8", "titleEn": "The Complete Map", "titleMs": "Peta Lengkap", "descEn": "Every state and every sign, brought together — and the book's own two-way split of every mu'rab noun.", "descMs": "Setiap keadaan dan setiap tanda, dihimpunkan bersama — serta pembahagian dua hala bagi setiap isim mu'rab sebagaimana dalam teks rujukan." },
+
+      { "id": "4.1", "titleEn": "Marfu'at: an Overview", "titleMs": "Al-Marfu'at: Satu Tinjauan", "descEn": "The noun roles that take raf' — and why.", "descMs": "Peranan-peranan isim yang membawa raf' — dan sebabnya." },
+      { "id": "4.2", "titleEn": "The Doer (Fa'il)", "titleMs": "Fa'il (Pelaku)", "descEn": "The noun that performs the verb's action.", "descMs": "Isim yang melakukan perbuatan kata kerja." },
+      { "id": "4.3", "titleEn": "The Substitute Doer", "titleMs": "Na'ib al-Fa'il (Pelaku Ganti)", "descEn": "When the doer is dropped, another noun takes its grammatical place.", "descMs": "Apabila fa'il digugurkan, satu isim lain mengambil kedudukan nahunya." },
+      { "id": "4.4", "titleEn": "The Topic (Mubtada')", "titleMs": "Mubtada' (Topik)", "descEn": "The noun that opens a sentence needing no verb at all.", "descMs": "Isim yang memulakan ayat tanpa memerlukan sebarang kata kerja." },
+      { "id": "4.5", "titleEn": "The Comment (Khabar)", "titleMs": "Khabar (Pemerihal)", "descEn": "What completes المبتدأ — and the three shapes it can take.", "descMs": "Apa yang melengkapkan المبتدأ — serta tiga bentuk yang boleh dibawanya." },
+      { "id": "4.6", "titleEn": "Mansubat: an Overview", "titleMs": "Al-Mansubat: Satu Tinjauan", "descEn": "The noun roles that take nasb — and why there are so many.", "descMs": "Peranan-peranan isim yang membawa nasab — dan sebab ia begitu banyak." },
+      { "id": "4.7", "titleEn": "The Direct Object", "titleMs": "Maf'ul Bih (Objek Langsung)", "descEn": "The noun that receives the verb's action.", "descMs": "Isim yang menerima perbuatan kata kerja." },
+      { "id": "4.8", "titleEn": "The Absolute Object", "titleMs": "Maf'ul Mutlaq (Objek Mutlak)", "descEn": "A masdar from the verb's own root, used to stress or describe the action.", "descMs": "Masdar daripada akar kata kerja itu sendiri, digunakan untuk menegaskan atau menerangkan perbuatan tersebut." },
+      { "id": "4.9", "titleEn": "The Adverbial of Time and Place", "titleMs": "Maf'ul Fih (Keterangan Masa dan Tempat)", "descEn": "The noun that answers when or where the action happened.", "descMs": "Isim yang menjawab bila atau di mana sesuatu perbuatan berlaku." },
+      { "id": "4.10", "titleEn": "Causative & Comitative Objects", "titleMs": "Maf'ul Li-Ajlih & Maf'ul Ma'ah", "descEn": "The noun that gives the reason for an action, and the noun that names who or what was alongside it.", "descMs": "Isim yang memberikan sebab bagi sesuatu perbuatan, dan isim yang menamakan siapa atau apa yang turut menyertainya." },
+      { "id": "4.11", "titleEn": "The Called-To Noun (Munada)", "titleMs": "Munada (Isim yang Diseru)", "descEn": "The noun used to call out to someone — and when it takes nasb.", "descMs": "Isim yang digunakan untuk menyeru seseorang — dan bila ia membawa nasab." },
+      { "id": "4.12", "titleEn": "The Circumstantial State (Hal)", "titleMs": "Hal (Keadaan Semasa)", "descEn": "The noun that describes the state of someone or something during the action.", "descMs": "Isim yang menerangkan keadaan seseorang atau sesuatu semasa perbuatan itu berlaku." },
+      { "id": "4.13", "titleEn": "The Specifier (Tamyiz)", "titleMs": "Tamyiz (Penjelas)", "descEn": "The noun that clarifies an otherwise ambiguous quantity or quality.", "descMs": "Isim yang menjelaskan kuantiti atau kualiti yang sebaliknya kabur." },
+      { "id": "4.14", "titleEn": "The Excepted Noun", "titleMs": "Mustathna (Isim yang Dikecualikan)", "descEn": "The noun excluded from a general statement by illa and its sisters.", "descMs": "Isim yang dikecualikan daripada sesuatu pernyataan am oleh illa dan kata-kata seertinya." },
+      { "id": "4.15", "titleEn": "Majrurat: an Overview", "titleMs": "Al-Majrurat: Satu Tinjauan", "descEn": "The three ways a noun becomes genitive — and why.", "descMs": "Tiga cara sesuatu isim menjadi majrur — dan sebabnya." },
+      { "id": "4.16", "titleEn": "The Object of a Preposition", "titleMs": "Isim Majrur Selepas Huruf Jar", "descEn": "The most common path to khafd: a preposition placed right before the noun.", "descMs": "Jalan paling lazim menuju khafad: huruf jar diletakkan tepat sebelum isim." },
+      { "id": "4.17", "titleEn": "The Genitive by Idafah", "titleMs": "Majrur dengan Idafah", "descEn": "A noun made genitive with no preposition at all — just idafah (possession).", "descMs": "Isim yang menjadi majrur tanpa sebarang huruf jar — hanya menerusi idafah (hubungan pemilikan)." },
+
+      { "id": "5.1", "titleEn": "What Are the Tawabi'?", "titleMs": "Apakah Itu Tawabi'?", "descEn": "The core idea behind every تابع: it follows its متبوع's state instead of earning its own.", "descMs": "Idea teras di sebalik setiap تابع: ia mengikut keadaan متبوع-nya dan bukannya memperoleh keadaannya sendiri." },
+      { "id": "5.2", "titleEn": "An-Na'at: Definition and Conditions", "titleMs": "An-Na'at: Takrif dan Syarat", "descEn": "The first تابع category — a word, or even a جملة, that describes its متبوع.", "descMs": "Kategori تابع yang pertama — satu perkataan, atau bahkan satu جملة, yang menerangkan متبوع-nya." },
+      { "id": "5.3", "titleEn": "True Na't: Agreement in Four Things", "titleMs": "An-Na'at al-Haqiqi: Persamaan dalam Empat Perkara", "descEn": "How a direct نعت matches its متبوع in إعراب, definiteness, gender, and number, all at once.", "descMs": "Bagaimana نعت langsung bersamaan dengan متبوع-nya dalam إعراب, ketakrifan, jantina, dan bilangan, serentak." },
+      { "id": "5.4", "titleEn": "Sababi Na't & Its Purposes", "titleMs": "An-Na'at as-Sababi & Tujuan-Tujuannya", "descEn": "The one real twist in النعت, plus the six purposes a نعت can serve.", "descMs": "Satu lagi selok-belok sebenar dalam النعت, serta enam tujuan yang boleh dibawa oleh نعت." },
+      { "id": "5.5", "titleEn": "Al-'Atf: Bayan and Nasaq", "titleMs": "Al-'Atf: Bayan dan Nasaq", "descEn": "A second تابع category: one shape that clarifies with no particle, and one that links through ten.", "descMs": "Kategori تابع yang kedua: satu bentuk yang menjelaskan tanpa huruf, dan satu lagi yang menghubungkan menerusi sepuluh huruf." },
+      { "id": "5.6", "titleEn": "What Each Particle Means", "titleMs": "Makna Setiap Huruf 'Atf", "descEn": "The core meaning behind each of the ten حروف العطف.", "descMs": "Makna teras di sebalik setiap satu daripada sepuluh حروف العطف." },
+      { "id": "5.7", "titleEn": "At-Tawkid: Verbal and Abstract", "titleMs": "At-Taukid: Lafzi dan Ma'nawi", "descEn": "A تابع that only strengthens — by exact repetition, or by one of seven fixed words.", "descMs": "تابع yang hanya menguatkan — sama ada dengan pengulangan tepat, atau salah satu daripada tujuh kata tetap." },
+      { "id": "5.8", "titleEn": "Al-Badal", "titleMs": "Al-Badal", "descEn": "The last category — and the only one where the تابع genuinely stands in for its متبوع.", "descMs": "Kategori terakhir — dan satu-satunya kategori di mana تابع benar-benar menggantikan متبوع-nya." },
+      { "id": "5.9", "titleEn": "The Complete Map of Tawabi'", "titleMs": "Peta Lengkap Tawabi'", "descEn": "All four تابع categories, brought together in one map.", "descMs": "Kesemua empat kategori تابع, dihimpunkan bersama dalam satu peta." },
+
+      { "id": "6.1", "titleEn": "What Are the Nawasikh?", "titleMs": "Apakah Itu Nawasikh?", "descEn": "How a ناسخ enters a nominal sentence and reshapes the rules of its parts.", "descMs": "Bagaimana sesuatu ناسخ memasuki ayat nominal dan mengubah hukum bahagian-bahagiannya." },
+      { "id": "6.2", "titleEn": "Kana and Her Unconditional Sisters", "titleMs": "Kana dan Saudara-Saudaranya yang Tidak Bersyarat", "descEn": "The group that always keeps the mubtada' raf' and puts the khabar in nasb.", "descMs": "Kumpulan yang sentiasa mengekalkan mubtada' dalam raf' dan meletakkan khabar dalam nasab." },
+      { "id": "6.3", "titleEn": "Kana's Conditional Sisters", "titleMs": "Saudara-Saudara Kana yang Bersyarat", "descEn": "The sisters of kana that only work in negation or under special conditions.", "descMs": "Saudara-saudara kana yang hanya berfungsi dalam penafian atau dalam keadaan khas tertentu." },
+      { "id": "6.4", "titleEn": "Inna and Her Sisters", "titleMs": "Inna dan Saudara-Saudaranya", "descEn": "The mirror image of kana — putting the ism in nasb and keeping the khabar in raf'.", "descMs": "Bayangan cermin kepada kana — meletakkan isim dalam nasab dan mengekalkan khabar dalam raf'." },
+      { "id": "6.5", "titleEn": "Kana vs. Inna: The Key Contrast", "titleMs": "Kana lwn. Inna: Perbezaan Utama", "descEn": "Two case patterns that run in opposite directions, side by side.", "descMs": "Dua corak i'rab yang bergerak dalam arah bertentangan, dibandingkan bersebelahan." },
+      { "id": "6.6", "titleEn": "La of Categorical Negation", "titleMs": "La an-Nafiyah lil-Jins", "descEn": "Negating an entire category in a single word.", "descMs": "Menafikan keseluruhan sesuatu kategori dalam satu perkataan sahaja." },
+      { "id": "6.7", "titleEn": "Zanna and Her Sisters: The Heart-Verbs", "titleMs": "Zanna dan Saudara-Saudaranya: Af'al al-Qulub", "descEn": "Verbs of thought and perception that turn mubtada' and khabar into two maf'ul.", "descMs": "Kata kerja pemikiran dan persepsi yang menukarkan mubtada' dan khabar kepada dua maf'ul." },
+      { "id": "6.8", "titleEn": "Zanna and Her Sisters: The Verbs of Transformation", "titleMs": "Zanna dan Saudara-Saudaranya: Kata Kerja Perubahan", "descEn": "Verbs of making or rendering something into a new state.", "descMs": "Kata kerja yang menjadikan atau mengubah sesuatu kepada keadaan baharu." },
+      { "id": "6.9", "titleEn": "The Complete Map of the Nawasikh", "titleMs": "Peta Lengkap Nawasikh", "descEn": "All three structural types of nawasikh, brought together in one map.", "descMs": "Kesemua tiga jenis struktur nawasikh, dihimpunkan bersama dalam satu peta." },
+
+      { "id": "7.1", "titleEn": "What Is the Mu'rab Verb?", "titleMs": "Apakah Itu Fi'il Mu'rab?", "descEn": "Why the mudari' is the one verb type that takes i'rab, and the central model this Part keeps returning to.", "descMs": "Sebab mudari' ialah satu-satunya jenis kata kerja yang membawa i'rab, serta model utama yang sentiasa dirujuk sepanjang Bahagian ini." },
+      { "id": "7.2", "titleEn": "Raf' of the Mudari'", "titleMs": "Raf' bagi Mudari'", "descEn": "Its default, unmarked state — and the two signs that mark it.", "descMs": "Keadaan lalai dan tidak bertanda baginya — serta dua tanda yang menandakannya." },
+      { "id": "7.3", "titleEn": "Nasb of the Mudari'", "titleMs": "Nasab bagi Mudari'", "descEn": "An, lan, kay, and idhan — the four particles that put it into nasb by themselves.", "descMs": "An, lan, kay, dan idzan — empat huruf yang membawanya kepada nasab dengan sendirinya." },
+      { "id": "7.4", "titleEn": "Jazm of the Mudari': One-Verb Jawazim", "titleMs": "Jazam bagi Mudari': Jawazim Satu Fi'il", "descEn": "Lam, lamma, lam al-amr, and la an-nahiya — particles that jazm a single verb.", "descMs": "Lam, lamma, lam al-amr, dan la an-nahiyah — huruf yang men-jazam-kan satu kata kerja sahaja." },
+      { "id": "7.5", "titleEn": "Jazm of the Mudari': the Conditional Jawazim", "titleMs": "Jazam bagi Mudari': Jawazim Bersyarat", "descEn": "In, ma, man, and ayna — particles that jazm two verbs at once, a condition and its result.", "descMs": "In, ma, man, dan ayna — huruf yang men-jazam-kan dua kata kerja serentak, iaitu syarat dan jawapannya." },
+      { "id": "7.6", "titleEn": "The Five Verbs and Weak-Final Verbs", "titleMs": "Al-Af'al al-Khamsah dan Fi'il Mu'tal al-Akhir", "descEn": "Two special verb shapes and how their signs shift across raf', nasb, and jazm.", "descMs": "Dua bentuk khas kata kerja dan bagaimana tanda-tandanya berubah merentasi raf', nasab, dan jazam." },
+      { "id": "7.7", "titleEn": "The Complete Map of the Mudari'", "titleMs": "Peta Lengkap Fi'il Mudari'", "descEn": "All three states of the mudari', brought together in one map.", "descMs": "Kesemua tiga keadaan fi'il mudari', dihimpunkan bersama dalam satu peta." },
+
+      { "id": "8.1", "titleEn": "From Mu'rab to Mabni", "titleMs": "Daripada Mu'rab kepada Mabni", "descEn": "Reactivating Part 2's distinction, and your book's own complete map of mabni noun categories.", "descMs": "Mengimbas kembali perbezaan dalam Bahagian 2, serta peta lengkap kategori isim mabni daripada teks rujukan." },
+      { "id": "8.2", "titleEn": "The Hidden Pronoun", "titleMs": "Dhamir Mustatir (Kata Ganti Tersembunyi)", "descEn": "The pronoun with no visible letters at all — hidden by obligation or by choice.", "descMs": "Kata ganti nama yang tiada huruf kelihatan sama sekali — tersembunyi sama ada secara wajib atau secara pilihan." },
+      { "id": "8.3", "titleEn": "The Attached Pronoun", "titleMs": "Dhamir Muttasil (Kata Ganti Bersambung)", "descEn": "Mabni plus fi mahall — the central pattern behind every lesson in this Part.", "descMs": "Mabni disertai fi mahall — corak utama di sebalik setiap pelajaran dalam Bahagian ini." },
+      { "id": "8.4", "titleEn": "The Detached Pronoun", "titleMs": "Dhamir Munfasil (Kata Ganti Berasingan)", "descEn": "24 standalone pronouns, split cleanly between raf' and nasb, proven with four Qur'anic examples.", "descMs": "24 kata ganti nama berdiri sendiri, terbahagi dengan jelas antara raf' dan nasab, dibuktikan dengan empat contoh daripada al-Quran." },
+      { "id": "8.5", "titleEn": "The Demonstrative Noun", "titleMs": "Isim Isyarah (Kata Tunjuk)", "descEn": "Hadha, hadhihi, dhalika, and the near/far markers that shape them.", "descMs": "Hadza, hadzihi, dzalika, dan penanda dekat/jauh yang membentuknya." },
+      { "id": "8.6", "titleEn": "Relative Nouns — Specific Forms", "titleMs": "Isim Mawsul — Bentuk Khusus", "descEn": "Alladhi, allati, and the rest of the eight words each locked to one gender and number.", "descMs": "Alladzi, allati, dan selebihnya daripada lapan perkataan yang masing-masing tetap pada satu jantina dan bilangan." },
+      { "id": "8.7", "titleEn": "Relative Nouns — Shared Forms", "titleMs": "Isim Mawsul — Bentuk Kongsi", "descEn": "Man, ma, and al as a relative noun — six words that never change shape.", "descMs": "Man, ma, dan al sebagai isim mawsul — enam perkataan yang tidak pernah berubah bentuk." },
+      { "id": "8.8", "titleEn": "The Complete Map of Mabni Nouns", "titleMs": "Peta Lengkap Isim Mabni", "descEn": "Every category from this Part, brought together on one map.", "descMs": "Setiap kategori daripada Bahagian ini, dihimpunkan bersama dalam satu peta." },
+
+      { "id": "9.1", "titleEn": "From Noun-Building to Verb-Building", "titleMs": "Daripada Bina' Isim kepada Bina' Fi'il", "descEn": "Your book's own classification: for verbs, building is the default and i'rab is the exception.", "descMs": "Pengelasan daripada teks rujukan: bagi kata kerja, bina' adalah lalai dan i'rab adalah pengecualian." },
+      { "id": "9.2", "titleEn": "How the Past-Tense Verb Is Built", "titleMs": "Bagaimana Fi'il Madi Dibina", "descEn": "The default fatha, and the two attachments that shift it to damma or sukun.", "descMs": "Fathah sebagai lalai, serta dua kata sambung yang menukarkannya kepada dhommah atau sukun." },
+      { "id": "9.3", "titleEn": "How the Imperative Verb Is Built", "titleMs": "Bagaimana Fi'il Amr Dibina", "descEn": "The default sukun, dropping the nun, dropping the weak letter — and the book's own flagged fourth case.", "descMs": "Sukun sebagai lalai, penggantungan nun, penggantungan huruf lemah — serta satu kes keempat yang turut dinyatakan dalam teks rujukan." },
+      { "id": "9.4", "titleEn": "When the Mudari' Verb Becomes Mabni", "titleMs": "Bila Fi'il Mudari' Menjadi Mabni", "descEn": "Why the present tense is normally mu'rab, and the two attachments that build it instead.", "descMs": "Sebab kata kerja masa kini lazimnya mu'rab, serta dua kata sambung yang sebaliknya menjadikannya mabni." },
+      { "id": "9.5", "titleEn": "The Complete Map of Verb Building", "titleMs": "Peta Lengkap Bina' Fi'il", "descEn": "All three verb types, tied together — and a one-line bridge to what's next.", "descMs": "Kesemua tiga jenis kata kerja, dihimpunkan bersama — serta satu jambatan ringkas kepada topik seterusnya." },
+
+      { "id": "10.1", "titleEn": "What Is a Particle?", "titleMs": "Apakah Itu Huruf?", "descEn": "Two facts you already have — its by-exclusion definition and its unbroken بناء — and the question this whole Part answers.", "descMs": "Dua fakta yang telah anda ketahui — takrifnya secara pengecualian dan بناء-nya yang tidak pernah berubah — serta persoalan yang akan dijawab oleh keseluruhan Bahagian ini." },
+      { "id": "10.2", "titleEn": "Operating vs. Non-Operating Particles", "titleMs": "Huruf 'Amil lwn. Bukan 'Amil", "descEn": "The one distinction that organizes every lesson still ahead: does a حرف force a new إعراب state, or not?", "descMs": "Satu perbezaan yang menyusun setiap pelajaran seterusnya: adakah sesuatu حرف memaksa keadaan إعراب yang baharu, atau tidak?" },
+      { "id": "10.3", "titleEn": "Prepositions as عوامل", "titleMs": "Huruf Jar sebagai عوامل", "descEn": "The first عامل حرف — reactivating Part 4 through Part 10's own chain.", "descMs": "عامل حرف yang pertama — mengimbas kembali Bahagian 4 menerusi rantaian khusus Bahagian 10." },
+      { "id": "10.4", "titleEn": "The Particles That Nasb the Mudari'", "titleMs": "Huruf yang Men-nasab-kan Mudari'", "descEn": "Part 7's four نواصب, named for what they structurally are: عاملة حروف acting on a فعل.", "descMs": "Empat نواصب daripada Bahagian 7, dinamakan mengikut hakikat strukturnya: عاملة حروف yang bertindak ke atas sesuatu فعل." },
+      { "id": "10.5", "titleEn": "The Particles That Jazm the Mudari'", "titleMs": "Huruf yang Men-jazam-kan Mudari'", "descEn": "Part 7's جوازم — and the book's own boundary: most أدوات الشرط are أسماء, not حروف at all.", "descMs": "جوازم daripada Bahagian 7 — serta satu had penting daripada teks rujukan: kebanyakan أدوات الشرط sebenarnya أسماء, bukan حروف." },
+      { "id": "10.6", "titleEn": "Inna and Her Sisters, as عوامل", "titleMs": "Inna dan Saudara-Saudaranya, sebagai عوامل", "descEn": "The first عامل in this Part to act on a whole جملة اسمية at once, reactivating Part 6.", "descMs": "عامل pertama dalam Bahagian ini yang bertindak ke atas keseluruhan جملة اسمية serentak, mengimbas kembali Bahagian 6." },
+      { "id": "10.7", "titleEn": "La of Categorical Negation, as a عامل", "titleMs": "La an-Nafiyah lil-Jins, sebagai عامل", "descEn": "A second, unrelated حرف — producing the exact same أثر as إنّ.", "descMs": "Satu lagi حرف yang tidak berkaitan — namun menghasilkan أثر yang sama persis seperti إنّ." },
+      { "id": "10.8", "titleEn": "Conjunctions — Linking, Not Operating", "titleMs": "Huruf 'Atf — Menghubung, Bukan Beramal", "descEn": "The clearest غير عامل حروف in the language: real grammatical work, with no new حالة forced.", "descMs": "غير عامل حروف yang paling jelas dalam bahasa Arab: melaksanakan kerja nahu yang sebenar, tanpa memaksa sebarang حالة baharu." },
+      { "id": "10.9", "titleEn": "Semantic Categories — Not Every حرف Is عامل", "titleMs": "Kategori Makna — Tidak Semua حرف Ialah عامل", "descEn": "A light survey correcting the one trap this Part could otherwise leave you in.", "descMs": "Satu tinjauan ringkas yang membetulkan satu perangkap yang mungkin tertinggal dalam Bahagian ini." },
+      { "id": "10.10", "titleEn": "The Complete Map of Particles", "titleMs": "Peta Lengkap Huruf", "descEn": "Every lesson in this Part, and the whole QURRA Grammar curriculum, in one place.", "descMs": "Setiap pelajaran dalam Bahagian ini, dan keseluruhan kurikulum QURRA Grammar, dalam satu tempat." }
+    ]
+  },
+
+  "homeQuranExample": {
+    "_note": "QG_HOME_QURAN_EXAMPLE in js/data.js — the Qur'an Connection card on the Home page. Arabic verse text and ayahRef are untouched. 'translation' is the existing English rendering of Ayat al-Kursi's opening clause, translated into standard Malay Qur'an-translation style (no new tafsir added, per spec section 10). 'topicLabel' uses transliterated Arabic grammar terms already — left as-is.",
+    "surahEn": { "en": "Al-Baqarah", "ms": "Al-Baqarah", "note": "Surah name — conventional spelling, unchanged." },
+    "translation": {
+      "en": "Allah — there is no deity except Him, the Ever-Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep.",
+      "ms": "Allah — tiada tuhan yang berhak disembah melainkan Dia, Yang Maha Hidup, Yang Berdiri Sendiri mentadbirkan sekalian makhluk-Nya. Dia tidak mengantuk dan tidak tidur."
+    },
+    "topicLabel": { "en": "Mubtada' & Khabar", "ms": "Mubtada' & Khabar", "note": "Already transliterated Arabic grammar terms — no translation needed." }
+  }
+}

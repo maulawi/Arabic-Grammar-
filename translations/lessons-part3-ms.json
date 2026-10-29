@@ -1,0 +1,1336 @@
+{
+  "3.1": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 20–21, Mutammimat al-Ajurrumiyyah",
+      "detail": "Tajuk bab (بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ, ms. 20) dan ayat pembukaannya bagi رفع — لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ وَهِيَ الْأَصْلُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ، وَهِيَ نَائِبَةٌ عَنِ الضَّمَّةِ (ms. 21) — adalah daripada teks rujukan sendiri, dan menetapkan corak yang diikuti oleh setiap keadaan lain dalam Bahagian ini: satu tanda أصل (asal), ditambah satu atau lebih tanda نائبة (ganti) bagi jenis perkataan yang tidak dapat membawa tanda asal."
+    },
+    "intro": {
+      "titleEn": "Apakah Tanda-tanda I'rab?",
+      "statement": "Bahagian 2 memberikan anda empat keadaan — رفع، نصب، خفض، جزم. Kini: bagaimana sebenarnya anda MELIHAT satu tanda pada sesuatu perkataan? Kenali peta lengkapnya."
+    },
+    "objective": [
+      "menjelaskan perbezaan antara tanda الأصل (asal) dan tanda نائبة (ganti)",
+      "menyatakan berapa banyak tanda yang diberikan oleh teks rujukan bagi setiap satu daripada empat keadaan",
+      "mengenali bahawa setiap keadaan tetap mempunyai TEPAT SATU tanda lalai, tidak kira jenis perkataan yang membawanya"
+    ],
+    "concept": {
+      "definitionEn": "Raf' mempunyai empat tanda: damma, iaitu tanda asal — serta waw, alif, dan nun, yang menggantikannya.",
+      "lead": "Setiap keadaan berfungsi dengan cara yang sama: SATU tanda lalai (الأصل) — tetapi sesetengah bentuk perkataan tidak dapat membawanya, jadi satu tanda ganti (نائبة) mengambil tempatnya. Pelajari corak ini sekali di sini; anda akan melihatnya empat kali sepanjang baki Bahagian ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "tanda asal",
+        "explanation": "Penanda lalai bagi sesuatu keadaan — misalnya الضمة bagi رفع. Kebanyakan perkataan مُعرَب yang sampai ke keadaan ini menggunakannya."
+      },
+      {
+        "glossEn": "tanda ganti",
+        "explanation": "Satu tanda lain yang menggantikan tanda asal, bagi bentuk perkataan yang secara struktur tidak dapat membawanya — contohnya, isim mutsanna tidak dapat membawa damma pendek secara kelihatan, maka الألف menandakan رفع-nya sebaliknya."
+      },
+      {
+        "glossEn": "satu peraturan, satu pengecualian pada satu masa",
+        "explanation": "Anda akan menemui corak yang sama ini bagi keempat-empat keadaan: satu tanda lalai yang jelas, dan satu senarai pendek serta khusus jenis perkataan yang menggunakan sesuatu yang lain. Tiada apa-apa di sini yang rawak — setiap tanda ganti terikat kepada satu kategori perkataan yang dinamakan (المثنى، جمع المذكر السالم، الأسماء الستة، الأفعال الخمسة…)."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "4 tanda",
+          "children": [
+            {
+              "en": "الأصل"
+            },
+            {
+              "en": "نائبة"
+            }
+          ]
+        },
+        {
+          "en": "5 tanda",
+          "children": [
+            {
+              "en": "الأصل"
+            },
+            {
+              "en": "نائبة"
+            }
+          ]
+        },
+        {
+          "en": "3 tanda",
+          "children": [
+            {
+              "en": "الأصل"
+            },
+            {
+              "en": "نائبة"
+            }
+          ]
+        },
+        {
+          "en": "2 tanda",
+          "children": [
+            {
+              "en": "الأصل"
+            },
+            {
+              "en": "نائبة"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "tanda, mengikut keadaan"
+      }
+    },
+    "example": {
+      "kindLabel": "Ilustrasi pertama yang ringkas",
+      "translation": "مرفوع بالضمة — tanda lalai, pada isim مفرد biasa",
+      "explanation": "زَيْدٌ adalah tepat jenis perkataan yang BOLEH membawa tanda asal — iaitu isim مفرد biasa, maka الضمة menandakan رفع-nya secara terus, tanpa memerlukan tanda ganti.",
+      "contrast": {
+        "translation": "مرفوع بالواو — tanda ganti, pada bentuk perkataan yang berbeza",
+        "explanation": "Perkataan ini juga مرفوع — tetapi ia adalah جمع مذكر سالم, satu bentuk yang mengambil الواو selain daripada الضمة. KEADAAN yang sama (رفع), TANDA yang berbeza — tepat corak yang menjadi asas seluruh Bahagian ini. Anda akan menemui pasangan ini dengan lebih mendalam dalam Pelajaran 3."
+      }
+    },
+    "quranExample": {
+      "notice": "Anda sudah mengetahui bahawa kedua-dua perkataan ini adalah معرب dan مرفوع (Bahagian 2). Kini anda boleh melangkah selangkah lebih jauh: kedua-duanya adalah isim مفرد biasa, maka رفع-nya ditandakan dengan cara lalai — بالضمة. Tiada apa-apa yang berbentuk tanda ganti pada mana-mana satu pun.",
+      "translation": "Allah, tempat bergantung yang kekal."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Setiap keadaan الإعراب mempunyai tepat satu tanda 'lalai', yang dipanggil الأصل.",
+        "explanation": "Betul — أصل bagi رفع ialah الضمة، bagi نصب ialah الفتحة، bagi خفض ialah الكسرة، dan bagi جزم ialah السكون."
+      },
+      {
+        "id": "p2",
+        "prompt": "Berapa banyak tanda yang diberikan oleh teks rujukan bagi رفع secara keseluruhan (asal + ganti)؟",
+        "explanation": "Betul — الضمة (الأصل) ditambah الواو، الألف، النون (نائبة) — empat secara keseluruhan.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "4"
+          },
+          {
+            "id": "b",
+            "labelEn": "2"
+          },
+          {
+            "id": "c",
+            "labelEn": "5"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Mengikut teks rujukan, keadaan manakah yang mempunyai PALING BANYAK tanda؟",
+        "explanation": "Betul — النصب mempunyai lima: الفتحة (الأصل) ditambah empat tanda ganti.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "Tanda نائبة bermaksud sesuatu yang salah dari segi tatabahasa telah berlaku.",
+        "explanation": "Tidak — tanda ganti adalah perkara yang sepenuhnya normal dan betul. Ia hanyalah cara sesetengah bentuk perkataan (المثنى، الأسماء الستة، dan sebagainya) menandakan keadaan yang sama itu."
+      },
+      {
+        "id": "p5",
+        "prompt": "Keadaan manakah yang mempunyai tanda PALING SEDIKIT؟",
+        "explanation": "Betul — الجزم hanya mempunyai dua: السكون (الأصل) dan الحذف (نائب).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "Setiap keadaan الإعراب mempunyai tepat satu tanda lalai (الأصل) — ditambah, bagi bentuk perkataan yang tidak dapat membawanya, satu atau lebih tanda ganti (نائبة).",
+      "رفع: 4 tanda (الضمة + و/ا/ن). نصب: 5 tanda (الفتحة + ا/كسرة/ي/حذف ن). خفض: 3 tanda (الكسرة + ي/فتحة). جزم: 2 tanda (السكون + الحذف).",
+      "Tiada apa-apa di sini yang rawak — setiap tanda ganti terikat kepada satu kategori perkataan tertentu yang dinamakan, yang akan diperkenalkan satu demi satu oleh enam pelajaran seterusnya.",
+      "Seterusnya: الضمة secara terperinci — tanda asal bagi رفع, dan empat kedudukan perkataan tempat ia muncul."
+    ],
+    "completion": {
+      "statement": "Anda telah memiliki keseluruhan peta. Sekarang mari kita isikannya, tanda demi tanda."
+    }
+  },
+  "3.2": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 21–22, Mutammimat al-Ajurrumiyyah",
+      "detail": "فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ (ms. 21) berserta empat kedudukannya, setiap satu dengan petikan al-Quran daripada teks rujukan sendiri: الاسم المفرد (آل عمران:55), جمع التكسير (الشعراء:61), جمع المؤنث السالم (الممتحنة:12, ms. 22), والفعل المضارع الذي لم يتصل بآخره شيء (الأنعام:83, ms. 22)."
+    },
+    "intro": {
+      "titleEn": "Tanda-tanda Raf': Damma",
+      "statement": "Tanda pertama, secara penuh: الضمة — tanda lalai bagi رفع — dan empat jenis perkataan yang membawanya."
+    },
+    "objective": [
+      "menamakan empat kedudukan perkataan tempat الضمة menandakan رفع",
+      "memadankan setiap kedudukan dengan petikan al-Quran daripada teks rujukan baginya",
+      "mengenali الضمة pada sesuatu perkataan dalam ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Damma menandakan raf' dalam tepat empat kedudukan.",
+      "lead": "Ketik setiap kedudukan di bawah — setiap satu disertai contoh al-Quran daripada teks rujukan."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "kedudukan 1",
+        "explanation": "Contoh daripada teks rujukan sendiri: ﴿قَالَ اللَّهُ﴾ [آل عمران:55] — اللَّهُ ialah isim مفرد biasa, مرفوع بالضمة (فاعل)."
+      },
+      {
+        "glossEn": "kedudukan 2",
+        "explanation": "﴿قَالَ أَصْحَابُ مُوسَىٰ إِنَّا لَمُدْرَكُونَ﴾ [الشعراء:61] — أَصْحَابُ ialah جمع تكسير (bentuk jamak tak sekata bagi صاحب), مرفوع بالضمة."
+      },
+      {
+        "glossEn": "kedudukan 3",
+        "explanation": "﴿إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ﴾ [الممتحنة:12] — الْمُؤْمِنَاتُ ialah مرفوع بالضمة, satu جمع مؤنث سالم (ـَات)."
+      },
+      {
+        "glossEn": "kedudukan 4",
+        "explanation": "﴿نَرْفَعُ دَرَجَاتٍ مَّن نَّشَاءُ﴾ [الأنعام:83] — نَرْفَعُ ialah fi'il مضارع biasa tanpa apa-apa yang bercantum pada hujungnya, مرفوع بالضمة الظاهرة."
+      }
+    ],
+    "example": {
+      "kindLabel": "Satu pasangan contoh yang dikerjakan",
+      "translation": "مفرد، مرفوع بالضمة",
+      "explanation": "Isim مفرد biasa — kedudukan 1, kes yang paling mudah.",
+      "contrast": {
+        "translation": "جمع تكسير، مرفوع بالضمة أيضًا",
+        "explanation": "Satu bentuk perkataan yang sama sekali berbeza (jamak tak sekata) — tetapi TANDA yang SAMA. الضمة tidak mengambil kira bentuk di sini; ia menandakan رفع merentasi empat kedudukan yang berbeza."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan daripada teks rujukan sendiri bagi kedudukan 1 (الاسم المفرد). اللَّهُ ialah فاعل مرفوع, dan رفع-nya ditandakan dengan cara lalai — الضمة الظاهرة.",
+      "wordNotes": {
+        "3-55-w2": {
+          "conceptLabel": "مرفوع بالضمة",
+          "explanation": "اللَّهُ — فاعل, الاسم المفرد, مرفوع بالضمة الظاهرة."
+        }
+      },
+      "translation": "Allah berfirman…"
+    },
+    "noticeInteraction": {
+      "promptContext": "Aal 'Imran 3:55",
+      "question": "Ketik perkataan yang مرفوع بالضمة di sini.",
+      "correctFeedback": "Betul — اللَّهُ ialah فاعل, isim مفرد biasa, مرفوع بالضمة الظاهرة. Tepat kedudukan 1.",
+      "incorrectFeedback": "Tidak tepat — قَالَ ialah فعل ماضٍ (مبني, tiada رفع yang berkaitan). Cari isim مفرد di sebelahnya.",
+      "wordNotes": {
+        "3-55-w1": {
+          "conceptLabel": "فعل ماضٍ",
+          "explanation": "قَالَ — مبني, bukan معرب. Tiada tanda رفع yang terpakai kepadanya sama sekali."
+        },
+        "3-55-w2": {
+          "conceptLabel": "مرفوع بالضمة",
+          "explanation": "اللَّهُ — فاعل, الاسم المفرد, مرفوع بالضمة الظاهرة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Kedudukan manakah yang digambarkan oleh ﴿قَالَ أَصْحَابُ مُوسَىٰ﴾ [الشعراء:61]؟",
+        "explanation": "Betul — أَصْحَابُ ialah جمع تكسير (jamak tak sekata).",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "جمع التكسير"
+          },
+          {
+            "id": "b",
+            "labelEn": "الاسم المفرد"
+          },
+          {
+            "id": "c",
+            "labelEn": "الفعل المضارع"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "الضمة hanya menandakan رفع pada isim مفرد sahaja.",
+        "explanation": "Tidak — ia menandakan رفع dalam empat kedudukan: مفرد, جمع تكسير, جمع مؤنث سالم, dan fi'il مضارع yang bersendirian (tanpa apa-apa bercantum)."
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿نَرْفَعُ دَرَجَاتٍ مَّن نَّشَاءُ﴾ [الأنعام:83] — jenis perkataan apakah نَرْفَعُ؟",
+        "explanation": "Betul — fi'il مضارع biasa, tiada apa-apa bercantum pada hujungnya, مرفوع بالضمة.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "الفعل المضارع"
+          },
+          {
+            "id": "b",
+            "labelEn": "جمع المؤنث السالم"
+          },
+          {
+            "id": "c",
+            "labelEn": "الاسم المفرد"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "الْمُؤْمِنَاتُ dalam ﴿إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ﴾ ialah جمع مؤنث سالم, مرفوع بالضمة.",
+        "explanation": "Betul — kedudukan 3, tepat seperti yang dipetik oleh teks rujukan (ms. 22)."
+      }
+    ],
+    "quranChallenge": {
+      "question": "Kedua-dua perkataan di sini ialah isim مفرد, مرفوعان. Tanda manakah yang menandakan رفع tersebut؟",
+      "explanation": "Betul — isim مفرد biasa mengambil tanda lalai, الضمة الظاهرة. Tiada tanda ganti diperlukan di sini.",
+      "translation": "Allah, tempat bergantung yang kekal.",
+      "options": [
+        {
+          "id": "damma"
+        },
+        {
+          "id": "waw"
+        },
+        {
+          "id": "alif"
+        }
+      ]
+    },
+    "summary": [
+      "الضمة ialah tanda lalai bagi رفع, dan ia merangkumi empat kedudukan: الاسم المفرد، جمع التكسير، جمع المؤنث السالم، والفعل المضارع الذي لم يتصل بآخره شيء.",
+      "Setiap kedudukan mempunyai petikan al-Quran tersendiri dalam teks rujukan: آل عمران:55، الشعراء:61، الممتحنة:12، الأنعام:83.",
+      "Seterusnya: tiga bentuk perkataan yang TIDAK DAPAT membawa الضمة, dan apa yang menggantikannya."
+    ],
+    "completion": {
+      "statement": "Empat kedudukan, satu tanda. Sekarang: apa yang berlaku apabila الضمة sama sekali tidak dapat digunakan."
+    }
+  },
+  "3.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 23, 25, 26, Mutammimat al-Ajurrumiyyah",
+      "detail": "نِيَابَةُ الوَاوِ عَنِ الضَّمَّةِ (ms. 23, جمع المذكر السالم والأسماء الستة, memetik يوسف:94), نِيَابَةُ الأَلِفِ عَنِ الضَّمَّةِ (ms. 25, المثنى, memetik المائدة:23), dan نِيَابَةُ النُّونِ عَنِ الضَّمَّةِ (ms. 26, الأفعال الخمسة, memetik الرحمن:6) — semua kedudukan dan petikan ini daripada teks rujukan sendiri."
+    },
+    "intro": {
+      "titleEn": "Tanda-tanda Ganti bagi Raf'",
+      "statement": "Tiga bentuk perkataan langsung tidak dapat membawa الضمة. Setiap satu mempunyai tanda gantinya yang tersendiri."
+    },
+    "objective": [
+      "menamakan bentuk perkataan manakah yang mengambil الواو, manakah yang mengambil الألف, dan manakah yang mengambil النون bagi رفع",
+      "mengenali setiap tanda ganti di dalam petikan al-Quran",
+      "membezakan الضمة (الأصل) daripada ketiga-tiga tanda gantinya serta-merta"
+    ],
+    "concept": {
+      "definitionEn": "Waw menandakan raf' pada dua tempat (جمع مذكر سالم, dan Enam Isim). Alif menandakannya pada mutsanna. Nun menandakannya pada fi'il mudari' yang membawa kata ganti nama tesni, jamak, atau kamu-perempuan.",
+      "lead": "Tiga bentuk yang berbeza, tiga tanda ganti yang berbeza. Ketik setiap satu di bawah."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "أب، أخ، حم، فو، ذو، هن",
+        "explanation": "Teks rujukan memanggil kumpulan ini الأسماء السّتّة (enam isim, bukan lima seperti yang lebih lazim diajar). ﴿قَالَ أَبُوهُمْ﴾ [يوسف:94] — أَبُوهُمْ ialah مرفوع بالواو نيابة عن الضمة."
+      },
+      {
+        "glossEn": "e.g. المسلمون، المؤمنون",
+        "explanation": "Mana-mana جمع مذكر سالم yang berakhir dengan ـُونَ mengambil واو bagi رفع selain daripada damma — damma itu akan 'ditelan' oleh و yang panjang pula."
+      },
+      {
+        "glossEn": "mana-mana isim yang bermaksud 'dua daripada'",
+        "explanation": "﴿قَالَ رَجُلَانِ مِنَ الَّذِينَ يَخَافُونَ﴾ [المائدة:23] — رَجُلَانِ ialah مرفوع بالألف نيابة عن الضمة, satu isim mutsanna (ـَانِ)."
+      },
+      {
+        "glossEn": "مضارع + تثنية / جمع مذكر / مخاطبة",
+        "explanation": "﴿وَالنَّجْمُ وَالشَّجَرُ يَسْجُدَانِ﴾ [الرحمن:6] — يَسْجُدَانِ ialah مرفوع بثبوت النون, kerana ia fi'il مضارع yang membawa kata ganti nama tesni. Keseluruhan kategori fi'il ini dipanggil الأفعال الخمسة."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "جمع مذكر سالم، أسماء ستة",
+          "note": "ms. 23–24"
+        },
+        {
+          "en": "المثنى",
+          "note": "ms. 25"
+        },
+        {
+          "en": "الأفعال الخمسة",
+          "note": "ms. 26"
+        }
+      ],
+      "root": {
+        "en": "tanda ganti bagi raf'"
+      }
+    },
+    "example": {
+      "kindLabel": "Tiga bentuk, tiga tanda",
+      "translation": "مرفوع بالواو — جمع مذكر سالم",
+      "explanation": "Satu جمع مذكر سالم biasa — رفع-nya ialah الواو, bukan الضمة.",
+      "contrast": {
+        "translation": "مرفوع بالألف — المثنى",
+        "explanation": "Bentuk mutsanna bagi perkataan yang SAMA — hanya satu ن ditambah, tetapi kini satu tanda ganti yang sama sekali berbeza menandakan رفع-nya. Bentuk perkataanlah yang menentukan tanda ganti mana yang terpakai."
+      }
+    },
+    "quranExample": {
+      "notice": "أَبُوهُمْ ialah salah satu daripada الأسماء الستة (أب، أخ، حم، فو، ذو، هن) — satu kategori yang mengambil واو bagi رفع selain daripada ضمة. Petikan daripada teks rujukan sendiri bagi kedudukan ini (ms. 24).",
+      "wordNotes": {
+        "12-94-w2": {
+          "conceptLabel": "مرفوع بالواو",
+          "explanation": "أَبُوهُمْ — فاعل, من الأسماء الستة, مرفوع بالواو نيابة عن الضمة."
+        }
+      },
+      "translation": "…bapa mereka berkata…"
+    },
+    "noticeInteraction": {
+      "promptContext": "Yusuf 12:94",
+      "question": "Ketik perkataan yang مرفوع بالواو di sini.",
+      "correctFeedback": "Betul — أَبُوهُمْ, salah satu daripada الأسماء الستة, ialah مرفوع بالواو نيابة عن الضمة.",
+      "incorrectFeedback": "Tidak tepat — قَالَ ialah فعل ماضٍ (مبني). Cari isim daripada الأسماء الستة.",
+      "wordNotes": {
+        "12-94-w1": {
+          "conceptLabel": "فعل ماضٍ",
+          "explanation": "قَالَ — مبني, tiada tanda رفع yang terpakai kepadanya."
+        },
+        "12-94-w2": {
+          "conceptLabel": "مرفوع بالواو",
+          "explanation": "أَبُوهُمْ — من الأسماء الستة, مرفوع بالواو نيابة عن الضمة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Tanda manakah yang menandakan رفع pada isim mutsanna (المثنى)؟",
+        "explanation": "Betul — المثنى mengambil الألف, contohnya رَجُلَانِ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "﴿قَالَ رَجُلَانِ مِنَ الَّذِينَ يَخَافُونَ﴾ [المائدة:23] — tanda manakah yang menandakan رفع bagi رَجُلَانِ؟",
+        "explanation": "Betul — isim mutsanna, مرفوع بالألف نيابة عن الضمة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "الأسماء الستة mengambil الواو bagi رفع, sama seperti جمع المذكر السالم.",
+        "explanation": "Betul — teks rujukan mengelompokkan kedua-duanya di bawah نيابة الواو (ms. 23)."
+      },
+      {
+        "id": "p4",
+        "prompt": "يَسْجُدَانِ dalam ﴿وَالنَّجْمُ وَالشَّجَرُ يَسْجُدَانِ﴾ ialah مرفوع dengan tanda manakah؟",
+        "explanation": "Betul — fi'il مضارع yang membawa kata ganti nama tesni (الأفعال الخمسة) ialah مرفوع بثبوت النون.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "ثبوت النون — nun kekal bercantum"
+          },
+          {
+            "id": "b",
+            "labelEn": "الضمة"
+          },
+          {
+            "id": "c",
+            "labelEn": "الألف"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "Perkataan yang sama boleh mengambil tanda ganti yang berbeza bergantung kepada bentuknya — contohnya mufrad berbanding mutsanna berbanding jamak.",
+        "explanation": "Betul — sepertimana ditunjukkan oleh المسلم / المسلمان / المسلمون: satu kata akar, tiga bentuk, tiga tanda رفع yang berbeza."
+      }
+    ],
+    "quranChallenge": {
+      "question": "رَجُلَانِ ialah isim mutsanna, مرفوع. Tanda manakah yang menandakan itu di sini؟",
+      "explanation": "Betul — المثنى mengambil الألف bagi رفع, نيابة عن الضمة.",
+      "translation": "Dua orang lelaki daripada kalangan mereka yang takut (kepada Allah) berkata…",
+      "options": [
+        {
+          "id": "alif"
+        },
+        {
+          "id": "waw"
+        },
+        {
+          "id": "nun"
+        }
+      ]
+    },
+    "summary": [
+      "الواو menandakan رفع pada جمع المذكر السالم dan الأسماء الستة (enam isim menurut teks rujukan sendiri: أب، أخ، حم، فو، ذو، هن).",
+      "الألف menandakan رفع pada المثنى — mana-mana isim mutsanna.",
+      "النون (ثبوت النون) menandakan رفع pada الأفعال الخمسة — fi'il مضارع yang membawa kata ganti nama tesni, jamak lelaki, atau kamu-perempuan.",
+      "Setiap tanda ganti terikat kepada satu kategori perkataan yang dinamakan — tidak pernah rawak. Seterusnya: tanda lalai bagi نصب sendiri, iaitu الفتحة."
+    ],
+    "completion": {
+      "statement": "رفع telah lengkap — keempat-empat tanda. Kini keadaan kedua: النصب."
+    }
+  },
+  "3.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 26–28, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الفَتْحَةُ -وَهِيَ الأَصْلُ- ... (ms. 26) berserta tiga kedudukan مَوَاضِعُ الفَتْحَةِ dengan petikan daripada teks rujukan sendiri: الاسم المفرد (البقرة:189), جمع التكسير (النمل:88), والفعل المضارع المنصوب (الحج:37, ms. 28)."
+    },
+    "intro": {
+      "titleEn": "Tanda-tanda Nasab: Fatha",
+      "statement": "Keadaan kedua: نصب. Tanda lalainya ialah الفتحة — dan ia merangkumi tiga kedudukan."
+    },
+    "objective": [
+      "menamakan tiga kedudukan perkataan tempat الفتحة menandakan نصب",
+      "memadankan setiap kedudukan dengan petikan al-Quran daripada teks rujukan baginya",
+      "mengenali الفتحة pada sesuatu perkataan dalam ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Nasab mempunyai lima tanda secara keseluruhan; fatha ialah tanda asal, dan menandakan nasab dalam tepat tiga kedudukan.",
+      "lead": "Nasab mempunyai tanda paling banyak berbanding mana-mana keadaan lain — lima secara keseluruhan. Mulakan dengan tanda lalainya, الفتحة, dalam tiga kedudukannya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "kedudukan 1",
+        "explanation": "﴿وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ﴾ [البقرة:189] — اللَّهَ ialah مفعول به, مفرد, منصوب بالفتحة الظاهرة."
+      },
+      {
+        "glossEn": "kedudukan 2",
+        "explanation": "﴿وَتَرَى الْجِبَالَ تَحْسَبُهَا جَامِدَةً﴾ [النمل:88] — الْجِبَالَ ialah مفعول به, جمع تكسير, منصوب بالفتحة."
+      },
+      {
+        "glossEn": "kedudukan 3",
+        "explanation": "﴿لَن يَنَالَ اللَّهَ لُحُومُهَا وَلَا دِمَاؤُهَا﴾ [الحج:37] — يَنَالَ ialah مضارع, منصوب بـ«لن» وعلامة نصبه الفتحة الظاهرة."
+      }
+    ],
+    "example": {
+      "kindLabel": "Satu pasangan contoh yang dikerjakan",
+      "translation": "\"Saya melihat Zayd\" — زيدًا مفعول به منصوب بالفتحة",
+      "explanation": "زَيْدًا ialah isim مفرد, dan peranannya di sini (مفعول به, objek) menjadikannya منصوب — ditandakan, seperti biasa bagi isim biasa, بالفتحة.",
+      "contrast": {
+        "translation": "اللَّهُ مرفوع — satu keadaan yang sama sekali berbeza",
+        "explanation": "Bentuk perkataan yang sama seperti اللَّهَ di atas (مفرد), tetapi PERANAN yang berbeza — فاعل, bukan مفعول به — maka KEADAAN yang berbeza (رفع, bukan نصب), dan dengan itu tanda yang berbeza (ضمة, bukan فتحة). Tanda sentiasa mengikut keadaan, bukan perkataan itu sendiri."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan daripada teks rujukan sendiri bagi kedudukan 1. اللَّهَ ialah مفعول به, isim مفرد biasa, منصوب بالفتحة الظاهرة.",
+      "wordNotes": {
+        "2-189-w2": {
+          "conceptLabel": "منصوب بالفتحة",
+          "explanation": "اللَّهَ — مفعول به, الاسم المفرد, منصوب بالفتحة الظاهرة."
+        }
+      },
+      "translation": "Dan bertakwalah kepada Allah supaya kamu berjaya."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:189",
+      "question": "Ketik perkataan yang منصوب بالفتحة di sini.",
+      "correctFeedback": "Betul — اللَّهَ ialah مفعول به, isim مفرد biasa, منصوب بالفتحة الظاهرة.",
+      "incorrectFeedback": "Tidak tepat — وَاتَّقُوا ialah فعل أمر (مبني). Cari isim مفرد sejurus selepasnya.",
+      "wordNotes": {
+        "2-189-w1": {
+          "conceptLabel": "فعل أمر",
+          "explanation": "وَاتَّقُوا — مبني, tiada tanda نصب yang terpakai kepadanya."
+        },
+        "2-189-w2": {
+          "conceptLabel": "منصوب بالفتحة",
+          "explanation": "اللَّهَ — مفعول به, الاسم المفرد, منصوب بالفتحة الظاهرة."
+        },
+        "2-189-w3": {
+          "conceptLabel": "—",
+          "explanation": "لَعَلَّكُمْ — satu huruf berserta kata ganti nama yang berasingan, di luar fokus pelajaran ini."
+        },
+        "2-189-w4": {
+          "conceptLabel": "مرفوع",
+          "explanation": "تُفْلِحُونَ — مضارع مرفوع بثبوت النون (anda akan menemui ini secara penuh dalam ruang lingkup Pelajaran 3.3, diterapkan di sini kepada رفع, bukan نصب)."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "الفتحة ialah tanda asal bagi نصب, sama seperti الضمة bagi رفع.",
+        "explanation": "Betul — setiap keadaan mempunyai satu tanda أصل, dan bagi نصب ialah الفتحة."
+      },
+      {
+        "id": "p2",
+        "prompt": "﴿وَتَرَى الْجِبَالَ تَحْسَبُهَا جَامِدَةً﴾ [النمل:88] — kedudukan manakah yang digambarkan oleh الْجِبَالَ؟",
+        "explanation": "Betul — الْجِبَالَ ialah جمع تكسير (jamak tak sekata), منصوب بالفتحة.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "جمع التكسير"
+          },
+          {
+            "id": "b",
+            "labelEn": "الاسم المفرد"
+          },
+          {
+            "id": "c",
+            "labelEn": "الفعل المضارع"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿لَن يَنَالَ اللَّهَ لُحُومُهَا وَلَا دِمَاؤُهَا﴾ [الحج:37] — mengapakah يَنَالَ itu منصوب؟",
+        "explanation": "Betul — لن ialah ناصب; ia mendorong fi'il مضارع selepasnya ke dalam نصب.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Satu huruf نصب (لن) terletak sebelumnya"
+          },
+          {
+            "id": "b",
+            "labelEn": "Ia adalah جمع تكسير"
+          },
+          {
+            "id": "c",
+            "labelEn": "Ia adalah مبني"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "نصب mempunyai lebih banyak tanda secara keseluruhan berbanding رفع.",
+        "explanation": "Betul — نصب mempunyai lima tanda; رفع mempunyai empat."
+      }
+    ],
+    "quranChallenge": {
+      "question": "الْكَوْثَرَ ialah مفعول به, isim مفرد biasa, منصوب. Tanda manakah yang menandakan itu؟",
+      "explanation": "Betul — isim مفرد biasa mengambil tanda lalai, الفتحة الظاهرة.",
+      "translation": "Sesungguhnya Kami telah mengurniakan al-Kawthar kepadamu.",
+      "options": [
+        {
+          "id": "fatha"
+        },
+        {
+          "id": "damma"
+        },
+        {
+          "id": "alif"
+        }
+      ]
+    },
+    "summary": [
+      "الفتحة ialah tanda lalai bagi نصب, menandakan tiga kedudukan: الاسم المفرد، جمع التكسير، والفعل المضارع بعد ناصب (لم يتصل بآخره شيء).",
+      "Setiap kedudukan mempunyai petikan al-Quran tersendiri: البقرة:189، النمل:88، الحج:37.",
+      "TANDA sentiasa mengikut KEADAAN, bukan perkataan itu sendiri — perkataan yang sama boleh مرفوع di sini, منصوب di sana.",
+      "Seterusnya: empat tanda ganti bagi نصب — الألف، الكسرة، الياء، وحذف النون."
+    ],
+    "completion": {
+      "statement": "Satu keadaan telah selesai pada tanda lalainya. Sekarang: empat bentuk perkataan yang memerlukan sesuatu yang lain."
+    }
+  },
+  "3.5": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 28–31, Mutammimat al-Ajurrumiyyah",
+      "detail": "نِيَابَةُ الأَلِفِ عَنِ الفَتْحَةِ (ms. 28–29, الأسماء الستة, memetik الأحزاب:40), نِيَابَةُ الكَسْرَةِ عَنِ الفَتْحَةِ (ms. 29, جمع المؤنث السالم, memetik العنكبوت:44), نِيَابَةُ اليَاءِ عَنِ الفَتْحَةِ (ms. 30–31, المثنى وجمع المذكر السالم, memetik البقرة:128 والأنبياء:88), dan نِيَابَةُ حَذْفِ النُّونِ عَنِ الفَتْحَةِ (ms. 31, الأفعال الخمسة, memetik البقرة:184) — semua kedudukan dan petikan ini daripada teks rujukan sendiri."
+    },
+    "intro": {
+      "titleEn": "Tanda-tanda Ganti bagi Nasab",
+      "statement": "Pelajaran terbesar bagi نصب: empat bentuk perkataan yang berbeza, empat tanda ganti yang berbeza bagi الفتحة."
+    },
+    "objective": [
+      "menamakan tanda manakah yang menggantikan الفتحة pada setiap satu daripada empat bentuk perkataan",
+      "mengenali satu tanda ganti نصب di dalam petikan al-Quran",
+      "mengaitkan setiap tanda ganti semula dengan kategori perkataan yang sama yang ditemui dalam Pelajaran 3.3"
+    ],
+    "concept": {
+      "definitionEn": "Alif menggantikan pada Enam Isim; kasrah pada جمع مؤنث سالم; ya' pada mutsanna dan جمع مذكر سالم; dan nun yang digugurkan pada Lima Fi'il.",
+      "lead": "Perhatikan sesuatu: inilah EMPAT kategori perkataan yang SAMA daripada Pelajaran 3.3 (الأسماء الستة، جمع مؤنث سالم، المثنى وجمع مذكر سالم، الأفعال الخمسة) — kini dalam نصب dan bukan رفع, dengan tanda ganti yang berbeza."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "e.g. أب، أخ، ذو",
+        "explanation": "﴿مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ﴾ [الأحزاب:40] — أَبَا ialah منصوب بالألف نيابة عن الفتحة."
+      },
+      {
+        "glossEn": "e.g. المؤمنات، السماوات",
+        "explanation": "﴿خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ بِالْحَقِّ﴾ [العنكبوت:44] — السَّمَاوَاتِ ialah منصوب بالكسرة نيابة عن الفتحة."
+      },
+      {
+        "glossEn": "e.g. مسلمَيْن، مؤمنِين",
+        "explanation": "﴿رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ﴾ [البقرة:128] — مُسْلِمَيْنِ (mutsanna) منصوب بالياء. ﴿وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ﴾ [الأنبياء:88] — الْمُؤْمِنِينَ (جمع مذكر سالم) turut منصوب بالياء — tanda ganti yang sama merangkumi kedua-dua bentuk ini."
+      },
+      {
+        "glossEn": "cerminan bagi ثبوت النون dalam رفع",
+        "explanation": "﴿وَأَن تَصُومُوا خَيْرٌ لَّكُمْ﴾ [البقرة:184] — تَصُومُوا ialah منصوب بحذف النون: tepat kategori fi'il yang mengambil ثبوت النون bagi رفع (Pelajaran 3.3) kini menandakan نصب dengan MENGGUGURKAN نون yang sama itu."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "أسماء ستة",
+          "note": "ms. 28"
+        },
+        {
+          "en": "جمع مؤنث سالم",
+          "note": "ms. 29"
+        },
+        {
+          "en": "مثنى، جمع مذكر سالم",
+          "note": "ms. 30–31"
+        },
+        {
+          "en": "أفعال خمسة",
+          "note": "ms. 31"
+        }
+      ],
+      "root": {
+        "en": "tanda ganti bagi nasab"
+      }
+    },
+    "example": {
+      "kindLabel": "Fi'il yang sama, dua tanda",
+      "translation": "مرفوع بثبوت النون — kenyataan biasa",
+      "explanation": "الأفعال الخمسة, رفع: نون kekal bercantum (ثبوت النون) — anda telah menemui tanda ini dalam Pelajaran 3.3.",
+      "contrast": {
+        "translation": "منصوب بحذف النون — selepas أنْ",
+        "explanation": "Keluarga fi'il yang sama, tetapi kini أنْ (satu ناصب) mendorongnya ke dalam نصب — dan نون yang SAMA yang menandakan رفع dengan kekal kini digugurkan untuk menandakan نصب sebaliknya. Satu peraturan yang konsisten, berjalan dalam kedua-dua arah."
+      }
+    },
+    "quranExample": {
+      "notice": "أَبَا ialah خبر كان, salah satu daripada الأسماء الستة — منصوب بالألف نيابة عن الفتحة. Petikan daripada teks rujukan sendiri bagi kedudukan ini (ms. 28–29).",
+      "wordNotes": {
+        "33-40-w4": {
+          "conceptLabel": "منصوب بالألف",
+          "explanation": "أَبَا — خبر كان, من الأسماء الستة, منصوب بالألف نيابة عن الفتحة."
+        }
+      },
+      "translation": "Muhammad bukanlah bapa kepada salah seorang daripada lelaki kamu…"
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ahzab 33:40",
+      "question": "Ketik perkataan yang منصوب بالألف di sini.",
+      "correctFeedback": "Betul — أَبَا, salah satu daripada الأسماء الستة, ialah منصوب بالألف نيابة عن الفتحة.",
+      "incorrectFeedback": "Tidak tepat — cari perkataan daripada الأسماء الستة (أب، أخ، حم، فو، ذو، هن).",
+      "wordNotes": {
+        "33-40-w3": {
+          "conceptLabel": "مرفوع",
+          "explanation": "مُحَمَّدٌ — اسم كان, مرفوع بالضمة (di luar fokus نصب pelajaran ini)."
+        },
+        "33-40-w4": {
+          "conceptLabel": "منصوب بالألف",
+          "explanation": "أَبَا — خبر كان, من الأسماء الستة, منصوب بالألف نيابة عن الفتحة."
+        },
+        "33-40-w5": {
+          "conceptLabel": "—",
+          "explanation": "أَحَدٍ — مضاف إليه مجرور, di luar fokus نصب pelajaran ini."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Tanda manakah yang menggantikan الفتحة pada الأسماء الستة؟",
+        "explanation": "Betul — الأسماء الستة mengambil الألف bagi نصب, sama seperti mereka mengambil الواو bagi رفع.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "﴿خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ بِالْحَقِّ﴾ [العنكبوت:44] — apakah yang menandakan نصب bagi السَّمَاوَاتِ؟",
+        "explanation": "Betul — جمع مؤنث سالم mengambil الكسرة نيابة عن الفتحة bagi نصب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "الياء menandakan نصب pada KEDUA-DUA mutsanna dan جمع مذكر سالم.",
+        "explanation": "Betul — مُسْلِمَيْنِ (mutsanna) dan الْمُؤْمِنِينَ (جمع مذكر سالم) kedua-duanya mengambil الياء."
+      },
+      {
+        "id": "p4",
+        "prompt": "﴿وَأَن تَصُومُوا خَيْرٌ لَّكُمْ﴾ [البقرة:184] — apakah yang menandakan نصب bagi تَصُومُوا؟",
+        "explanation": "Betul — الأفعال الخمسة menandakan نصب dengan menggugurkan نون yang menandakan رفع mereka.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "حذف النون — nun digugurkan"
+          },
+          {
+            "id": "b",
+            "labelEn": "ثبوت النون — nun kekal"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "Empat kategori perkataan yang mengambil tanda ganti نصب adalah berbeza daripada yang mengambil tanda ganti رفع.",
+        "explanation": "Tidak — ia adalah tepat empat kategori yang sama (الأسماء الستة، جمع مؤنث سالم، المثنى وجمع مذكر سالم، الأفعال الخمسة). Hanya tanda sebenar yang berubah antara رفع dan نصب."
+      }
+    ],
+    "quranChallenge": {
+      "question": "مُسْلِمَيْنِ ialah isim mutsanna, منصوب. Tanda manakah yang menandakan itu di sini؟",
+      "explanation": "Betul — المثنى mengambil الياء bagi نصب (dan bagi خفض juga, seperti yang akan anda lihat dalam pelajaran seterusnya) — hanya رفع menggunakan الألف bagi mutsanna.",
+      "translation": "Wahai Tuhan kami, jadikanlah kami orang Islam (yang berserah diri) kepada-Mu…",
+      "options": [
+        {
+          "id": "ya"
+        },
+        {
+          "id": "alif"
+        },
+        {
+          "id": "kasra"
+        }
+      ]
+    },
+    "summary": [
+      "الألف menggantikan الفتحة pada الأسماء الستة. الكسرة menggantikan pada جمع المؤنث السالم.",
+      "الياء menggantikan pada KEDUA-DUA المثنى dan جمع المذكر السالم — satu tanda, dua bentuk.",
+      "حذف النون menggantikan pada الأفعال الخمسة — نون yang sama yang menandakan رفع dengan kekal kini menandakan نصب dengan digugurkan.",
+      "Empat kategori perkataan yang sama seperti Pelajaran 3.3, keadaan berbeza, tanda berbeza. Seterusnya: خفض — satu keadaan yang hanya pernah terpakai kepada isim."
+    ],
+    "completion": {
+      "statement": "نصب telah lengkap — kelima-lima tanda. Kini: خفض, serta keadaan ketiga dan keempat."
+    }
+  },
+  "3.6": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 31–34, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ (ms. 31) berserta tiga kedudukan مَوَاضِعُ الكَسْرَةِ (memetik النمل:30, النساء:32, النور:31), نِيَابَةُ اليَاءِ عَنِ الكَسْرَةِ (ms. 32–34, الأسماء الستة والمثنى وجمع المذكر السالم, memetik يوسف:81), dan نِيَابَةُ الفَتْحَةِ عَنِ الكَسْرَةِ (ms. 34, الاسم الممنوع من الصرف, memetik النساء:163)."
+    },
+    "intro": {
+      "titleEn": "Tanda-tanda Khafad",
+      "statement": "Keadaan ketiga, dan — ingat kembali daripada Bahagian 2 — satu keadaan yang hanya pernah berlaku kepada isim, tidak sekali-kali kepada fi'il."
+    },
+    "objective": [
+      "menamakan tiga kedudukan tempat الكسرة menandakan خفض",
+      "menamakan apa yang menggantikan الكسرة, dan pada dua kategori perkataan yang manakah ia terpakai",
+      "mengenali tanda-tanda خفض di dalam petikan al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Khafad mempunyai tiga tanda: kasrah, tanda asal; serta ya' dan fatha, kedua-duanya tanda ganti baginya.",
+      "lead": "Khafad lebih ringkas berbanding نصب — hanya satu kategori pembawa tanda ganti bagi setiap satu daripada kedua-dua tanda gantinya. Mulakan dengan tiga kedudukan الكسرة."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "kedudukan 1",
+        "explanation": "﴿بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ﴾ — اللَّهِ، الرَّحْمَٰنِ، الرَّحِيمِ kesemuanya مجرورة بالكسرة, isim مفرد biasa."
+      },
+      {
+        "glossEn": "kedudukan 2",
+        "explanation": "﴿لِّلرِّجَالِ نَصِيبٌ مِّمَّا اكْتَسَبُوا﴾ [النساء:32] — لِلرِّجَالِ مجرور بالكسرة, جمع تكسير."
+      },
+      {
+        "glossEn": "kedudukan 3",
+        "explanation": "﴿وَقُل لِّلْمُؤْمِنَاتِ يَغْضُضْنَ مِنْ أَبْصَارِهِنَّ﴾ [النور:31] — لِلْمُؤْمِنَاتِ مجرور بالكسرة."
+      },
+      {
+        "glossEn": "أسماء ستة، مثنى، جمع مذكر سالم",
+        "explanation": "﴿ارْجِعُوا إِلَىٰ أَبِيكُمْ﴾ [يوسف:81] — أَبِيكُمْ مجرور بالياء نيابة عن الكسرة, من الأسماء الستة. TIGA kategori yang SAMA yang mengambil الياء bagi نصب (Pelajaran 3.5) turut mengambilnya bagi خفض."
+      },
+      {
+        "glossEn": "الاسم الممنوع من الصرف",
+        "explanation": "﴿وَأَوْحَيْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ﴾ [النساء:163] — إِبْرَاهِيمَ وَإِسْمَاعِيلَ ialah مجروران بالفتحة نيابة عن الكسرة, kerana kedua-duanya ممنوع من الصرف (satu kategori isim — selalunya nama asing — yang terlalu tidak sekata untuk membawa تنوين atau كسرة)."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "الأصل — مفرد، جمع تكسير، جمع مؤنث سالم",
+          "note": "ms. 31–32"
+        },
+        {
+          "en": "نائبة — أسماء ستة، مثنى، جمع مذكر سالم",
+          "note": "ms. 32"
+        },
+        {
+          "en": "نائبة — الممنوع من الصرف",
+          "note": "ms. 34"
+        }
+      ],
+      "root": {
+        "en": "3 tanda"
+      }
+    },
+    "example": {
+      "kindLabel": "Tanda lalai, tiga bentuk",
+      "translation": "اللَّهِ مجرور بالكسرة — مضاف إليه",
+      "explanation": "Frasa paling dikenali dalam keseluruhan bahasa ini, dan contoh kedudukan-1 yang sempurna: اللَّهِ ialah isim مفرد biasa, مجرور بالكسرة الظاهرة selepas بِ.",
+      "contrast": {
+        "translation": "مجرور بالفتحة — ممنوع من الصرف",
+        "explanation": "Juga مجرور — tetapi tanda yang sama sekali berbeza. إِبْرَاهِيمَ tidak dapat membawa كسرة secara kelihatan (ia ممنوع من الصرف), maka الفتحة menggantikannya sebaliknya."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan daripada teks rujukan sendiri bagi kedudukan 1. اللَّهِ، الرَّحْمَٰنِ، dan الرَّحِيمِ kesemuanya مجرورة, ditandakan dengan cara lalai — بالكسرة الظاهرة.",
+      "wordNotes": {
+        "1-1-w2": {
+          "conceptLabel": "مجرور بالكسرة",
+          "explanation": "اللَّهِ — مضاف إليه, الاسم المفرد, مجرور بالكسرة الظاهرة."
+        }
+      },
+      "translation": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Fatihah 1:1",
+      "question": "Ketik satu perkataan yang مجرور بالكسرة di sini.",
+      "correctFeedback": "Betul — اللَّهِ ialah مضاف إليه, isim مفرد biasa, مجرور بالكسرة الظاهرة. (الرَّحْمَٰنِ dan الرَّحِيمِ, sejurus selepasnya, turut مجرورة dengan cara yang sama.)",
+      "incorrectFeedback": "Tidak tepat — بِسْمِ juga مجرور, tetapi melalui laluan yang berbeza (مضاف). Cari isim مضاف إليه sejurus selepasnya.",
+      "wordNotes": {
+        "1-1-w1": {
+          "conceptLabel": "—",
+          "explanation": "بِسْمِ — مجرور بالباء, مضاف (di luar fokus pelajaran ini terhadap مضاف إليه)."
+        },
+        "1-1-w2": {
+          "conceptLabel": "مجرور بالكسرة",
+          "explanation": "اللَّهِ — مضاف إليه, الاسم المفرد, مجرور بالكسرة الظاهرة."
+        },
+        "1-1-w3": {
+          "conceptLabel": "مجرور بالكسرة",
+          "explanation": "الرَّحْمَٰنِ — نعت, تابع في الإعراب لما قبله, مجرور بالكسرة."
+        },
+        "1-1-w4": {
+          "conceptLabel": "مجرور بالكسرة",
+          "explanation": "الرَّحِيمِ — نعت ثانٍ, مجرور بالكسرة أيضًا."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "خفض hanya pernah berlaku kepada isim — tidak sekali-kali kepada fi'il.",
+        "explanation": "Betul — satu fakta yang telah anda ketahui daripada Bahagian 2, dan itulah tepatnya sebab tanda-tanda خفض hanya pernah terpakai kepada isim."
+      },
+      {
+        "id": "p2",
+        "prompt": "﴿لِّلرِّجَالِ نَصِيبٌ مِّمَّا اكْتَسَبُوا﴾ [النساء:32] — kedudukan manakah yang digambarkan oleh لِلرِّجَالِ؟",
+        "explanation": "Betul — رِجَال ialah جمع تكسير (jamak tak sekata), مجرور بالكسرة.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "جمع التكسير"
+          },
+          {
+            "id": "b",
+            "labelEn": "جمع المؤنث السالم"
+          },
+          {
+            "id": "c",
+            "labelEn": "الأسماء الستة"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "﴿ارْجِعُوا إِلَىٰ أَبِيكُمْ﴾ [يوسف:81] — apakah yang menandakan خفض bagi أَبِيكُمْ؟",
+        "explanation": "Betul — الأسماء الستة mengambil الياء نيابة عن الكسرة bagi خفض, sama seperti bagi نصب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "إِبْرَاهِيمَ dan إِسْمَاعِيلَ dalam ﴿وَأَوْحَيْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ﴾ adalah مجرورة بالفتحة kerana kedua-duanya ممنوعان من الصرف.",
+        "explanation": "Betul — petikan daripada teks rujukan sendiri bagi tanda ganti kedua خفض (ms. 34)."
+      }
+    ],
+    "quranChallenge": {
+      "question": "أَبِيكُمْ ialah مجرور di sini. Tanda manakah yang menandakan itu؟",
+      "explanation": "Betul — أَبِيكُمْ ialah salah satu daripada الأسماء الستة, maka الياء menggantikan الكسرة di sini.",
+      "translation": "Kembalilah kepada bapa kamu…",
+      "options": [
+        {
+          "id": "ya"
+        },
+        {
+          "id": "kasra"
+        },
+        {
+          "id": "fatha"
+        }
+      ]
+    },
+    "summary": [
+      "الكسرة ialah tanda lalai bagi خفض, menandakan tiga kedudukan: مفرد، جمع تكسير، جمع مؤنث سالم.",
+      "الياء menggantikan الكسرة pada الأسماء الستة، المثنى، وجمع المذكر السالم — tiga kategori yang sama seperti الياء bagi نصب.",
+      "الفتحة menggantikan الكسرة pada الاسم الممنوع من الصرف.",
+      "Seterusnya: جزم — keadaan keempat dan terakhir, dan cerminan bagi خفض: satu keadaan khusus fi'il."
+    ],
+    "completion": {
+      "statement": "Tiga keadaan telah selesai. Satu lagi: جزم, khusus fi'il."
+    }
+  },
+  "3.7": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 35, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ وَهُوَ الْأَصْلُ، وَالحَذْفُ وَهُوَ نَائِبٌ عَنْهُ, dengan مَوْضِعُ السُّكُونِ memetik الإخلاص:3-4 daripada teks rujukan sendiri. Satu catatan: contoh yang dikerjakan oleh teks rujukan sendiri bagi نِيَابَةُ الحَذْفِ عَنِ السُّكُونِ terletak di dalam blok nota kaki yang (dalam imej yang dibekalkan) bersambung daripada muka surat sebelumnya dan tidak dapat dibaca dengan yakin — maka contoh الحذف di bawah (الطلاق:2) adalah pilihan QURRA sendiri, dilabel dengan jelas, yang menggambarkan peraturan yang sama dinyatakan oleh teks rujukan (حذف حرف العلة) dan bukannya mengulangi satu petikan yang tidak pasti."
+    },
+    "intro": {
+      "titleEn": "Tanda-tanda Jazam",
+      "statement": "Keadaan keempat dan terakhir — dan, seperti خفض, eksklusif kepada satu jenis perkataan. جزم hanya pernah berlaku kepada fi'il."
+    },
+    "objective": [
+      "menamakan kedua-dua tanda جزم, dan yang manakah الأصل",
+      "mengenali السكون menandakan جزم pada fi'il مضارع صحيح الآخر",
+      "mengenali حذف حرف العلة menandakan جزم pada fi'il مضارع معتل الآخر"
+    ],
+    "concept": {
+      "definitionEn": "Jazam mempunyai dua tanda: sukun, tanda asal — dan huruf yang digugurkan, tanda gantinya.",
+      "lead": "Keadaan paling ringkas dari segi tanda — hanya dua. Kedua-duanya hanya pernah terpakai kepada fi'il مضارع (satu-satunya jenis fi'il yang biasanya معرب sama sekali, ingat kembali daripada Bahagian 2)."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "tanda lalai",
+        "explanation": "﴿لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ﴾ [الإخلاص:3-4] — يَلِدْ، يُولَدْ، dan يَكُن kesemuanya مجزومة بالسكون, setiap satu berakhir dengan konsonan yang kukuh."
+      },
+      {
+        "glossEn": "tanda ganti",
+        "explanation": "Apabila sesuatu fi'il مضارع berakhir dengan huruf lemah (ا، و، atau ي — contohnya يَخْشَى، يَدْعُو، يَرْمِي), السكون tidak dapat dilafazkan padanya. Maka جزم ditandakan sebaliknya hanya dengan MENGGUGURKAN huruf akhir itu."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "صحيح الآخر",
+          "note": "الأصل"
+        },
+        {
+          "en": "معتل الآخر",
+          "note": "نائب"
+        }
+      ],
+      "root": {
+        "en": "2 tanda"
+      }
+    },
+    "example": {
+      "kindLabel": "Berakhir kukuh berbanding berakhir lemah",
+      "translation": "مجزوم بالسكون — صحيح الآخر",
+      "explanation": "يَلِدْ berakhir dengan konsonan yang kukuh (د) — جزم hanya ditandakan بالسكون, tanda lalai.",
+      "contrast": {
+        "translation": "مجزوم بحذف حرف العلة — معتل الآخر",
+        "explanation": "أصله يَخْشَى — tetapi ى akhir yang lemah tidak dapat membawa سكون, maka جزم ditandakan dengan menggugurkannya sepenuhnya sebaliknya. Corak fi'il مضارع yang sama, huruf akhir yang berbeza, tanda yang berbeza."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan daripada teks rujukan sendiri bagi موضع السكون (ms. 35). يَلِدْ ialah مجزوم بـ«لم» وعلامة جزمه السكون — satu fi'il مضارع صحيح الآخر, ditandakan dengan cara lalai.",
+      "wordNotes": {
+        "112-3-w2": {
+          "conceptLabel": "مجزوم بالسكون",
+          "explanation": "يَلِدْ — مضارع صحيح الآخر, مجزوم بـ«لم» وعلامة جزمه السكون."
+        }
+      },
+      "translation": "Dia tiada beranak dan tidak pula diperanakkan."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ikhlas 112:3",
+      "question": "Ketik perkataan yang مجزوم بالسكون di sini.",
+      "correctFeedback": "Betul — يَلِدْ ialah مجزوم بـ«لم» وعلامة جزمه السكون, satu fi'il مضارع صحيح الآخر.",
+      "incorrectFeedback": "Tidak tepat — لَمْ ialah huruf جازم itu sendiri (مبني), bukan fi'il yang dipengaruhinya. Cari fi'il مضارع sejurus selepasnya.",
+      "wordNotes": {
+        "112-3-w1": {
+          "conceptLabel": "حرف جزم",
+          "explanation": "لَمْ — huruf جازم, مبني (ia حرف, maka بناء terpakai secara automatik — daripada Bahagian 2)."
+        },
+        "112-3-w2": {
+          "conceptLabel": "مجزوم بالسكون",
+          "explanation": "يَلِدْ — مضارع صحيح الآخر, مجزوم بـ«لم» وعلامة جزمه السكون."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "جزم, seperti خفض, adalah eksklusif kepada satu jenis perkataan.",
+        "explanation": "Betul — خفض khusus isim; جزم khusus fi'il (khususnya, مضارع)."
+      },
+      {
+        "id": "p2",
+        "prompt": "السكون menandakan جزم pada jenis fi'il مضارع yang manakah؟",
+        "explanation": "Betul — السكون ialah tanda lalai, bagi fi'il yang berakhir dengan konsonan yang kukuh.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "صحيح الآخر — berakhir kukuh"
+          },
+          {
+            "id": "b",
+            "labelEn": "معتل الآخر — berakhir lemah"
+          },
+          {
+            "id": "c",
+            "labelEn": "Kedua-duanya sama rata"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Bagaimanakah حذف حرف العلة menandakan جزم؟",
+        "explanation": "Betul — huruf akhir yang lemah (ا، و، ي) hanya tidak dapat membawa سكون yang dilafazkan, maka ia digugurkan sebaliknya.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Dengan menggugurkan huruf akhir yang lemah sepenuhnya"
+          },
+          {
+            "id": "b",
+            "labelEn": "Dengan menambah سكون"
+          },
+          {
+            "id": "c",
+            "labelEn": "Dengan menambah نون"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "يَلِدْ، يُولَدْ، dan يَكُن dalam Al-Ikhlas 3–4 kesemuanya مجزومة بالسكون.",
+        "explanation": "Betul — ketiga-tiganya berakhir dengan konsonan yang kukuh, dan ketiga-tiganya mengikuti huruf جازم (لم)."
+      }
+    ],
+    "quranChallenge": {
+      "question": "يَتَّقِ (أصله يَتَّقِي) mengikuti جازم مَن. ي akhirnya telah digugurkan. Tanda manakah yang menandakan جزم-nya؟",
+      "explanation": "Betul — يَتَّقِ ialah معتل الآخر (أصل-nya berakhir dengan ي), maka جزم ditandakan dengan menggugurkan huruf akhir yang lemah itu, tepat peraturan daripada pelajaran ini. (Petikan khusus ini adalah pilihan QURRA sendiri, menggambarkan peraturan daripada teks rujukan sendiri — lihat nota sumber pelajaran ini.)",
+      "translation": "Dan sesiapa yang bertakwa kepada Allah, Dia akan mengadakan jalan keluar baginya.",
+      "options": [
+        {
+          "id": "hadhf",
+          "labelEn": "الحذف — huruf yang digugurkan"
+        },
+        {
+          "id": "sukun"
+        }
+      ]
+    },
+    "summary": [
+      "جزم mempunyai dua tanda: السكون (الأصل), bagi fi'il مضارع صحيح الآخر — dan الحذف (نائب), bagi yang معتل الآخر.",
+      "الإخلاص:3–4 ialah petikan daripada teks rujukan sendiri bagi موضع السكون — لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن.",
+      "Keempat-empat keadaan kini lengkap: رفع (4 tanda), نصب (5 tanda), خفض (3 tanda), جزم (2 tanda) — 14 tanda secara keseluruhan.",
+      "Seterusnya: menggabungkan keseluruhan peta dalam satu pelajaran terakhir."
+    ],
+    "completion": {
+      "statement": "Keempat-empat keadaan, keempat belas tanda. Satu pelajaran lagi: peta yang lengkap."
+    }
+  },
+  "3.8": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 35, Mutammimat al-Ajurrumiyyah",
+      "detail": "Teks rujukan menutup bab ini dengan rumusan dua bahagiannya sendiri (مُجْمَلُ الْمُعْرَبَاتِ السَّابِقَةِ). Bahagian kedua bermula: جَمِيعُ الْمُعْرَبَاتِ مِنَ الْأَسْمَاءِ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ — tetapi ayat ini terputus di bahagian paling bawah muka surat 35 dan bersambung ke muka surat 36 yang tidak dibekalkan, maka kata-kata penuhnya tidak tersedia di sini. Namun tiada apa-apa yang tertinggal dari segi kandungan: setiap tanda dalam kedua-dua kategori teks rujukan sendiri (رفع/نصب/خفض yang ditandakan oleh حركات — tanda baris biasa — berbanding tanda ganti berhuruf: و/ا/ي/ن) telah pun diajar secara penuh, dengan petikan daripada teks rujukan, sepanjang Pelajaran 3.2–3.7. Pelajaran ini menggunakan pembahagian dua-hala teks rujukan sendiri sebagai rangka penyusun bagi rumusan tersebut."
+    },
+    "intro": {
+      "titleEn": "Peta yang Lengkap",
+      "statement": "Setiap keadaan, setiap tanda, satu peta — menggunakan rangka penutup teks rujukan sendiri."
+    },
+    "objective": [
+      "mengingat kembali keempat belas tanda merentasi empat keadaan الإعراب",
+      "menyatakan semula pembahagian dua-hala teks rujukan sendiri: مُعرَب بالحركات berbanding مُعرَب بالحروف",
+      "mengenali tanda manakah yang terpakai kepada sesuatu perkataan yang dikenali serta-merta"
+    ],
+    "concept": {
+      "definitionEn": "Setiap isim mu'rab termasuk dalam salah satu daripada dua jenis: satu yang ditandakan oleh tanda baris biasa, dan satu lagi yang ditandakan oleh huruf sebaliknya.",
+      "lead": "Itulah lensa akhir teks rujukan sendiri terhadap segala yang baru anda pelajari. Setiap tanda yang anda temui dalam Bahagian ini tersusun kemas ke dalam salah satu pihak."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ضمة، فتحة، كسرة، سكون",
+        "explanation": "Tanda lalai bagi setiap keadaan — زَيْدٌ، رِجَالٌ، الْمُؤْمِنَاتُ dan sepertinya semuanya tergolong di sini, tidak kira apa keadaan mereka."
+      },
+      {
+        "glossEn": "و، ا، ي، ن",
+        "explanation": "Tanda-tanda ganti — dikhaskan bagi satu senarai pendek dan dinamakan bagi bentuk-bentuk tertentu: المثنى، جمع المذكر السالم، جمع المؤنث السالم (sebahagiannya), الأسماء الستة، الأفعال الخمسة، والاسم الممنوع من الصرف."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "4 tanda",
+          "children": [
+            {
+              "en": "الأصل — مفرد، جمع تكسير، جمع مؤنث سالم، مضارع"
+            },
+            {
+              "en": "نائبة — جمع مذكر + أسماء ستة / مثنى / أفعال خمسة"
+            }
+          ]
+        },
+        {
+          "en": "5 tanda",
+          "children": [
+            {
+              "en": "الأصل — مفرد، جمع تكسير، مضارع"
+            },
+            {
+              "en": "نائبة — أسماء ستة / جمع مؤنث سالم / مثنى+جمع مذكر / أفعال خمسة"
+            }
+          ]
+        },
+        {
+          "en": "3 tanda — نوعان فقط",
+          "children": [
+            {
+              "en": "الأصل — مفرد، جمع تكسير، جمع مؤنث سالم"
+            },
+            {
+              "en": "نائبة — أسماء ستة+مثنى+جمع مذكر / ممنوع من الصرف"
+            }
+          ]
+        },
+        {
+          "en": "2 tanda — أفعال فقط",
+          "children": [
+            {
+              "en": "الأصل — صحيح الآخر"
+            },
+            {
+              "en": "نائب — معتل الآخر"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "peta yang lengkap"
+      }
+    },
+    "example": {
+      "kindLabel": "Satu perkataan, keempat-empat keadaan",
+      "translation": "مرفوع بالضمة  /  منصوب بالفتحة  /  مجرور بالكسرة",
+      "explanation": "Isim مفرد yang sama, tiga peranan, tiga daripada empat keadaan — setiap satu ditandakan بالحركات, tanda lalai. Inilah pihak paling mudah dalam pembahagian dua-hala teks rujukan.",
+      "contrast": {
+        "translation": "مرفوع بالواو  /  منصوب بالألف  /  مجرور بالياء",
+        "explanation": "الأسماء الستة, tiga keadaan yang sama — tetapi setiap satu ditandakan بالحروف sebaliknya. Satu kategori, tiga huruf yang berbeza, satu bagi setiap keadaan."
+      }
+    },
+    "quranExample": {
+      "notice": "Di sinilah Bahagian ini bermula, kembali pada Pelajaran 3.1 — dan kini anda boleh menyatakan sebabnya dengan tepat: kedua-duanya isim مفرد biasa, kedua-duanya مرفوعان, kedua-duanya يُعربان بالحركات, khususnya بالضمة الظاهرة. Keseluruhan peta, dalam dua perkataan.",
+      "translation": "Allah, tempat bergantung yang kekal."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Teks rujukan mengelompokkan setiap isim مُعرَب ke dalam tepat dua jenis: مُعرَب بالحركات dan مُعرَب بالحروف.",
+        "explanation": "Betul — rangka penutup teks rujukan sendiri bagi keseluruhan bab ini (ms. 35)."
+      },
+      {
+        "id": "p2",
+        "prompt": "Berapa banyak jumlah tanda yang dirangkumi oleh Bahagian ini, merentasi keempat-empat keadaan؟",
+        "explanation": "Betul — 4 (رفع) + 5 (نصب) + 3 (خفض) + 2 (جزم) = 14.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "14"
+          },
+          {
+            "id": "b",
+            "labelEn": "10"
+          },
+          {
+            "id": "c",
+            "labelEn": "4"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Kategori manakah yang مُعرَب بالحروف bagi KETIGA-TIGA keadaannya (رفع، نصب، خفض)؟",
+        "explanation": "Betul — و في الرفع، ا في النصب، ي في الخفض: الأسماء الستة menggunakan satu huruf bagi setiap keadaan yang mereka ambil.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "جزم dan خفض kedua-duanya tergolong secara eksklusif kepada satu jenis perkataan masing-masing.",
+        "explanation": "Betul — خفض khusus isim; جزم khusus fi'il. رفع dan نصب dikongsi oleh kedua-duanya."
+      },
+      {
+        "id": "p5",
+        "prompt": "جزم bagi fi'il المضارع ditandakan بالحركات atau بالحروف؟",
+        "explanation": "Betul — السكون tergolong dalam kumpulan حركات; hanya tanda gantinya (الحذف) berdiri berasingan, lebih hampir kepada pihak حروف dari segi konsep — pembahagian teks rujukan adalah khusus tentang ISIM, tetapi corak حركة/بديل yang sama turut berjalan merentasi الأفعال.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "بالحركات — السكون ialah tanda baris (atau ketiadaannya)"
+          },
+          {
+            "id": "b",
+            "labelEn": "بالحروف — sentiasa satu huruf"
+          },
+          {
+            "id": "c",
+            "labelEn": "Bukan kedua-duanya — fi'il berada di luar pembahagian ini"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "Empat belas tanda, empat keadaan, satu corak asas: satu tanda الأصل (tanda baris) ditambah tanda نائبة bagi bentuk perkataan yang tidak dapat membawanya.",
+      "Lensa akhir teks rujukan sendiri: setiap isim مُعرَب adalah sama ada مُعرَب بالحركات (kes biasa) atau مُعرَب بالحروف (satu senarai pendek dan dinamakan bagi bentuk-bentuk tertentu — المثنى، الجموع السالمة، الأسماء الستة، والممنوع من الصرف).",
+      "Kini anda memiliki keseluruhan sistem yang dijanjikan oleh Bahagian 2: bukan sekadar keadaan MANAKAH sesuatu perkataan berada, tetapi tepat bagaimana untuk MELIHATnya.",
+      "Apa yang masih di hadapan: peranan nahu MANAKAH yang meletakkan sesuatu perkataan ke dalam sesuatu keadaan pada mulanya (الفاعل، المفعول به، المبتدأ...) — itulah Bahagian 4 dan seterusnya."
+    ],
+    "completion": {
+      "statement": "Bahagian 3 selesai — anda kini dapat melihat setiap tanda i'rab, dan menyatakan sebab ia berada di situ."
+    }
+  }
+}

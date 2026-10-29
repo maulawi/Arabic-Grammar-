@@ -1,0 +1,1177 @@
+{
+  "7.1": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan pembukaan باب إعراب الأفعال (ms. 182), Mutammimat al-Ajurrumiyyah",
+      "detail": "تَقَدَّمَ أَنَّ الْفِعْلَ ثَلَاثَةُ أَنْوَاعٍ: مَاضٍ، وَأَمْرٌ، وَمُضَارِعٌ، وَأَنَّ الْمَاضِيَ وَالْأَمْرَ مَبْنِيَّانِ، وَأَنَّ الْمُعْرَبَ مِنَ الْأَفْعَالِ هُوَ الْمُضَارِعُ إِذَا لَمْ يَتَّصِلْ بِنُونِ الْإِنَاثِ، وَلَا بِنُونِ التَّوْكِيدِ الْمُبَاشِرَةِ لَهُ... فَالْإِعْرَابُ خَاصٌّ بِالْمُضَارِعِ، وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ فَيَنْصِبَهُ، أَوْ جَازِمٌ فَيَجْزِمَهُ (pembukaan bab, petikan langsung — ini ialah kenyataan pembukaan kitab sendiri bagi keseluruhan باب). Nombor muka surat itu sendiri tidak dapat dibaca sepenuhnya dalam imej yang dibekalkan, tetapi kedudukannya tepat sebelum ms. 183 yang jelas bernombor menjadikan ms. 182 hampir pasti."
+    },
+    "intro": {
+      "titleEn": "Apakah Fi'il Mu'rab?",
+      "statement": "Satu jenis fi'il membawa hampir keseluruhan beban إعراب. Bahagian ini tertumpu sepenuhnya kepada jenis itu."
+    },
+    "objective": [
+      "mengingat kembali daripada Bahagian 1 bahawa الفعل mempunyai tiga jenis, dan daripada Bahagian 2 bahawa hanya المضارع yang biasanya معرب",
+      "menyatakan syarat tepat yang ditetapkan oleh kitab untuk menentukan bila المضارع berhenti menjadi معرب",
+      "menyatakan model utama yang akan diulang sepanjang Bahagian ini: المضارع مرفوع أبدًا حتى يدخل عليه ناصب أو جازم"
+    ],
+    "concept": {
+      "definitionEn": "Anda sudah mengetahui perkara ini daripada Bahagian 2: الماضي dan الأمر sentiasa مبني; المضارع ialah satu-satunya jenis fi'il yang biasanya معرب. Kitab rujukan kini menambah kaedah utama bagi keseluruhan Bahagian ini: المضارع adalah مرفوع secara lalai, buat selama-lamanya — sehingga satu ناصب memasukinya dan menjadikannya منصوب, atau satu جازم memasukinya dan menjadikannya مجزوم.",
+      "lead": "رفع bukanlah satu pilihan antara tiga. Ia adalah keadaan rehat (lalai). نصب dan جزم hanya berlaku kerana sesuatu — iaitu عامل — masuk dan mengubahnya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Imbasan Bahagian 2",
+        "explanation": "Tiada إعراب yang pernah menyentuh mereka — hujung kalimahnya tetap, apa jua peranan yang dimainkannya dalam ayat."
+      },
+      {
+        "glossEn": "sehingga sesuatu mengubahnya",
+        "explanation": "يَكْتُبُ, dengan sendirinya, tanpa apa-apa sebelum ia: مرفوع. Itu bukan satu pilihan yang dibuat — ia hanya apa yang berlaku apabila belum ada عامل yang masuk."
+      },
+      {
+        "glossEn": "Pengecualian Pelajaran 2.7 sendiri, diaktifkan semula",
+        "explanation": "إِذَا لَمْ يَتَّصِلْ بِنُونِ الْإِنَاثِ، وَلَا بِنُونِ التَّوْكِيدِ الْمُبَاشِرَةِ لَهُ — sambungkan نون الإناث (وَالْوَالِدَاتُ يُرْضِعْنَ) atau نون التوكيد yang bersambung terus (لَنَسْفَعًا), maka المضارع akan menjadi مبني sebaliknya. Anda telah bertemu kedua-dua pengecualian ini sebelum ini, dalam Pelajaran 2.7."
+      },
+      {
+        "glossEn": "ناصب أو جازم",
+        "explanation": "Apabila ناصب masuk → المضارع menjadi منصوبًا. Apabila جازم masuk → المضارع menjadi مجزومًا. Setiap pelajaran seterusnya akan bertanya soalan yang sama: ما الذي دخل على هذا المضارع، وماذا فعل به؟"
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "الحالة الافتراضية",
+          "children": [
+            {
+              "en": "Pelajaran 7.2"
+            }
+          ]
+        },
+        {
+          "en": "دخل عليه ناصب",
+          "children": [
+            {
+              "en": "Pelajaran 7.3"
+            }
+          ]
+        },
+        {
+          "en": "دخل عليه جازم",
+          "children": [
+            {
+              "en": "Pelajaran 7.4–7.5"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "satu-satunya jenis fi'il yang معرب"
+      }
+    },
+    "example": {
+      "kindLabel": "Transformasi yang sentiasa diulang sepanjang Bahagian ini",
+      "translation": "dia menulis / sedang menulis — مرفوع",
+      "explanation": "Belum ada apa-apa yang masuk. يَكْتُبُ berada dalam keadaan lalainya: مرفوع, ditandai oleh الضمة الظاهرة — tepat seperti yang telah diajar oleh Bahagian 3 sebagai tanda lalai bagi رفع.",
+      "contrast": {
+        "translation": "dia tidak akan menulis — منصوب",
+        "explanation": "لن masuk — iaitu satu ناصب — dan يكتب berubah bentuk: يَكْتُبَ, منصوب بالفتحة. Fi'il yang sama, akar yang sama, عامل yang berbeza, حالة yang berbeza, علامة yang berbeza."
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "أي نوع من أنواع الفعل الثلاثة هو المعرب؟",
+        "explanation": "Betul — الماضي والأمر مبنيّان دائمًا؛ المضارع هو الوحيد الذي يكون معربًا.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "المضارع معرب دائمًا بلا استثناء.",
+        "explanation": "Tidak — إذا اتصل بنون الإناث أو بنون التوكيد المباشرة له، صار مبنيًا (Bahagian 2.7)."
+      },
+      {
+        "id": "p3",
+        "prompt": "بحسب كتابك، ما الحالة الإعرابية الافتراضية للمضارع قبل دخول أي عامل؟",
+        "explanation": "Betul — وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "ما الذي يحوّل يَكْتُبُ (مرفوع) إلى يَكْتُبَ (منصوب)؟",
+        "explanation": "Betul — العامل (هنا ناصب) هو ما يغيّر الحالة الإعرابية؛ لا شيء عشوائي في الإعراب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "من بين ماضٍ وأمر ومضارع، المضارع وحده هو المعرب — الماضي والأمر مبنيّان دائمًا.",
+      "المضارع مرفوع أبدًا حتى يدخل عليه ناصب فينصبه، أو جازم فيجزمه — كتابك نفسه.",
+      "الاستثناء الوحيد: اتصال نون الإناث أو نون التوكيد المباشرة يجعله مبنيًا (Bahagian 2.7).",
+      "النموذج المركزي لهذا الباب كله: العامل ← الحالة ← العلامة."
+    ],
+    "completion": {
+      "statement": "النموذج المركزي راسخ. التالي: رفع المضارع — الحالة الافتراضية نفسها."
+    }
+  },
+  "7.2": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 182 (kaedah), ms. 26 (Pelajaran 3.3, الأفعال الخمسة, diaktifkan semula), Mutammimat al-Ajurrumiyyah",
+      "detail": "وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ فَيَنْصِبَهُ، أَوْ جَازِمٌ فَيَجْزِمَهُ (ms. 182) menetapkan رفع sebagai keadaan lalai. Dua tandanya — الضمة (telah diajar dalam Pelajaran 3.2) dan ثبوت النون untuk الأفعال الخمسة (telah diajar dalam Pelajaran 3.3) — diaktifkan semula di sini, diterapkan khusus kepada keadaan lalai المضارع, bukan diajar semula dari awal."
+    },
+    "intro": {
+      "titleEn": "Raf' bagi Mudari'",
+      "statement": "Keadaan paling mudah untuk diterangkan: ia hanyalah apa yang berlaku apabila tiada apa-apa yang mengganggu."
+    },
+    "objective": [
+      "menyatakan sebab المضارع adalah مرفوع secara lalai — bukan satu kaedah untuk dihafal, tetapi ketiadaan عامل yang masuk",
+      "mengenal pasti الضمة الظاهرة sebagai tanda biasa رفع pada المضارع (Bahagian 3 diaktifkan semula)",
+      "mengenal pasti ثبوت النون sebagai tanda رفع pada الأفعال الخمسة (Bahagian 3.3 diaktifkan semula)"
+    ],
+    "concept": {
+      "definitionEn": "المضارع adalah مرفوع — buat selama-lamanya — sehingga satu ناصب atau جازم masuk. رفع bukanlah sesuatu yang berlaku KEPADA المضارع; ia hanyalah apa yang المضارع sudah pun menjadi, apabila dibiarkan begitu sahaja.",
+      "lead": "Anda sudah mengetahui tanda-tanda رفع daripada Bahagian 3 — الضمة الظاهرة, dan ثبوت النون untuk الأفعال الخمسة. Tiada apa-apa yang baharu untuk dipelajari di sini kecuali DI MANA ia digunakan: iaitu pada المضارع, apabila tiada عامل yang menyentuhnya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Pelajaran 3.2, diaktifkan semula",
+        "explanation": "يَكْتُبُ، يَذْهَبُ، يَعْلَمُ — satu fi'il مضارع صحيح الآخر, مرفوع بالضمة الظاهرة, tepat seperti yang telah diajar oleh Bahagian 3."
+      },
+      {
+        "glossEn": "Pelajaran 3.3, diaktifkan semula",
+        "explanation": "يَسْجُدَانِ — satu fi'il مضارع yang membawa kata ganti dwi, jamak-maskulin, atau 'awak' (feminin) (الأفعال الخمسة) adalah مرفوع بثبوت النون, bukan الضمة. Anda telah bertemu petikan ini sebelum ini dalam Pelajaran 3.3."
+      },
+      {
+        "glossEn": "daripada Pelajaran 7.1",
+        "explanation": "رفع bukanlah satu حالة yang memerlukan sebab. Ia adalah apa yang tinggal apabila tiada ناصب dan tiada جازم yang sampai kepada المضارع. Hanya نصب dan جزم yang memerlukan عامل untuk menjelaskannya — itulah sebenarnya tujuan Pelajaran 7.3–7.5."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "صحيح الآخر",
+          "note": "يَكْتُبُ"
+        },
+        {
+          "en": "الأفعال الخمسة",
+          "note": "يَسْجُدَانِ"
+        }
+      ],
+      "root": {
+        "en": "tiada عامل yang mengganggu"
+      }
+    },
+    "example": {
+      "kindLabel": "Tiga fi'il مضارع biasa, حالة lalai yang sama",
+      "translation": "dia pergi, dia menulis, dia tahu — semuanya مرفوع",
+      "explanation": "Tiga akar kata yang berbeza, corak hujung yang sama: الضمة الظاهرة. Belum ada apa-apa yang masuk ke dalam mana-mana ayat ini.",
+      "contrast": {
+        "translation": "mereka berdua sujud — مرفوع بثبوت النون",
+        "explanation": "Satu bentuk kalimah yang berbeza (الأفعال الخمسة, daripada Pelajaran 3.3) mengambil tanda رفع yang berbeza — tetapi ia masih حالة lalai yang SAMA, tiada apa-apa yang masuk untuk mengubahnya."
+      }
+    },
+    "quranExample": {
+      "notice": "Contoh pembukaan asal kitab ini untuk keseluruhan باب ini (ms. 182). نَعْبُدُ dan نَسْتَعِينُ kedua-duanya مضارع — dan kedua-duanya مرفوع بالضمة الظاهرة. Tiada ناصب, tiada جازم — hanya حالة lalai.",
+      "wordNotes": {
+        "1-5-w2": {
+          "conceptLabel": "مضارع مرفوع",
+          "explanation": "نَعْبُدُ — فعل مضارع, مرفوع بالضمة الظاهرة؛ لا عامل دخل عليه."
+        },
+        "1-5-w4": {
+          "conceptLabel": "مضارع مرفوع",
+          "explanation": "نَسْتَعِينُ — نفس الحالة: مضارع مرفوع بالضمة الظاهرة."
+        }
+      },
+      "translation": "Hanya Engkaulah yang kami sembah, dan hanya kepada Engkaulah kami memohon pertolongan."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Fatihah 1:5",
+      "question": "Ketik satu fi'il مضارع yang مرفوع di sini.",
+      "correctFeedback": "Betul — نَعْبُدُ ialah مضارع مرفوع بالضمة الظاهرة. (نَسْتَعِينُ selepasnya adalah perkara yang sama.)",
+      "incorrectFeedback": "Tidak tepat — إِيَّاكَ ialah kata ganti nama, bukan fi'il. Cari fi'il مضارع sejurus selepasnya.",
+      "wordNotes": {
+        "1-5-w1": {
+          "conceptLabel": "ضمير منفصل",
+          "explanation": "إِيَّاكَ — ضمير نصب منفصل، مفعول به مقدّم — bukan fi'il yang dimaksudkan dalam soalan ini."
+        },
+        "1-5-w2": {
+          "conceptLabel": "مضارع مرفوع",
+          "explanation": "نَعْبُدُ — فعل مضارع مرفوع بالضمة الظاهرة."
+        },
+        "1-5-w4": {
+          "conceptLabel": "مضارع مرفوع",
+          "explanation": "نَسْتَعِينُ — نفس الحالة: مرفوع بالضمة الظاهرة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "رفع هو حالة يحتاج المضارع فيها إلى عامل يدخل عليه.",
+        "explanation": "Tidak — رفع هو الحالة الافتراضية؛ النصب والجزم هما اللذان يحتاجان عاملًا."
+      },
+      {
+        "id": "p2",
+        "prompt": "ما علامة رفع المضارع الصحيح الآخر؟",
+        "explanation": "Betul — الضمة الظاهرة هي العلامة الأصلية لرفع المضارع.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "ما علامة رفع الأفعال الخمسة؟",
+        "explanation": "Betul — daripada Pelajaran 3.3: الأفعال الخمسة مرفوعة بثبوت النون، لا بالضمة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "نَعْبُدُ ونَسْتَعِينُ في الفاتحة:5 كلاهما مضارع مرفوع بالضمة الظاهرة.",
+        "explanation": "Betul — لا عامل دخل على أيٍّ منهما."
+      }
+    ],
+    "quranChallenge": {
+      "question": "يَسْجُدَانِ adalah مرفوع. Dengan tanda yang mana?",
+      "explanation": "Betul — يَسْجُدَانِ membawa kata ganti dwi (الأفعال الخمسة), jadi رفع ditandai بثبوت النون, tepat seperti yang diajar dalam Pelajaran 3.3.",
+      "translation": "Dan bintang-bintang serta pohon-pohon sujud.",
+      "options": [
+        {
+          "id": "nun",
+          "labelEn": "ثبوت النون — nun yang kekal bersambung"
+        },
+        {
+          "id": "damma"
+        }
+      ]
+    },
+    "summary": [
+      "رفع هو الحالة الافتراضية للمضارع — لا يحتاج عاملًا؛ هو ما يبقى حين لا يدخل شيء.",
+      "علامته الأصلية: الضمة الظاهرة (يَكْتُبُ). وعلامته للأفعال الخمسة: ثبوت النون (يَسْجُدَانِ) — كلاهما من Bahagian 3.",
+      "الفاتحة:5 — نَعْبُدُ ونَسْتَعِينُ، كتابك نفسه، مثالان على الحالة الافتراضية.",
+      "التالي: ما الذي يُخرج المضارع من هذه الحالة الافتراضية؟ — النواصب."
+    ],
+    "completion": {
+      "statement": "الحالة الافتراضية مفهومة. التالي: أول عامل يغيّرها — النواصب."
+    }
+  },
+  "7.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 183, Mutammimat al-Ajurrumiyyah",
+      "detail": "النَّوَاصِبُ الَّتِي تَنْصِبُهُ قِسْمَانِ: قِسْمٌ يَنْصِبُ بِنَفْسِهِ، وَقِسْمٌ يَنْصِبُ بِ«أَنْ» مُضْمَرَةً بَعْدَهُ، فَالْأَوَّلُ أَرْبَعَةٌ: «أَنْ» ... وَ«لَنْ» ... وَ«كَيْ» ... وَ«إِذَنْ» (ms. 183). Pelajaran ini hanya mengajar القسم الأول — empat نواصب yang menjadikan المضارع منصوب dengan sendirinya — dalam penggunaannya yang paling lalai/jelas. القسم الثاني (zarah-zarah yang menjadikan المضارع منصوب hanya melalui «أن» yang TERSEMBUNYI, ms. 184–189: لام الجحود، لام كي بلا لفظ اللام، حتى، فاء السببية، واو المعية، أو) merupakan bahan yang sememangnya lanjutan — setiap satu dengan syaratnya tersendiri, beberapa daripadanya dihujahkan hanya daripada shawāhid puisi dan bukan penggunaan biasa — dan sengaja tidak dibina dalam versi ini, dinyatakan dengan jujur dan bukan digugurkan secara senyap. Dua lagi nuansa di dalam القسم الأول turut dikecualikan atas sebab yang sama: «أن» yang didahului oleh عِلْم (di mana ia menjadi مخففة من الثقيلة dengan penguraian yang berbeza) dan yang didahului oleh ظَنّ (di mana kitab itu sendiri menyatakan dua bacaan yang sah, وجهان)."
+    },
+    "intro": {
+      "titleEn": "Nasab bagi Mudari'",
+      "statement": "Cara pertama المضارع meninggalkan حالة lalainya: satu ناصب masuk."
+    },
+    "objective": [
+      "menamakan empat نواصب yang menjadikan المضارع منصوب dengan sendirinya",
+      "mengenal pasti tanda lalai نصب, iaitu الفتحة, pada المضارع yang telah berubah",
+      "melihat rantaian penuh عامل → حالة → علامة pada satu fi'il"
+    ],
+    "concept": {
+      "definitionEn": "Zarah-zarah yang menyebabkan نصب terbahagi kepada dua jenis: yang menjadikan نصب dengan sendirinya, dan yang menjadikan نصب hanya melalui «أن» yang tersembunyi. Pelajaran ini merangkumi jenis pertama — empat zarah, setiap satu menyebabkan نصب dengan sendirinya: أن، لن، كي، إذن.",
+      "lead": "Model yang sama seperti Pelajaran 7.1: عامل masuk → حالة berubah → علامة muncul. Perhatikan ia berlaku empat kali, dengan empat نواصب yang berbeza."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "يُرِيدُ اللَّهُ أَنْ يُخَفِّفَ عَنكُمْ [النساء:28]",
+        "explanation": "ناصب yang paling biasa. يُخَفِّفَ — منصوب بالفتحة, selepas أنْ."
+      },
+      {
+        "glossEn": "لَن نَّبْرَحَ عَلَيْهِ عَاكِفِينَ [طه:91]",
+        "explanation": "نَبْرَحَ — منصوب بالفتحة, selepas لن. Digunakan untuk penafian masa depan yang tegas."
+      },
+      {
+        "glossEn": "لِّكَيْلَا تَأْسَوْا عَلَىٰ مَا فَاتَكُمْ [الحديد:23]",
+        "explanation": "كي المصدرية الناصبة, di sini didahului secara literal oleh لام (لِكَيْلَا = لِ + كَيْ + لَا). تَأْسَوْا — منصوب, dan oleh kerana ia من الأفعال الخمسة, علامة نصبه ialah حذف النون, bukan الفتحة (lebih lanjut dalam Pelajaran 7.6)."
+      },
+      {
+        "glossEn": "contoh kitab itu sendiri (bukan daripada al-Quran)",
+        "explanation": "أُكْرِمَكَ، إِذَنْ لَا أُخَيِّبَكَ (\"Aku akan memuliakanmu — kalau begitu, aku tidak akan mengecewakanmu\") — ilustrasi asal kitab ini (ms. 184), digunakan apabila إذن membuka ayat jawapan dan fi'il selepasnya merujuk kepada masa depan. Tiada petikan al-Quran bagi contoh ini terdapat dalam muka surat yang dibekalkan, jadi ia diajar dengan contoh asal kitab dan bukan gantian al-Quran yang dipaksakan."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "النساء:28"
+        },
+        {
+          "en": "طه:91"
+        },
+        {
+          "en": "الحديد:23"
+        },
+        {
+          "en": "contoh kitab itu sendiri"
+        }
+      ],
+      "root": {
+        "en": "دخل ناصب"
+      }
+    },
+    "example": {
+      "kindLabel": "Model utama, dengan لن sebagai ناصب",
+      "translation": "dia menulis — مرفوع",
+      "explanation": "حالة lalai daripada Pelajaran 7.2: tiada عامل, الضمة الظاهرة.",
+      "contrast": {
+        "translation": "dia tidak akan menulis — منصوب",
+        "explanation": "لن masuk: satu ناصب. يكتب → يَكْتُبَ. العامل (لن) ← الحالة (نصب) ← العلامة (الفتحة)."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan asal kitab ini untuk «لن» (ms. 183). نَّبْرَحَ mengikuti لن secara terus — منصوب بالفتحة. لن ialah عامل; فتحة pada نبرح ialah علامة yang ditinggalkannya.",
+      "wordNotes": {
+        "20-91-w3": {
+          "conceptLabel": "مضارع منصوب",
+          "explanation": "نَّبْرَحَ — فعل مضارع منصوب بـ«لن» وعلامة نصبه الفتحة."
+        }
+      },
+      "translation": "Mereka berkata, \"Kami tidak akan berhenti setia menyembahnya.\""
+    },
+    "noticeInteraction": {
+      "promptContext": "Taha 20:91",
+      "question": "Ketik fi'il مضارع yang telah dijadikan نصب oleh لن.",
+      "correctFeedback": "Betul — نَّبْرَحَ ialah منصوب بالفتحة, sejurus selepas لن.",
+      "incorrectFeedback": "Tidak tepat — لن ialah ناصب itu sendiri (مبني, iaitu satu حرف). Cari fi'il مضارع sejurus selepasnya.",
+      "wordNotes": {
+        "20-91-w2": {
+          "conceptLabel": "حرف ناصب",
+          "explanation": "لَن — حرف نصب مبني، يدخل على المضارع فينصبه."
+        },
+        "20-91-w3": {
+          "conceptLabel": "مضارع منصوب",
+          "explanation": "نَّبْرَحَ — منصوب بـ«لن»، علامة نصبه الفتحة."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "كم عدد النواصب التي تنصب المضارع بنفسها (بحسب هذا الدرس)؟",
+        "explanation": "Betul — أنْ، لنْ، كيْ، إذنْ. (كتابك يذكر طريقة ثانية — بإضمار «أن» — متقدمة، خارج نطاق هذا الدرس.)",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "﴿قَالُوا لَن نَّبْرَحَ عَلَيْهِ عَاكِفِينَ﴾ — ما علامة نصب نَّبْرَحَ؟",
+        "explanation": "Betul — نَّبْرَحَ صحيح الآخر، فعلامة نصبه الفتحة الظاهرة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "جميع النواصب الأربعة تعمل بنفس القوة في كل سياق، بلا أي شرط.",
+        "explanation": "Tidak — كتابك نفسه يذكر شروطًا لبعضها (مثل «أنْ» إذا لم تُسبق بعلمٍ أو ظنٍّ) — هذا الدرس اقتصر على الاستخدام الأوضح لكل أداة."
+      },
+      {
+        "id": "p4",
+        "prompt": "﴿لِّكَيْلَا تَأْسَوْا عَلَىٰ مَا فَاتَكُمْ﴾ — ما الناصب هنا؟",
+        "explanation": "Betul — كي المصدرية الناصبة، مسبوقة هنا باللام لفظًا (لِكَيْلَا).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "يُخَفِّفَ mengikuti أنْ. Apakah حالة dan tanda yang diambilnya?",
+      "explanation": "Betul — أنْ ناصب، فـ يُخَفِّفَ منصوب بالفتحة الظاهرة. Ini ialah petikan asal kitab ini untuk «أن» (ms. 183).",
+      "translation": "Allah mahu meringankan (bebanan) untuk kamu.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "أربعة نواصب تنصب المضارع بأنفسها: أنْ، لنْ، كيْ، إذنْ — كلها من ms. 183 من كتابك.",
+      "علامة النصب الافتراضية: الفتحة الظاهرة (طه:91 — نَّبْرَحَ).",
+      "العامل (الناصب) ← الحالة (نصب) ← العلامة (فتحة) — نفس النموذج المركزي من Pelajaran 7.1.",
+      "لم يُبنَ في هذا الدرس: النواصب التي تعمل بإضمار «أن» (قسمٌ ثانٍ متقدّم) — موثّق في ملاحظة المصدر."
+    ],
+    "completion": {
+      "statement": "أول عامل مفهوم. التالي: الجوازم — العامل الذي يجزم المضارع."
+    }
+  },
+  "7.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 190–192, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَالجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ نَوْعَانِ: جَازِمٌ لِفِعْلٍ وَاحِدٍ، وَجَازِمٌ لِفِعْلَيْنِ. فَالْأَوَّلُ سَبْعَةٌ (ms. 190–192). Pelajaran ini merangkumi jenis pertama — جوازم satu fi'il — mengajar enam daripada tujuh yang dinyatakan kitab secara terus: لم، لمّا، ألم، ألمّا، لام الأمر والدعاء، لا الناهية والدعائية. Yang ketujuh (الطلب إذا سقطت الفاء منه وقُصد به الجزاء, ms. 192) merupakan binaan yang sememangnya lanjutan — satu klausa arahan yang dibaca sebagai syarat tersirat — dan dinyatakan di sini dan bukan dibina, selaras dengan dasar tetap Bahagian ini untuk tidak memperluas kepada pengecualian lanjutan. ألم dan ألمّا ialah entri senarai berasingan kitab itu sendiri (الهمزة + لم / لمّا), diajar di sini sebagai variasi ringkas bagi لم/لمّا dan bukan latihan berasingan sepenuhnya, bagi mengelakkan pengulangan kesan jazam yang sama."
+    },
+    "intro": {
+      "titleEn": "Jazam bagi Mudari': Jawazim Satu Fi'il",
+      "statement": "Cara kedua المضارع meninggalkan حالة lalainya: satu جازم masuk."
+    },
+    "objective": [
+      "menamakan لم، لمّا، ألم/ألمّا، لام الأمر, dan لا الناهية sebagai جوازم yang bertindak ke atas satu fi'il مضارع",
+      "mengenal pasti السكون sebagai tanda lalai جزم — mengaktifkan semula Pelajaran 3.7",
+      "membezakan لم daripada لمّا, dan لام الأمر daripada لا الناهية, berdasarkan kesan setiap satu terhadap makna"
+    ],
+    "concept": {
+      "definitionEn": "جوازم berjumlah lapan belas kesemuanya, terbahagi kepada dua jenis: yang menjadikan جزم satu fi'il, dan yang menjadikan جزم dua fi'il (kumpulan شرط — Pelajaran 7.5). Pelajaran ini merangkumi jenis satu-fi'il.",
+      "lead": "Rantaian yang sama sekali lagi: عامل (kali ini satu جازم) masuk → المضارع menjadi مجزومًا → satu tanda muncul. Anda telah bertemu salah satu tanda ini dalam Pelajaran 3.7 — السكون."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "لَمْ يَلِدْ وَلَمْ يُولَدْ [الإخلاص:3]",
+        "explanation": "Menafikan satu perbuatan yang telah selesai — \"tidak berlaku.\" يَلِدْ، يُولَدْ — مجزومان بالسكون. Sudah menjadi petikan asal kitab ini, daripada Pelajaran 3.7."
+      },
+      {
+        "glossEn": "لَمَّا يَقْضِ مَا أَمَرَهُ [عبس:23]",
+        "explanation": "Berbeza daripada لم, لمّا membawa maksud perbuatan yang dinafikan masih dijangkakan — \"belum berlaku LAGI.\" يَقْضِ — أصله يَقْضِي؛ مجزوم بحذف حرف العلة (معتل الآخر — lebih lanjut dalam Pelajaran 7.6)."
+      },
+      {
+        "glossEn": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ [الشرح:1]",
+        "explanation": "Kitab ini mengira kedua-duanya sebagai dua lagi entri senarai: الهمزة (awalan tanda soal) yang disambungkan kepada لم atau لمّا. نَشْرَحْ — مجزوم بالسكون, tepat seperti لم biasa — الهمزة hanya menambah soalan retorik, ia tidak mengubah جزم."
+      },
+      {
+        "glossEn": "لِيُنفِقْ ذُو سَعَةٍ [الطلاق:7]",
+        "explanation": "لام الأمر menukarkan المضارع daripada إخبار (menyatakan) kepada طلب (meminta/memerintah). يُنفِقْ — مجزوم بالسكون."
+      },
+      {
+        "glossEn": "لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا [التوبة:40]",
+        "explanation": "لا الناهية menjadikan المضارع satu larangan. تَحْزَنْ — مجزوم بالسكون. (لا yang sama turut berfungsi sebagai doa/permohonan — لا تؤاخذنا — kesan yang sama.)"
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "الإخلاص:3"
+        },
+        {
+          "en": "عبس:23"
+        },
+        {
+          "en": "الشرح:1"
+        },
+        {
+          "en": "الطلاق:7"
+        },
+        {
+          "en": "التوبة:40"
+        },
+        {
+          "en": "tidak dibina — lanjutan, lihat nota sumber"
+        }
+      ],
+      "root": {
+        "en": "7 بحسب كتابك"
+      }
+    },
+    "example": {
+      "kindLabel": "Model utama, dengan لم sebagai جازم",
+      "translation": "dia menulis — مرفوع",
+      "explanation": "حالة lalai, tidak berubah — belum ada عامل yang masuk.",
+      "contrast": {
+        "translation": "dia tidak menulis — مجزوم",
+        "explanation": "لم masuk: satu جازم. يكتب → يَكْتُبْ. العامل (لم) ← الحالة (جزم) ← العلامة (السكون) — tanda Pelajaran 3.7, kini dikaitkan dengan عامل-nya."
+      }
+    },
+    "quranExample": {
+      "notice": "أَلَمْ = الهمزة (soalan) + لم. نَشْرَحْ sejurus selepasnya adalah مجزوم بالسكون — kesan yang sama tepat seperti لم biasa, hanya diungkapkan sebagai soalan retorik.",
+      "wordNotes": {
+        "94-1-w2": {
+          "conceptLabel": "مضارع مجزوم",
+          "explanation": "نَشْرَحْ — فعل مضارع مجزوم بـ«ألم» وعلامة جزمه السكون."
+        }
+      },
+      "translation": "Bukankah Kami telah melapangkan dadamu, wahai Muhammad?"
+    },
+    "noticeInteraction": {
+      "promptContext": "Ash-Sharh 94:1",
+      "question": "Ketik fi'il مضارع yang telah dijadikan جزم oleh ألم.",
+      "correctFeedback": "Betul — نَشْرَحْ ialah مجزوم بالسكون, sejurus selepas ألم.",
+      "incorrectFeedback": "Tidak tepat — أَلَمْ ialah جازم itu sendiri (مبني — الهمزة + لم). Cari fi'il مضارع sejurus selepasnya.",
+      "wordNotes": {
+        "94-1-w1": {
+          "conceptLabel": "حرف جزم + استفهام",
+          "explanation": "أَلَمْ — الهمزة للاستفهام + لم الجازمة، مبني."
+        },
+        "94-1-w2": {
+          "conceptLabel": "مضارع مجزوم",
+          "explanation": "نَشْرَحْ — مجزوم بـ«ألم»، علامة جزمه السكون."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ما الفرق الأساسي بين لم ولمّا؟",
+        "explanation": "Betul — لمّا تفيد استمرار النفي إلى الآن؛ لم تنفي مجرد الماضي.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "أي أداة تحوّل المضارع من الإخبار إلى الطلب (الأمر)؟",
+        "explanation": "Betul — لام الأمر: يُطلب بها الفعل، فتقلبه من الإخبار إلى الطلب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "لا الناهية تعني \"لا تفعل\" — نهيًا عن الفعل.",
+        "explanation": "Betul — لا تَحْزَنْ = jangan bersedih, نهي صريح."
+      },
+      {
+        "id": "p4",
+        "prompt": "علامة جزم المضارع الصحيح الآخر؟",
+        "explanation": "Betul — السكون هو الأصل في علامتي الجزم (Pelajaran 3.7).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "تَحْزَنْ mengikuti لا الناهية. Apakah حالة dan tanda yang diambilnya?",
+      "explanation": "Betul — لا الناهية جازمة، فـ تَحْزَنْ مجزوم بالسكون — petikan asal kitab ini (ms. 192).",
+      "translation": "(Ingatlah) ketika dia berkata kepada sahabatnya, \"Janganlah engkau bersedih, sesungguhnya Allah bersama kita.\"",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "الجوازم لفعل واحد (من كتابك): لم، لمّا، ألم، ألمّا، لام الأمر، لا الناهية — وسابع متقدّم (الطلب بسقوط الفاء) موثّق لا مبني.",
+      "علامة الجزم الافتراضية: السكون (الشرح:1 — نَشْرَحْ)، كما في Pelajaran 3.7.",
+      "لم تنفي الماضي؛ لمّا تنفيه مع استمرار التوقع؛ لام الأمر تطلب؛ لا الناهية تنهى.",
+      "التالي: الجوازم التي تجزم فعلين معًا — أدوات الشرط."
+    ],
+    "completion": {
+      "statement": "ستة من سبعة مفهومة. التالي: الجازم من نوع مختلف تمامًا — ما يجزم فعلين."
+    }
+  },
+  "7.5": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 193–198, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَالثَّانِي – وَهُوَ مَا يَجْزِمُ فِعْلَيْنِ – أَحَدَ عَشَرَ (ms. 193); rumusan penutup pada ms. 198 mengesahkan: وَهَذِهِ الأَدَوَاتُ الإِحْدَى عَشَرَ كُلُّهَا أَسْمَاءٌ، إِلَّا «إِنْ» وَ«إِذْمَا»، فَإِنَّهُمَا حَرْفَانِ. Pelajaran ini mengajar secara mendalam empat daripadanya dengan petikan al-Quran yang jelas daripada muka surat yang dibekalkan (إنْ، ما، مَنْ، أينَ) dan menyenaraikan selebihnya mengikut nama dalam peta konsep tanpa latihan individu, memandangkan kebanyakan contoh yang diberikan oleh kitab adalah shawāhid puisi dan bukan daripada al-Quran. Satu jurang yang dinyatakan secara jujur: rumusan itu menamakan 11 alat — 2 حروف (إنْ، إذما) + 9 أسماء — tetapi muka surat yang dibekalkan hanya mengandungi 8 أسماء (ما، مَنْ، مهما، أيّ، متى، أيّان، أين، أنّى). اسم ke-9 yang hilang hampir pasti terdapat pada ms. 197, satu muka surat yang tidak disertakan dalam bahan yang dibekalkan — ia tidak diteka atau diisi daripada pengetahuan luar, selaras dengan disiplin mengutamakan sumber projek ini."
+    },
+    "intro": {
+      "titleEn": "Jazam bagi Mudari': Jawazim Bersyarat",
+      "statement": "Satu bentuk جازم yang sama sekali berbeza: yang bukan sahaja memberi kesan kepada satu fi'il — tetapi menghubungkan dua daripadanya."
+    },
+    "objective": [
+      "menamakan فعل الشرط dan جواب الشرط/الجزاء, dan menyatakan bahawa KEDUA-DUANYA adalah مجزومان",
+      "mengenal pasti إنْ، ما، مَنْ, dan أينَ sebagai أدوات شرط جازمة, setiap satu dengan contoh al-Quran yang dipetik daripada kitab",
+      "membezakan إنْ الشرطية (pelajaran ini) daripada إنّ الناسخة (Bahagian 6) — ejaan yang sama dalam bahasa Inggeris, tetapi zarah yang sama sekali berbeza"
+    ],
+    "concept": {
+      "definitionEn": "Jenis kedua جازم ini tidak bertindak ke atas satu fi'il sahaja — ia menghubungkan dua: فعل الشرط (syarat) dan جواب الشرط / الجزاء (hasil). Kedua-dua fi'il adalah مجزومان, oleh أداة yang SAMA.",
+      "lead": "إِن يَشَأْ يُذْهِبْكُمْ — satu أداة (إنْ), dua fi'il مجزومان (يَشَأْ، يُذْهِبْكُمْ), satu hubungan sebab-akibat."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "إِن يَشَأْ يُذْهِبْكُمْ [النساء:133]",
+        "explanation": "يَشَأْ (فعل الشرط) ويُذْهِبْكُمْ (جواب الشرط/الجزاء) — كلاهما مجزوم بإنْ. Berhati-hati: إنْ ini (سكون, شرطية) adalah zarah yang sama sekali berbeza daripada إنّ (شدّة, daripada النواسخ Bahagian 6) — ejaan yang sama dalam bahasa Inggeris, tiada persamaan lain."
+      },
+      {
+        "glossEn": "وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللَّهُ [البقرة:197]",
+        "explanation": "تَفْعَلُوا (الشرط) ويَعْلَمْهُ (الجزاء) — kedua-duanya مجزومان. تَفْعَلُوا juga من الأفعال الخمسة — tanda جزم-nya ditunjukkan sebagai حذف النون, bukan سكون (Pelajaran 7.6)."
+      },
+      {
+        "glossEn": "مَن يَعْمَلْ سُوءًا يُجْزَ بِهِ [النساء:123]",
+        "explanation": "يَعْمَلْ (الشرط) ويُجْزَ (الجزاء — معتل الآخر, tanda جزم-nya ialah حذف حرف العلة). Corak dua-fi'il yang sama, أداة ketiga."
+      },
+      {
+        "glossEn": "أَيْنَمَا تَكُونُوا يُدْرِككُّمُ الْمَوْتُ [النساء:78]",
+        "explanation": "تَكُونُوا (الشرط، من الأفعال الخمسة) ويُدْرِككُّمُ (الجزاء). Satu أداة tempat, dengan sifat جزم yang sama seperti yang lain."
+      },
+      {
+        "glossEn": "مهما، إذما، أيّ، متى، أيّان، أنّى",
+        "explanation": "Kitab ini mengira sebelas kesemuanya — enam ini melengkapkan senarai tetapi kebanyakannya diilustrasikan dengan puisi dan bukan petikan al-Quran dalam muka surat yang dibekalkan, jadi ia dinamakan di sini dan bukan dilatih secara individu. (Lihat nota sumber pelajaran ini untuk satu lagi jurang yang didedahkan secara jujur.)"
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "ليست أسماء",
+          "children": [
+            {
+              "en": "النساء:133"
+            },
+            {
+              "en": "tidak dilatih secara individu"
+            }
+          ]
+        },
+        {
+          "en": "8 مؤكدة من المصدر + فجوة واحدة",
+          "children": [
+            {
+              "en": "البقرة:197"
+            },
+            {
+              "en": "النساء:123"
+            },
+            {
+              "en": "النساء:78"
+            },
+            {
+              "en": "dinamakan, tidak dilatih"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "11 بحسب كتابك"
+      }
+    },
+    "example": {
+      "kindLabel": "Dua fi'il, satu أداة, satu جزم",
+      "translation": "Jika Dia menghendaki, Dia akan membinasakan kamu",
+      "explanation": "إنْ masuk sekali, tetapi sampai kepada DUA fi'il: يَشَأْ (فعل الشرط) dan يُذْهِبْكُمْ (جواب الشرط). Kedua-duanya مجزومان بإنْ — أداة yang sama menyebabkan جزم dua kali.",
+      "contrast": {
+        "translation": "(tanpa إنْ — kedua-duanya hanya مرفوعان)",
+        "explanation": "Buang إنْ, dan kedua-dua fi'il kembali kepada رفع, حالة lalai mereka. Satu أداة, yang masuk sekali, bertanggungjawab terhadap kedua-dua مجزومين itu."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan pertama asal kitab ini untuk «إنْ» (ms. 193). يَشَأْ ialah فعل الشرط; يُذْهِبْكُمْ ialah جوابه. Kedua-duanya مجزومان — oleh إنْ yang sama.",
+      "wordNotes": {
+        "4-133-w2": {
+          "conceptLabel": "فعل الشرط، مجزوم",
+          "explanation": "يَشَأْ — فعل الشرط، مجزوم بإنْ وعلامة جزمه السكون."
+        },
+        "4-133-w3": {
+          "conceptLabel": "جواب الشرط، مجزوم",
+          "explanation": "يُذْهِبْكُمْ — جواب الشرط/الجزاء، مجزوم بإنْ أيضًا."
+        }
+      },
+      "translation": "Jika Dia menghendaki, Dia boleh membinasakan kamu, wahai manusia."
+    },
+    "noticeInteraction": {
+      "promptContext": "An-Nisa 4:133",
+      "question": "Ketik جواب الشرط — fi'il yang menjadi HASIL, bukan syarat.",
+      "correctFeedback": "Betul — يُذْهِبْكُمْ ialah جواب الشرط (hasil/جزاء). يَشَأْ sejurus sebelumnya ialah فعل الشرط (syarat) — kedua-duanya مجزومان, tetapi memainkan peranan yang berbeza.",
+      "incorrectFeedback": "Tidak tepat — يَشَأْ ialah فعل الشرط (syarat itu sendiri). Hasil/جزاء datang sejurus selepasnya.",
+      "wordNotes": {
+        "4-133-w1": {
+          "conceptLabel": "أداة شرط جازمة",
+          "explanation": "إِنْ — حرف شرط جازم، يجزم فعلين."
+        },
+        "4-133-w2": {
+          "conceptLabel": "فعل الشرط",
+          "explanation": "يَشَأْ — فعل الشرط، مجزوم."
+        },
+        "4-133-w3": {
+          "conceptLabel": "جواب الشرط",
+          "explanation": "يُذْهِبْكُمْ — جواب الشرط/الجزاء، مجزوم."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "أدوات الشرط الجازمة تجزم فعلًا واحدًا فقط، كما تفعل لم.",
+        "explanation": "Tidak — هذا النوع من الجوازم يجزم فعلين: فعل الشرط وجوابه/جزاءه."
+      },
+      {
+        "id": "p2",
+        "prompt": "ماذا يسمى الفعل الأول بعد أداة الشرط؟",
+        "explanation": "Betul — الفعل الأول: فعل الشرط. الثاني: جواب وجزاء.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "إنْ (الشرطية الجازمة) وإنّ (الناسخة من Bahagian 6) — ما العلاقة بينهما؟",
+        "explanation": "Betul — إنْ (سكون) شرطية جازمة تدخل على الفعل؛ إنّ (شدّة) ناسخة تدخل على الجملة الاسمية. أداتان مختلفتان كليًا.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "في ﴿مَن يَعْمَلْ سُوءًا يُجْزَ بِهِ﴾، كل من يَعْمَلْ ويُجْزَ مجزوم.",
+        "explanation": "Betul — يَعْمَلْ فعل الشرط، يُجْزَ جوابه — كلاهما مجزوم بـ«مَن»."
+      }
+    ],
+    "quranChallenge": {
+      "question": "يُجْزَ (asalnya يُجْزَى) ialah جواب الشرط. Huruf lemah terakhirnya telah digugurkan. Apakah tanda yang menandakan keadaan جزم ini?",
+      "explanation": "Betul — يُجْزَ adalah معتل الآخر (أصله يُجْزَى), jadi جزم ditandai بحذف حرف العلة, kaedah yang sama seperti Pelajaran 3.7 — lebih lanjut dalam Pelajaran 7.6.",
+      "translation": "Sesiapa yang melakukan kejahatan, akan dibalas dengannya.",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "حذف حرف العلة — huruf lemah yang digugurkan"
+        },
+        {
+          "id": "b"
+        }
+      ]
+    },
+    "summary": [
+      "أدوات الشرط الجازمة تجزم فعلين: فعل الشرط وجوابه/جزاءه — نوع مختلف تمامًا عن الجوازم لفعل واحد.",
+      "أربع أدوات مُدرَّسة بمثال قرآني من كتابك: إنْ (النساء:133)، ما (البقرة:197)، مَنْ (النساء:123)، أينَ (النساء:78).",
+      "إنْ الشرطية ليست إنّ الناسخة — أداتان مختلفتان، رغم تشابه الاسم بالإنجليزية.",
+      "11 أداة إجمالًا بحسب كتابك؛ 8 أسماء منها مؤكدة من الصفحات المتوفرة، والتاسعة موثّقة كفجوة لا كتخمين."
+    ],
+    "completion": {
+      "statement": "النصب والجزم مفهومان بعواملهما. التالي: علامتان خاصتان تتغيران عبر الحالات الثلاث كلها."
+    }
+  },
+  "7.6": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 26 (Pelajaran 3.3, diaktifkan semula), ms. 35 (Pelajaran 3.7, diaktifkan semula), serta petikan نواصب/جوازم daripada ms. 183, 193, Mutammimat al-Ajurrumiyyah",
+      "detail": "Setiap bahagian pelajaran ini dipetik secara berasingan daripada kitab — نيابة النون في الفعل المضارع...الأفعال الخمسة (ms. 26), علامتا الجزم: السكون والحذف (ms. 35) — tetapi susunan bersebelahan merentasi ketiga-tiga حالة (رفع/نصب/جزم) adalah struktur penyusunan QURRA sendiri, menggabungkan petikan yang disampaikan kitab secara berasingan sepanjang bab, pendekatan yang sama digunakan untuk perbandingan كان/إنّ dalam Pelajaran 6.5."
+    },
+    "intro": {
+      "titleEn": "Al-Af'al al-Khamsah dan Fi'il Mu'tal al-Akhir",
+      "statement": "Dua bentuk kalimah khas yang tidak mengikut tanda-tanda biasa — dan terus muncul semula merentasi setiap حالة yang baru anda pelajari."
+    },
+    "objective": [
+      "menjejaki tanda الأفعال الخمسة merentasi ketiga-tiga حالة: ثبوت النون (رفع) → حذف النون (نصب/جزم)",
+      "menjejaki tanda جزم bagi معتل الآخر — حذف حرف العلة — mengaktifkan semula Pelajaran 3.7",
+      "mengenal pasti kedua-dua corak ini di dalam petikan al-Quran sebenar yang telah ditemui dalam Bahagian ini"
+    ],
+    "concept": {
+      "definitionEn": "Anda telah bertemu kedua-dua tanda ini secara berasingan — ثبوت النون dalam Pelajaran 3.3, حذف حرف العلة dalam Pelajaran 3.7. Pelajaran ini menggunakannya secara khusus merentasi نصب dan جزم, di mana ia bertindak dengan cara yang belum ditunjukkan oleh Bahagian 3.",
+      "lead": "الأفعال الخمسة tidak pernah mengambil الفتحة atau السكون langsung — رفع، نصب، وجزم kesemuanya ditandai oleh sama ada ن kekal atau hilang. Fi'il mu'tal al-akhir mengikut نصب dan رفع biasa — tetapi apabila جزم masuk, huruf akhirnya hanya hilang begitu sahaja."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "وَالنَّجْمُ وَالشَّجَرُ يَسْجُدَانِ [الرحمن:6]",
+        "explanation": "Tiada عامل yang masuk — يَسْجُدَانِ kekal مرفوعًا, dan رفع ditunjukkan sebagai ن yang kekal bersambung. Petikan asal Pelajaran 3.3."
+      },
+      {
+        "glossEn": "لِّكَيْلَا تَأْسَوْا [الحديد:23] · وَمَا تَفْعَلُوا [البقرة:197]",
+        "explanation": "Sebaik sahaja satu ناصب (كي) atau جازم (ما) masuk, ن hanya DIGUGURKAN sebaliknya — تَأْسَوْا، تَفْعَلُوا. Kategori fi'il yang sama, kaedah asas yang sama, sama ada نصب atau جزم yang masuk: النون akan hilang."
+      },
+      {
+        "glossEn": "لَمَّا يَقْضِ مَا أَمَرَهُ [عبس:23] · وَمَن يَتَّقِ اللَّهَ [الطلاق:2]",
+        "explanation": "Mengaktifkan semula Pelajaran 3.7 dengan tepat: satu المضارع yang berakhir dengan ا، و، atau ي tidak boleh membawa سكون yang disebut, jadi جزم menggugurkan huruf lemah akhir itu sebaliknya — يَقْضِ (أصله يَقْضِي)، يَتَّقِ (أصله يَتَّقِي)."
+      },
+      {
+        "glossEn": "nota skop",
+        "explanation": "Fi'il mu'tal al-akhir turut mengambil رفع dan نصب (dengan فتحة/ضمة مُقدَّرة — \"anggaran\" dan bukan disebut secara nyata), tetapi tiada petikan al-Quran yang jelas bagi gabungan khusus itu terdapat dalam muka surat yang dibekalkan untuk Bahagian ini, jadi tiada satu pun dipaksakan di sini."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "ثبوت / حذف النون",
+          "children": [
+            {
+              "en": "الرحمن:6"
+            },
+            {
+              "en": "الحديد:23"
+            },
+            {
+              "en": "البقرة:197"
+            }
+          ]
+        },
+        {
+          "en": "حذف حرف العلة عند الجزم فقط",
+          "children": [
+            {
+              "en": "يَقْضِ"
+            },
+            {
+              "en": "يَتَّقِ"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "tanda-tanda yang berubah mengikut حالة"
+      }
+    },
+    "example": {
+      "kindLabel": "الأفعال الخمسة: pasangan tanda yang sama, dua حالة yang berbeza",
+      "translation": "mereka berdua sujud — مرفوع بثبوت النون",
+      "explanation": "Tiada عامل yang masuk. النون ثابتة — ذلك وحده هو علامة الرفع هنا.",
+      "contrast": {
+        "translation": "(supaya) kamu bersedih — منصوب بحذف النون",
+        "explanation": "كي دخلت كناصب (الحديد:23). نفس شكل الفعل (الأفعال الخمسة)، لكن الآن النون غابت — وذلك هو علامة النصب."
+      }
+    },
+    "quranExample": {
+      "notice": "Petikan yang sama daripada Pelajaran 3.3, kini diletakkan secara jelas bersebelahan dengan padanan نصب/جزم-nya (تَأْسَوْا، تَفْعَلُوا) supaya keseluruhan perbandingan رفع ↔ نصب/جزم dapat dilihat di satu tempat.",
+      "wordNotes": {
+        "55-6-w3": {
+          "conceptLabel": "الأفعال الخمسة، مرفوع",
+          "explanation": "يَسْجُدَانِ — مرفوع بثبوت النون؛ لو دخل عليه ناصب أو جازم، لحُذفت النون بدلًا من ذلك."
+        }
+      },
+      "translation": "Dan bintang-bintang serta pohon-pohon sujud."
+    },
+    "noticeInteraction": {
+      "promptContext": "Ar-Rahman 55:6",
+      "question": "Ketik fi'il الأفعال الخمسة di sini.",
+      "correctFeedback": "Betul — يَسْجُدَانِ membawa kata ganti dwi, jadi ia من الأفعال الخمسة — مرفوع هنا بثبوت النون.",
+      "incorrectFeedback": "Tidak tepat — وَالنَّجْمُ dan وَالشَّجَرُ ialah dua subjek (kata nama), bukan fi'il. Fi'il itu terletak di akhir frasa ini.",
+      "wordNotes": {
+        "55-6-w3": {
+          "conceptLabel": "الأفعال الخمسة",
+          "explanation": "يَسْجُدَانِ — مضارع + ألف الاثنين = من الأفعال الخمسة، مرفوع بثبوت النون."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "الأفعال الخمسة تُرفع بالضمة مثل أي مضارع آخر.",
+        "explanation": "Tidak — ترفع بثبوت النون، لا بالضمة (Pelajaran 3.3)."
+      },
+      {
+        "id": "p2",
+        "prompt": "عندما يدخل ناصب أو جازم على فعل من الأفعال الخمسة، ماذا يحدث لعلامته؟",
+        "explanation": "Betul — سواء نصب أو جزم، العلامة نفسها: حذف النون (تَأْسَوْا، تَفْعَلُوا).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "ما علامة جزم المضارع المعتل الآخر؟",
+        "explanation": "Betul — kaedah asal Pelajaran 3.7, diaktifkan semula: السكون لا يمكن نطقه على حرف علة، فيُحذف بدلًا منه.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "يَقْضِ في ﴿لَمَّا يَقْضِ مَا أَمَرَهُ﴾ أصله يَقْضِي، وحُذفت الياء جزمًا.",
+        "explanation": "Betul — نفس قاعدة Pelajaran 3.7: حذف حرف العلة علامة الجزم للمعتل الآخر."
+      }
+    ],
+    "quranChallenge": {
+      "question": "يَقْضِ (asalnya يَقْضِي) mengikuti لمّا. Apakah tanda yang menandakan keadaan جزم ini?",
+      "explanation": "Betul — يَقْضِ معتل الآخر، فعلامة جزمه حذف حرف العلة، تمامًا كما في Pelajaran 3.7.",
+      "translation": "Sesungguhnya tidak! Dia belum lagi melaksanakan apa yang diperintahkan kepadanya.",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "حذف حرف العلة — huruf lemah yang digugurkan"
+        },
+        {
+          "id": "b"
+        }
+      ]
+    },
+    "summary": [
+      "الأفعال الخمسة: ثبوت النون للرفع (الرحمن:6) ↔ حذف النون للنصب والجزم (الحديد:23، البقرة:197) — نفس العلامة لكلتا الحالتين غير الافتراضية.",
+      "المعتل الآخر: حذف حرف العلة علامة الجزم فقط (عبس:23، الطلاق:2) — إعادة تنشيط Pelajaran 3.7 لا إعادة تدريس.",
+      "نصب ورفع المعتل الآخر يتبعان القواعد المعتادة (فتحة/ضمة مقدّرة)؛ لم يُفرض مثال قرآني غير موثّق لذلك.",
+      "التالي: الخريطة الكاملة — كل هذا الباب في نظرة واحدة."
+    ],
+    "completion": {
+      "statement": "علامتان خاصتان، مفهومتان عبر الحالات الثلاث. التالي: كل الفعل المضارع، في خريطة واحدة."
+    }
+  },
+  "7.7": {
+    "intro": {
+      "titleEn": "Peta Lengkap Mudari'",
+      "statement": "Satu fi'il, satu حالة lalai, dua cara untuk meninggalkannya. Segala-galanya daripada Bahagian ini, dalam satu peta."
+    },
+    "objective": [
+      "mengingat kembali ketiga-tiga حالات المضارع dan apa yang menyebabkan setiap satu",
+      "menyatakan semula model utama: العامل ← الحالة ← العلامة",
+      "mengaitkan setiap tanda kembali kepada علامات الإعراب Bahagian 3, dan setiap حالة kembali kepada معرب/مبني Bahagian 2"
+    ],
+    "concept": {
+      "definitionEn": "Tiga حالة, satu logik asas: رفع hanyalah apa yang tinggal apabila tiada apa-apa yang masuk. نصب dan جزم hanya berlaku kerana satu عامل masuk dan mengubahnya.",
+      "lead": "العامل ← الحالة ← العلامة — rantaian yang sama, setiap kali, sepanjang keseluruhan Bahagian ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "لا عامل",
+        "explanation": "الضمة الظاهرة (يَكْتُبُ)، أو ثبوت النون للأفعال الخمسة (يَسْجُدَانِ)."
+      },
+      {
+        "glossEn": "أنْ، لنْ، كيْ، إذنْ",
+        "explanation": "الفتحة الظاهرة (نَّبْرَحَ)، أو حذف النون للأفعال الخمسة (تَأْسَوْا)."
+      },
+      {
+        "glossEn": "لفعل واحد، أو لفعلين (شرط)",
+        "explanation": "السكون (نَشْرَحْ)، أو حذف حرف العلة للمعتل الآخر (يَقْضِ)، أو حذف النون للأفعال الخمسة (تَفْعَلُوا)."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "لا عامل دخل",
+          "children": [
+            {
+              "en": "صحيح الآخر"
+            },
+            {
+              "en": "الأفعال الخمسة"
+            }
+          ]
+        },
+        {
+          "en": "دخل ناصب",
+          "children": [
+            {
+              "en": "4 نواصب"
+            },
+            {
+              "en": "حسب الشكل"
+            }
+          ]
+        },
+        {
+          "en": "دخل جازم",
+          "children": [
+            {
+              "en": "لم، لمّا، لام الأمر، لا الناهية"
+            },
+            {
+              "en": "إنْ، ما، مَنْ، أينَ..."
+            },
+            {
+              "en": "حسب الشكل"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "peta yang lengkap"
+      }
+    },
+    "example": {
+      "kindLabel": "Model utama, ketiga-tiga حالة pada satu akar kata",
+      "translation": "dia menulis — مرفوع",
+      "explanation": "النوع الأول: لا عامل، مرفوع بالضمة.",
+      "contrast": {
+        "translation": "dia tidak akan menulis — dia tidak menulis",
+        "explanation": "النوع الثاني (لن): منصوب بالفتحة. النوع الثالث (لم): مجزوم بالسكون. نفس الفعل، ثلاث حالات مختلفة تمامًا، بحسب العامل الداخل فقط."
+      }
+    },
+    "quranExample": {
+      "notice": "Satu penutup yang sesuai: آية yang sama yang membuka tinjauan Bahagian ini terhadap رفع المضارع dalam Pelajaran 7.2. Kini setelah نصب dan جزم kedua-duanya telah dipelajari, anda boleh melihat dengan jelas mengapa نَعْبُدُ dan نَسْتَعِينُ adalah مرفوعان di sini — bukan kerana sesuatu kaedah khas, tetapi hanya kerana tiada ناصب dan tiada جازم yang pernah masuk ke dalam ayat ini.",
+      "translation": "Hanya Engkaulah yang kami sembah, dan hanya kepada Engkaulah kami memohon pertolongan."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ما الحالة الإعرابية الافتراضية للمضارع؟",
+        "explanation": "Betul — رفع هو ما يبقى حين لا يدخل عامل.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "كم عدد النواصب التي تنصب المضارع بنفسها، بحسب هذا الباب؟",
+        "explanation": "Betul — أنْ، لنْ، كيْ، إذنْ (Pelajaran 7.3).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "الجوازم التي تجزم فعلين تُسمى أدوات ماذا؟",
+        "explanation": "Betul — أدوات الشرط الجازمة، مثل إنْ وما ومَنْ (Pelajaran 7.5).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "الأفعال الخمسة تأخذ نفس العلامة (حذف النون) سواء دخل عليها ناصب أو جازم.",
+        "explanation": "Betul — Pelajaran 7.6: حذف النون يعمل علامةً للنصب والجزم معًا، على عكس الرفع (ثبوت النون)."
+      },
+      {
+        "id": "p5",
+        "prompt": "ما النموذج المركزي الذي تكرر طوال هذا الباب؟",
+        "explanation": "Betul — هذا الباب لا يطلب حفظ قوائم، بل فهم كيف يغيّر العامل الحالة، والحالة العلامة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "المضارع مرفوع أبدًا حتى يدخل عليه ناصب فينصبه، أو جازم فيجزمه — القاعدة المركزية لكل هذا الباب.",
+      "رفع: الضمة أو ثبوت النون. نصب: الفتحة أو حذف النون (4 نواصب: أنْ، لنْ، كيْ، إذنْ). جزم: السكون، أو حذف حرف العلة، أو حذف النون (جوازم لفعل واحد، وأخرى لفعلين — أدوات الشرط).",
+      "كل تغيّر في العلامة يعود مباشرة إلى علامات الإعراب Bahagian 3 — هذا الباب لم يخترع علامات جديدة، بل طبّق الموجود على المضارع تحديدًا.",
+      "Bahagian 7 selesai. Seterusnya: Bahagian 8."
+    ],
+    "completion": {
+      "statement": "Bahagian 7 selesai — رفع المضارع الافتراضي، نصبه بأربعة نواصب، وجزمه بنوعين من الجوازم, كلها مفهومة الآن. Bahagian 8 seterusnya."
+    }
+  }
+}

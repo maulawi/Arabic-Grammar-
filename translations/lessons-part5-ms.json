@@ -1,0 +1,1356 @@
+{
+  "5.1": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 201, 208–211, 221–222, Mutammimat al-Ajurrumiyyah",
+      "detail": "Mutammimat al-Ajurrumiyyah tidak pernah menyatakan satu ayat umum «التابع ialah...» secara terus di awal. Sebaliknya, dua perkataan yang sama — التَّابِعُ ... مَتْبُوعِهِ — muncul semula dalam definisi pembukaan tiga daripada empat kategori: النعت (ms. 201), عطف البيان (ms. 208), dan عطف النسق (ms. ~211), ditambah pula definisi البدل sendiri «التَّابِعُ الْمَقْصُودُ بِالْحُكْمِ بِلَا وَاسِطَةٍ» (ms. 221–222). Konsep pelajaran ini dibina terus daripada corak berulang ini merentasi empat baris teks itu sendiri, bukan daripada teori umum yang direka. التوكيد (ms. 216–221) berada dalam bab yang sama dan mengikut kaedah yang sama dalam praktiknya, tetapi ayat pembukaannya sendiri tidak mengulangi ungkapan tepat itu — lihat catatan jujur mengenainya di bawah."
+    },
+    "intro": {
+      "titleEn": "Apakah Itu Tawabi'?",
+      "statement": "Satu jenis hubungan baharu: satu perkataan yang tidak memperoleh keadaan nahunya sendiri — ia hanya mengikut keadaan perkataan lain."
+    },
+    "objective": [
+      "nyatakan idea umum: sesuatu تابع mengikut keadaan nahu متبوعnya, bukan memperoleh keadaan nahunya sendiri",
+      "namakan empat kategori تابع yang dibincangkan dalam Mutammimat al-Ajurrumiyyah, mengikut susunan yang digunakan",
+      "gunakan متبوع → حالته الإعرابية → تابع → يتبعه pada satu contoh yang diselesaikan"
+    ],
+    "concept": {
+      "definitionEn": "Definisi التوابع yang pertama dalam Mutammimat al-Ajurrumiyyah sudah pun mengandungi keseluruhan idea ini: sesuatu تابع menerangkan sesuatu tentang متبوعnya — ia tidak membawa keadaan nahu yang berasingan untuk dirinya sendiri.",
+      "lead": "Perhatikan bagaimana dua perkataan yang sama — التَّابِعُ ... مَتْبُوعِهِ — muncul semula dalam ayat pembukaan buku bagi tiga lagi kategori. Pengulangan itulah, bukan teori buku teks, yang menjadi inti pelajaran ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "التابع المشتق أو المؤوَّل به",
+        "explanation": "«هُوَ التَّابِعُ الْمُشْتَقُّ، أَوِ الْمُؤَوَّلُ بِهِ، لِلدَّلَالَةِ عَلَى مَعْنًى فِي مَتْبُوعِهِ.» — satu تابع yang menerangkan sifat yang sudah ada pada متبوعnya."
+      },
+      {
+        "glossEn": "التابع المشبه الصفة",
+        "explanation": "«هُوَ التَّابِعُ الْمُشَبَّهُ الصِّفَةِ فِي تَوْضِيحِ مَتْبُوعِهِ إِنْ كَانَ مَعْرِفَةً.» — تابع yang menjelaskan dengan tepat siapa atau apa متبوعnya."
+      },
+      {
+        "glossEn": "التابع بحرف من حروف العشرة",
+        "explanation": "«هُوَ التَّابِعُ الَّذِي يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ حَرْفٌ مِنْ حُرُوفِ الْعَشَرَةِ.» — corak تابع/متبوع yang sama, kali ini dihubungkan oleh satu huruf."
+      },
+      {
+        "glossEn": "التابع المقصود بالحكم",
+        "explanation": "«هُوَ: التَّابِعُ الْمَقْصُودُ بِالْحُكْمِ بِلَا وَاسِطَةٍ.» — perkataan genus yang sama sekali lagi, kali ini untuk تابع yang sebenarnya dimaksudkan oleh ayat itu."
+      },
+      {
+        "glossEn": "bab yang sama, ungkapan yang berbeza",
+        "explanation": "التوكيد berada dalam bab التوابع yang sama dan berfungsi mengikut kaedah yang sama — المؤكِّد mengambil إعراب المؤكَّد secara tepat — tetapi ayat pembukaannya sendiri tidak mengulangi ungkapan literal التابع...متبوعه sebagaimana tiga yang lain. Hubungan yang sama, ayat yang berbeza; pelajaran ini tidak akan berpura-pura sebaliknya."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "menerangkan",
+          "note": "Pelajaran 5.2–5.4"
+        },
+        {
+          "en": "menghubung dengan huruf, atau menjelaskan",
+          "note": "Pelajaran 5.5–5.6"
+        },
+        {
+          "en": "menguatkan",
+          "note": "Pelajaran 5.7"
+        },
+        {
+          "en": "menggantikan dari segi makna",
+          "note": "Pelajaran 5.8"
+        }
+      ],
+      "root": {
+        "en": "empat kategori"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh pengajaran yang dibina — bukan daripada teks Mutammimat al-Ajurrumiyyah sendiri",
+      "translation": "Zaid yang berilmu itu telah datang",
+      "explanation": "زَيْدٌ → فاعل (peranan daripada Bahagian 4) → مرفوع (keadaan daripada Bahagian 2) — ia memperoleh مرفوع sepenuhnya dengan sendirinya, kerana menjadi الفاعل. الْعَالِمُ selepasnya pula berbeza: ia bukan فاعل, bukan مفعول, dan bukan sebarang peranan bebas. Ia ialah نعت — satu تابع. Ia turut mengambil مرفوع, tetapi hanya kerana ia MENGIKUT keadaan مرفوع milik زَيْدٌ sendiri: متبوع → حالته الإعرابية → تابع → يتبعه.",
+      "contrast": {
+        "translation": "Saya melihat Zaid yang berilmu itu",
+        "explanation": "Tukar peranan زيد — kini menjadi مفعول به, منصوب — dan العالم turut berubah secara automatik, menjadi منصوبًا juga. العالم tidak pernah memerlukan kata kerja atau عامل untuk keadaannya sendiri; ia hanya mengikut زيد ke mana sahaja keadaan زيد berubah."
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Satu تابع memperoleh keadaan nahunya secara bebas, sama seperti الفاعل atau المفعول به.",
+        "explanation": "Tidak — تابع langsung tidak mempunyai peranan yang bebas. Ia hanya mengikut keadaan متبوعnya, apa sahaja keadaan itu."
+      },
+      {
+        "id": "p2",
+        "prompt": "ما المتبوع في «جَاءَ زَيْدٌ الْعَالِمُ»؟",
+        "explanation": "Betul — زَيْدٌ memperoleh فاعل/مرفوع dengan sendirinya; الْعَالِمُ ialah تابعnya, yang mengikutinya.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "كم قسمًا للتوابع يذكرها كتابك؟",
+        "explanation": "Betul — empat: النعت، العطف، التوكيد، والبدل.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "3"
+          },
+          {
+            "id": "b",
+            "labelEn": "4"
+          },
+          {
+            "id": "c",
+            "labelEn": "5"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "التابع يتبع المتبوع: ia mengikut keadaan nahu متبوعnya dan bukan memperoleh keadaannya sendiri.",
+      "Corak: متبوع → حالته الإعرابية → تابع → يتبعه — terbukti merentasi definisi النعت، عطف البيان، عطف النسق، dan البدل dalam buku itu sendiri.",
+      "Empat kategori menanti, bermula dengan yang paling kaya: النعت."
+    ],
+    "completion": {
+      "statement": "متبوع → تابع. Seterusnya: kategori pertama — النعت."
+    }
+  },
+  "5.2": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 201, Mutammimat al-Ajurrumiyyah",
+      "detail": "النَّعْتُ: هُوَ التَّابِعُ الْمُشْتَقُّ، أَوِ الْمُؤَوَّلُ بِهِ، لِلدَّلَالَةِ عَلَى مَعْنًى فِي مَتْبُوعِهِ (ms. 201), dengan المراد بالمشتق (اسم الفاعل، اسم المفعول، الصفة المشبهة، اسم التفضيل), المراد بالمؤوَّل بالمشتق (اسم الإشارة، الاسم الموصول), dan شرط الجملة المنعوت بها (أن يكون منعوتها نكرة) — contoh yang diselesaikan oleh teks rujukan bagi syarat terakhir ini, البقرة 281, digunakan terus di bawah."
+    },
+    "intro": {
+      "titleEn": "An-Na'at: Definisi dan Syarat",
+      "statement": "Kategori تابع yang pertama — dan paling kaya — iaitu satu perkataan (atau جملة) yang menerangkan متبوعnya."
+    },
+    "objective": [
+      "definisikan النعت tepat seperti yang diberikan dalam Mutammimat al-Ajurrumiyyah",
+      "namakan dua bentuk yang boleh diambil oleh نعت: مشتق atau مؤوَّل بمشتق",
+      "nyatakan satu syarat yang perlu dipenuhi oleh جملة sebelum ia boleh berfungsi sebagai نعت"
+    ],
+    "concept": {
+      "definitionEn": "النعت ialah تابع yang sama ada مشتق (terbitan) atau dianggap seumpamanya — dan tugasnya ialah menerangkan sifat yang sudah ada pada متبوعnya.",
+      "lead": "Dua bentuk berbeza, satu tugas: menerangkan. Buku ini menamakan dengan tepat apa yang dikira sebagai مشتق, dan apa lagi yang dianggap seumpamanya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ms. 201",
+        "explanation": "اسم الفاعل (ضَارِبٌ), اسم المفعول (مَضْرُوبٌ), الصفة المشبهة (حَسَنٌ), dan اسم التفضيل (أَعْلَمُ) — keempat-empatnya dikira sebagai مشتق bagi tujuan النعت."
+      },
+      {
+        "glossEn": "bukan terbitan secara literal",
+        "explanation": "اسم الإشارة (هَذَا) واسم الموصول (الَّذِي) — kedua-duanya bukan مشتق yang sebenar, tetapi Mutammimat al-Ajurrumiyyah tetap menganggap kedua-duanya mampu berfungsi sebagai نعت."
+      },
+      {
+        "glossEn": "المنعوت نكرة",
+        "explanation": "Satu جملة penuh boleh berfungsi sebagai نعت — tetapi hanya apabila منعوت yang diterangkannya adalah نكرة (tidak tentu). Contoh asal daripada buku: ﴿وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ﴾."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "terbitan sebenar",
+          "note": "اسم فاعل، اسم مفعول، صفة مشبهة، اسم تفضيل"
+        },
+        {
+          "en": "dianggap sama",
+          "note": "اسم إشارة، اسم موصول"
+        },
+        {
+          "en": "hanya jika منعوتها نكرة",
+          "note": "البقرة 281"
+        }
+      ],
+      "root": {
+        "en": "dua bentuk"
+      }
+    },
+    "example": {
+      "kindLabel": "Frasa model yang berulang dalam buku itu sendiri",
+      "translation": "Saya lalu di sisi seorang lelaki yang berakal.",
+      "explanation": "رَجُلٍ — المنعوت, نكرة. عَاقِلٍ selepasnya — iaitu نعت, satu صفة مشبهة (مشتق), yang mengikut رجل dalam جرnya.",
+      "contrast": {
+        "translation": "Saya lalu di sisi seorang lelaki.",
+        "explanation": "Buang عَاقِلٍ dan ayat itu masih lengkap. النعت ialah penerangan tambahan yang bersifat pilihan — bukan peranan wajib seperti الفاعل atau الخبر."
+      }
+    },
+    "quranExample": {
+      "notice": "يَوْمًا — نكرة. تُرْجَعُونَ فِيهِ إِلَى اللَّهِ selepasnya ialah satu جملة فعلية penuh yang berfungsi sebagai نعتnya — sah kerana يومًا adalah نكرة, tepat seperti syarat yang dinyatakan dalam Mutammimat al-Ajurrumiyyah.",
+      "translation": "Dan peliharalah diri kamu dari (azab) hari kamu akan dikembalikan kepada Allah."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:281",
+      "question": "أي كلمة هي المنعوت الذي وُصِف بالجملة التي بعده؟",
+      "correctFeedback": "Betul — يَوْمًا adalah نكرة, dan جملة selepasnya (تُرجعون فيه إلى الله) ialah نعتnya.",
+      "incorrectFeedback": "Belum tepat — cari kata nama نكرة sejurus sebelum جملة itu bermula.",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "satu hari"
+        },
+        {
+          "id": "b",
+          "labelEn": "kamu akan dikembalikan"
+        },
+        {
+          "id": "c",
+          "labelEn": "Allah"
+        }
+      ]
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "اسم الإشارة واسم الموصول من المشتقات الحقيقية.",
+        "explanation": "Tidak — هما مؤوَّلان بالمشتق، وليسا مشتقين حقيقيين؛ لكن كتابك يعاملهما نفس معاملة المشتق."
+      },
+      {
+        "id": "p2",
+        "prompt": "ما شرط الجملة لتصح نعتًا؟",
+        "explanation": "Betul — جملة hanya boleh berfungsi sebagai نعت apabila منعوتnya adalah نكرة.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "اسم التفضيل مثل «أَعْلَم» يندرج تحت:",
+        "explanation": "Betul — اسم التفضيل ialah salah satu daripada empat bentuk yang disenaraikan dalam Mutammimat al-Ajurrumiyyah di bawah المشتق.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما نوع الجملة «تُرجعون فيه إلى الله» هنا؟",
+      "explanation": "Betul — نعت لـ«يومًا» (نكرة), tepat seperti syarat yang diberikan dalam Mutammimat al-Ajurrumiyyah.",
+      "translation": "Dan peliharalah diri kamu dari (azab) hari kamu akan dikembalikan kepada Allah.",
+      "options": [
+        {
+          "id": "naat"
+        },
+        {
+          "id": "hal"
+        },
+        {
+          "id": "sila"
+        }
+      ]
+    },
+    "summary": [
+      "النعت: satu تابع yang menerangkan متبوعnya, sama ada مشتق atau مؤوَّل بالمشتق.",
+      "Satu جملة penuh juga boleh berfungsi sebagai نعت — tetapi hanya apabila منعوتnya adalah نكرة.",
+      "Seterusnya: corak persamaan penuh bagi النعت الحقيقي — empat dimensi serentak."
+    ],
+    "completion": {
+      "statement": "Telah didefinisikan dan disyaratkan. Seterusnya: bagaimana sebenarnya نعت sepadan dengan متبوعnya."
+    }
+  },
+  "5.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 202–205, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَالنَّعْتُ يَتْبَعُ مَنْعُوتَهُ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَفِي تَعْرِيفِهِ وَتَنْكِيرِهِ، وَفِي تَذْكِيرِهِ وَتَأْنِيثِهِ، وَفِي إِفْرَادِهِ وَتَثْنِيَتِهِ وَجَمْعِهِ (ms. 202–203). Buku itu kemudian membentangkan perkara ini merentasi satu grid contoh yang besar (ms. 204–205: رجلٌ عاقلٌ، رجلان عاقلان، رجال عاقلون، امرأة عاقلة، dan beberapa lagi). Grid penuh itu adalah kandungan buku yang sebenar tetapi sangat berulang sebaik sahaja coraknya jelas — pelajaran ini mengajar keempat-empat dimensi itu dengan satu pasangan contoh yang mewakili, berbanding melatih setiap kombinasi, menggunakan disiplin 'jangan mengajar berlebihan' yang sama seperti yang telah digunakan di tempat lain dalam projek ini."
+    },
+    "intro": {
+      "titleEn": "Na't Sebenar: Persamaan dalam Empat Perkara",
+      "statement": "Corak utama: satu نعت sepadan dengan متبوعnya dalam empat cara yang berasingan, serentak."
+    },
+    "objective": [
+      "senaraikan empat dimensi persamaan yang diberikan dalam Mutammimat al-Ajurrumiyyah bagi النعت الحقيقي",
+      "gunakan keempat-empatnya pada satu frasa",
+      "kenal pasti نعت yang sepadan dalam satu frasa al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Satu نعت sebenar (langsung) sepadan dengan متبوعnya dalam empat perkara berasingan serentak: keadaan إعرابnya, ketentuannya, jantinanya, dan bilangannya.",
+      "lead": "Empat dimensi, sepadan serentak — bukan sekadar akhiran kes. Ubah mana-mana satu daripada keempat-empat perkara pada متبوع, dan نعت turut berubah bersamanya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "رَجُلٌ عَاقِلٌ / رَجُلًا عَاقِلًا / رَجُلٍ عَاقِلٍ",
+        "explanation": "Apa sahaja keadaan yang diambil oleh المنعوت, النعت mengambil keadaan yang sama tepat."
+      },
+      {
+        "glossEn": "رَجُلٌ عَاقِلٌ / الرَّجُلُ الْعَاقِلُ",
+        "explanation": "منعوت yang نكرة mengambil نعت yang نكرة; منعوت yang معرفة mengambil نعت yang معرفة — tidak pernah bercampur."
+      },
+      {
+        "glossEn": "رَجُلٌ عَاقِلٌ / امْرَأَةٌ عَاقِلَةٌ",
+        "explanation": "النعت sepadan tepat dengan jantina المنعوت."
+      },
+      {
+        "glossEn": "رَجُلٌ عَاقِلٌ / رَجُلَانِ عَاقِلَانِ / رِجَالٌ عَاقِلُونَ",
+        "explanation": "مفرد، مثنى، أو جمع — النعت turut mengikut bilangan المنعوت."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "رفع / نصب / خفض"
+        },
+        {
+          "en": "معرفة / نكرة"
+        },
+        {
+          "en": "مذكر / مؤنث"
+        },
+        {
+          "en": "مفرد / مثنى / جمع"
+        }
+      ],
+      "root": {
+        "en": "semuanya serentak"
+      }
+    },
+    "example": {
+      "kindLabel": "Grid persamaan daripada buku itu sendiri, satu pasangan daripadanya",
+      "translation": "Dua orang lelaki yang berakal telah datang",
+      "explanation": "رَجُلَانِ — مثنى، مرفوع، نكرة، مذكر. عَاقِلَانِ sepadan dengannya dalam keempat-empat perkara serentak: مثنى، مرفوع، نكرة، مذكر.",
+      "contrast": {
+        "translation": "Dua orang perempuan yang berakal telah datang",
+        "explanation": "Ubah jantina dan bilangan serentak, dan النعت mengikut kedua-dua perubahan itu sekali gus — عَاقِلَتَانِ kini turut menjadi مثنى ومؤنث."
+      }
+    },
+    "quranExample": {
+      "notice": "الرَّحْمَٰنِ dan الرَّحِيمِ kedua-duanya نعت لـ(اللَّهِ) — kedua-duanya مجرورتان (تتبعانه في الجر), معرفتان (تتبعانه في التعريف), مفردتان ومذكّرتان (تتبعانه في العدد والتذكير). Dua perkataan تابع, sepadan dengan متبوعnya dalam keempat-empat dimensi serentak.",
+      "wordNotes": {
+        "1-1-w2": {
+          "conceptLabel": "المنعوت",
+          "explanation": "اللَّهِ — مجرور، معرفة، مفرد، مذكر."
+        },
+        "1-1-w3": {
+          "conceptLabel": "نعت أول",
+          "explanation": "الرَّحْمَٰنِ — يطابق اللَّهِ في الأربعة كلها."
+        },
+        "1-1-w4": {
+          "conceptLabel": "نعت ثانٍ",
+          "explanation": "الرَّحِيمِ — نعت ثانٍ، يطابق اللَّهِ أيضًا."
+        }
+      },
+      "translation": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Fatihah 1:1",
+      "question": "Ketik perkataan yang datang sejurus selepas اللَّهِ sebagai نعت pertamanya.",
+      "correctFeedback": "Betul — الرَّحْمَٰنِ ialah نعت pertama, sepadan dengan اللَّهِ dalam جر، تعريف، إفراد، dan تذكير serentak.",
+      "incorrectFeedback": "Belum tepat — cari perkataan sejurus selepas اللَّهِ.",
+      "wordNotes": {
+        "1-1-w2": {
+          "conceptLabel": "المنعوت",
+          "explanation": "اللَّهِ — مجرور، معرفة، مفرد، مذكر."
+        },
+        "1-1-w3": {
+          "conceptLabel": "نعت أول",
+          "explanation": "الرَّحْمَٰنِ — يطابق اللَّهِ في الأربعة كلها."
+        },
+        "1-1-w4": {
+          "conceptLabel": "نعت ثانٍ",
+          "explanation": "الرَّحِيمِ — نعت ثانٍ، نفس النمط."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "يتبع النعتُ الحقيقي منعوته في أربعة أمور معًا: الإعراب، التعريف والتنكير، التذكير والتأنيث، والعدد.",
+        "explanation": "Betul — tepat seperti senarai empat perkara daripada buku itu sendiri."
+      },
+      {
+        "id": "p2",
+        "prompt": "في «امْرَأَتَانِ عَاقِلَتَانِ»، كيف يتبع النعت المنعوت في العدد والتذكير؟",
+        "explanation": "Betul — النعت الحقيقي sentiasa sepadan dengan jantina dan bilangan منعوتnya sendiri.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "في البسملة، ماذا تبع «الرَّحْمَٰنِ» و«الرَّحِيمِ» من «اللَّهِ» في الإعراب؟",
+        "explanation": "Betul — اللَّهِ مجرور بالإضافة لـ(اسْمِ), فتبعه نعتاه في الجر.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما إعراب الرَّحِيمِ هنا؟",
+      "explanation": "Betul — نعت ثانٍ لـ(اللَّهِ), مجرور مثله.",
+      "translation": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "النعت الحقيقي sepadan dengan متبوعnya dalam keempat-empat dimensi serentak: الإعراب، التعريف والتنكير، التذكير والتأنيث، والعدد.",
+      "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ menunjukkan dua perkataan نعت melakukan perkara ini tepat, berturut-turut.",
+      "Seterusnya: النعت السببي — satu lagi kejutan sebenar, apabila dua daripada empat dimensi bertukar sasaran."
+    ],
+    "completion": {
+      "statement": "Empat dimensi, sepadan serentak. Seterusnya: kejutan itu — النعت السببي."
+    }
+  },
+  "5.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 205–207, Mutammimat al-Ajurrumiyyah",
+      "detail": "النَّعْتُ السَّبَبِيُّ يَتْبَعُ مَنْعُوتَهُ فِي وَجْهٍ مِنَ الْإِعْرَابِ، وَفِي التَّعْرِيفِ أَوِ التَّنْكِيرِ، وَيَلْزَمُ الْإِفْرَادَ غَالِبًا، لَكِنَّهُ يُطَابِقُ مَا بَعْدَهُ فِي التَّذْكِيرِ وَالتَّأْنِيثِ — disintesis daripada kaedah buku itu sendiri dan contoh yang diselesaikannya (القَائِمُ أَبُوهُمَا، ms. 204–205). أغراض النعت وفوائده (ms. 207) menyenaraikan enam: تخصيص، توضيح، مدح، ذم، ترحم، توكيد — setiap satu dengan contohnya sendiri daripada buku, digunakan semula di bawah."
+    },
+    "intro": {
+      "titleEn": "At-Tawkid: Lafzi dan Ma'nawi",
+      "statement": "Satu تابع yang tugasnya semata-mata untuk menguatkan — dengan mengulang satu perkataan, atau dengan salah satu daripada tujuh perkataan penguat yang tetap."
+    },
+    "objective": [
+      "bezakan النعت السببي daripada النعت الحقيقي berdasarkan apa yang sebenarnya disepadaninya",
+      "nyatakan satu dimensi di mana السببي tidak lagi sejajar dengan متبوعnya",
+      "namakan enam tujuan yang disenaraikan dalam Mutammimat al-Ajurrumiyyah bagi النعت secara umum"
+    ],
+    "concept": {
+      "definitionEn": "Berbeza daripada النعت الحقيقي, satu سببي نعت tetap sepadan dengan متبوعnya dalam kes dan ketentuan — tetapi bagi jantina, ia sepadan dengan perkataan yang datang SELEPASnya sebaliknya, dan ia hampir selalu kekal مفرد untuk dirinya sendiri.",
+      "lead": "Inilah satu kejutan sebenar dalam النعت: dua daripada empat dimensi bertukar sasaran."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "الإعراب + التعريف/التنكير",
+        "explanation": "Kedua-dua ini masih mengikut المنعوت secara langsung, tepat seperti النعت الحقيقي."
+      },
+      {
+        "glossEn": "التذكير/التأنيث + العدد",
+        "explanation": "Kedua-dua ini kini mengikut اسم yang datang sejurus selepas النعت (biasanya فاعلnya sendiri), bukan المنعوت — dan النعت itu sendiri hampir selalu kekal مفرد لفظًا."
+      },
+      {
+        "glossEn": "ms. 204–205",
+        "explanation": "القَائِمُ — نعت سببي, مفرد مذكر, tidak kira siapa pemilik أَبُوهُمَا — ia sepadan dengan أَبُوهُمَا itu sendiri (مفرد مذكر) dari segi jantina."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "يطابق المنعوت في كل شيء",
+          "note": "Pelajaran 5.3"
+        },
+        {
+          "en": "يطابق المنعوت في اثنين، وما بعده في الباقي"
+        }
+      ],
+      "root": {
+        "en": "dua corak"
+      }
+    },
+    "threeTypes": {
+      "lead": "ms. 207 — enam أغراض النعت daripada Mutammimat al-Ajurrumiyyah sendiri, setiap satu dengan contohnya sendiri:",
+      "items": [
+        {
+          "glossEn": "مَرَرْتُ بِرَجُلٍ صَالِحٍ"
+        },
+        {
+          "glossEn": "جَاءَ زَيْدٌ الْعَالِمُ"
+        },
+        {
+          "glossEn": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
+        },
+        {
+          "glossEn": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ"
+        },
+        {
+          "glossEn": "اللَّهُمَّ ارْحَمْ عَبْدَكَ الْمِسْكِينَ"
+        },
+        {
+          "glossEn": "ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ"
+        }
+      ],
+      "note": "Empat yang di tengah ialah rumus dan doa dalam bahasa Arab, bukan ayat al-Quran yang berdiri sendiri — widget al-Quran langsung dalam pelajaran ini di bawah menggunakan semula بِسْمِ اللَّهِ khusus untuk tujuan مدح, tepat seperti yang digariskan dalam Mutammimat al-Ajurrumiyyah."
+    },
+    "example": {
+      "kindLabel": "Corak persamaan daripada buku itu sendiri, diterapkan",
+      "translation": "Seorang lelaki yang bapanya sedang berdiri telah datang",
+      "explanation": "قَائِمٌ — نعت سببي, مرفوع ونكرة (يتبع رَجُلٌ). لكنه مفرد مذكر لأن «أَبُوهُ» — الاسم الذي بعده — مفرد مذكر، لا لأن رجلٌ كذلك.",
+      "contrast": {
+        "translation": "Seorang perempuan yang bapanya sedang berdiri telah datang",
+        "explanation": "المنعوت تأنّث (امْرَأَةٌ)، لكن النعت السببي بقي «قَائِمٌ» — مذكر مفرد — لأنه يطابق «أَبُوهَا» لا «امرأة». هذا بالضبط ما يميزه عن النعت الحقيقي."
+      }
+    },
+    "quranExample": {
+      "notice": "Pelajaran 5.3 melihat الرَّحْمَٰنِ والرَّحِيمِ sebagai persamaan dalam tindakan. Mutammimat al-Ajurrumiyyah turut menamakan frasa yang sama ini atas sebab kedua (ms. 207): ia ialah contoh yang diberikan bagi نعتٌ غرضه المدح — satu نعت yang tujuannya ialah pujian, bukan sekadar membezakan المنعوت daripada yang lain.",
+      "translation": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani."
+    },
+    "noticeInteraction": {
+      "promptContext": "النعت السببي",
+      "question": "لماذا بقي النعت «قَائِمٌ» بصيغة المذكر المفرد مع أن المنعوت «امرأة» مؤنثة؟",
+      "correctFeedback": "Betul — النعت السببي sepadan dengan perkataan selepasnya (أَبُوهَا) dari segi jantina dan bilangan, bukan منعوتnya sendiri.",
+      "incorrectFeedback": "Belum tepat — inilah tepatnya kejutan yang diperkenalkan oleh النعت السببي. Lihat jantina dan bilangan أَبُوهَا itu sendiri.",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "Ia سببي — sepadan dengan أَبُوهَا, bukan امرأة"
+        },
+        {
+          "id": "b",
+          "labelEn": "Ia satu kesilapan nahu"
+        },
+        {
+          "id": "c",
+          "labelEn": "Setiap نعت sentiasa kekal dalam satu bentuk tetap"
+        }
+      ]
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "النعت السببي يطابق منعوته في التذكير والتأنيث دائمًا، تمامًا كالنعت الحقيقي.",
+        "explanation": "Tidak — inilah tepatnya tempat النعت السببي berbeza: ia sepadan dengan perkataan SELEPASnya dari segi jantina, bukan منعوتnya."
+      },
+      {
+        "id": "p2",
+        "prompt": "كم من الأمور الأربعة يطابق فيها النعت السببي منعوته مباشرة؟",
+        "explanation": "Betul — الإعراب والتعريف/التنكير masih sepadan dengan المنعوت; التذكير/التأنيث dan العدد bertukar kepada perkataan yang berikutnya.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "«بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ» مثال كتابك لأي غرض من أغراض النعت؟",
+        "explanation": "Betul — ms. 207 menamakan frasa yang sama ini untuk المدح.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما الغرض الذي يذكره كتابك لنعتي «الرَّحْمَٰنِ» و«الرَّحِيمِ» هنا؟",
+      "explanation": "Betul — المدح, menurut ms. 207.",
+      "translation": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "النعت السببي: sepadan dengan منعوته hanya dalam الإعراب dan التعريف/التنكير — jantina dan bilangan pula datang daripada perkataan SELEPASnya.",
+      "النعت turut berfungsi untuk enam tujuan selain sekadar penerangan: تخصيص، توضيح، مدح، ذم، ترحم، توكيد — setiap satu dengan contohnya sendiri daripada buku.",
+      "النعت selesai — حقيقي وسببي وأغراضه. Seterusnya: kategori تابع kedua, العطف."
+    ],
+    "completion": {
+      "statement": "النعت lengkap, dalam semua bentuknya. Seterusnya: العطف."
+    }
+  },
+  "5.5": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 208–211, Mutammimat al-Ajurrumiyyah",
+      "detail": "عَطْفُ الْبَيَانِ: هُوَ التَّابِعُ الْمُشَبَّهُ الصِّفَةِ فِي تَوْضِيحِ مَتْبُوعِهِ إِنْ كَانَ مَعْرِفَةً (ms. 208), dengan contoh daripada buku itu sendiri أَقْسَمَ بِاللَّهِ أَبُو حَفْصٍ عُمَرُ berserta catatan إعرابnya sendiri. وَأَمَّا عَطْفُ النَّسَقِ: فَهُوَ التَّابِعُ الَّذِي يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ حَرْفٌ مِنْ حُرُوفِ الْعَشَرَةِ (ms. ~211), dengan sepuluh huruf disenaraikan mengikut nama: الوَاوُ، وَالفَاءُ، وَثُمَّ، وَحَتَّى، وَأَوْ، وَأَمْ، وَإِمَّا، وَلَا، وَبَلْ، وَلَكِنْ."
+    },
+    "intro": {
+      "titleEn": "Al-'Atf: Bayan dan Nasaq",
+      "statement": "Satu lagi kategori تابع, dengan dua bentuk yang sangat berbeza: satu yang menjelaskan, dan satu yang menghubung melalui huruf."
+    },
+    "objective": [
+      "definisikan عطف البيان dan lihat apa yang menjadikan عمر menjelaskan, bukan sekadar menerangkan, dalam contoh asal buku",
+      "definisikan عطف النسق dan namakan المعطوف، المعطوف عليه، dan حرف العطف",
+      "senaraikan kesemua sepuluh حروف العطف yang diberikan dalam Mutammimat al-Ajurrumiyyah, mengikut susunan"
+    ],
+    "concept": {
+      "definitionEn": "Dua mekanisme yang sangat berbeza, kedua-duanya تابع. عطف بيان menjelaskan متبوعnya secara langsung, tanpa sebarang huruf terlibat. عطف نسق menghubung kepada متبوعnya melalui salah satu daripada sepuluh huruf khusus yang berada di antara kedua-duanya.",
+      "lead": "Jangan biarkan nama yang sama mengelirukan anda — Mutammimat al-Ajurrumiyyah menganggap kedua-duanya sebagai jenis تابع yang benar-benar berbeza."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ms. 208",
+        "explanation": "Satu lagi kata nama yang lebih jelas diletakkan sejurus selepas متبوع yang معرفة, tanpa apa-apa di antara kedua-duanya. الشاهد: أَقْسَمَ بِاللَّهِ أَبُو حَفْصٍ عُمَرُ — عُمَرُ menjelaskan dengan tepat siapa «أَبُو حَفْصٍ»."
+      },
+      {
+        "glossEn": "ms. ~211",
+        "explanation": "المعطوف mengikut المعطوف عليه, digabungkan oleh satu حرف عطف yang berada di antara kedua-duanya."
+      },
+      {
+        "glossEn": "ms. ~211",
+        "explanation": "الوَاوُ، وَالفَاءُ، وَثُمَّ، وَحَتَّى، وَأَوْ، وَأَمْ، وَإِمَّا، وَلَا، وَبَلْ، وَلَكِنْ — sepuluh huruf daripada Mutammimat al-Ajurrumiyyah sendiri, mengikut susunan ini."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "tiada huruf — menjelaskan"
+        },
+        {
+          "en": "10 huruf — menghubung",
+          "note": "و، ف، ثم، حتى، أو، أم، إما، لا، بل، لكن"
+        }
+      ],
+      "root": {
+        "en": "dua bentuk"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh asal daripada buku",
+      "translation": "Abu Hafs — Umar — telah bersumpah dengan nama Allah",
+      "explanation": "عُمَرُ هو عطف بيان، وضّح من هو «أَبُو حَفْصٍ» (اسمه الحقيقي)، بلا أي حرف عطف بينهما، وتبعه في الإعراب — مرفوع مثله.",
+      "contrast": {
+        "translation": "Zaid dan 'Amr telah datang",
+        "explanation": "الواو هنا حرف عطف — عطف نسق. عَمْرٌو معطوف على زَيْدٌ, تبعه في رفعه, لكن بحرف هذه المرة لا بيانًا مباشرًا."
+      }
+    },
+    "quranExample": {
+      "notice": "وَرَسُولُهُ معطوفٌ بالواو على لفظ الجلالة «اللَّهُ» — عطف نسق، تبعه في رفعه، تمامًا كما يصف كتابك.",
+      "translation": "...dan benarlah Allah dan Rasul-Nya."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ahzab 33:22",
+      "question": "Ketik المعطوف — perkataan yang digabungkan oleh و — di sini.",
+      "correctFeedback": "Betul — وَرَسُولُهُ ialah المعطوف, digabungkan kepada اللَّهُ oleh الواو.",
+      "incorrectFeedback": "Belum tepat — cari perkataan sejurus selepas الواو.",
+      "wordNotes": {
+        "33-22-w2": {
+          "conceptLabel": "المعطوف عليه",
+          "explanation": "اللَّهُ — مرفوع، فاعل لـ«صدق»."
+        },
+        "33-22-w3": {
+          "conceptLabel": "المعطوف",
+          "explanation": "وَرَسُولُهُ — معطوف على اللَّهُ بالواو، مرفوع مثله."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "عطف البيان يحتاج دائمًا إلى حرف عطف بين التابع والمتبوع.",
+        "explanation": "Tidak — عطف البيان langsung tidak mempunyai huruf; itulah tepatnya yang membezakannya daripada عطف النسق."
+      },
+      {
+        "id": "p2",
+        "prompt": "كم حرف عطف يذكرها كتابك؟",
+        "explanation": "Betul — sepuluh: و، ف، ثم، حتى، أو، أم، إما، لا، بل، لكن.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "10"
+          },
+          {
+            "id": "b",
+            "labelEn": "7"
+          },
+          {
+            "id": "c",
+            "labelEn": "5"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "في «وَصَدَقَ اللَّهُ وَرَسُولُهُ»، ما إعراب «وَرَسُولُهُ»؟",
+        "explanation": "Betul — معطوف على لفظ الجلالة, مرفوع مثله.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما حرف العطف المستخدم هنا؟",
+      "explanation": "Betul — الواو.",
+      "translation": "...dan benarlah Allah dan Rasul-Nya.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "العطف mempunyai dua bentuk: عطف بيان (بلا حرف، يوضّح) dan عطف نسق (بأحد عشرة حروف، يربط).",
+      "المعطوف mengikut إعراب المعطوف عليه dengan tepat, walau apa pun bentuk yang menghubungkan kedua-duanya.",
+      "Seterusnya: apakah makna sebenar setiap satu daripada sepuluh حروف العطف."
+    ],
+    "completion": {
+      "statement": "Dua bentuk العطف, telah didefinisikan. Seterusnya: makna setiap huruf."
+    }
+  },
+  "5.6": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 211–215, Mutammimat al-Ajurrumiyyah",
+      "detail": "Mutammimat al-Ajurrumiyyah memperuntukkan beberapa muka surat yang padat kepada syarat-syarat semantik yang halus bagi setiap satu daripada sepuluh حروف العطف — pelbagai sub-kes bagi setiap huruf, beberapa dengan pengecualian berkenotakinya sendiri (contohnya تخيير أو berbanding إباحة berbanding شك bagi أو, syarat الإضراب bagi بل). Butiran penuh itu adalah kandungan sebenar teks tetapi jauh melangkaui apa yang diperlukan oleh pelajaran asas — pelajaran ini hanya memberi tumpuan kepada makna teras dan utama setiap huruf, menggunakan disiplin 'jangan mengajar berlebihan' yang sama seperti yang telah digunakan bagi varian sebutan المنادى (4.11) dan senarai huruf yang lebih penuh bagi المخفوض بالحرف (4.16)."
+    },
+    "intro": {
+      "titleEn": "Apakah Makna Setiap Huruf",
+      "statement": "Sepuluh huruf, sepuluh hubungan yang berbeza antara المعطوف dan المعطوف عليه."
+    },
+    "objective": [
+      "nyatakan makna teras dan utama bagi setiap satu daripada sepuluh حروف العطف",
+      "bezakan huruf yang menunjukkan susunan (ثم) daripada yang serentak (الواو)",
+      "kenal pasti بل dan لكن sebagai huruf pembetulan, bukan sekadar huruf penghubung"
+    ],
+    "concept": {
+      "definitionEn": "Setiap huruf menghubungkan معطوفnya kepada متبوعnya — tetapi setiap satu menambah nuansa maknanya sendiri di atas hubungan itu.",
+      "lead": "Hanya makna utama di sini — syarat-syarat yang lebih penuh bagi setiap satu dalam Mutammimat al-Ajurrumiyyah sendiri (ms. 211–215) jauh melangkaui pusingan asas ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "جمع، تعقيب، تراخٍ",
+        "explanation": "الواو تجمع بلا ترتيب. الفاء تفيد الترتيب مع التعقيب (فورًا). ثم تفيد الترتيب مع التراخي (بمهلة)."
+      },
+      {
+        "glossEn": "تخيير أو شك، تسوية",
+        "explanation": "أو للتخيير أو الشك. أم تأتي غالبًا بعد همزة التسوية أو الاستفهام، سائلة عن أيّ الأمرين."
+      },
+      {
+        "glossEn": "تتكرر غالبًا",
+        "explanation": "إما...وإما — تفيد التخيير أو الشك بوضوح أكبر من أو."
+      },
+      {
+        "glossEn": "نفي، إضراب، استدراك",
+        "explanation": "لا تنفي الحكم عن الثاني. بل ولكن للإضراب أو الاستدراك — تصحّح أو تستثني ما قبلها."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "جمع بلا ترتيب"
+        },
+        {
+          "en": "ترتيب فوري"
+        },
+        {
+          "en": "ترتيب بمهلة"
+        },
+        {
+          "en": "غاية"
+        },
+        {
+          "en": "تخيير أو شك"
+        },
+        {
+          "en": "تسوية أو استفهام"
+        },
+        {
+          "en": "تخيير مكرر"
+        },
+        {
+          "en": "نفي عن الثاني"
+        },
+        {
+          "en": "إضراب"
+        },
+        {
+          "en": "استدراك"
+        }
+      ],
+      "root": {
+        "en": "10 huruf"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh nahu tradisional — membandingkan dua daripada sepuluh huruf",
+      "translation": "Para pelajar telah datang, kemudian guru itu",
+      "explanation": "ثم هنا تفيد ترتيبًا مع فاصل زمني — المعلم جاء بعد الطلاب بمهلة، لا فورًا.",
+      "contrast": {
+        "translation": "Para pelajar telah datang, dan sejurus selepas itu, guru itu",
+        "explanation": "الفاء رتّبت الحدثين أيضًا، لكن بلا مهلة — تعقيبًا فوريًا، بخلاف ثم."
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "أي الحروف يفيد الترتيب مع مهلة (فاصل زمني)؟",
+        "explanation": "Betul — ثم تفيد الترتيب مع التراخي؛ الفاء ترتب بلا مهلة؛ الواو لا ترتب أصلًا.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "بل ولكن تُستخدمان للإضراب أو الاستدراك، لا لمجرد الجمع.",
+        "explanation": "Betul — kedua-duanya membetulkan atau mengecualikan apa yang disebut sebelumnya, berbeza daripada huruf penghubung yang mudah."
+      },
+      {
+        "id": "p3",
+        "prompt": "الواو في العطف تفيد:",
+        "explanation": "Betul — الواو hanya menghubungkan; ia tidak menyatakan apa-apa tentang susunan.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "Sepuluh huruf, setiap satu menambah nuansa maknanya sendiri di atas hubungan عطف yang asas.",
+      "الواو/الفاء/ثم berbeza dari segi susunan dan masa; أو/أم/إما berbeza dari segi cara ia menawarkan pilihan; لا/بل/لكن membetulkan atau menafikan apa yang disebut sebelumnya.",
+      "Seterusnya: kategori تابع ketiga — التوكيد."
+    ],
+    "completion": {
+      "statement": "Sepuluh nuansa makna, telah dipetakan. Seterusnya: التوكيد."
+    }
+  },
+  "5.7": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 216–221, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَالتَّوْكِيدُ: ضَرْبَانِ: لَفْظِيٌّ، وَمَعْنَوِيٌّ، فَاللَّفْظِيُّ: إِعَادَةُ اللَّفْظِ الْأَوَّلِ بِعَيْنِهِ (ms. 216). وَالتَّوْكِيدُ الْمَعْنَوِيُّ: وَلَهُ أَلْفَاظٌ مَعْلُومَةٌ: النَّفْسُ، وَالْعَيْنُ، وَكُلٌّ، وَجَمِيعٌ، وَعَامَّةٌ، وَكِلَا، وَكِلْتَا (ms. 217), dengan keperluan dhamir muttasil yang sepadan dinyatakan dan dibentangkan merentasi satu grid persamaan yang luas (ms. 218–220: الزيدان أنفسهما، الزيدون أنفسهم، الجيش كله، القبيلة كلها، dan lain-lain). Grid itu dipadatkan di sini kepada satu contoh mewakili bagi setiap dimensi, disiplin yang sama seperti grid النعت pada Pelajaran 5.3."
+    },
+    "intro": {
+      "titleEn": "At-Tawkid: Lafzi dan Ma'nawi",
+      "statement": "Satu تابع yang tugasnya semata-mata untuk menguatkan — dengan mengulang satu perkataan, atau dengan salah satu daripada tujuh perkataan penguat yang tetap."
+    },
+    "objective": [
+      "bezakan التوكيد اللفظي daripada التوكيد المعنوي",
+      "namakan tujuh ألفاظ tetap yang diberikan dalam Mutammimat al-Ajurrumiyyah bagi التوكيد المعنوي",
+      "nyatakan satu kaedah yang perlu dipatuhi oleh setiap معنوي توكيد"
+    ],
+    "concept": {
+      "definitionEn": "Dua jenis, kedua-duanya mengukuhkan المؤكَّد yang sama. لفظي hanya mengulang perkataan (atau frasa) yang tepat sama. معنوي pula mengukuhkannya dengan salah satu daripada senarai pendek dan tetap perkataan khas sebaliknya.",
+      "lead": "Satu jenis mengulang secara terus; satu lagi menamakan keseluruhan, atau terikat kukuh kepada dhamir yang sepadan."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "اسمًا، فعلًا، أو حتى حرفًا",
+        "explanation": "جَاءَ زَيْدٌ زَيْدٌ (اسم) — قَامَ قَامَ (فعل) — نَعَمْ نَعَمْ (حرف) — malah satu جملة penuh pun boleh berulang: أَتَاكَ أَتَاكَ اللَّاحِقُونَ."
+      },
+      {
+        "glossEn": "ms. 217",
+        "explanation": "النَّفْسُ، الْعَيْنُ، كُلٌّ، جَمِيعٌ، عَامَّةٌ، كِلَا، كِلْتَا — setiap satu perlu dihubungkan kepada ضمير yang sepadan dengan المؤكَّد (أَنْتَ نَفْسُكَ، الْقَوْمُ كُلُّهُمْ)."
+      },
+      {
+        "glossEn": "ms. 218–219",
+        "explanation": "خاصتان بالمثنى (مذكر/مؤنث) فقط، ويجب إضافتهما إلى ضمير يطابق المؤكَّد."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "إعادة اللفظ بعينه"
+        },
+        {
+          "en": "7 ألفاظ ثابتة + ضمير مطابق",
+          "note": "النفس، العين، كل، جميع، عامة، كلا، كلتا"
+        }
+      ],
+      "root": {
+        "en": "dua jenis"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh asal daripada buku",
+      "translation": "Kaum itu — semuanya — telah datang",
+      "explanation": "كُلُّ — توكيد معنوي، اتصل بضمير (هم) يطابق المؤكَّد (الْقَوْمُ) في جمعه.",
+      "contrast": {
+        "translation": "Zaid — Zaid — telah datang",
+        "explanation": "توكيد لفظي هذه المرة — نفس اللفظ أُعيد بعينه، بلا ضمير توكيد على الإطلاق."
+      }
+    },
+    "quranExample": {
+      "notice": "Ayat ini bukan daripada muka surat Mutammimat al-Ajurrumiyyah sendiri untuk bab ini — ia satu contoh tambahan daripada QURRA, dipilih kerana ia menyusun dua perkataan توكيد معنوي pada satu مؤكَّد, tepat seperti yang dinyatakan mungkin dalam Mutammimat al-Ajurrumiyyah. كُلُّهُمْ (ضمير «هم» يطابق الملائكة في الجمع) ialah yang pertama; أَجْمَعُونَ selepasnya ialah توكيد kedua yang mengukuhkan yang pertama.",
+      "translation": "Maka sujudlah sekalian malaikat itu semuanya sekali."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Hijr 15:30",
+      "question": "Ketik perkataan توكيد معنوي yang pertama di sini.",
+      "correctFeedback": "Betul — كُلُّهُمْ, dengan ضميرnya yang sepadan (هم), ialah توكيد معنوي yang pertama.",
+      "incorrectFeedback": "Belum tepat — cari perkataan sejurus selepas الملائكة yang membawa dhamir yang sepadan.",
+      "wordNotes": {
+        "15-30-w2": {
+          "conceptLabel": "المؤكَّد",
+          "explanation": "الْمَلَائِكَةُ — جمع، مرفوع، فاعل لـ«سجد»."
+        },
+        "15-30-w3": {
+          "conceptLabel": "توكيد معنوي أول",
+          "explanation": "كُلُّهُمْ — ضميره (هم) يطابق الملائكة في الجمع."
+        },
+        "15-30-w4": {
+          "conceptLabel": "توكيد معنوي ثانٍ",
+          "explanation": "أَجْمَعُونَ — توكيد ثانٍ، يقوّي الأول."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "يجب أن يتصل لفظ التوكيد المعنوي (مثل كل أو نفس) بضمير يطابق المؤكَّد.",
+        "explanation": "Betul — tanpa dhamir yang sepadan, perkataan-perkataan ini tidak berfungsi sebagai توكيد معنوي."
+      },
+      {
+        "id": "p2",
+        "prompt": "كلا وكلتا تستخدمان لتوكيد:",
+        "explanation": "Betul — كلا (مذكر) وكلتا (مؤنث) dikhaskan untuk مثنى.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "«جَاءَ زَيْدٌ زَيْدٌ» مثال على:",
+        "explanation": "Betul — pengulangan biasa bagi perkataan yang tepat sama, tanpa melibatkan ألفاظ معنوية.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما نوع «أَجْمَعُونَ» هنا؟",
+      "explanation": "Betul — satu توكيد معنوي kedua, mengukuhkan كُلُّهُمْ.",
+      "translation": "Maka sujudlah sekalian malaikat itu semuanya sekali.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "التوكيد: لفظي (mengulang tepat sama) atau معنوي (salah satu daripada tujuh perkataan tetap + dhamir yang sepadan).",
+      "كِلَا وكِلْتَا dikhaskan untuk مثنى sahaja.",
+      "النعت، العطف، والتوكيد lengkap. Kategori terakhir: البدل."
+    ],
+    "completion": {
+      "statement": "Dikukuhkan, dua cara. Seterusnya: kategori terakhir — البدل."
+    }
+  },
+  "5.8": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 221–224, Mutammimat al-Ajurrumiyyah",
+      "detail": "البَدَلُ: هُوَ التَّابِعُ الْمَقْصُودُ بِالْحُكْمِ بِلَا وَاسِطَةٍ (ms. 221–222), وَالبَدَلُ عَلَى أَرْبَعَةِ أَقْسَامٍ: بَدَلُ الكُلِّ مِنَ الكُلِّ (ويسمى أيضًا بدل المطابقة), بَدَلُ البَعْضِ مِنَ الكُلِّ, بَدَلُ الِاشْتِمَالِ, وَالبَدَلُ المُبَايِنُ (بأنواعه الثلاثة: الغلط، النسيان، الإضراب) (ms. 222–224). Catatan penutup di ms. 224 bahawa بدل turut terpakai kepada أفعال (dengan petikan al-Quran tersendiri, الفرقان 68–69) adalah kandungan sebenar teks tetapi satu lanjutan yang lebih sempit melangkaui empat jenis berasaskan kata nama dalam pelajaran asas ini — didokumenkan di sini, tidak dibina sebagai contoh pengajarannya sendiri, mengikut prinsip 'jangan mengajar berlebihan'."
+    },
+    "intro": {
+      "titleEn": "Al-Badal",
+      "statement": "Yang terakhir daripada empat kategori — dan satu-satunya di mana تابع benar-benar menggantikan متبوعnya dari segi makna."
+    },
+    "objective": [
+      "definisikan البدل dan lihat bagaimana ia berbeza daripada tiga kategori تابع yang lain",
+      "namakan kesemua empat jenis yang diberikan dalam Mutammimat al-Ajurrumiyyah, dengan satu contoh setiap satu",
+      "kenal pasti بدل الكل من الكل merentasi dua ayat al-Quran yang berkaitan"
+    ],
+    "concept": {
+      "definitionEn": "البدل ialah تابع yang sebenarnya DIMAKSUDKAN oleh maksud ayat — secara langsung, tanpa apa-apa di antaranya dan makna yang dimaksudkan. المتبوع sebelumnya sebenarnya hanyalah satu pengenalan.",
+      "lead": "Berbeza daripada النعت (yang menerangkan) atau التوكيد (yang menguatkan), البدل sebenarnya mengalihkan makna sebenar ayat itu kepada dirinya sendiri."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ويسمى أيضًا بدل المطابقة",
+        "explanation": "البدل يساوي المبدل منه تمامًا. مثال الكتاب: جَاءَ زَيْدٌ أَخُوكَ."
+      },
+      {
+        "glossEn": "يحتاج ضميرًا غالبًا",
+        "explanation": "البدل جزء حقيقي من المبدل منه, ويحتاج ضميرًا يربطه به: أَكَلْتُ الرَّغِيفَ ثُلُثَهُ."
+      },
+      {
+        "glossEn": "ليس كلًا ولا جزءًا حسيًّا",
+        "explanation": "البدل معنى أو صفة ملازمة للمبدل منه, لا كلّه ولا جزء منه حسيًّا: أَعْجَبَنِي زَيْدٌ عِلْمُهُ."
+      },
+      {
+        "glossEn": "غلط، نسيان، إضراب",
+        "explanation": "البدل مختلف تمامًا عن المبدل منه. بدل الغلط (سبق لسان), بدل النسيان (تغيّر القصد), بدل الإضراب (عدول متعمد عن الأول إلى الثاني)."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "بدل المطابقة"
+        },
+        {
+          "en": "يحتاج ضميرًا"
+        },
+        {
+          "en": "معنى ملازم"
+        },
+        {
+          "en": "مختلف تمامًا",
+          "children": [
+            {
+              "en": "سبق لسان"
+            },
+            {
+              "en": "تغيّر القصد"
+            },
+            {
+              "en": "عدول متعمد"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "4 jenis"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh asal daripada buku",
+      "translation": "Zaid — saudaramu — telah datang",
+      "explanation": "أَخُوكَ بدل كل من كل — يساوي زيدًا تمامًا، ويتبعه في رفعه. نفس الشخص، اسمان.",
+      "contrast": {
+        "translation": "Ilmu Zaid mengkagumkan saya",
+        "explanation": "عِلْمُهُ بدل اشتمال — ليس زيدًا نفسه ولا جزءًا منه، بل معنى ملازم له، واتصل بضمير (الهاء) يربطه بالمبدل منه."
+      }
+    },
+    "quranExample": {
+      "notice": "Ayat yang seterusnya (1:7) menyambung: «صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ...» — Mutammimat al-Ajurrumiyyah memetik pasangan ini dengan tepat (ms. 222) sebagai بدل كل من كل: صراط الذين... berdiri terus menggantikan الصراط المستقيم di sini, menjelaskan dengan tepat صراط yang dimaksudkan, tanpa sebarang huruf عطف atau perkataan penghubung sama sekali.",
+      "translation": "Tunjukilah kami jalan yang lurus."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Fatihah 1:6–7",
+      "question": "ما العلاقة بين «صِرَاطَ الَّذِينَ...» وبين «الصِّرَاطَ الْمُسْتَقِيمَ» قبلها؟",
+      "correctFeedback": "Betul — بدل كل من كل, tepat seperti yang dinamakan dalam Mutammimat al-Ajurrumiyyah bagi pasangan ini (ms. 222).",
+      "incorrectFeedback": "Belum tepat — tiada sebarang huruf yang menghubungkan kedua-duanya, dan صراط الذين tidak menerangkan sesuatu sifat; ia berdiri terus menggantikan صراط yang sama.",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "بدل كل من كل — صراط yang sama, dijelaskan"
+        },
+        {
+          "id": "b",
+          "labelEn": "عطف نسق dengan واو yang digugurkan"
+        },
+        {
+          "id": "c",
+          "labelEn": "نعت bagi الصراط"
+        }
+      ]
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "بدل البعض من الكل يحتاج غالبًا إلى ضمير يربطه بالمبدل منه.",
+        "explanation": "Betul — contohnya أَكَلْتُ الرَّغِيفَ ثُلُثَهُ, di mana الهاء menghubungkan ثلثه kembali kepada الرغيف."
+      },
+      {
+        "id": "p2",
+        "prompt": "«أَعْجَبَنِي زَيْدٌ عِلْمُهُ» مثال على أي نوع من البدل؟",
+        "explanation": "Betul — علمه ialah satu sifat yang melekat pada زيد, bukan زيد itu sendiri atau bahagian fizikalnya.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "بدل الإضراب يعني:",
+        "explanation": "Betul — الإضراب ialah peralihan yang disengajakan; الغلط ialah tersasul lidah, النسيان pula perubahan niat.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "في الآية التالية، «صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ» بدلٌ من أي عبارة في هذه الآية؟",
+      "explanation": "Betul — بدل كل من كل من «الصراط المستقيم»، كما يذكر كتابك (ms. 222).",
+      "translation": "Tunjukilah kami jalan yang lurus.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "البدل: empat jenis — الكل من الكل، البعض من الكل، الاشتمال، والمباين (بأنواعه الثلاثة: غلط، نسيان، إضراب).",
+      "اهدنا الصراط المستقيم → صراط الذين أنعمت عليهم dalam al-Fatihah sendiri ialah contoh بدل كل من كل daripada Mutammimat al-Ajurrumiyyah sendiri.",
+      "Kesemua empat kategori التوابع kini lengkap: النعت، العطف، التوكيد، والبدل. Seterusnya: satu peta yang menggabungkan kesemuanya."
+    ],
+    "completion": {
+      "statement": "Empat jenis البدل. Seterusnya: peta lengkap bagi keempat-empat التوابع."
+    }
+  },
+  "5.9": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Satu sintesis penutup merentasi ms. 201–224 — keseluruhan باب التوابع",
+      "detail": "Pelajaran ini tidak memperkenalkan sebarang kandungan buku yang baharu. Ia adalah satu imbas kembali yang disusun oleh QURRA bagi empat kategori yang diajar dalam Pelajaran 5.1–5.8, dengan semangat yang sama seperti peta penutup Pelajaran 3.8 sendiri bagi علامات الإعراب — menggabungkan bahan yang telahpun disumberkan dan dipetik secara individu."
+    },
+    "intro": {
+      "titleEn": "Peta Lengkap Tawabi'",
+      "statement": "Empat kategori, satu hubungan. Segala-galanya daripada Bahagian ini, dalam satu peta."
+    },
+    "objective": [
+      "ingat kembali kesemua empat kategori تابع dan apa yang membezakan setiap satu",
+      "nyatakan semula satu idea yang dikongsi oleh kesemuanya",
+      "kaitkan satu تابع kembali kepada peranan Bahagian 4 bagi متبوعnya sekali imbas"
+    ],
+    "concept": {
+      "definitionEn": "Empat kategori, satu kaedah yang dikongsi: tiada satu pun daripadanya memperoleh keadaan nahunya sendiri. Setiap satu hanya mengikut keadaan متبوعnya.",
+      "lead": "متبوع → حالته الإعرابية → تابع → يتبعه — corak yang sama daripada Pelajaran 5.1, kini terbukti merentasi keempat-empat kategori."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Pelajaran 5.2–5.4",
+        "explanation": "حقيقي: يطابق المنعوت في أربعة أمور معًا. سببي: يطابقه في اثنين فقط، ويطابق ما بعده في الباقي."
+      },
+      {
+        "glossEn": "Pelajaran 5.5–5.6",
+        "explanation": "بيان بلا حرف، أو نسق بأحد عشرة حروف — كلٌّ منهما يحمل التابع إعراب متبوعه."
+      },
+      {
+        "glossEn": "Pelajaran 5.7",
+        "explanation": "لفظي (إعادة اللفظ) أو معنوي (سبعة ألفاظ ثابتة + ضمير مطابق)."
+      },
+      {
+        "glossEn": "Pelajaran 5.8",
+        "explanation": "يحل محل متبوعه فعليًا: الكل من الكل، البعض من الكل، الاشتمال، أو المباين."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "menerangkan",
+          "children": [
+            {
+              "en": "4 أمور"
+            },
+            {
+              "en": "2 فقط"
+            }
+          ]
+        },
+        {
+          "en": "menghubung atau menjelaskan",
+          "children": [
+            {
+              "en": "بلا حرف"
+            },
+            {
+              "en": "10 حروف"
+            }
+          ]
+        },
+        {
+          "en": "menguatkan",
+          "children": [
+            {
+              "en": "إعادة"
+            },
+            {
+              "en": "7 ألفاظ"
+            }
+          ]
+        },
+        {
+          "en": "menggantikan",
+          "children": [
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "root": {
+        "en": "peta yang lengkap"
+      }
+    },
+    "example": {
+      "kindLabel": "Genap bulatan — dua jenis تابع, satu متبوع",
+      "translation": "Zaid sendiri, yang berilmu, telah datang",
+      "explanation": "نَفْسُهُ — توكيد معنوي لزيد. الْعَالِمُ — نعت لزيد. Dua jenis تابع yang berbeza, متبوع yang sama, kedua-duanya mengikut keadaan مرفوعnya serentak.",
+      "contrast": {
+        "translation": "Zaid yang berilmu itu telah datang",
+        "explanation": "Contoh yang diselesaikan daripada Pelajaran 5.1 sendiri — satu تابع sahaja kali ini. Hubungannya tetap sama sama ada satu atau dua: متبوع → حالته الإعرابية → تابع → يتبعه."
+      }
+    },
+    "quranExample": {
+      "notice": "Satu penutup yang sesuai: آية yang sama yang membuka perbincangan Pelajaran 5.3 tentang النعت — الرَّحْمَٰنِ والرَّحِيمِ, dua perkataan نعت yang sepadan dengan اللَّهِ dalam keempat-empat dimensi serentak. Kini setelah kesemua empat kategori التوابع berada di belakang anda, frasa tunggal ini sudah pun menunjukkan satu daripadanya secara penuh.",
+      "translation": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "أي التوابع الأربعة يطابق متبوعه في أربعة أمور معًا؟",
+        "explanation": "Betul — النعت الحقيقي sepadan dengan الإعراب، التعريف/التنكير، التذكير/التأنيث، والعدد, kesemuanya serentak.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "أي التوابع يحتاج دائمًا ضميرًا مطابقًا للمؤكَّد؟",
+        "explanation": "Betul — كل، نفس، جميع، dan selebihnya perlu dihubungkan kepada dhamir yang sepadan.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "أي التوابع يحل محل متبوعه في القصد الفعلي للجملة؟",
+        "explanation": "Betul — البدل ialah تابع yang sebenarnya dimaksudkan oleh ayat itu, dengan متبوعnya sebenarnya hanya satu pengenalan.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "عطف البيان يحتاج حرف عطف مثل عطف النسق.",
+        "explanation": "Tidak — عطف البيان langsung tidak mempunyai huruf; itulah tepatnya yang membezakannya daripada عطف النسق."
+      }
+    ],
+    "summary": [
+      "Empat kategori التوابع, satu idea yang dikongsi: تابع mengikut keadaan متبوعnya dan bukan memperoleh keadaannya sendiri.",
+      "النعت menerangkan، العطف menghubung atau menjelaskan، التوكيد menguatkan، والبدل menggantikan dari segi makna.",
+      "Setiap satu daripadanya berkait terus kembali kepada peranan Bahagian 4 sendiri — keadaan sesuatu تابع sentiasa boleh dikesan kembali kepada PERANAN → KEADAAN → TANDA bagi متبوعnya.",
+      "Bahagian 5 lengkap. Seterusnya: Bahagian 6 — النواسخ, huruf dan kata kerja yang mengubah keseluruhan corak kes bagi ayat nominal."
+    ],
+    "completion": {
+      "statement": "Bahagian 5 lengkap — النعت، العطف، التوكيد، والبدل, setiap تابع kini difahami. النواسخ seterusnya, dalam Bahagian 6."
+    }
+  }
+}

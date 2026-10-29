@@ -1,0 +1,896 @@
+{
+  "9.1": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 17, Mutammimat al-Ajurrumiyyah",
+      "detail": "Pengelasan pembuka ini — “وَالْفِعْلُ ضَرْبَانِ: مَبْنِيٌّ، وَهُوَ الْأَصْلُ، وَمُعْرَبٌ، وَهُوَ الْفَرْعُ” — dan nota bahawa مبني masih boleh memegang محل (nota kaki 3: “اعلم ... أن المبني لا محل له من الإعراب، إلا إذا سبق بعامل ... نحو: إن قام زيد قمت”) adalah daripada Mutammimat al-Ajurrumiyyah sendiri, daripada muka surat yang membuka bab ini. Muka surat itu tidak bernombor dalam imbasan, tetapi nota kakinya yang terakhir terputus di tengah ayat (“...بضمير رفع متحرك،=”) dan disambung terus sebagai baris pembuka ms. 18 (“والتاء = ضمير متصل...”), yang menetapkan ia sebagai muka surat sebelum ms. 18 — dirujuk di sini sebagai ms. 17. Contoh إن قام زيد قمت adalah daripada teks asal; menghubungkannya secara eksplisit kembali kepada corak اسم مبني + محل Pelajaran 8.3 adalah rujukan silang QURRA sendiri."
+    },
+    "intro": {
+      "titleEn": "Daripada Pembinaan Isim kepada Pembinaan Fi'il",
+      "statement": "Bahagian 8 menunjukkan kepada anda isim yang tidak pernah berubah bentuk — dan itu adalah kekecualian dalam kalangan isim. Kini, kenali fi'il yang baginya itu bukan kekecualian. Itulah peraturannya."
+    },
+    "objective": [
+      "mengaktifkan semula الفعل المضارع معرب في الأصل daripada Bahagian 7 dan الاسم المبني daripada Bahagian 8",
+      "mempelajari pengelasan Mutammimat al-Ajurrumiyyah sendiri: الفعل مبني (الأصل) أو معرب (الفرع) — kebalikan daripada keadaan asal bagi isim",
+      "meninjau peta keseluruhan Bahagian ini: الماضي مبني، الأمر مبني، والمضارع معرب في الأصل"
+    ],
+    "concept": {
+      "definitionEn": "Fi'il terbahagi kepada dua jenis: mabni — iaitu asal — dan mu'rab — iaitu kekecualian.",
+      "lead": "Balikkan keseluruhan premis Bahagian 8. Bagi isim, معرب adalah keadaan asal dan مبني pula kekecualian yang anda habiskan sepanjang satu Bahagian untuk mempelajarinya. Bagi fi'il, Mutammimat al-Ajurrumiyyah menyatakan sebaliknya secara terus-terang: البناء ialah الأصل, dan الإعراب — segala yang diajar oleh Bahagian 7 kepada anda tentang يَكْتُبُ — ialah الفرع, iaitu kekecualian, dan itu pun ia hanya terpakai kepada satu daripada tiga jenis fi'il sahaja."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "مبني — sentiasa",
+        "explanation": "Setiap فعل ماضٍ adalah مبني, tanpa sebarang kekecualian. Pelajaran 9.2 menerangkan dengan tepat caranya."
+      },
+      {
+        "glossEn": "مبني — sentiasa",
+        "explanation": "Setiap فعل أمر juga adalah مبني. Pelajaran 9.3 menerangkan dengan tepat caranya."
+      },
+      {
+        "glossEn": "معرب في الأصل",
+        "explanation": "Inilah satu-satunya jenis fi'il yang telah diajar oleh Bahagian 7 kepada anda — مرفوع، منصوب، مجزوم. Pelajaran 9.4 menunjukkan kes-kes yang disokong oleh sumber di mana jenis ini pun turut menjadi مبني."
+      },
+      {
+        "glossEn": "apabila didahului oleh عامل",
+        "explanation": "Mutammimat al-Ajurrumiyyah menambah satu lagi perkara, tepat di tempat ia menyatakan kaedah ini: fi'il yang مبني biasanya لا محل له من الإعراب — tetapi jika didahului oleh عامل, kedudukannya menjadi محلًّا. Contohnya sendiri: إِنْ قَامَ زَيْدٌ قُمْتُ — kedua-dua قَامَ dan قُمْتُ adalah مبنيان, namun kedua-duanya berada في محل جزم (فعل الشرط وجوابه), kerana إنْ (iaitu عامل) mendahului kedua-duanya. Tepat sama seperti idea yang diajar oleh Pelajaran 8.3 tentang isim yang مبني."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "Madi",
+          "note": "مبني دائمًا — Pelajaran 9.2."
+        },
+        {
+          "en": "Amr",
+          "note": "مبني دائمًا — Pelajaran 9.3."
+        },
+        {
+          "en": "Mudari'",
+          "note": "معرب في الأصل، ويُبنى في حالات مخصوصة — Pelajaran 9.4.",
+          "children": [
+            {
+              "en": "keadaan asal — مرفوع / منصوب / مجزوم, tepat seperti yang diajar oleh Bahagian 7."
+            },
+            {
+              "en": "hanya dalam kes-kes khas yang disokong oleh sumber, yang akan datang."
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "fi'il — pengelasan Mutammimat al-Ajurrumiyyah sendiri"
+      }
+    },
+    "example": {
+      "kindLabel": "Mengaktifkan Semula Bahagian 7 — Pelajaran 7.1",
+      "translation": "fi'il yang معرب — hujungnya berubah dengan setiap عامل sejak Bahagian 7",
+      "explanation": "يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ — fi'il yang sama, tiga hujung kata, tiga عوامل. Hujung kata yang berubah-ubah itulah الإعراب, dan setakat ini itulah satu-satunya jenis فعل yang pernah anda gunakan.",
+      "contrast": {
+        "translation": "fi'il yang مبني — hujungnya tidak pernah berubah, apa jua peranan yang dimainkannya",
+        "explanation": "فعل ماضٍ — مبني على الفتح, sentiasa. Tiada عامل, walau sekuat mana pun, dapat mengubah hujung kata ضَرَبَ sebagaimana عوامل mengubah hujung kata يَكْتُبُ. Hujung kata yang tetap itu, tanpa mengira العامل, itulah البناء — dan itulah yang akan dibincangkan dalam dua pelajaran seterusnya."
+      }
+    },
+    "quranExample": {
+      "notice": "قَالَ membuka ayat ini: satu فعل ماضٍ yang ringkas. Sesiapa pun yang menuturkannya, apa jua yang datang sebelum atau selepasnya dalam ayat, bentuknya tidak pernah berubah daripada قَالَ. Bentuk yang tetap itu — tidak berubah-ubah sebagaimana يَكْتُبُ berubah — itulah tepatnya maksud البناء bagi sesuatu fi'il.",
+      "wordNotes": {
+        "19-30-w1": {
+          "conceptLabel": "فعل ماضٍ، مبني على الفتح",
+          "explanation": "قَالَ — ‘dia berkata.’ Tetap pada الفتح, tiada عامل yang mampu mengubahnya."
+        },
+        "19-30-w5": {
+          "conceptLabel": "فعل ماضٍ",
+          "explanation": "آتَانِيَ — ‘Dia memberikan daku.’ Satu lagi fi'il ماضٍ dalam ayat yang sama, bukan fokus kita di sini."
+        },
+        "19-30-w7": {
+          "conceptLabel": "فعل ماضٍ",
+          "explanation": "وَجَعَلَنِي — ‘dan menjadikan daku.’ Turut ماضٍ — anda akan melihat kaedah pembinaan الماضي sendiri dalam pelajaran seterusnya."
+        }
+      },
+      "translation": "Dia berkata: Sesungguhnya aku adalah hamba Allah; Dia telah memberikan daku Kitab dan menjadikan daku seorang Nabi."
+    },
+    "noticeInteraction": {
+      "promptContext": "Maryam 19:30",
+      "question": "Ketik فعل الماضي yang membuka ayat ini — fi'il yang bentuknya tidak pernah berubah, apa jua yang mendahuluinya.",
+      "correctFeedback": "Betul — قَالَ. Satu فعل ماضٍ, مبني, dengan hujung kata yang tetap, tidak dapat disentuh oleh عامل mana-mana pun.",
+      "incorrectFeedback": "Belum tepat — lihat perkataan pertama dalam ayat ini. Ia adalah فعل ماضٍ yang ringkas.",
+      "wordNotes": {
+        "19-30-w1": {
+          "conceptLabel": "فعل ماضٍ، مبني",
+          "explanation": "قَالَ — ‘dia berkata.’"
+        },
+        "19-30-w5": {
+          "conceptLabel": "فعل ماضٍ",
+          "explanation": "آتَانِيَ — ‘Dia memberikan daku.’"
+        },
+        "19-30-w7": {
+          "conceptLabel": "فعل ماضٍ",
+          "explanation": "وَجَعَلَنِي — ‘dan menjadikan daku.’"
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Bagi isim, البناء ialah الأصل dan الإعراب ialah الفرع.",
+        "explanation": "Tidak — itu adalah kaedah bagi fi'il, bukan bagi isim. Bagi الاسم, الإعراب ialah الأصل (premis Bahagian 8 sendiri); bagi الفعل, Mutammimat al-Ajurrumiyyah menyatakan sebaliknya: البناء هو الأصل."
+      },
+      {
+        "id": "p2",
+        "prompt": "Yang manakah antara tiga jenis fi'il adalah مبني دائمًا menurut Mutammimat al-Ajurrumiyyah?",
+        "explanation": "Betul — الماضي والأمر مبنيان دائمًا. المضارع معرب في الأصل، ويُبنى فقط في حالات مخصوصة — akan dibincangkan dalam Pelajaran 9.4.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Fi'il yang مبني tidak boleh sama sekali memegang محل من الإعراب, dalam apa jua keadaan.",
+        "explanation": "Belum tepat — contoh daripada Mutammimat al-Ajurrumiyyah sendiri, إِنْ قَامَ زَيْدٌ قُمْتُ, menunjukkan fi'il yang مبني (قَامَ) memegang محل جزم sebaik sahaja didahului oleh عامل (إنْ). Corak yang sama seperti isim yang مبني dalam Pelajaran 8.3."
+      },
+      {
+        "id": "p4",
+        "prompt": "ضَرَبَ dan يَكْتُبُ kedua-duanya adalah fi'il. Apakah perbezaan utama yang dibuat oleh Mutammimat al-Ajurrumiyyah antara kedua-duanya?",
+        "explanation": "Betul — ضَرَبَ (ماضٍ) adalah مبني, tetap; يَكْتُبُ (مضارع) adalah معرب, berubah-ubah dengan العوامل tepat seperti yang ditunjukkan oleh Bahagian 7.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "Dalam إِنْ قَامَ زَيْدٌ قُمْتُ, apakah yang menyebabkan قَامَ memegang محل من الإعراب walaupun ia مبني?",
+        "explanation": "Betul — عامل (إنْ) yang mendahuluinya itulah yang memberikan fi'il yang مبني itu sesuatu محل. Tanpa عامل seperti ini, fi'il yang مبني hanya mempunyai لا محل له من الإعراب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "Anda telah menemui ayat ini dalam Pelajaran 8.1 untuk كَمْ, isimnya yang مبني. Kini lihat قَالَ, fi'il pembukanya. Apakah keadaan pembinaannya?",
+      "explanation": "Betul — قَالَ ialah فعل ماضٍ مبني على الفتح, sama seperti قَالَ dalam 19:30. Dua ayat yang berbeza, hujung kata yang sama tetapnya — tepat itulah maksud البناء.",
+      "translation": "Dia akan berfirman: Berapa lamakah kamu tinggal...",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "Kaedah daripada Mutammimat al-Ajurrumiyyah sendiri: الفعل ضربان — مبني (الأصل) ومعرب (الفرع). Kebalikan daripada apa yang telah ditetapkan oleh Bahagian 8 untuk الاسم.",
+      "الماضي مبني دائمًا، الأمر مبني دائمًا، والمضارع معرب في الأصل — peta keseluruhan Bahagian 9.",
+      "Fi'il yang مبني biasanya mempunyai لا محل له من الإعراب — melainkan didahului oleh عامل, seperti dalam إِنْ قَامَ زَيْدٌ قُمْتُ, tepat seperti isim yang مبني dalam Pelajaran 8.3.",
+      "Seterusnya: kategori penuh pertama — bagaimana الفعل الماضي sebenarnya dibina."
+    ],
+    "completion": {
+      "statement": "Anda kini tahu mengapa Bahagian ini wujud, dan apa yang diliputinya. Masanya untuk melihat kaedah pembinaan الماضي sendiri."
+    }
+  },
+  "9.2": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 17–18, Mutammimat al-Ajurrumiyyah",
+      "detail": "Kaedah teras (“أَحَدُهُمَا: الْفِعْلُ الْمَاضِي، وَبِنَاؤُهُ عَلَى الْفَتْحِ، إِلَّا إِذَا اتَّصَلَ بِهِ وَاوُ الْجَمَاعَةِ فَيُضَمُّ ... أَوِ اتَّصَلَ بِهِ ضَمِيرُ رَفْعٍ مُتَحَرِّكٌ فَيُسَكَّنُ”), pasangan ضَرَبَ/دَعَا ظاهر/مقدر, contoh ضَرَبُوا dan ضَرَبْتَ, serta sebab empat harakat berturut-turut bagi kekecualian ضم, semuanya daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 17, nota kaki 4–7). Contoh-contoh al-Quran (19:103:3, 5:117) adalah pilihan QURRA sendiri, disahkan secara bebas — contoh daripada teks asal di sini (ضَرَبَ، دَعَا، ضَرَبُوا، ضَرَبْتَ) bukan daripada al-Quran."
+    },
+    "intro": {
+      "titleEn": "Bagaimana Fi'il Madi Dibina",
+      "statement": "Anda sudah tahu الماضي adalah مبني. Kini lihat ia dibina atas apa — serta dua situasi yang mengubah keadaan asalnya."
+    },
+    "objective": [
+      "menyatakan بناء asal bagi الفعل الماضي: مبني على الفتح",
+      "mengenal pasti dua syarat yang mengubahnya — واو الجماعة (→ ضم) dan ضمير رفع متحرك (→ سكون)",
+      "membezakan فتح ظاهر daripada فتح مقدر, menggunakan pasangan contoh daripada Mutammimat al-Ajurrumiyyah sendiri"
+    ],
+    "concept": {
+      "definitionEn": "Fi'il madi: keadaan pembinaan asalnya ialah الفتح — kecuali apabila واو الجماعة bersambung (ia berubah kepada الضم), atau dhamir raf' yang bergerak bersambung (ia berubah kepada السكون).",
+      "lead": "Satu fi'il, satu keadaan asal, dua kekecualian yang jelas — semuanya dinyatakan oleh Mutammimat al-Ajurrumiyyah dalam satu baris sahaja. Setiap فعل ماضٍ bermula sebagai مبني على الفتح. Hanya dua jenis sambungan tertentu yang mengubahnya, tiada yang lain."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "keadaan asal",
+        "explanation": "ضَرَبَ: مبني على الفتح الظاهر. دَعَا: مبني على فتح مقدّر — fathah itu masih wujud, cuma tidak dapat disebut pada alif lemah di hujung perkataan, maka ia dikatakan منع من ظهورها التعذر (terhalang daripada kelihatan kerana mustahil disebut, istilah yang sama digunakan oleh Bahagian 7 bagi معتل مضارع)."
+      },
+      {
+        "glossEn": "dengan واو الجماعة",
+        "explanation": "ضَرَبُوا: مبني على الضم, kerana واو الجماعة telah bersambung. Mutammimat al-Ajurrumiyyah turut memberikan sebabnya: mengelakkan empat harakat berturut-turut dalam apa yang dikira sebagai satu perkataan (لكراهة توالي أربع حركات)."
+      },
+      {
+        "glossEn": "dengan dhamir raf' yang bergerak",
+        "explanation": "ضَرَبْتَ / ضَرَبْتُ / ضَرَبْنَا: مبني على السكون, kerana ضمير رفع متحرك (التاء، atau نا) telah bersambung. Dalam setiap kes ini, dhamir yang bersambung itu sendiri adalah ضمير متصل مبني في محل رفع فاعل — tepat corak Pelajaran 8.3, kini pada fi'il dan bukannya isim."
+      }
+    ],
+    "example": {
+      "kindLabel": "Pasangan daripada Mutammimat al-Ajurrumiyyah sendiri — ms. 17",
+      "translation": "dia memukul — فعل ماضٍ مبني على الفتح الظاهر",
+      "explanation": "Fathah itu ada di situ, disebut, kelihatan. لا محل له من الإعراب — tiada عامل yang mendahuluinya di sini.",
+      "contrast": {
+        "translation": "‘dia menyeru’ — فعل ماضٍ مبني على فتح مقدّر",
+        "explanation": "Keadaan pembinaan yang sama, فتح yang sama — tetapi دَعَا berakhir dengan alif lemah, maka fathah itu sebenarnya tidak dapat disebut padanya. Mutammimat al-Ajurrumiyyah menamakannya فتح مقدّر: baris itu masih wujud dari segi nahu, cuma senyap."
+      }
+    },
+    "quranExample": {
+      "notice": "Empat fi'il ماضٍ dalam satu ayat ini — آمَنُوا، عَمِلُوا، تَوَاصَوْا (dua kali) — dan setiap satunya berakhir pada الضم, bukan فتح yang menjadi keadaan asal. Setiap satunya mempunyai واو الجماعة yang bersambung, tepat syarat yang dinyatakan oleh Mutammimat al-Ajurrumiyyah.",
+      "wordNotes": {
+        "103-3-w2": {
+          "conceptLabel": "اسم موصول، مبني",
+          "explanation": "الَّذِينَ — daripada Pelajaran 8.6, bukan fokus kita di sini."
+        },
+        "103-3-w3": {
+          "conceptLabel": "فعل ماضٍ، مبني على الضم",
+          "explanation": "آمَنُوا — ‘mereka beriman.’ واو الجماعة bersambung → بناء على الضم."
+        },
+        "103-3-w4": {
+          "conceptLabel": "فعل ماضٍ، مبني على الضم",
+          "explanation": "وَعَمِلُوا — ‘dan beramal.’ Corak yang sama."
+        },
+        "103-3-w6": {
+          "conceptLabel": "فعل ماضٍ، مبني على الضم",
+          "explanation": "وَتَوَاصَوْا — ‘dan berpesan-pesan sesama sendiri.’ Corak yang sama, berulang dua kali dalam ayat ini."
+        }
+      },
+      "translation": "Kecuali orang-orang yang beriman dan beramal soleh, serta berpesan-pesan dengan kebenaran dan berpesan-pesan dengan kesabaran."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-'Asr 103:3",
+      "question": "Ketik fi'il ماضٍ pertama dalam ayat ini — yang dibina atas الضم dan bukan فتح yang biasa.",
+      "correctFeedback": "Betul — آمَنُوا. واو الجماعة telah bersambung, maka ia berubah daripada فتح yang menjadi keadaan asal kepada مبني على الضم — tepat seperti yang dinyatakan oleh Mutammimat al-Ajurrumiyyah.",
+      "incorrectFeedback": "Belum tepat — cari fi'il sejurus selepas الَّذِينَ, yang berakhir dengan و.",
+      "wordNotes": {
+        "103-3-w3": {
+          "conceptLabel": "فعل ماضٍ، مبني على الضم",
+          "explanation": "آمَنُوا — واو الجماعة bersambung."
+        },
+        "103-3-w4": {
+          "conceptLabel": "فعل ماضٍ، مبني على الضم",
+          "explanation": "وَعَمِلُوا — corak yang sama."
+        },
+        "103-3-w6": {
+          "conceptLabel": "فعل ماضٍ، مبني على الضم",
+          "explanation": "وَتَوَاصَوْا — corak yang sama."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Apakah keadaan pembinaan asal bagi الفعل الماضي?",
+        "explanation": "Betul — الفتح adalah keadaan asal. الضم dan السكون hanya muncul di bawah dua syarat khusus yang dinyatakan oleh Mutammimat al-Ajurrumiyyah.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "ضَرَبُوا berubah kepada مبني على الضم kerana واو الجماعة.",
+        "explanation": "Betul — tepat syarat yang dinyatakan oleh Mutammimat al-Ajurrumiyyah, dan sebab yang diberikan ialah mengelakkan empat harakat berturut-turut."
+      },
+      {
+        "id": "p3",
+        "prompt": "دَعَا adalah مبني على فتح مقدّر dan bukannya فتح ظاهر. Mengapa?",
+        "explanation": "Betul — alif lemah di hujung perkataan menghalang fathah daripada disebut, walaupun ia masih wujud dari segi nahu.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "Dalam ضَرَبْتُ, تُ di hujung perkataan adalah sebahagian daripada huruf akar fi'il itu.",
+        "explanation": "Tidak — التاء adalah ضمير متصل مبني في محل رفع فاعل yang berasingan, bersambung kepada fi'il itu. Sambungan itulah yang mengubah بناء الماضي kepada السكون."
+      },
+      {
+        "id": "p5",
+        "prompt": "Syarat yang manakah mengubah بناء الماضي kepada السكون?",
+        "explanation": "Betul — dhamir raf' yang bergerak (متحرك) bersambung, seperti التاء dalam ضَرَبْتَ atau نا dalam ضَرَبْنَا, mengubah keadaan pembinaan kepada السكون.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "قُلْتُ muncul dua kali dalam struktur ayat ini (قُلْتُ dan أَمَرْتَنِي, masing-masing dengan dhamir raf' yang bergerak bersambung). Apakah keadaan pembinaan قُلْتُ?",
+      "explanation": "Betul — قُلْتُ adalah مبني على السكون, kerana التاء (dhamir raf' yang bergerak, في محل رفع فاعل) telah bersambung. Perubahan yang sama seperti yang anda lihat dalam ضَرَبْتَ.",
+      "translation": "Aku tidak pernah berkata kepada mereka melainkan apa yang Engkau perintahkan aku mengatakannya...",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "الفعل الماضي: مبني على الفتح، إلا مع واو الجماعة (→ الضم) أو ضمير رفع متحرك (→ السكون).",
+      "ضَرَبَ (فتح ظاهر) مقابل دَعَا (فتح مقدّر) — pasangan daripada Mutammimat al-Ajurrumiyyah sendiri, keadaan pembinaan yang sama, kebolehsebutan yang berbeza.",
+      "Dhamir yang bersambung dalam ضَرَبْتَ atau ضَرَبْنَا itu sendiri adalah مبني في محل رفع فاعل — tepat corak Pelajaran 8.3, kini pada fi'il.",
+      "Seterusnya: فعل الأمر — jenis fi'il kedua yang مبني دائمًا."
+    ],
+    "completion": {
+      "statement": "Satu jenis fi'il mabni telah selesai. Seterusnya: fi'il amr, dan kaedah pembinaannya sendiri."
+    }
+  },
+  "9.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 18, Mutammimat al-Ajurrumiyyah",
+      "detail": "Kaedah teras (“وَالثَّانِي: فِعْلُ الْأَمْرِ، وَبِنَاؤُهُ عَلَى السُّكُونِ، إِلَّا إِذَا اتَّصَلَ بِهِ ... فَعَلَى حَذْفِ النُّونِ ... وَإِلَّا الْمُعْتَلُّ، فَعَلَى حَذْفِ حَرْفِ الْعِلَّةِ”) dan setiap contoh (اضرب، اضربا، اضربوا، اضربي، اضربن، اخش، اغز، ارم) adalah daripada teks asal, ms. 18. Keadaan pembinaan keempat — مبني على الفتح apabila نون توكيد bersambung, dengan contoh اضربَنَّ / اضربِنْ — ditandakan dalam teks itu sendiri sebagai تنبيه (“هناك حالة لم يذكرها المصنف رحمه الله”): syarahan itu secara jelas menyatakan bahawa pengarang asal tidak menyebut kes ini, dan menambahnya. Ia disertakan di sini sebagai tambahan syarahan yang sama itu, bukan digabungkan secara senyap ke dalam kaedah utama. Contoh-contoh al-Quran (96:1, 2:21, 33:1) adalah pilihan QURRA sendiri, disahkan secara bebas."
+    },
+    "intro": {
+      "titleEn": "Bagaimana Fi'il Amr Dibina",
+      "statement": "الأمر juga adalah مبني — tetapi atas keadaan asal yang berbeza, dengan set perubahannya sendiri."
+    },
+    "objective": [
+      "menyatakan keadaan pembinaan asal bagi فعل الأمر: مبني على السكون",
+      "mengenal pasti حذف النون sebagai perubahan yang dicetuskan oleh ألف الاثنين، واو الجماعة، أو ياء المخاطبة",
+      "mengenal pasti حذف حرف العلة sebagai perubahan bagi أمر yang معتل, serta keadaan فتح tambahan yang ditandakan secara berasingan oleh Mutammimat al-Ajurrumiyyah"
+    ],
+    "concept": {
+      "definitionEn": "Fi'il amr: keadaan pembinaan asalnya ialah السكون — kecuali apabila dhamir dua orang, jamak lelaki, atau penyapa perempuan bersambung (ia berubah kepada دhذف النون), atau fi'il itu lemah (ia berubah kepada حذف حرف العلة).",
+      "lead": "الأمر mempunyai keadaan asalnya sendiri — السكون, bukan فتح — serta dua perubahannya sendiri. Satu berkaitan dengan dhamir mana yang bersambung; satu lagi berkaitan dengan huruf akar fi'il itu sendiri."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "keadaan asal",
+        "explanation": "اضْرِبْ: مبني على السكون. فاعله ضمير مستتر وجوبًا تقديره: أنتَ — corak وجوبًا yang sama yang telah diajar oleh Pelajaran 8.2 untuk setiap أمر للواحد المذكر."
+      },
+      {
+        "glossEn": "مع ألف الاثنين / واو الجماعة / ياء المخاطبة",
+        "explanation": "اضْرِبَا (+ ألف الاثنين)، اضْرِبُوا (+ واو الجماعة)، اضْرِبِي (+ ياء المخاطبة) — tiga dhamir bersambung yang berbeza, perubahan yang sama. Dalam setiap kes, dhamir yang bersambung itu adalah ضمير متصل مبني في محل رفع فاعل."
+      },
+      {
+        "glossEn": "apabila fi'il itu sendiri adalah معتل",
+        "explanation": "اخْشَ (حذف الألف)، اغْزُ (حذف الواو)، ارْمِ (حذف الياء) — huruf lemah itu digugurkan dan bukannya سكون yang muncul. فاعل في كل منها: مستتر وجوبًا تقديره أنتَ."
+      },
+      {
+        "glossEn": "ditandakan secara berasingan — dengan نون توكيد yang bersambung",
+        "explanation": "Syarahan daripada Mutammimat al-Ajurrumiyyah sendiri menambah satu kes yang tidak dinyatakan oleh pengarang asal: jika نون توكيد (ثقيلة atau خفيفة) bersambung kepada الأمر, ia dibina atas الفتح sebaliknya — اضْرِبَنَّ، اضْرِبِنْ. Anda akan menemui نون توكيد yang sama ini bersambung kepada المضارع dalam pelajaran seterusnya."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "keadaan asal — اضْرِبْ"
+        },
+        {
+          "en": "dengan ألف الاثنين / واو الجماعة / ياء المخاطبة — اضْرِبَا، اضْرِبُوا، اضْرِبِي"
+        },
+        {
+          "en": "apabila fi'il itu معتل — اخْشَ، اغْزُ، ارْمِ"
+        },
+        {
+          "en": "dengan نون التوكيد yang bersambung — tambahan yang ditandakan oleh teks asal sendiri, اضْرِبَنَّ، اضْرِبِنْ"
+        }
+      ],
+      "root": {
+        "en": "keadaan pembinaan daripada Mutammimat al-Ajurrumiyyah sendiri — ms. 18"
+      }
+    },
+    "example": {
+      "kindLabel": "Pasangan daripada Mutammimat al-Ajurrumiyyah sendiri — ms. 18",
+      "translation": "pukul! — فعل أمر مبني على السكون",
+      "explanation": "Keadaan asal: السكون, فاعله مستتر وجوبًا تقديره أنتَ. Tiada apa-apa yang bersambung, tiada apa-apa yang berubah.",
+      "contrast": {
+        "translation": "‘pukul! (jamak)’ — فعل أمر مبني على حذف النون",
+        "explanation": "واو الجماعة telah bersambung, maka نون di hujung perkataan digugurkan sepenuhnya dan bukannya baris yang muncul. واو الجماعة itu sendiri: ضمير متصل مبني على السكون في محل رفع فاعل."
+      }
+    },
+    "quranExample": {
+      "notice": "اقْرَأْ — perkataan pembuka surah ini. Satu فعل أمر yang ringkas, tiada apa-apa yang bersambung kepadanya, maka ia berada pada keadaan asal الأمر sendiri: مبني على السكون, فاعله مستتر وجوبًا تقديره أنتَ.",
+      "wordNotes": {
+        "96-1-w1": {
+          "conceptLabel": "فعل أمر، مبني على السكون",
+          "explanation": "اقْرَأْ — ‘bacalah.’ Keadaan pembinaan asal, tiada sambungan."
+        },
+        "96-1-w5": {
+          "conceptLabel": "فعل ماضٍ، مبني على الفتح",
+          "explanation": "خَلَقَ — ‘[yang] menciptakan.’ Daripada Pelajaran 9.2, bukan fokus kita di sini."
+        }
+      },
+      "translation": "Bacalah dengan nama Tuhanmu yang menciptakan."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:21",
+      "question": "Ketik فعل أمر dalam ayat ini — yang dibina atas حذف النون dan bukannya سكون yang menjadi keadaan asal.",
+      "correctFeedback": "Betul — اعْبُدُوا. واو الجماعة telah bersambung, maka النون digugurkan dan ia dibina على حذف النون, sama seperti اضْرِبُوا.",
+      "incorrectFeedback": "Belum tepat — cari fi'il perintah sejurus selepas النَّاسُ, yang berakhir dengan و.",
+      "wordNotes": {
+        "2-21-w4": {
+          "conceptLabel": "فعل أمر، مبني على حذف النون",
+          "explanation": "اعْبُدُوا — ‘sembahlah.’ واو الجماعة bersambung."
+        },
+        "2-21-w7": {
+          "conceptLabel": "فعل ماضٍ، مبني على الفتح",
+          "explanation": "خَلَقَكُمْ — ‘[yang] menciptakan kamu.’ Daripada Pelajaran 9.2."
+        },
+        "2-21-w12": {
+          "conceptLabel": "فعل مضارع، معرب، مرفوع",
+          "explanation": "تَتَّقُونَ — satu مضارع yang معرب, tepat skop Bahagian 7. Anda akan kembali kepada ayat ini dalam pelajaran terakhir."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Apakah keadaan pembinaan asal bagi فعل الأمر?",
+        "explanation": "Betul — السكون adalah keadaan asal. Berbeza daripada الماضي, yang keadaan asalnya ialah الفتح.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "اضْرِبِي adalah مبني على حذف النون kerana ياء المخاطبة bersambung.",
+        "explanation": "Betul — ياء المخاطبة adalah salah satu daripada tiga dhamir (bersama ألف الاثنين dan واو الجماعة) yang mencetuskan حذف النون."
+      },
+      {
+        "id": "p3",
+        "prompt": "اخْشَ menggugurkan ألف terakhirnya dan bukannya mengambil سكون. Mengapa?",
+        "explanation": "Betul — اخشى adalah معتل (huruf akar terakhirnya adalah huruf lemah), maka bentuk أمر-nya menggugurkan huruf lemah itu dan bukannya menunjukkan سكون.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "بناء على الفتح bagi اضْرِبَنَّ dinyatakan oleh matan asal itu sendiri, tanpa sebarang nota tambahan.",
+        "explanation": "Belum tepat — syarahan daripada Mutammimat al-Ajurrumiyyah sendiri secara jelas menandakan ini sebagai kes yang tidak disebut oleh pengarang asal (المصنف), dan menambahnya sebagai تنبيه."
+      },
+      {
+        "id": "p5",
+        "prompt": "Dalam اضْرِبَا, apakah ألف الاثنين itu sendiri?",
+        "explanation": "Betul — tepat seperti واو الجماعة dan ياء المخاطبة, ألف الاثنين adalah ضمير متصل tersendiri, مبني, yang berada في محل رفع فاعل.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "اتَّقِ berasal daripada akar kata وقى, satu fi'il yang معتل. Apakah keadaan pembinaannya di sini?",
+      "explanation": "Betul — اتَّقِ adalah فعل أمر معتل, مبني على حذف حرف العلة (و digugurkan). Corak yang sama seperti اخْشَ، اغْزُ، ارْمِ.",
+      "translation": "Wahai Nabi, bertakwalah kepada Allah dan janganlah engkau mematuhi orang-orang kafir dan orang-orang munafik.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "فعل الأمر: مبني على السكون، إلا مع ألف الاثنين / واو الجماعة / ياء المخاطبة (→ حذف النون)، أو إذا كان معتلًّا (→ حذف حرف العلة).",
+      "Tambahan yang ditandakan oleh Mutammimat al-Ajurrumiyyah sendiri: dengan نون توكيد yang bersambung, الأمر berubah kepada مبني على الفتح — اضْرِبَنَّ، اضْرِبِنْ.",
+      "Setiap dhamir yang bersambung dalam bentuk-bentuk ini (ألف الاثنين، واو الجماعة، ياء المخاطبة) itu sendiri adalah ضمير متصل مبني في محل رفع فاعل.",
+      "Seterusnya: المضارع — satu-satunya jenis fi'il yang معرب في الأصل, serta dua kes di mana ia turut menjadi مبني."
+    ],
+    "completion": {
+      "statement": "Kedua-dua jenis fi'il yang sentiasa mabni telah diliputi. Masanya untuk satu jenis yang biasanya tidak."
+    }
+  },
+  "9.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 19, Mutammimat al-Ajurrumiyyah",
+      "detail": "Kaedah teras (“وَالْمُعْرَبُ مِنَ الْأَفْعَالِ: الْفِعْلُ الْمُضَارِعُ؛ بِشَرْطِ: أَلَّا يَتَّصِلَ بِهِ نُونُ التَّوْكِيدِ وَلَا نُونُ الْإِنَاثِ الْمُبَاشِرَةُ ... فَإِنِ اتَّصَلَتْ بِهِ نُونُ الْإِنَاثِ، بُنِيَ عَلَى السُّكُونِ ... فَإِنِ اتَّصَلَتْ بِنُونِ التَّوْكِيدِ الْمُبَاشِرَةِ، بُنِيَ عَلَى الْفَتْحِ”), kedua-dua petikan al-Qurannya (البقرة:233 dan يوسف:32), serta nota ringkas pada ms. 20 bahawa المضارع adalah مُعرب لمشابهته للاسم, semuanya daripada teks asal. Nota istilah نون الإناث / نون النسوة (nota kaki 4, ms. 19) dan dua bentuk نون التوكيد (ثقيلة / خفيفة, nota kaki 6) juga daripada teks asal. Contoh perbandingan مرفوع (البقرة:255) adalah pilihan QURRA sendiri, disahkan secara bebas, dipilih untuk mencerminkan contoh مرفوع daripada teks asal, يَضْرِبُ, dengan satu contoh daripada al-Quran."
+    },
+    "intro": {
+      "titleEn": "Apabila Fi'il Mudari' Menjadi Mabni",
+      "statement": "Bahagian 7 menyebut المضارع sebagai معرب في الأصل — dan itu masih benar. Tetapi “في الأصل” sentiasa bermaksud ada kekecualian. Inilah dia."
+    },
+    "objective": [
+      "menyatakan semula mengapa المضارع biasanya معرب (لمشابهته للاسم), dan mengenal pasti ini sebagai satu-satunya jenis fi'il yang telah diliputi oleh Bahagian 7",
+      "mengenal pasti dua syarat yang membinanya sebaliknya: نون التوكيد المباشرة (→ فتح) dan نون الإناث (→ سكون)",
+      "membezakan المعرب daripada المبني مضارع dengan jelas, menggunakan pasangan contoh daripada teks asal"
+    ],
+    "concept": {
+      "definitionEn": "Antara fi'il, hanya المضارع yang mu'rab — dengan syarat sama ada نون التوكيد atau نون الإناث tidak bersambung terus dengannya. Jika نون الإناث bersambung, ia dibina atas السكون. Jika نون التوكيد bersambung secara terus, ia dibina atas الفتح.",
+      "lead": "Bahagian 7 adalah betul — المضارع memang معرب, dan Mutammimat al-Ajurrumiyyah turut menerangkan sebabnya: لمشابهته للاسم, kerana ia menyerupai isim. Tetapi keserupaan itu hanya terpakai di bawah satu syarat — dan dua jenis sambungan tertentu memecahkannya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "لا نون توكيد مباشرة، لا نون إناث",
+        "explanation": "يَضْرِبُ، يَخْشَى — contoh مرفوع daripada Mutammimat al-Ajurrumiyyah sendiri, tepat skop yang telah dipetakan oleh Bahagian 7: مرفوع، منصوب، مجزوم, semuanya berubah-ubah dengan العوامل."
+      },
+      {
+        "glossEn": "dengan نون الإناث yang bersambung",
+        "explanation": "﴿وَالْوَالِدَاتُ يُرْضِعْنَ﴾ — يُرْضِعْنَ adalah مبني على السكون kerana نون الإناث bersambung secara terus. Mutammimat al-Ajurrumiyyah lebih gemar istilah نون الإناث berbanding نون النسوة, kerana ia lebih luas — ia turut merangkumi kata jamak feminin bukan manusia seperti شَجَرَاتٍ."
+      },
+      {
+        "glossEn": "dengan نون التوكيد المباشرة yang bersambung",
+        "explanation": "﴿لَيُسْجَنَنَّ وَلَيَكُونًا﴾ — kedua-duanya dibina على الفتح. نون التوكيد mempunyai dua bentuk: ثقيلة (berat, bertasydid — ـنّ dalam لَيُسْجَنَنَّ) dan خفيفة (ringan — ditulis sebagai ا semasa waqaf, seperti dalam وَلَيَكُونًا). Kedua-duanya mencetuskan perubahan yang sama apabila مباشرة (bersambung secara terus, bukan melalui dhamir سكون yang menyelangi)."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "keadaan asal — tiada نون توكيد مباشرة، tiada نون إناث yang bersambung",
+          "note": "مرفوع / منصوب / مجزوم, tepat seperti yang diajar oleh Bahagian 7."
+        },
+        {
+          "en": "dengan نون الإناث yang bersambung",
+          "note": "﴿وَالْوَالِدَاتُ يُرْضِعْنَ﴾."
+        },
+        {
+          "en": "dengan نون التوكيد المباشرة yang bersambung",
+          "note": "﴿لَيُسْجَنَنَّ وَلَيَكُونًا﴾."
+        }
+      ],
+      "root": {
+        "en": "fi'il mudari' — معرب في الأصل"
+      }
+    },
+    "example": {
+      "kindLabel": "Pasangan daripada Mutammimat al-Ajurrumiyyah sendiri — ms. 19",
+      "translation": "dia memukul — فعل مضارع، معرب، مرفوع",
+      "explanation": "Tiada نون توكيد, tiada نون إناث yang bersambung — maka ia kekal معرب, dan berada مرفوع بالضمة الظاهرة tepat seperti yang diajar oleh Bahagian 7.",
+      "contrast": {
+        "translation": "‘sesungguhnya dia akan dipenjarakan’ — فعل مضارع، مبني على الفتح",
+        "explanation": "Kategori fi'il yang sama, تصريف yang sama — tetapi نون التوكيد الثقيلة bersambung secara terus, maka syarat bagi إعراب terpecah dan ia menjadi مبنيًّا على الفتح sebaliknya."
+      }
+    },
+    "quranExample": {
+      "notice": "يُرْضِعْنَ kelihatan seperti fi'il مضارع yang ringkas — tetapi نون الإناث bersambung secara terus dengannya. Sambungan itu tepat syarat pembinaan yang dinyatakan oleh Mutammimat al-Ajurrumiyyah: مبني على السكون, bukan معرب.",
+      "wordNotes": {
+        "2-233-w1": {
+          "conceptLabel": "اسم، مبتدأ",
+          "explanation": "وَالْوَالِدَاتُ — ‘dan ibu-ibu.’ مبتدأ, bukan fokus kita di sini."
+        },
+        "2-233-w2": {
+          "conceptLabel": "فعل مضارع، مبني على السكون",
+          "explanation": "يُرْضِعْنَ — ‘mereka menyusukan.’ نون الإناث bersambung secara terus → بناء على السكون، لا إعراب."
+        }
+      },
+      "translation": "Dan ibu-ibu hendaklah menyusukan anak-anak mereka selama dua tahun genap."
+    },
+    "noticeInteraction": {
+      "promptContext": "Yusuf 12:32",
+      "question": "Ketik fi'il مضارع dalam ayat ini yang dibina atas الفتح kerana نون التوكيد الثقيلة bersambung secara terus dengannya.",
+      "correctFeedback": "Betul — لَيُسْجَنَنَّ. نون التوكيد الثقيلة (ـنّ yang bertasydid) bersambung secara terus, maka ia مبني على الفتح, bukan معرب.",
+      "incorrectFeedback": "Belum tepat — cari fi'il yang berakhir dengan ـنّ yang bertasydid, tepat di tengah-tengah ayat ini.",
+      "wordNotes": {
+        "12-32-w3": {
+          "conceptLabel": "فعل مضارع، معرب، مجزوم",
+          "explanation": "يَفْعَلْ — مجزوم بـلم, skop Bahagian 7 sendiri, bukan fokus kita di sini."
+        },
+        "12-32-w6": {
+          "conceptLabel": "فعل مضارع، مبني على الفتح",
+          "explanation": "لَيُسْجَنَنَّ — نون التوكيد الثقيلة bersambung secara terus."
+        },
+        "12-32-w7": {
+          "conceptLabel": "فعل مضارع، مبني على الفتح",
+          "explanation": "وَلَيَكُونًا — نون التوكيد الخفيفة bersambung secara terus, ditulis sebagai ا semasa waqaf."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "المضارع adalah مبني secara asal, sama seperti الماضي والأمر.",
+        "explanation": "Tidak — المضارع adalah satu-satunya jenis fi'il yang معرب في الأصل. Ia hanya menjadi مبني di bawah dua syarat khusus yang diliputi oleh pelajaran ini."
+      },
+      {
+        "id": "p2",
+        "prompt": "Mengapa المضارع biasanya معرب, menurut Mutammimat al-Ajurrumiyyah?",
+        "explanation": "Betul — Mutammimat al-Ajurrumiyyah menyatakan sebabnya secara terus: المضارع menyerupai الاسم, dan keserupaan itulah yang membolehkannya memperoleh إعراب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "يُرْضِعْنَ adalah مبني على السكون. Apakah yang menyebabkan perubahan ini?",
+        "explanation": "Betul — نون الإناث yang bersambung secara terus itulah yang mengubah fi'il مضارع kepada مبني على السكون.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "نون التوكيد hanya mempunyai satu bentuk.",
+        "explanation": "Tidak — Mutammimat al-Ajurrumiyyah menamakan dua bentuk: ثقيلة (berat, bertasydid, seperti ـنّ dalam لَيُسْجَنَنَّ) dan خفيفة (ringan, seperti ا dalam وَلَيَكُونًا)."
+      },
+      {
+        "id": "p5",
+        "prompt": "يَضْرِبُ kekal معرب. Apakah yang diberitahu oleh ini tentang sambungannya?",
+        "explanation": "Betul — kekal معرب bermaksud tiada satu pun daripada dua syarat pembinaan itu terpakai. Itulah keseluruhan shrط yang dinyatakan oleh Mutammimat al-Ajurrumiyyah.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "يَعْلَمُ — tiada نون توكيد, tiada نون إناث yang bersambung dengannya. Apakah keadaannya?",
+      "explanation": "Betul — tanpa kedua-dua syarat pembinaan itu wujud, يَعْلَمُ kekal معرب، مرفوع — keadaan yang sama seperti يَضْرِبُ, dan keadaan asal bagi setiap fi'il مضارع.",
+      "translation": "Dia mengetahui apa yang di hadapan mereka dan apa yang di belakang mereka.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "المضارع معرب في الأصل، لمشابهته للاسم — satu-satunya jenis fi'il yang telah diliputi sepenuhnya oleh Bahagian 7.",
+      "نون الإناث المباشرة → بناء على السكون، نحو ﴿وَالْوَالِدَاتُ يُرْضِعْنَ﴾.",
+      "نون التوكيد المباشرة (ثقيلة أو خفيفة) → بناء على الفتح، نحو ﴿لَيُسْجَنَنَّ وَلَيَكُونًا﴾.",
+      "Seterusnya: peta yang lengkap — الماضي، الأمر، والمضارع — menghubungkan setiap bahagian daripada Bahagian ini."
+    ],
+    "completion": {
+      "statement": "Kedua-dua syarat pembinaan bagi المضارع telah diliputi. Satu pelajaran lagi: gambaran penuh."
+    }
+  },
+  "9.5": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Sintesis ms. 17–19",
+      "detail": "Setiap kaedah dalam peta penutup ini adalah daripada teks asal, diambil daripada Pelajaran 9.1–9.4. Jambatan satu baris ke Bahagian seterusnya — “وَأَمَّا الْحُرُوفُ فَمَبْنِيَّةٌ كُلُّهَا” (ms. 20) — turut daripada teks asal; ia disebut di sini hanya sebagai penunjuk, tanpa sebarang butiran lanjut, kerana الحروف sendiri adalah milik Bahagian 10. conceptTree gabungan di bawah hanya meliputi الفعل, selaras dengan apa yang sebenarnya ditetapkan oleh muka surat-muka surat ini — ia tidak menggabungkan peta الاسم daripada Bahagian 8, kerana taburan مبني/معرب bagi kedua-dua kategori ini tidak sama, dan sumber tidak memberikan satu pokok gabungan tunggal untuk kedua-duanya."
+    },
+    "intro": {
+      "titleEn": "Peta Lengkap Pembinaan Fi'il",
+      "statement": "Tiga jenis fi'il, tiga kisah pembinaan. Inilah gambaran keseluruhannya, di satu tempat."
+    },
+    "objective": [
+      "menyatakan status pembinaan ketiga-tiga jenis fi'il dalam satu ayat: الماضي مبني، الأمر مبني، والمضارع معرب في الأصل ويُبنى في حالات مخصوصة",
+      "melihat الماضي، الأمر، والمضارع المعرب bersama-sama dalam satu ayat",
+      "menghubungkan Bahagian 9 kembali kepada Bahagian 7 (المضارع المعرب) dan Bahagian 8 (الاسم المبني) sebagai satu sistem yang koheren"
+    ],
+    "concept": {
+      "definitionEn": "Fi'il madi adalah mabni. Fi'il amr adalah mabni. Fi'il mudari' adalah mu'rab secara asal, dan hanya dibina dalam kes-kes khusus yang dinyatakan.",
+      "lead": "المضارع ليس مبنيًّا دائمًا ولا معربًا في كل حالة؛ هو معرب في الأصل، وتوجد حالات مخصوصة لبنائه بحسب ما يقرره المصدر. Satu ayat itu adalah teras keseluruhan Bahagian ini — segala sesuatu dalam Pelajaran 9.1 hingga 9.4 dibina ke arahnya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "مبني دائمًا",
+        "explanation": "الفتح (الأصل) · الضم (واو الجماعة) · السكون (ضمير رفع متحرك). Setiap dhamir yang bersambung: مبني في محل رفع فاعل."
+      },
+      {
+        "glossEn": "مبني دائمًا",
+        "explanation": "السكون (الأصل) · حذف النون (ألف الاثنين، واو الجماعة، ياء المخاطبة) · حذف حرف العلة (معتل) · الفتح (نون التوكيد — الإضافة المذكورة في مصدرك)."
+      },
+      {
+        "glossEn": "معرب في الأصل",
+        "explanation": "معرب (بشرط خلوّه من نون التوكيد المباشرة ونون الإناث) · مبني على السكون (نون الإناث) · مبني على الفتح (نون التوكيد المباشرة)."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "مبني دائمًا",
+          "note": "مبني على الفتح؛ أو الضم (واو الجماعة)؛ أو السكون (ضمير رفع متحرك)."
+        },
+        {
+          "en": "مبني دائمًا",
+          "note": "مبني على السكون؛ أو حذف النون (الأفعال الخمسة)؛ أو حذف حرف العلة (معتل)؛ أو الفتح (نون التوكيد)."
+        },
+        {
+          "en": "معرب في الأصل",
+          "note": "يُبنى في حالتين مخصوصتين فقط.",
+          "children": [
+            {
+              "en": "مرفوع / منصوب / مجزوم — skop Bahagian 7 sendiri."
+            },
+            {
+              "en": "نون الإناث المباشرة."
+            },
+            {
+              "en": "نون التوكيد المباشرة."
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "peta lengkap fi'il — Bahagian 9"
+      }
+    },
+    "example": {
+      "kindLabel": "Rumusan Penutup",
+      "translation": "فعل ماضٍ، مبني — tetap, apa jua peranan yang dimainkannya",
+      "explanation": "Pelajaran 9.1–9.2: مبني على الفتح، أصالةً، بلا استثناء.",
+      "contrast": {
+        "translation": "فعل مضارع، معرب — berubah-ubah dengan العوامل",
+        "explanation": "Bahagian 7, diaktifkan semula buat kali terakhir: مرفوع، منصوب، مجزوم. SATU-SATUNYA keadaan fi'il dalam keseluruhan bahasa ini di mana hujung kata sesuatu فعل benar-benar bergerak — dan ini pun mempunyai kekecualian مبني-nya sendiri, daripada Pelajaran 9.4."
+      }
+    },
+    "quranExample": {
+      "notice": "Satu ayat, ketiga-tiga jenis fi'il. خَلَقَكُمْ: فعل ماضٍ, مبني على الفتح (Pelajaran 9.2). اعْبُدُوا: فعل أمر, مبني على حذف النون (Pelajaran 9.3). تَتَّقُونَ: فعل مضارع, معرب, مرفوع بثبوت النون — tiada نون توكيد, tiada نون إناث, maka ia kekal tepat di tempat yang ditinggalkan oleh Bahagian 7.",
+      "wordNotes": {
+        "2-21-w4": {
+          "conceptLabel": "فعل أمر، مبني على حذف النون",
+          "explanation": "اعْبُدُوا — Pelajaran 9.3."
+        },
+        "2-21-w7": {
+          "conceptLabel": "فعل ماضٍ، مبني على الفتح",
+          "explanation": "خَلَقَكُمْ — Pelajaran 9.2."
+        },
+        "2-21-w12": {
+          "conceptLabel": "فعل مضارع، معرب، مرفوع",
+          "explanation": "تَتَّقُونَ — skop Bahagian 7 sendiri, masih معرب di sini."
+        }
+      },
+      "translation": "Wahai manusia, sembahlah Tuhanmu yang telah menciptakan kamu dan orang-orang yang sebelum kamu, supaya kamu bertakwa."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Lengkapkan rumusan daripada Mutammimat al-Ajurrumiyyah sendiri: الماضي مبني، الأمر مبني، والمضارع...",
+        "explanation": "Betul — المضارع mengekalkan statusnya daripada Bahagian 7 sebagai keadaan asal, dengan dua kes daripada Pelajaran 9.4 sebagai satu-satunya kekecualian.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Dalam 2:21, اعْبُدُوا dan خَلَقَكُمْ berkongsi keadaan بناء yang sama persis.",
+        "explanation": "Tidak — اعْبُدُوا adalah مبني على حذف النون (أمر + واو الجماعة), manakala خَلَقَكُمْ adalah مبني على الفتح (ماضٍ, keadaan asal). Status مبني yang sama, بناء yang berbeza."
+      },
+      {
+        "id": "p3",
+        "prompt": "Apakah yang mengekalkan تَتَّقُونَ sebagai معربًا dalam 2:21?",
+        "explanation": "Betul — tanpa salah satu syarat pembinaan itu bersambung, fi'il مضارع kekal معرب, tepat seperti yang diterangkan oleh Bahagian 7.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "الحروف (zarah) kadangkala مبني dan kadangkala معرب, seperti المضارع.",
+        "explanation": "Tidak — Mutammimat al-Ajurrumiyyah menyatakan الحروف adalah مبنية كلها, semuanya, tanpa sebarang kekecualian. Itulah topik Bahagian 10 sendiri."
+      },
+      {
+        "id": "p5",
+        "prompt": "Merentasi Bahagian 8 dan 9, kenyataan manakah yang paling sesuai dengan apa yang sebenarnya disokong oleh sumber?",
+        "explanation": "Betul — Bahagian 8 menunjukkan isim yang مبني bersama majoriti yang kebanyakannya معرب; Bahagian 9 menunjukkan fi'il yang مبني (الماضي والأمر) bersama satu kekecualian مضارع. Kedua-dua kategori ini mencampurkan إعراب dan بناء — cuma tidak dalam nisbah yang sama.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "المضارع ليس مبنيًّا دائمًا ولا معربًا في كل حالة؛ هو معرب في الأصل، وتوجد حالات مخصوصة لبنائه بحسب ما يقرره المصدر.",
+      "الماضي: مبني على الفتح / الضم (واو الجماعة) / السكون (ضمير رفع متحرك).",
+      "الأمر: مبني على السكون / حذف النون (الأفعال الخمسة) / حذف حرف العلة (معتل) / الفتح (نون التوكيد).",
+      "المضارع: معرب في الأصل (Bahagian 7) — مبني على السكون (نون الإناث) أو الفتح (نون التوكيد) في حالتين فقط.",
+      "Satu baris daripada Mutammimat al-Ajurrumiyyah menunjuk ke hadapan: وأما الحروف فمبنية كلها — semua zarah, sentiasa mabni. Itulah seterusnya."
+    ],
+    "completion": {
+      "statement": "الاسم والفعل kedua-duanya telah dipetakan sekarang — apa yang مبني, apa yang معرب, dan mengapa. Satu lagi kelas kata yang tinggal."
+    }
+  }
+}

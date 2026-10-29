@@ -1,0 +1,1302 @@
+{
+  "1.1": {
+    "sourceNote": {
+      "status": "unverified-general-tradition",
+      "label": "Tradisi klasik Ajurrumiyyah",
+      "detail": "Definisi الكلام di sini mengikut huraian piawai yang terdapat di seluruh tradisi Ajurrumiyyah — primer asas yang menjadi dasar dan turut disempurnakan oleh Mutammimat al-Ajurrumiyyah sendiri. Definisi teks ini sendiri terletak lebih awal sedikit berbanding muka surat yang digunakan untuk selebihnya Bahagian 1."
+    },
+    "intro": {
+      "titleEn": "Apakah al-Kalam?",
+      "statement": "Sebelum kita mempelajari cara perkataan Arab berfungsi dalam satu ayat, kita perlu memahami dahulu apa yang dimaksudkan oleh ahli nahu dengan الكلام."
+    },
+    "objective": [
+      "menerangkan maksud الكلام dalam ilmu nahu Arab",
+      "membezakan الكلام daripada الكلمة yang tunggal",
+      "mengenali idea asas di sebalik الكلام dari sudut nahu"
+    ],
+    "concept": {
+      "definitionEn": "Kalam ialah pertuturan yang terdiri daripada perkataan-perkataan yang bersambung, yang bersama-sama memberikan makna yang lengkap.",
+      "lead": "Ilmu nahu Arab tradisional (tradisi yang menjadi asas kepada buku ini sendiri) mentakrifkan الكلام dengan empat syarat yang dipadatkan dalam satu baris. Setiap satu mengecualikan sesuatu — ketik mana-mana istilah di bawah untuk melihat apa yang dikecualikannya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Tuturan",
+        "explanation": "Bunyi yang benar-benar dilafazkan dengan suara manusia. Inilah yang menjadikannya pertuturan — bukan isyarat, bukan sesuatu yang hanya ditulis, tetapi bunyi yang benar-benar dituturkan."
+      },
+      {
+        "glossEn": "Tersusun",
+        "explanation": "Dibina daripada lebih satu bahagian yang digabungkan. Satu perkataan yang berdiri sendiri biasanya gagal memenuhi syarat ini — walaupun, seperti yang ditunjukkan dalam pelajaran seterusnya, satu perkataan yang dituturkan kadangkala masih boleh dikira, jika sebahagian daripada strukturnya difahami dan bukan dilafazkan."
+      },
+      {
+        "glossEn": "Lengkap maknanya",
+        "explanation": "Pendengar memahaminya sepenuhnya sebaik sahaja ia dituturkan, tanpa apa-apa yang tergantung. Frasa seperti \"jika kamu belajar\" — yang menanti apa yang berlaku seterusnya — belum lagi مفيد."
+      },
+      {
+        "glossEn": "Menurut konvensyen (bahasa)",
+        "explanation": "Ia adalah pertuturan Arab yang sebenar, yang dimaksudkan untuk berkomunikasi — bukan tiruan burung kakaktua atau bunyi rawak yang kebetulan kedengaran seperti perkataan."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh nahu tradisional — ilustrasi piawai yang digunakan oleh tradisi ini sendiri, bukan daripada al-Quran",
+      "translation": "Zayd telah berdiri.",
+      "explanation": "Dua perkataan — قَامَ (\"telah berdiri\") dan زَيْدٌ (\"Zayd\") — digabungkan bersama, dan maknanya lengkap: anda tahu dengan tepat apa yang berlaku, tanpa apa-apa yang tergantung. Itulah كلام.",
+      "contrast": {
+        "translation": "\"Zayd\" (dengan sendirinya)",
+        "explanation": "Satu perkataan yang berdiri sendiri. Ia menamakan seseorang, tetapi ia bukan مركب — tiada apa-apa yang digabungkan dengannya — jadi dengan sendirinya ia adalah كلمة, bukan كلام."
+      }
+    },
+    "quranExample": {
+      "notice": "Dua perkataan: اللَّهُ (sebuah nama) dan الصَّمَدُ (satu sifat bagi-Nya). Bersama-sama, kedua-duanya memberikan satu makna yang lengkap tanpa memerlukan apa-apa tambahan — itulah tepatnya yang menjadikan satu ungkapan itu كلام.",
+      "wordNotes": {
+        "112-2-w1": {
+          "conceptLabel": "Sebahagian daripada كلام",
+          "explanation": "Salah satu daripada dua perkataan yang, bersama-sama, membentuk كلام ini — satu ungkapan yang lengkap, bukan berdiri sendiri."
+        },
+        "112-2-w2": {
+          "conceptLabel": "Sebahagian daripada كلام",
+          "explanation": "Digabungkan dengan perkataan sebelumnya, inilah yang menyempurnakan maknanya — bersama-sama kedua-duanya tidak meninggalkan apa-apa yang tergantung."
+        }
+      },
+      "translation": "Allah, tempat bergantung segala sesuatu."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ikhlas 112:2",
+      "question": "Adakah ungkapan ini كلام atau كلمة?",
+      "correctFeedback": "Tepat sekali. Dua perkataan, digabungkan bersama, dan maknanya lengkap — ini adalah كلام.",
+      "incorrectFeedback": "Belum tepat. كلمة ialah satu perkataan tunggal. Di sini terdapat dua perkataan — اللَّهُ dan الصَّمَدُ — digabungkan bersama dalam satu makna yang lengkap. Gabungan itu adalah كلام.",
+      "options": [
+        {
+          "id": "kalam",
+          "labelEn": "Kalam"
+        },
+        {
+          "id": "kalimah",
+          "labelEn": "Kalimah"
+        }
+      ]
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "قَامَ زَيْدٌ adalah كلام.",
+        "explanation": "Betul — dua perkataan, digabungkan bersama, memberikan makna yang lengkap."
+      },
+      {
+        "id": "p2",
+        "prompt": "Yang manakah antara berikut ialah كلام?",
+        "explanation": "Tiga yang lain masing-masing ialah satu perkataan — satu كلمة dengan sendirinya, bukan كلام.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          },
+          {
+            "id": "d"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Satu perkataan tunggal dikira sebagai كلام hanya kerana ia perkataan yang penting.",
+        "explanation": "Kepentingan tidak ada kaitan dengannya. Yang penting ialah sama ada ungkapan itu مركب dan مفيد — tersusun dan lengkap maknanya. Satu perkataan yang berdiri sendiri biasanya tidak memenuhi syarat ini, melainkan (seperti yang akan anda lihat dalam pelajaran seterusnya) sesuatu dalam strukturnya difahami walaupun tidak dilafazkan."
+      },
+      {
+        "id": "p4",
+        "prompt": "اللَّهُ الصَّمَدُ — adakah ini كلمة atau كلام?",
+        "explanation": "Terdiri daripada dua perkataan, dan maknanya lengkap — ini adalah كلام.",
+        "options": [
+          {
+            "id": "kalimah"
+          },
+          {
+            "id": "kalam"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "Satu perkataan tunggal yang dituturkan (مفرد), dengan sendirinya, biasanya bukan كلام. Syarat manakah yang biasanya tiada padanya?",
+        "explanation": "Satu perkataan tunggal yang dilafazkan biasanya bukan مركب — itulah bahagian yang biasanya tiada padanya. (Pelajaran seterusnya menunjukkan satu cara bagaimana satu perkataan tunggal masih boleh memenuhi syarat ini: dengan mengandungi sesuatu yang difahami dari segi nahu, bukan dituturkan.)",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Ia bukan مركب (tersusun daripada lebih satu bahagian)"
+          },
+          {
+            "id": "b",
+            "labelEn": "Ia terlalu pendek untuk dilafazkan"
+          },
+          {
+            "id": "c",
+            "labelEn": "Ia tidak mempunyai sebarang makna"
+          },
+          {
+            "id": "d",
+            "labelEn": "Ia bukan bahasa Arab"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "Adakah ini layak dianggap كلام mengikut apa yang telah anda pelajari?",
+      "explanation": "Ya — ia terdiri daripada beberapa perkataan (إِنَّا، أَعْطَيْنَاكَ، الْكَوْثَرَ) dan memberikan satu makna yang lengkap dengan sendirinya. Itulah كلام.",
+      "translation": "Sesungguhnya Kami telah mengurniakan kepadamu al-Kawthar.",
+      "options": [
+        {
+          "id": "yes",
+          "labelEn": "Ya"
+        },
+        {
+          "id": "no",
+          "labelEn": "Tidak"
+        }
+      ]
+    },
+    "summary": [
+      "Maksud الكلام: pertuturan yang terdiri daripada dua atau lebih perkataan yang memberikan makna yang lengkap.",
+      "Perbezaannya daripada satu perkataan (كلمة): satu كلمة boleh berdiri sendiri, tetapi dengan sendirinya ia bukan كلام.",
+      "Cara mengenalinya: periksa sama ada ia terdiri daripada 2 perkataan atau lebih, dan sama ada ia tidak meninggalkan apa-apa yang tergantung.",
+      "Cara ia muncul dalam bahasa Arab al-Quran: walaupun ayat yang pendek seperti اللَّهُ الصَّمَدُ adalah satu كلام yang lengkap."
+    ],
+    "completion": {
+      "statement": "Anda telah menyempurnakan langkah pertama anda ke dalam ilmu nahu Arab."
+    }
+  },
+  "1.2": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 11, Mutammimat al-Ajurrumiyyah",
+      "detail": "Pelajaran ini mengikut ms. 11 Mutammimat al-Ajurrumiyyah (\"الكلمة وأنواعها\"). Definisi, pengertian مفرد, dan contoh-contoh di bawah adalah daripada teks itu sendiri."
+    },
+    "intro": {
+      "titleEn": "Apakah al-Kalimah?",
+      "statement": "Dalam Pelajaran 1 anda telah mempelajari apa yang menjadikan sekumpulan perkataan itu satu كلام yang lengkap. Sekarang fokus kepada unit binaan tunggal yang bergabung untuk membentuknya: الكلمة — dan lihat mengapa kedua-dua kategori ini bukan sekadar \"satu perkataan\" berbanding \"lebih daripada satu perkataan\"."
+    },
+    "objective": [
+      "menerangkan maksud الكلمة: satu perkataan tunggal yang tidak tersusun",
+      "membezakan الكلمة (satu perkataan tunggal) daripada الكلام (satu ungkapan yang lengkap) tanpa bergantung semata-mata kepada bilangan perkataan",
+      "mengenali bahawa setiap كلمة adalah salah satu daripada tiga jenis — anda akan mula membezakannya dalam pelajaran seterusnya"
+    ],
+    "concept": {
+      "definitionEn": "Al-Kalimah ialah satu tuturan tunggal — dan ia sentiasa salah satu daripada tiga perkara: isim, fi'il, atau huruf yang membawa makna.",
+      "lead": "Teks rujukan mentakrifkan الكلمة dalam satu baris. Kata kunci ialah مُفرَد — ketiknya di bawah untuk melihat maksud sebenarnya. Perlu diingat: الكلمة hanyalah bilangan perkataan, manakala الكلام (Pelajaran 1) adalah tentang sama ada maknanya lengkap dari sudut nahu. Kedua-duanya tidak sepadan dengan \"satu perkataan\" berbanding \"banyak\" seperti yang disangka — contoh seterusnya menunjukkan sebabnya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Tuturan",
+        "explanation": "Satu ungkapan yang dituturkan — istilah umum bagi apa sahaja yang dikatakan dan membawa makna. Ia idea yang sama dengan \"لفظ\" dalam الكلام dari Pelajaran 1, cuma istilah yang digunakan oleh buku ini untuknya."
+      },
+      {
+        "glossEn": "Tunggal, tidak tersusun",
+        "explanation": "غَيْرُ مُرَكَّب — \"tidak tersusun.\" الكلمة adalah bilangan perkataan yang dituturkan: satu perkataan, yang tidak digabungkan dengan apa-apa yang lain, adalah مفرد. Ini soalan yang berbeza daripada sama ada sesuatu itu dikira sebagai كلام — lihat nota di bawah."
+      }
+    ],
+    "threeTypes": {
+      "lead": "Definisi ini juga menyatakan bahawa setiap كلمة adalah salah satu daripada tiga perkara:",
+      "items": [
+        {
+          "glossEn": "satu isim"
+        },
+        {
+          "glossEn": "satu fi'il"
+        },
+        {
+          "glossEn": "satu huruf — hanya bermakna apabila bersama perkataan lain"
+        }
+      ],
+      "note": "Anda belum perlu membezakan ketiga-tiganya lagi — itu tugas pelajaran seterusnya. Buat masa ini: apa sahaja jenisnya daripada tiga itu, jika ia satu perkataan, ia adalah كلمة."
+    },
+    "example": {
+      "kindLabel": "Contoh daripada teks rujukan (ms. 11)",
+      "translation": "Zayd (sebuah nama)",
+      "explanation": "Satu perkataan, berdiri sendiri — perkataan yang sama yang digunakan dalam Pelajaran 1 untuk menunjukkan apa yang bukan كلام yang lengkap. Di sini, inilah tepatnya maksud كلمة: satu perkataan tunggal yang tidak tersusun, dan tiada apa-apa dalam strukturnya yang membawa maksud melangkaui dirinya sendiri.",
+      "contrast": {
+        "translation": "\"Berdiri!\" (satu arahan)",
+        "explanation": "Juga satu كلمة — satu perkataan tunggal, satu jenis yang sama sekali berbeza daripada زيد. Tetapi jangan anggap زيد dan قُمْ sebagai bukti bahawa \"satu perkataan\" dan \"bukan كلام\" sentiasa seiring: berbeza daripada زيد, قُمْ membawa subjek yang difahami (أَنْتَ), jadi ia juga berdiri sebagai satu كلام yang lengkap dengan sendirinya. Namun sebagai كلمة, ia tetap satu perkataan sahaja — bahagian itu tidak berubah."
+      }
+    },
+    "quranExample": {
+      "notice": "Anda sudah bertemu ayat ini dalam Pelajaran 1, sebagai satu كلام. Lihat sekali lagi: berapa banyak perkataan berasingan yang sebenarnya membentuknya?",
+      "wordNotes": {
+        "112-2-w1": {
+          "conceptLabel": "Satu كلمة",
+          "explanation": "Dengan sendirinya, perkataan tunggal ini adalah satu كلمة — مفرد، غير مركب."
+        },
+        "112-2-w2": {
+          "conceptLabel": "Satu كلمة",
+          "explanation": "Ini juga — satu perkataan berasingan dan tunggal. Gabungkan kedua-duanya dan anda mendapat كلام daripada Pelajaran 1."
+        }
+      },
+      "translation": "Allah, tempat bergantung segala sesuatu."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ikhlas 112:2",
+      "question": "Ketik setiap perkataan di bawah.",
+      "correctFeedback": "Betul — setiap perkataan yang anda ketik adalah satu كلمة tunggal yang tidak tersusun. Gabungkan kedua-duanya dan ia membentuk satu كلام, sama seperti yang anda lihat dalam Pelajaran 1.",
+      "wordNotes": {
+        "112-2-w1": {
+          "conceptLabel": "Satu كلمة",
+          "explanation": "مفرد — satu perkataan tunggal, tidak digabungkan dengan apa-apa dengan sendirinya."
+        },
+        "112-2-w2": {
+          "conceptLabel": "Satu كلمة",
+          "explanation": "Juga مفرد — perkataannya sendiri yang berasingan, digabungkan dengan perkataan sebelumnya untuk membentuk كلام."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "زَيْدٌ adalah satu كلمة.",
+        "explanation": "Betul — satu perkataan tunggal dengan sendirinya, sama seperti contoh daripada Pelajaran 1."
+      },
+      {
+        "id": "p2",
+        "prompt": "قَامَ زَيْدٌ adalah satu كلمة.",
+        "explanation": "Belum tepat — قَامَ زَيْدٌ ialah dua perkataan yang digabungkan bersama, jadi ia مركب. Ini menjadikannya satu كلام, bukan satu كلمة tunggal."
+      },
+      {
+        "id": "p3",
+        "prompt": "Yang manakah antara berikut satu كلمة tunggal?",
+        "explanation": "الصَّمَدُ dengan sendirinya ialah satu perkataan — satu كلمة. Dua yang lain masing-masing dibina daripada dua perkataan yang digabungkan, jadi ia كلام.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "Setiap كلمة adalah sama ada اسم, فعل, atau حرف.",
+        "explanation": "Betul — itulah tiga jenis yang merangkumi setiap perkataan Arab. Anda akan belajar membezakannya dalam pelajaran seterusnya."
+      },
+      {
+        "id": "p5",
+        "prompt": "قُمْ (\"Berdiri!\") adalah satu كلمة tunggal — satu perkataan yang dituturkan.",
+        "explanation": "Betul — walau bagaimanapun ia diklasifikasikan sebagai كلام, ia tetap satu perkataan yang dilafazkan, jadi sebagai كلمة ia مفرد."
+      },
+      {
+        "id": "p6",
+        "prompt": "قُمْ hanyalah satu perkataan yang dituturkan, namun ahli nahu turut mengiranya sebagai satu كلام yang lengkap. Mengapa?",
+        "explanation": "Betul — قُمْ membawa أَنْتَ yang difahami, yang melengkapkan selebihnya struktur nahu. Itulah yang membolehkan satu perkataan tunggal yang dituturkan tetap menjadi كلام — bukan semata-mata kerana ia satu arahan.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Kerana setiap arahan secara automatik adalah كلام, tanpa mengira bilangan perkataan"
+          },
+          {
+            "id": "b",
+            "labelEn": "Kerana subjeknya, أَنْتَ (\"kamu\"), difahami walaupun tidak dilafazkan"
+          },
+          {
+            "id": "c",
+            "labelEn": "Ia sebenarnya bukan كلام — hanya كلمة"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "Adakah ayat ini terdiri daripada lebih satu كلمة?",
+      "explanation": "Ya — empat كلمة yang berasingan (قُلْ، هُوَ، اللَّهُ، أَحَدٌ), setiap satunya satu perkataan tunggal, digabungkan bersama menjadi satu كلام.",
+      "translation": "Katakanlah, \"Dialah Allah, Yang Maha Esa.\"",
+      "options": [
+        {
+          "id": "yes",
+          "labelEn": "Ya"
+        },
+        {
+          "id": "no",
+          "labelEn": "Tidak"
+        }
+      ]
+    },
+    "summary": [
+      "Maksud الكلمة: satu perkataan tunggal yang tidak tersusun — قول مفرد.",
+      "Perbezaannya daripada الكلام: الكلمة mengira bilangan perkataan; الكلام bertanya sama ada maknanya lengkap dari sudut nahu. Satu كلام biasanya dibina daripada lebih satu كلمة — tetapi tidak selalu: satu perkataan tunggal seperti قُمْ juga boleh menjadi كلام, apabila sebahagian strukturnya (di sini, أَنْتَ) difahami dan bukan dituturkan.",
+      "Setiap كلمة adalah salah satu daripada tiga jenis — اسم, فعل, atau حرف — yang akan anda mula bezakan dalam pelajaran seterusnya.",
+      "Cara ia muncul dalam bahasa Arab al-Quran: walaupun ayat pendek seperti اللَّهُ الصَّمَدُ dibina daripada dua كلمة yang berasingan."
+    ],
+    "completion": {
+      "statement": "Anda kini boleh membezakan satu perkataan tunggal daripada satu ungkapan yang lengkap — dan anda lebih memahami untuk tidak menilai kedua-duanya hanya berdasarkan bilangan."
+    }
+  },
+  "1.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 11–14, Mutammimat al-Ajurrumiyyah",
+      "detail": "Pengelasan tiga jenis (اسم، فعل، حرف) adalah baris yang sama daripada ms. 11 yang anda temui dalam Pelajaran 2. Idea bahawa setiap jenis mempunyai tanda pembezanya sendiri datang terus daripada cara teks menyusun ms. 12–14 itu sendiri: \"أولاً: علامات الاسم\" (ms. 12), \"ثانيًا: علامات الفعل\" (ms. 12), dan \"ثالثًا: علامة الحرف\" (ms. 14) — ketiga-tiga tajuk ini adalah peta jalan pelajaran ini untuk Pelajaran 4–6."
+    },
+    "intro": {
+      "titleEn": "Tiga Jenis Perkataan",
+      "statement": "Anda sudah tahu setiap كلمة adalah salah satu daripada tiga jenis. Sekarang mari fahami mengapa pembezaan ini adalah idea paling penting dalam keseluruhan ilmu nahu Arab."
+    },
+    "objective": [
+      "menerangkan mengapa setiap perkataan Arab mesti salah satu daripada tiga jenis",
+      "menamakan tiga jenis itu: اسم, فعل, dan حرف",
+      "mengetahui bahawa setiap jenis mempunyai tanda pembezanya sendiri (علامات), yang dibincangkan dalam beberapa pelajaran seterusnya"
+    ],
+    "concept": {
+      "definitionEn": "Setiap kalimah adalah salah satu daripada tiga perkara: satu isim, satu fi'il, atau satu huruf yang membawa makna.",
+      "lead": "Anda telah bertemu baris ini dalam Pelajaran 2. Sekarang ia menjadi peta jalan untuk segala-galanya yang akan datang — tiga jenis, tiga pelajaran, dan satu set tanda pembeza (علامات) untuk mengenali setiap satu."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Isim — Pelajaran 4",
+        "explanation": "Teks mengelompokkan tanda-tanda isim di bawah tajuk \"أولاً: علامات الاسم\" (ms. 12) — \"Pertama: tanda-tanda isim.\""
+      },
+      {
+        "glossEn": "Fi'il — Pelajaran 5",
+        "explanation": "Teks mengelompokkan tanda-tanda fi'il di bawah tajuk \"ثانيًا: علامات الفعل\" (ms. 12) — \"Kedua: tanda-tanda fi'il.\""
+      },
+      {
+        "glossEn": "Huruf — Pelajaran 6",
+        "explanation": "Teks memperkenalkan huruf di bawah tajuk \"ثالثًا: علامة الحرف\" (ms. 14) — \"Ketiga: tanda huruf\" — dan mentakrifkannya berdasarkan apa yang BUKAN ia: bukan kedua-dua jenis yang lain."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "Isim — Pelajaran 4"
+        },
+        {
+          "en": "Fi'il — Pelajaran 5"
+        },
+        {
+          "en": "Huruf — Pelajaran 6"
+        }
+      ],
+      "root": {
+        "en": "Setiap perkataan Arab"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh yang telah dikenali, ditambah satu daripada teks rujukan (ms. 14)",
+      "translation": "Zayd telah berdiri.",
+      "explanation": "قَامَ ialah satu فعل — ia melaporkan sesuatu yang berlaku. زَيْدٌ ialah satu اسم — ia menamakan seseorang. Bersama-sama, kedua-duanya adalah كلام yang telah dikenali daripada Pelajaran 1 — tetapi kini lihat setiap perkataan sebagai jenisnya sendiri, bukan sekadar sebagai satu ungkapan yang lengkap.",
+      "contrast": {
+        "translation": "\"Adakah…?\" (satu huruf soalan)",
+        "explanation": "Satu huruf tunggal — contoh teks sendiri pada muka surat 14. Ia tidak menamakan apa-apa dengan sendirinya (bukan اسم) dan tidak melaporkan sesuatu peristiwa dengan satu masa (bukan فعل). Ia hanya bermakna apabila dilekatkan pada satu ayat."
+      }
+    },
+    "quranExample": {
+      "notice": "Walaupun ayat pendek ini dibina sepenuhnya daripada tiga jenis yang baru anda pelajari: إِنَّا (kata ganti nama — satu اسم), أَعْطَيْنَاكَ (satu kata kerja — satu فعل, dengan satu kata ganti nama dilekatkan padanya), dan الْكَوْثَرَ (satu kata nama — satu اسم). Setiap perkataan yang akan anda baca adalah salah satu daripada ketiga-tiga ini.",
+      "translation": "Sesungguhnya Kami telah mengurniakan kepadamu al-Kawthar."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "Setiap perkataan Arab mesti sama ada اسم, فعل, atau حرف.",
+        "explanation": "Betul — definisi teks sendiri tentang كلمة (Pelajaran 2) menyatakan perkara ini dengan tepat: وهي اسمٌ، وفعلٌ، وحرفٌ جاء لمعنى."
+      },
+      {
+        "id": "p2",
+        "prompt": "زَيْدٌ menamakan seseorang. Apakah jenis كلمة ini?",
+        "explanation": "Betul — ia menamakan sesuatu. Anda akan mempelajari tanda sebenar untuk ini dalam pelajaran seterusnya.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "قَامَ melaporkan sesuatu yang berlaku. Apakah jenisnya?",
+        "explanation": "Betul — ia melaporkan satu peristiwa. Anda akan mempelajari tanda sebenar untuk ini dalam Pelajaran 5.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "حرف mempunyai definisi positifnya sendiri yang lengkap — satu huraian tentang apa dia.",
+        "explanation": "Belum tepat — teks mentakrifkan حرف secara pengecualian: ما لا يصلح معه دليل الاسم ولا دليل الفعل (Pelajaran 6). Ia dikenali berdasarkan apa yang BUKAN ia, bukan berdasarkan apa dia."
+      }
+    ],
+    "summary": [
+      "Setiap كلمة Arab adalah salah satu daripada tepat tiga jenis: اسم، فعل، atau حرف — tiada pengecualian.",
+      "Setiap jenis mempunyai tanda pembezanya sendiri (علامات): tanda isim dalam Pelajaran 4, tanda fi'il dalam Pelajaran 5, dan tanda huruf dalam Pelajaran 6.",
+      "حرف adalah unik: ia ditakrifkan secara pengecualian — apa sahaja yang bukan اسم dan bukan فعل.",
+      "Pembahagian tiga jenis ini adalah asas yang menjadi tapak kepada segala-galanya yang lain dalam ilmu nahu Arab."
+    ],
+    "completion": {
+      "statement": "Anda sudah tahu peta jalannya sekarang. Seterusnya: belajar membacanya."
+    }
+  },
+  "1.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 12 (nota kaki 1), Mutammimat al-Ajurrumiyyah",
+      "detail": "Definisi (\"الاسم: كلمة دلت على معنى في نفسها ولم تقترن بزمن\") adalah nota kaki teks sendiri pada muka surat 12. زَيْدٌ ialah contoh teks daripada muka surat 11, digunakan semula di sini sebagai ilustrasi isim."
+    },
+    "intro": {
+      "titleEn": "Isim (Kata Nama)",
+      "statement": "Anda sudah tahu setiap perkataan adalah اسم, فعل, atau حرف. Sekarang kenali jenis pertama — dan tanda ringkas yang mengenalinya."
+    },
+    "objective": [
+      "menerangkan maksud الاسم dan tanda yang mengenalinya",
+      "membezakan satu اسم daripada satu فعل berdasarkan sama ada ia terikat dengan satu masa",
+      "mengenali isim di dalam satu ungkapan al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Satu isim ialah perkataan yang menunjukkan satu makna pada dirinya sendiri, tanpa terikat dengan sebarang masa tertentu.",
+      "lead": "Teks rujukan memadatkan ini dalam satu baris. Separuh kedua — لم تقترن بزمن — adalah tanda sebenar yang perlu dicari. Ketik setiap bahagian di bawah."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "menunjukkan satu makna pada dirinya sendiri",
+        "explanation": "Ia tidak memerlukan perkataan lain dilekatkan untuk difahami — زَيْدٌ sudah membawa makna sepenuhnya dengan sendirinya."
+      },
+      {
+        "glossEn": "tidak terikat dengan satu masa",
+        "explanation": "Inilah yang membezakan isim daripada fi'il. زَيْدٌ tidak memberitahu BILA sesuatu berlaku — ia hanya menamakan sesuatu. Bandingkan dengan الفعل dalam pelajaran seterusnya, yang sentiasa membawa satu masa."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh daripada teks rujukan (ms. 11)",
+      "translation": "Zayd (sebuah nama)",
+      "explanation": "Satu nama — ia bermaksud sesuatu (seseorang yang tertentu) sepenuhnya dengan sendirinya, dan ia tidak menyatakan apa-apa tentang bila sesuatu berlaku. Itulah tepatnya yang menjadikannya اسم.",
+      "contrast": {
+        "translation": "\"telah berdiri\" (satu perbuatan)",
+        "explanation": "Perkataan ini membawa satu masa — ia memberitahu bahawa sesuatu telah berlaku. Itu bukan اسم — itu فعل, yang akan anda temui dalam pelajaran seterusnya."
+      }
+    },
+    "quranExample": {
+      "notice": "Kedua-dua perkataan dalam ayat ini adalah isim — satu nama (اللَّهُ) dan satu sifat (الصَّمَدُ). Tiada satu pun memberitahu BILA sesuatu berlaku; setiap satu hanya bermaksud sesuatu dengan sendirinya.",
+      "wordNotes": {
+        "112-2-w1": {
+          "conceptLabel": "اسم",
+          "explanation": "اللَّهُ ialah satu nama — ia bermaksud sesuatu dengan sendirinya, tanpa sebarang masa dilekatkan. Satu isim."
+        },
+        "112-2-w2": {
+          "conceptLabel": "اسم",
+          "explanation": "الصَّمَدُ menggambarkan-Nya — ia juga hanya bermaksud sesuatu dengan sendirinya, tanpa sebarang masa dilekatkan. Juga satu isim."
+        }
+      },
+      "translation": "Allah, tempat bergantung segala sesuatu."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ikhlas 112:2",
+      "question": "Ketik setiap perkataan. Kedua-duanya adalah jenis yang sama yang baru anda pelajari — boleh anda lihat sebabnya?",
+      "correctFeedback": "Betul — اللَّهُ dan الصَّمَدُ kedua-duanya isim: setiap satu bermaksud sesuatu dengan sendirinya, dan tiada satu pun membawa satu masa.",
+      "wordNotes": {
+        "112-2-w1": {
+          "conceptLabel": "اسم",
+          "explanation": "Satu nama. Bermaksud sesuatu dengan sendirinya — tiada masa dilekatkan."
+        },
+        "112-2-w2": {
+          "conceptLabel": "اسم",
+          "explanation": "Satu sifat. Juga bermaksud sesuatu dengan sendirinya — tiada masa dilekatkan."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "الاسم ialah perkataan yang terikat dengan satu masa tertentu.",
+        "explanation": "Sebaliknya — لم تقترن بزمن: satu isim TIDAK terikat dengan sebarang masa. Itu sebenarnya tanda yang membezakannya daripada satu fi'il."
+      },
+      {
+        "id": "p2",
+        "prompt": "Yang manakah antara berikut satu اسم?",
+        "explanation": "زَيْدٌ menamakan seseorang, tanpa sebarang masa dilekatkan — satu اسم. قَامَ membawa satu masa (فعل); هَلْ ialah satu حرف.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "اللَّهُ dan الصَّمَدُ kedua-duanya adalah isim.",
+        "explanation": "Betul — kedua-duanya hanya bermaksud sesuatu dengan sendirinya, tanpa sebarang masa dilekatkan."
+      },
+      {
+        "id": "p4",
+        "prompt": "Apakah tanda yang memberitahu anda sesuatu perkataan itu BUKAN satu اسم?",
+        "explanation": "Tepat sekali — jika satu perkataan membawa satu masa (lampau, kini, atau arahan), ia adalah فعل, bukan اسم.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Ia terikat dengan satu masa"
+          },
+          {
+            "id": "b",
+            "labelEn": "Ia pendek"
+          },
+          {
+            "id": "c",
+            "labelEn": "Ia tidak mempunyai sebarang baris vokal"
+          },
+          {
+            "id": "d",
+            "labelEn": "Ia sering digunakan"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "الْحَمْدُ (\"segala puji\") bermaksud sesuatu dengan sendirinya, tanpa sebarang masa dilekatkan. Adakah ia satu اسم?",
+      "explanation": "Ya — ia bermaksud sesuatu dengan sendirinya dan tidak membawa sebarang masa. Itulah tepatnya tanda اسم, di mana sahaja ia ditemui.",
+      "translation": "Segala puji bagi Allah, Tuhan sekalian alam.",
+      "options": [
+        {
+          "id": "yes",
+          "labelEn": "Ya"
+        },
+        {
+          "id": "no",
+          "labelEn": "Tidak"
+        }
+      ]
+    },
+    "summary": [
+      "الاسم: satu perkataan yang bermaksud sesuatu dengan sendirinya, tanpa terikat dengan sebarang masa.",
+      "Tandanya: adakah ia membawa satu masa (lampau, kini, arahan)? Jika ya, ia bukan satu isim.",
+      "زَيْدٌ menamakan sesuatu tanpa sebarang masa dilekatkan — contoh teks sendiri.",
+      "Setiap isim yang akan anda temui — nama, sifat, kata ganti nama — menunjukkan tanda yang sama ini."
+    ],
+    "completion": {
+      "statement": "Anda kini boleh mengenali yang pertama daripada tiga jenis perkataan."
+    }
+  },
+  "1.5": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 12–14, Mutammimat al-Ajurrumiyyah",
+      "detail": "Definisi الفعل (\"كلمة دلت على معنى في نفسها واقترنت بأحد الأزمنة الثلاثة\") adalah nota kaki teks sendiri pada muka surat 12. Tiga jenis fi'il — ماضٍ، مضارع، أمر — dan contoh قَامَ serta قُومي diambil terus daripada muka surat 13–14. Melabelkan قُلْ (dalam contoh al-Quran di bawah) sebagai فعل أمر adalah aplikasi QURRA sendiri terhadap definisi teks kepada satu perkataan yang teks itu sendiri tidak mengklasifikasikannya secara eksplisit — ditandakan dengan jelas dalam kandungan pelajaran itu sendiri, bukan dipersembahkan sebagai petikan langsung."
+    },
+    "intro": {
+      "titleEn": "Fi'il (Kata Kerja)",
+      "statement": "Anda sudah boleh mengenali satu اسم. Sekarang kenali jenis kedua: perkataan yang sentiasa membawa satu masa."
+    },
+    "objective": [
+      "menerangkan maksud الفعل dan tanda yang mengenalinya",
+      "menamakan tiga jenis fi'il: ماضٍ, مضارع, dan أمر",
+      "mengenal pasti satu فعل antara beberapa اسم dalam satu ungkapan al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Satu fi'il ialah perkataan yang menunjukkan satu makna pada dirinya sendiri, dikaitkan dengan salah satu daripada tiga masa.",
+      "lead": "Jika اسم TIDAK membawa sebarang masa, فعل sentiasa membawa salah satu daripada tiga. Ketik setiap jenis di bawah."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "Lampau",
+        "explanation": "Satu perbuatan yang telah berlaku. Contoh daripada teks: قَامَ — \"telah berdiri\" (sudah berlaku)."
+      },
+      {
+        "glossEn": "Kini / Akan Datang",
+        "explanation": "Satu perbuatan yang sedang berlaku atau akan berlaku. Contoh daripada teks: يَقُومُ — \"sedang berdiri / berdiri.\""
+      },
+      {
+        "glossEn": "Arahan",
+        "explanation": "Satu perbuatan yang diminta untuk berlaku selepas saat pertuturan — definisi teks sendiri: \"ما يدل على حدث يُطلب حصوله بعد زمن التكلم.\" Contoh daripada teks: قُومي — \"Berdiri!\" (kepada seorang wanita)."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh daripada teks rujukan (ms. 13)",
+      "translation": "Dia telah berdiri (sudah berlaku)",
+      "explanation": "Perkataan ini membawa satu masa — ia berlaku pada masa lampau. Itulah yang menjadikannya فعل, berbeza daripada زَيْدٌ (اسم) yang langsung tidak membawa sebarang masa.",
+      "contrast": {
+        "translation": "\"Zayd\" (satu nama, tiada masa)",
+        "explanation": "Isim yang sama yang telah anda ketahui — tiada masa dilekatkan, jadi bukan satu فعل."
+      }
+    },
+    "quranExample": {
+      "notice": "Perhatikan dengan teliti: tiga daripada empat perkataan ini adalah أسماء (isim) — anda sudah boleh mengenalinya. Hanya satu yang membawa satu masa, satu permintaan agar sesuatu berlaku. Yang manakah فعل?",
+      "wordNotes": {
+        "112-1-w1": {
+          "conceptLabel": "فعل أمر",
+          "explanation": "قُلْ bermaksud \"Katakanlah!\" — ia meminta satu perbuatan selepas saat pertuturan. Ini sepadan dengan definisi teks sendiri tentang أمر — ini adalah pembacaan QURRA sendiri terhadap perkataan tertentu ini menggunakan definisi tersebut; teks itu sendiri tidak mengklasifikasikan perkataan ini secara khusus."
+        },
+        "112-1-w2": {
+          "conceptLabel": "اسم",
+          "explanation": "هُوَ (\"Dia\") — satu kata ganti nama. Ia bermaksud sesuatu dengan sendirinya, tanpa sebarang masa dilekatkan — satu اسم, seperti yang anda pelajari pada pelajaran lepas."
+        },
+        "112-1-w3": {
+          "conceptLabel": "اسم",
+          "explanation": "اللَّهُ — satu nama, tiada masa dilekatkan — اسم."
+        },
+        "112-1-w4": {
+          "conceptLabel": "اسم",
+          "explanation": "أَحَدٌ — satu sifat, tiada masa dilekatkan — اسم."
+        }
+      },
+      "translation": "Katakanlah, Dialah Allah, Yang Maha Esa."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ikhlas 112:1",
+      "question": "Ketik satu perkataan dalam ayat ini yang merupakan satu فعل.",
+      "correctFeedback": "Betul — قُلْ (\"Katakanlah!\") ialah فعل. Ia meminta sesuatu berlaku selepas saat pertuturan — definisi teks sendiri tentang أمر, diterapkan di sini.",
+      "incorrectFeedback": "Belum tepat — perkataan itu ialah satu اسم (ia bermaksud sesuatu dengan sendirinya, tanpa sebarang masa dilekatkan). Cari satu perkataan yang membawa satu masa atau satu permintaan.",
+      "wordNotes": {
+        "112-1-w1": {
+          "conceptLabel": "فعل أمر",
+          "explanation": "قُلْ — \"Katakanlah!\" Meminta satu perbuatan selepas saat pertuturan."
+        },
+        "112-1-w2": {
+          "conceptLabel": "اسم",
+          "explanation": "هُوَ — satu kata ganti nama. Tiada masa dilekatkan."
+        },
+        "112-1-w3": {
+          "conceptLabel": "اسم",
+          "explanation": "اللَّهُ — satu nama. Tiada masa dilekatkan."
+        },
+        "112-1-w4": {
+          "conceptLabel": "اسم",
+          "explanation": "أَحَدٌ — satu sifat. Tiada masa dilekatkan."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "الفعل sentiasa membawa satu masa (lampau, kini, atau arahan).",
+        "explanation": "Betul — واقترنت بأحد الأزمنة الثلاثة: satu fi'il sentiasa terikat dengan salah satu daripada tiga masa."
+      },
+      {
+        "id": "p2",
+        "prompt": "قَامَ (\"dia telah berdiri\") — jenis فعل yang manakah ia?",
+        "explanation": "Betul — ia sudah berlaku. Itu ماضٍ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "قُومي (\"Berdiri!\", kepada seorang wanita) — jenis فعل yang manakah ia?",
+        "explanation": "Betul — ia contoh teks sendiri bagi أمر: meminta satu perbuatan selepas saat pertuturan.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "Dalam قُلْ هُوَ اللَّهُ أَحَدٌ, هُوَ ialah satu فعل.",
+        "explanation": "Tidak — هُوَ ialah satu kata ganti nama, satu اسم. Ia bermaksud sesuatu dengan sendirinya tanpa sebarang masa dilekatkan. قُلْ ialah satu-satunya فعل dalam ayat ini."
+      },
+      {
+        "id": "p5",
+        "prompt": "Apakah yang membezakan فعل daripada اسم?",
+        "explanation": "Tepat sekali — kehadiran satu masa (atau satu permintaan untuknya) adalah keseluruhan tanda yang perlu dicari.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "فعل membawa satu masa, اسم tidak"
+          },
+          {
+            "id": "b",
+            "labelEn": "فعل lebih panjang"
+          },
+          {
+            "id": "c",
+            "labelEn": "اسم sentiasa satu nama"
+          },
+          {
+            "id": "d",
+            "labelEn": "Tiada perbezaan sebenar"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "أَعْطَيْنَاكَ (\"Kami telah mengurniakan kepadamu\") memberitahu anda sesuatu sudah berlaku. Adakah ia satu فعل?",
+      "explanation": "Ya — ia membawa satu masa (sudah berlaku, ماضٍ), yang tepat merupakan tanda فعل.",
+      "translation": "Sesungguhnya Kami telah mengurniakan kepadamu al-Kawthar.",
+      "options": [
+        {
+          "id": "yes",
+          "labelEn": "Ya"
+        },
+        {
+          "id": "no",
+          "labelEn": "Tidak"
+        }
+      ]
+    },
+    "summary": [
+      "الفعل: satu perkataan yang terikat dengan salah satu daripada tiga masa — ماضٍ (lampau), مضارع (kini), atau أمر (arahan).",
+      "Tandanya: adakah ia membawa satu masa atau satu permintaan untuknya? Jika ya, ia satu فعل.",
+      "قَامَ (ماضٍ) dan قُومي (أمر) adalah contoh teks sendiri.",
+      "Dalam قُلْ هُوَ اللَّهُ أَحَدٌ, hanya قُلْ yang satu فعل — tiga perkataan lain adalah أسماء."
+    ],
+    "completion": {
+      "statement": "Anda kini boleh mengenal pasti satu fi'il — dan membezakan tiga jenisnya."
+    }
+  },
+  "1.6": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 14, Mutammimat al-Ajurrumiyyah",
+      "detail": "Definisi (\"ما لا يصلح معه دليل الاسم ولا دليل الفعل\") dan kesemua tiga contoh — هَلْ، في، لَمْ — adalah daripada teks sendiri, muka surat 14. لَمْ juga kebetulan merupakan huruf yang tepat dalam contoh al-Quran di bawah, yang merupakan pilihan tambahan QURRA sendiri bagi ayat (112:3)."
+    },
+    "intro": {
+      "titleEn": "Huruf (Partikel)",
+      "statement": "اسم dan فعل masing-masing mempunyai definisi positif yang sebenar. حرف berbeza — ia ditakrifkan berdasarkan apa yang BUKAN ia."
+    },
+    "objective": [
+      "menerangkan cara الحرف ditakrifkan — secara pengecualian, bukan huraian positif",
+      "mengenali contoh-contoh حرف teks sendiri: هَلْ، في، لَمْ",
+      "mengenal pasti satu حرف di dalam satu ungkapan al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Satu huruf ialah apa sahaja yang tidak menerima tanda isim mahupun tanda fi'il.",
+      "lead": "Berbeza daripada dua pelajaran lepas, tiada apa-apa yang baru untuk dicari di sini — hanya apa yang tiada. Ketik setiap separuh di bawah."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "tidak menerima tanda isim",
+        "explanation": "Ia tidak sekadar bermaksud sesuatu dengan sendirinya, seperti زَيْدٌ — jadi tiada satu pun tanda pembeza isim terpakai padanya."
+      },
+      {
+        "glossEn": "dan tiada tanda fi'il",
+        "explanation": "Ia juga tidak membawa sebarang masa dan tidak meminta apa-apa, seperti قَامَ — jadi tiada satu pun tanda fi'il terpakai juga. Berbeza daripada اسم dan فعل, yang boleh disahkan melalui tanda masing-masing, حرف hanyalah apa yang tinggal selepas kedua-duanya disingkirkan."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh daripada teks rujukan (ms. 14)",
+      "translation": "Adakah…? / Patutkah…? (satu huruf soalan)",
+      "explanation": "Ikuti proses pengecualian: adakah هَلْ satu اسم? Tidak — berbeza daripada زَيْدٌ, ia tidak bermaksud sesuatu yang tetap dengan sendirinya, tanpa sebarang masa dilekatkan. Adakah ia satu فعل? Tidak — berbeza daripada قَامَ, ia tidak membawa sebarang masa dan tidak meminta apa-apa. Oleh kerana ia gagal kedua-duanya, ia tergolong dalam kategori ketiga: حرف. (Pelajaran 7–8 akan memberikan tanda penuh dan formal bagi setiap satu — buat masa ini, logik pengecualian itulah intinya.)",
+      "contrast": {
+        "translation": "\"di\" (satu kata sendi nama)",
+        "explanation": "Juga daripada senarai teks sendiri — فِي juga tidak bermaksud apa-apa yang lengkap dengan sendirinya. \"فِي\" apa? Ia memerlukan satu isim selepasnya (فِي الْبَيْتِ — \"di dalam rumah\") untuk melengkapkan maknanya, dan itulah sebabnya ia gagal tanda isim dan fi'il lalu tergolong dalam حرف juga."
+      }
+    },
+    "quranExample": {
+      "notice": "لَمْ muncul dua kali dalam ayat ini — dan ia adalah huruf yang tepat yang digunakan oleh teks rujukan sebagai contohnya sendiri bagi حرف (muka surat 14). Perhatikan bagaimana ia tidak pernah bermaksud apa-apa dengan sendirinya; ia hanya berfungsi apabila dilekatkan pada fi'il selepasnya.",
+      "wordNotes": {
+        "112-3-w1": {
+          "conceptLabel": "حرف",
+          "explanation": "لَمْ — ini adalah contoh teks sendiri bagi satu حرف (muka surat 14). Dengan sendirinya ia tidak bermaksud apa-apa; ia hanya berfungsi apabila dilekatkan pada satu fi'il, menjadikannya negatif."
+        },
+        "112-3-w2": {
+          "conceptLabel": "فعل",
+          "explanation": "يَلِدْ (\"dia memperanakkan\") — membawa satu masa/perbuatan. Satu فعل, dinafikan oleh لَمْ sebelumnya."
+        },
+        "112-3-w3": {
+          "conceptLabel": "حرف + حرف",
+          "explanation": "وَلَمْ — و (\"dan\") menggabungkan dua حروف di sini: kata hubung و dan لَمْ yang sama seperti yang anda lihat tadi, ditulis sebagai satu perkataan."
+        },
+        "112-3-w4": {
+          "conceptLabel": "فعل",
+          "explanation": "يُولَدْ (\"dia dilahirkan\") — juga satu فعل, dinafikan oleh لَمْ yang dilekatkan sebelumnya."
+        }
+      },
+      "translation": "Dia tidak memperanakkan dan tidak pula diperanakkan."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ikhlas 112:3",
+      "question": "Ketik perkataan yang merupakan satu حرف tulen — perkataan yang sama yang digunakan oleh teks rujukan sebagai contohnya sendiri.",
+      "correctFeedback": "Betul — لَمْ ialah contoh حرف teks sendiri. Ia tidak bermaksud apa-apa dengan sendirinya; ia hanya berfungsi apabila dilekatkan pada فعل selepasnya, menjadikannya negatif. (وَلَمْ kemudian dalam ayat ini adalah حرف yang sama, cuma digabungkan dengan و — \"dan\".)",
+      "incorrectFeedback": "Belum tepat — perkataan itu sama ada membawa satu masa (فعل) atau digabungkan dengan huruf lain. Cari لَمْ yang berdiri sendiri.",
+      "wordNotes": {
+        "112-3-w1": {
+          "conceptLabel": "حرف",
+          "explanation": "لَمْ — tidak bermaksud apa-apa dengan sendirinya. Contoh teks sendiri (ms. 14)."
+        },
+        "112-3-w2": {
+          "conceptLabel": "فعل",
+          "explanation": "يَلِدْ — membawa satu masa/perbuatan."
+        },
+        "112-3-w3": {
+          "conceptLabel": "حرف + حرف",
+          "explanation": "وَلَمْ — لَمْ yang sama, digabungkan dengan huruf و."
+        },
+        "112-3-w4": {
+          "conceptLabel": "فعل",
+          "explanation": "يُولَدْ — membawa satu masa/perbuatan."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "حرف mempunyai definisi positif — satu huraian tentang apa dia, seperti اسم dan فعل.",
+        "explanation": "Tidak — حرف ditakrifkan hanya secara pengecualian: ما لا يصلح معه دليل الاسم ولا دليل الفعل. Ia adalah apa sahaja yang tidak menerima tanda isim mahupun tanda fi'il."
+      },
+      {
+        "id": "p2",
+        "prompt": "Yang manakah antara berikut contoh teks rujukan sendiri bagi satu حرف?",
+        "explanation": "Betul — هَلْ، في، dan لَمْ ialah tiga contoh teks sendiri (ms. 14).",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "فِي (\"di\") bermaksud sesuatu yang lengkap sepenuhnya dengan sendirinya.",
+        "explanation": "Tidak — ia memerlukan satu isim selepasnya (فِي الْبَيْتِ — \"di dalam rumah\") untuk melengkapkan maknanya. Ketidaklengkapan itulah yang tepat menjadikannya حرف."
+      },
+      {
+        "id": "p4",
+        "prompt": "Dalam لَمْ يَلِدْ, apakah fungsi لَمْ?",
+        "explanation": "Betul — ia dilekatkan pada يَلِدْ dan menafikannya. Dengan sendirinya, لَمْ tidak bermaksud apa-apa.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Dilekatkan pada فعل dan menafikannya"
+          },
+          {
+            "id": "b",
+            "labelEn": "Menamakan sesuatu"
+          },
+          {
+            "id": "c",
+            "labelEn": "Membawa masanya sendiri"
+          },
+          {
+            "id": "d",
+            "labelEn": "Tiada apa-apa — ia hiasan sahaja"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "هَلْ bukan satu اسم, dan ia bukan satu فعل. Apakah kesimpulannya?",
+        "explanation": "Betul — setiap كلمة adalah اسم, فعل, atau حرف (Pelajaran 3). Menyingkirkan dua yang pertama sudah cukup untuk meletakkan satu perkataan dalam kategori ketiga.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Ia mesti satu حرف — itu sahaja tiga kategori yang ada"
+          },
+          {
+            "id": "b",
+            "labelEn": "Ia bukan satu كلمة yang sebenar langsung"
+          },
+          {
+            "id": "c",
+            "labelEn": "Ia gabungan اسم dan فعل"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "Adakah mana-mana perkataan dalam ayat ini satu حرف?",
+      "explanation": "Tidak — kedua-dua اللَّهُ dan الصَّمَدُ bermaksud sesuatu dengan sendirinya, tanpa sebarang masa dilekatkan. Kedua-duanya adalah أسماء, bukan حروف.",
+      "translation": "Allah, tempat bergantung segala sesuatu.",
+      "options": [
+        {
+          "id": "yes",
+          "labelEn": "Ya"
+        },
+        {
+          "id": "no",
+          "labelEn": "Tidak"
+        }
+      ]
+    },
+    "summary": [
+      "الحرف: ditakrifkan secara pengecualian — apa sahaja yang tidak menerima tanda isim mahupun tanda fi'il.",
+      "Contoh teks sendiri: هَلْ، في، dan لَمْ.",
+      "لَمْ tidak pernah berdiri sendiri — ia dilekatkan pada satu fi'il dan menafikannya, seperti dalam لَمْ يَلِدْ.",
+      "حرف adalah مبني — bentuknya tidak pernah berubah — dan beberapa huruf membawa kesan nahu tersendiri, yang akan anda temui kemudian, dalam Bahagian 10.",
+      "Ketiga-tiga jenis perkataan kini milik anda: اسم (makna tanpa masa), فعل (satu masa atau permintaan), dan حرف (tiada kedua-duanya)."
+    ],
+    "completion": {
+      "statement": "Ketiga-tiga jenis perkataan kini milik anda."
+    }
+  },
+  "1.7": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 12, Mutammimat al-Ajurrumiyyah",
+      "detail": "Kesemua lima tanda (الإسناد إليه، الخفض، التنوين، دخول الألف واللام، حروف الخفض) adalah senarai teks sendiri, muka surat 12. Pelajaran ini mengajar ال dan تنوين secara penuh — dua tanda yang tidak memerlukan pengetahuan i'rab atau peranan ayat — dan menamakan tiga yang lain supaya tiada apa-apa yang disembunyikan, menangguhkannya ke satu Bahagian kemudian di mana kes (الخفض) dan peranan ayat (الإسناد) dibincangkan dengan sepenuhnya. الكَلِمَةُ digunakan sebagai contoh ال kerana ia satu perkataan sebenar daripada tajuk teks sendiri pada muka surat 11."
+    },
+    "intro": {
+      "titleEn": "Tanda-Tanda Isim",
+      "statement": "Anda sudah tahu maksud satu اسم. Sekarang pelajari tanda sebenar yang diberikan oleh teks rujukan untuk mengenalinya."
+    },
+    "objective": [
+      "menamakan lima tanda isim teks rujukan",
+      "menerapkan dua tanda visual — ال dan تنوين — pada perkataan sebenar",
+      "mengenali tanda ال di dalam satu ungkapan al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Satu isim dikenali melalui: menjadi perkara yang diceritakan tentangnya, menerima kes khafad, menerima tanwin, menerima kata sandang pasti (al-), atau mengikuti satu kata sendi nama.",
+      "lead": "Teks rujukan menyenaraikan lima tanda. Dua daripadanya — ال dan تنوين — boleh anda kenali serta-merta hanya dengan melihat satu perkataan. Tiga yang lain bergantung kepada ilmu nahu yang belum anda pelajari, jadi pelajaran ini memberi tumpuan kepada dua tanda visual itu dan sekadar menamakan selebihnya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ال — kata sandang pasti — diajar sekarang",
+        "explanation": "Jika ال boleh dilekatkan pada hadapan satu perkataan, ia adalah satu اسم. Anda akan berlatih dengan tanda ini dalam pelajaran ini."
+      },
+      {
+        "glossEn": "tanwin (ـٌ ـً ـٍ) — diajar sekarang",
+        "explanation": "Satu bunyi ن akhir, ditulis tetapi tidak dieja dengan huruf ن, yang hanya pernah dilekatkan pada satu isim — tidak pernah pada satu fi'il atau huruf. Contoh daripada teks: زَيْدٌ."
+      },
+      {
+        "glossEn": "isnad ilayh — menjadi perkara yang diceritakan tentangnya — kemudian",
+        "explanation": "Mempunyai sesuatu yang diceritakan TENTANGNYA, seperti زيد dalam قَامَ زَيْدٌ. Tanda ini memerlukan peranan ayat yang belum anda pelajari — anda akan bertemunya dengan sepenuhnya dalam satu Bahagian kemudian."
+      },
+      {
+        "glossEn": "khafad — kes genitif — kemudian",
+        "explanation": "Satu tanda akhiran kes — ini bergantung kepada إعراب, yang merupakan satu Bahagian kemudian dalam kursus ini, bukan Bahagian 1."
+      },
+      {
+        "glossEn": "mengikuti satu kata sendi nama — kemudian",
+        "explanation": "Jika satu kata sendi nama (seperti مِنْ atau إلى) boleh datang sebelumnya, ia adalah satu isim. Satu tanda visual yang berguna — tetapi ia berkait rapat dengan khafad di atas, jadi ia ditangguhkan ke pelajaran kemudian yang sama."
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh daripada teks rujukan (ms. 11–12)",
+      "translation": "Zayd — perhatikan akhiran ٌ",
+      "explanation": "Tanda kecil ٌ itu pada akhir ialah تنوين — dan تنوين hanya pernah dilekatkan pada satu isim. Kehadirannya sahaja memberitahu anda bahawa زَيْدٌ adalah satu اسم.",
+      "contrast": {
+        "translation": "\"perkataan itu\" (perkataan yang tepat daripada tajuk teks sendiri, ms. 11)",
+        "explanation": "ال dilekatkan terus pada hadapan — hanya satu isim boleh menerima ال, jadi itu sahaja sudah mengenalinya juga. (Perhatikan ia tiada تنوين di sini — satu isim pasti dengan ال tidak pernah menerima تنوين, satu perincian tambahan melangkaui pelajaran ini.)"
+      }
+    },
+    "quranExample": {
+      "notice": "Perhatikan bagaimana kedua-dua perkataan dalam ayat ini bermula: ال. Itu bukan hiasan — ia secara literal salah satu tanda isim teks rujukan sendiri.",
+      "wordNotes": {
+        "112-2-w1": {
+          "conceptLabel": "اسم — بال",
+          "explanation": "اللَّهُ bermula dengan ال — salah satu daripada dua tanda isim visual yang baru anda pelajari."
+        },
+        "112-2-w2": {
+          "conceptLabel": "اسم — بال",
+          "explanation": "الصَّمَدُ juga bermula dengan ال — tanda yang sama."
+        }
+      },
+      "translation": "Allah, tempat bergantung segala sesuatu."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ikhlas 112:2",
+      "question": "Ketik setiap perkataan — kedua-duanya menunjukkan tanda yang sama. Yang manakah mereka kongsi?",
+      "correctFeedback": "Betul — kedua-duanya bermula dengan ال, salah satu tanda isim teks rujukan sendiri (ms. 12).",
+      "wordNotes": {
+        "112-2-w1": {
+          "conceptLabel": "اسم — بال",
+          "explanation": "ال dilekatkan pada hadapan. Itu sahaja sudah mengesahkan اسم."
+        },
+        "112-2-w2": {
+          "conceptLabel": "اسم — بال",
+          "explanation": "Tanda yang sama di sini juga — ال dilekatkan pada hadapan."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "تنوين boleh dilekatkan pada satu فعل.",
+        "explanation": "Tidak — تنوين hanya pernah dilekatkan pada satu اسم. Kehadirannya sahaja memberitahu anda sesuatu perkataan itu satu isim."
+      },
+      {
+        "id": "p2",
+        "prompt": "Tanda manakah yang ditunjukkan oleh زَيْدٌ?",
+        "explanation": "Betul — زَيْدٌ berakhir dengan تنوين tetapi tidak bermula dengan ال.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "تنوين"
+          },
+          {
+            "id": "b",
+            "labelEn": "ال"
+          },
+          {
+            "id": "c",
+            "labelEn": "Kedua-duanya"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "ال boleh dilekatkan pada hadapan satu فعل atau satu حرف.",
+        "explanation": "Tidak — ال hanya pernah dilekatkan pada satu اسم. Itulah sebabnya ia salah satu daripada lima tanda teks."
+      },
+      {
+        "id": "p4",
+        "prompt": "Teks rujukan menyenaraikan lima tanda keseluruhan untuk اسم. Berapa banyak yang diajar secara mendalam oleh pelajaran ini?",
+        "explanation": "Betul — الإسناد، الخفض، dan حروف الخفض kesemuanya bergantung kepada ilmu nahu (i'rab, peranan ayat) yang belum anda pelajari. Ia dinamakan di sini, diajar dengan sepenuhnya kemudian.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Dua — ال dan تنوين"
+          },
+          {
+            "id": "b",
+            "labelEn": "Kesemua lima"
+          },
+          {
+            "id": "c",
+            "labelEn": "Hanya satu"
+          },
+          {
+            "id": "d",
+            "labelEn": "Belum ada lagi"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "الكَلِمَةُ menunjukkan tanda yang manakah?",
+        "explanation": "Betul — ال dilekatkan pada hadapannya. (Ia tiada تنوين kerana ia sudah pasti.)",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "ال"
+          },
+          {
+            "id": "b",
+            "labelEn": "تنوين"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "الْحَمْدُ bermula dengan ال. Adakah itu menjadikannya satu اسم?",
+      "explanation": "Ya — ال hanya pernah dilekatkan pada satu isim. Itulah tepatnya tanda yang berfungsi di sini.",
+      "translation": "Segala puji bagi Allah, Tuhan sekalian alam.",
+      "options": [
+        {
+          "id": "yes",
+          "labelEn": "Ya"
+        },
+        {
+          "id": "no",
+          "labelEn": "Tidak"
+        }
+      ]
+    },
+    "summary": [
+      "Teks rujukan menyenaraikan lima tanda isim: الإسناد إليه، الخفض، التنوين، ال، dan حروف الخفض.",
+      "Pelajaran ini mengajar dua yang boleh anda kenali serta-merta: تنوين (زَيْدٌ) dan ال (الكَلِمَةُ).",
+      "Tiga tanda yang lain bergantung kepada ilmu nahu (i'rab, peranan ayat) yang akan anda pelajari dalam Bahagian kemudian.",
+      "اللَّهُ dan الصَّمَدُ kedua-duanya menunjukkan tanda ال — mudah dikenali sebaik sahaja anda tahu untuk mencarinya."
+    ],
+    "completion": {
+      "statement": "Anda kini boleh memeriksa satu perkataan berdasarkan tanda sebenar untuk اسم — bukan sekadar meneka."
+    }
+  },
+  "1.8": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 12–13, Mutammimat al-Ajurrumiyyah",
+      "detail": "Kesemua empat tanda (قَدْ، السين، سوف، تاء التأنيث) dan contoh-contohnya (قَدْ قَامَ، قَامَتْ) adalah daripada teks sendiri, muka surat 12. سَيَصْلَىٰ (Al-Masad 3) dan سَوْفَ نُصْلِيهِمْ (An-Nisa 4:56) adalah petikan al-Quran teks sendiri bagi السين dan سوف masing-masing — nota kaki 7, bersambung daripada muka surat 12 ke muka surat 13 — bukan pilihan QURRA. Kedua-dua petikan ini kebetulan merupakan ayat tentang Neraka; itu pilihan teks sendiri, mengilustrasikan satu intipati nahu semata-mata."
+    },
+    "intro": {
+      "titleEn": "Tanda-Tanda Fi'il",
+      "statement": "Satu lagi set tanda, dan Bahagian 1 lengkap: empat tanda yang mengesahkan satu فعل."
+    },
+    "objective": [
+      "menamakan empat tanda fi'il teks rujukan: قَدْ، السين، سوف، تاء التأنيث",
+      "menerapkan tanda السين/سوف pada dua petikan al-Quran teks sendiri",
+      "mengenali bahawa mana-mana satu daripada empat tanda itu sudah cukup untuk mengesahkan satu فعل"
+    ],
+    "concept": {
+      "definitionEn": "Satu fi'il dikenali melalui: قَدْ, السين, سوف, atau تاء التأنيث (ت feminin).",
+      "lead": "Empat tanda, dan anda hanya memerlukan SATU daripadanya untuk mengesahkan satu فعل. Ketik setiap satu di bawah."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "dilekatkan pada hadapan",
+        "explanation": "Contoh daripada teks: قَدْ قَامَ زَيْدٌ — \"Zayd memang telah berdiri.\""
+      },
+      {
+        "glossEn": "dilekatkan pada hadapan",
+        "explanation": "Satu س tunggal dilekatkan pada hadapan satu kata kerja مضارع, menolak maknanya ke arah masa hadapan yang dekat. Petikan al-Quran teks sendiri: سَيَصْلَىٰ — \"dia akan dibakar\" (Al-Masad 3)."
+      },
+      {
+        "glossEn": "satu perkataan berasingan sebelumnya",
+        "explanation": "Diletakkan sebelum satu kata kerja مضارع, untuk masa hadapan yang lebih jauh. Petikan al-Quran teks sendiri: سَوْفَ نُصْلِيهِمْ — \"Kami akan membakar mereka\" (An-Nisa 4:56)."
+      },
+      {
+        "glossEn": "dilekatkan pada akhiran",
+        "explanation": "Satu akhiran ـتْ yang dilekatkan pada satu kata kerja ماضي apabila pelakunya feminin. Contoh daripada teks: قَامَتْ — \"dia (perempuan) telah berdiri.\""
+      }
+    ],
+    "example": {
+      "kindLabel": "Contoh daripada teks rujukan (ms. 12)",
+      "translation": "[dia] memang telah berdiri",
+      "explanation": "قَدْ dilekatkan terus sebelum قَامَ. Hanya satu فعل menerima قَدْ di hadapannya — itu sahaja sudah mengenalinya.",
+      "contrast": {
+        "translation": "\"dia (perempuan) telah berdiri\"",
+        "explanation": "Di sini tandanya berada di HUJUNG sebaliknya: ـتْ, تاء التأنيث, dilekatkan kerana pelaku yang berdiri itu feminin. Kedudukan berbeza, idea yang sama — satu penanda yang hanya pernah dilekatkan pada satu فعل."
+      }
+    },
+    "quranExample": {
+      "notice": "Ini adalah petikan al-Quran teks rujukan sendiri bagi السين (ms. 12–13, nota kaki). Perhatikan perkataan pertama: سَيَصْلَىٰ. س yang dilekatkan pada hadapannya adalah tepat tanda yang baru anda pelajari — dan itulah yang mengenalinya sebagai satu فعل, menolak maknanya ke arah masa hadapan.",
+      "wordNotes": {
+        "111-3-w1": {
+          "conceptLabel": "فعل — بالسين",
+          "explanation": "سَيَصْلَىٰ — س di hadapan adalah tandanya. Petikan teks sendiri bagi tanda yang tepat ini."
+        },
+        "111-3-w2": {
+          "conceptLabel": "اسم",
+          "explanation": "نَارًا — satu isim (dan perhatikan akhiran تنوين-nya — tanda daripada Pelajaran 7!)."
+        },
+        "111-3-w3": {
+          "conceptLabel": "— جزء من الوصف",
+          "explanation": "ذَاتَ — sebahagian daripada frasa \"ذَاتَ لَهَبٍ\" (\"yang bernyala-nyala\"), menggambarkan api itu."
+        },
+        "111-3-w4": {
+          "conceptLabel": "اسم",
+          "explanation": "لَهَبٍ — satu isim, \"nyalaan.\""
+        }
+      },
+      "translation": "Dia akan dibakar di dalam api yang bernyala-nyala."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Masad 111:3",
+      "question": "Ketik satu perkataan yang membawa tanda سين bagi satu فعل.",
+      "correctFeedback": "Betul — سَيَصْلَىٰ. Awalan س adalah tanda فعل teks rujukan sendiri, tepat di dalam petikan al-Quran teks itu sendiri.",
+      "incorrectFeedback": "Belum tepat — perkataan itu tidak membawa awalan س. Cari satu perkataan yang bermula dengan سَ.",
+      "wordNotes": {
+        "111-3-w1": {
+          "conceptLabel": "فعل — بالسين",
+          "explanation": "سَيَصْلَىٰ — membawa tanda سين pada hadapannya."
+        },
+        "111-3-w2": {
+          "conceptLabel": "اسم",
+          "explanation": "نَارًا — satu isim, dengan تنوين."
+        },
+        "111-3-w3": {
+          "conceptLabel": "— جزء من الوصف",
+          "explanation": "ذَاتَ — sebahagian daripada frasa penerangan."
+        },
+        "111-3-w4": {
+          "conceptLabel": "اسم",
+          "explanation": "لَهَبٍ — satu isim, \"nyalaan.\""
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "قَدْ boleh dilekatkan sebelum satu فعل.",
+        "explanation": "Betul — قَدْ قَامَ ialah contoh teks sendiri."
+      },
+      {
+        "id": "p2",
+        "prompt": "سَيَصْلَىٰ — apakah yang diberitahu oleh awalan س?",
+        "explanation": "Betul — السين ialah salah satu daripada empat tanda satu فعل, dan ia menolak maknanya ke arah masa hadapan.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Ia satu فعل, ditolak ke arah masa hadapan"
+          },
+          {
+            "id": "b",
+            "labelEn": "Ia satu اسم"
+          },
+          {
+            "id": "c",
+            "labelEn": "Ia satu حرف"
+          },
+          {
+            "id": "d",
+            "labelEn": "Tiada apa-apa — ia hiasan sahaja"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "تاء التأنيث (ـتْ) dilekatkan pada HADAPAN satu kata kerja, seperti قَدْ.",
+        "explanation": "Tidak — تاء التأنيث dilekatkan pada HUJUNG: قَامَتْ. قَدْ dan السين dilekatkan pada hadapan."
+      },
+      {
+        "id": "p4",
+        "prompt": "سوف نُصْلِيهِمْ — tanda manakah yang mengenali نُصْلِيهِمْ sebagai satu فعل?",
+        "explanation": "Betul — سوف ialah satu perkataan yang diletakkan terus sebelum kata kerja مضارع yang ditandainya.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "سوف sebelumnya"
+          },
+          {
+            "id": "b",
+            "labelEn": "تنوين selepasnya"
+          },
+          {
+            "id": "c",
+            "labelEn": "ال sebelumnya"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "prompt": "Satu kata kerja memerlukan KESEMUA empat tanda sekali gus untuk disahkan sebagai satu فعل.",
+        "explanation": "Tidak — mana-mana SATU daripada قَدْ، السين، سوف، atau تاء التأنيث sudah cukup dengan sendirinya untuk mengesahkan satu perkataan sebagai فعل."
+      }
+    ],
+    "quranChallenge": {
+      "question": "سوف datang terus sebelum نُصْلِيهِمْ. Adakah نُصْلِيهِمْ satu فعل?",
+      "explanation": "Ya — سوف ialah tanda kedua teks sendiri bagi satu فعل (nota kaki yang sama dengan السين), dan ini adalah petikan teks sendiri untuknya.",
+      "translation": "Kami akan membakar mereka kelak di dalam api.",
+      "options": [
+        {
+          "id": "yes",
+          "labelEn": "Ya"
+        },
+        {
+          "id": "no",
+          "labelEn": "Tidak"
+        }
+      ]
+    },
+    "summary": [
+      "الفعل mempunyai empat tanda yang mungkin: قَدْ، السين، سوف، dan تاء التأنيث — mana-mana SATU sudah mengesahkannya.",
+      "قَدْ dan السين dilekatkan pada HADAPAN; تاء التأنيث dilekatkan pada HUJUNG; سوف ialah satu perkataan berasingan sebelumnya.",
+      "Teks rujukan memetik contoh al-Quran sendiri bagi السين (سَيَصْلَىٰ, Al-Masad 3) dan سوف (سَوْفَ نُصْلِيهِمْ, An-Nisa 4:56).",
+      "Antara Pelajaran 4–8, anda kini mempunyai tanda sebenar — bukan tekaan — bagi ketiga-tiga jenis perkataan."
+    ],
+    "completion": {
+      "statement": "Anda telah menyelesaikan Bahagian 1 — Asas."
+    }
+  }
+}

@@ -6,12 +6,30 @@
    ========================================================================== */
 
 const QG_STATIC_ROUTES = {
-  "#/home": { title: "Home", render: renderHomePage },
-  "#/learning-path": { title: "Learning Path", render: renderLearningPathPage },
-  "#/quran": { title: "Qur'an", render: () => renderComingSoonPage("Qur'an Explorer", "Browse the Qur'an alongside grammar notes.") },
-  "#/practice": { title: "Practice", render: () => renderComingSoonPage("Practice", "Targeted exercises for each grammar concept.") },
-  "#/progress": { title: "Progress", render: () => renderComingSoonPage("Progress", "Track mastery across all nine parts of the curriculum.") },
-  "#/settings": { title: "Settings", render: () => renderComingSoonPage("Settings", "Preferences for QURRA Grammar.") }
+  "#/home": { titleKey: "router.staticRouteTitles.home", titleFallback: "Home", render: renderHomePage },
+  "#/learning-path": { titleKey: "router.staticRouteTitles.learningPath", titleFallback: "Learning Path", render: renderLearningPathPage },
+  "#/quran": {
+    titleKey: "router.staticRouteTitles.quran", titleFallback: "Qur'an",
+    render: () => renderComingSoonPage(
+      qgT("router.comingSoonQuran.title", "Qur'an Explorer"),
+      qgT("router.comingSoonQuran.desc", "Browse the Qur'an alongside grammar notes.")
+    )
+  },
+  "#/practice": {
+    titleKey: "router.staticRouteTitles.practice", titleFallback: "Practice",
+    render: () => renderComingSoonPage(
+      qgT("router.comingSoonPractice.title", "Practice"),
+      qgT("router.comingSoonPractice.desc", "Targeted exercises for each grammar concept.")
+    )
+  },
+  "#/progress": {
+    titleKey: "router.staticRouteTitles.progress", titleFallback: "Progress",
+    render: () => renderComingSoonPage(
+      qgT("router.comingSoonProgress.title", "Progress"),
+      qgT("router.comingSoonProgress.desc", "Track mastery across all nine parts of the curriculum.")
+    )
+  },
+  "#/settings": { titleKey: "router.staticRouteTitles.settings", titleFallback: "Settings", render: renderSettingsPage }
 };
 
 /* ---------------------------------------------------------------------- */
@@ -41,17 +59,22 @@ function renderHomePage() {
 
   return `
     <section class="hero">
-      <h1 class="hero-wordmark">QURRA Grammar</h1>
-      <p class="hero-tagline">Arabic Grammar Through the Qur'an</p>
-      <p class="hero-desc">Learn the grammar of the Qur'an the traditional way &mdash; one concept at a time, always grounded in a real verse.</p>
+      <span class="beta-badge">
+        <span class="beta-badge-label">${qgT("router.homePage.betaLabel", "BETA VERSION")}</span>
+        <span class="beta-badge-sep" aria-hidden="true">&middot;</span>
+        <span class="beta-badge-status">${qgT("router.homePage.betaStatus", "Verification in progress")}</span>
+      </span>
+      <span class="eyebrow hero-eyebrow">${qgT("router.homePage.heroTagline", "Arabic Grammar Through the Qur'an")}</span>
+      <h1 class="hero-heading">${qgT("router.homePage.heroHeading", "Understand the Structure of Arabic Sentences.")}</h1>
+      <p class="hero-desc">${qgT("router.homePage.heroDesc", "Learn how Arabic words work together to form sentences through real Qur'anic examples.")}</p>
     </section>
 
     ${continueBlock}
 
     <section>
       <div class="section-header">
-        <h2>Your Learning Path</h2>
-        <a href="#/learning-path" class="btn btn-tertiary">View full path &rarr;</a>
+        <h2>${qgT("router.homePage.yourLearningPath", "Your Learning Path")}</h2>
+        <a href="#/learning-path" class="btn btn-tertiary">${qgT("router.homePage.viewFullPath", "View full path &rarr;")}</a>
       </div>
       <div class="card-grid">
         ${partsGrid}
@@ -60,9 +83,9 @@ function renderHomePage() {
 
     <section>
       <div class="section-header">
-        <h2>Qur'an Connection</h2>
+        <h2>${qgT("router.homePage.quranConnectionHeading", "Qur'an Connection")}</h2>
       </div>
-      ${renderQuranCard(QG_HOME_QURAN_EXAMPLE)}
+      ${renderQuranCard(qgGetHomeQuranExample())}
     </section>
   `;
 }
@@ -80,12 +103,21 @@ function renderLearningPathPage() {
     return renderPartCard(part, status, pct, completedCount);
   }).join("");
 
+  const progressLine = qgT(
+    "router.learningPathPage.overallProgressLine",
+    `Overall progress: ${totalCompleted} / ${totalLessons} lessons`,
+    { completed: totalCompleted, total: totalLessons }
+  );
+  const provisionalHtml = QG_CURRICULUM.provisional
+    ? `<span class="provisional-note">${qgT("router.learningPathPage.provisionalNote", "(lesson counts provisional — final counts land as each part is authored)")}</span>`
+    : "";
+
   return `
     <div class="page-header">
-      <span class="eyebrow">Curriculum</span>
-      <h1>Your Learning Path</h1>
-      <p>Nine parts, moving from the foundation of a sentence to the smallest particles that shape its meaning. Complete each part in order to unlock the next.</p>
-      <p class="overall-progress-line">Overall progress: ${totalCompleted} / ${totalLessons} lessons ${QG_CURRICULUM.provisional ? '<span class="provisional-note">(lesson counts provisional — final counts land as each part is authored)</span>' : ""}</p>
+      <span class="eyebrow">${qgT("router.learningPathPage.eyebrowCurriculum", "Curriculum")}</span>
+      <h1>${qgT("router.learningPathPage.heading", "Your Learning Path")}</h1>
+      <p>${qgT("router.learningPathPage.intro", "Nine parts, moving from the foundation of a sentence to the smallest particles that shape its meaning. Complete each part in order to unlock the next.")}</p>
+      <p class="overall-progress-line">${progressLine} ${provisionalHtml}</p>
     </div>
 
     ${renderCurriculumMap(QG_CURRICULUM.parts, completedSet, flat)}
@@ -109,21 +141,28 @@ function renderPartPage(slug) {
     return renderLessonRow(lesson, part, status);
   }).join("");
 
+  const partNumPadded = String(part.id).padStart(2, "0");
+  const lessonsCompleteLine = qgT(
+    "router.partPage.lessonsCompleteLine",
+    `${completedCount} / ${part.lessons.length} lessons complete`,
+    { completed: completedCount, total: part.lessons.length }
+  );
+
   return `
-    <a class="back-link" href="#/learning-path">${QG_ICON_ARROW_LEFT} Learning Path</a>
+    <a class="back-link" href="#/learning-path">${QG_ICON_ARROW_LEFT} ${qgT("router.partPage.backLinkLabel", "Learning Path")}</a>
     <div class="page-header part-header">
-      <span class="eyebrow">Part ${String(part.id).padStart(2, "0")}</span>
+      <span class="eyebrow">${qgT("router.partPage.eyebrowPart", `Part ${partNumPadded}`, { num: partNumPadded })}</span>
       <h1 class="part-header-titles">
-        <span class="part-header-en">${part.titleEn}</span>
+        <span class="part-header-en">${qgLocalizedPartTitle(part)}</span>
         <span class="part-header-ar ar">${part.titleAr}</span>
       </h1>
-      <p>${part.desc}</p>
-      <p class="overall-progress-line">${completedCount} / ${part.lessons.length} lessons complete</p>
+      <p>${qgLocalizedPartDesc(part)}</p>
+      <p class="overall-progress-line">${lessonsCompleteLine}</p>
     </div>
 
     <section>
       <div class="section-header">
-        <h2>Your Lessons</h2>
+        <h2>${qgT("router.partPage.yourLessonsHeading", "Your Lessons")}</h2>
       </div>
       <div class="lesson-list">
         ${rows}
@@ -139,64 +178,59 @@ function renderLessonPage(slug, lessonNumber) {
 
   const completedSet = qgCompletedSet();
   const flat = qgFlattenLessons();
+  // Every lesson is directly reachable — no "locked" gate — whether the
+  // learner arrived by clicking a row or by typing/bookmarking the URL
+  // directly, since both paths go through this same function.
   const status = qgGetLessonStatus(lesson.id, completedSet, flat);
 
-  if (status === "locked") {
-    return `
-      <a class="back-link" href="#/learn/${part.slug}">${QG_ICON_ARROW_LEFT} ${part.titleEn}</a>
-      <div class="page-header">
-        <span class="eyebrow">Locked</span>
-        <h1>${lesson.titleEn}</h1>
-        <p>Complete the earlier lessons in ${part.titleEn} to unlock this one.</p>
-      </div>
-    `;
-  }
-
-  // Phase 3: lessons with real content get the interactive experience.
-  // Everything else still falls through to the Phase 2 placeholder below.
-  const content = QG_LESSON_CONTENT[lesson.id];
+  // Lessons with real content get the interactive experience. Everything
+  // else still falls through to the preview placeholder below.
+  const content = qgGetActiveLessonContent(lesson.id);
   if (content) {
     qgInitLessonSession(part, lesson, content);
     return `<div id="lesson-step-mount">${qgLessonStepHTML()}</div>`;
   }
 
   const isCompleted = status === "completed";
+  const partTitle = qgLocalizedPartTitle(part);
+  const lessonNumLabel = qgT("router.lessonPreview.eyebrowLessonNum", `Lesson ${lesson.number}`, { num: lesson.number });
+  const durationEstimate = qgT("router.lessonPreview.durationEstimate", `~${lesson.durationMin} min &middot; estimate`, { min: lesson.durationMin });
 
   return `
-    <a class="back-link" href="#/learn/${part.slug}">${QG_ICON_ARROW_LEFT} ${part.titleEn}</a>
+    <a class="back-link" href="#/learn/${part.slug}">${QG_ICON_ARROW_LEFT} ${partTitle}</a>
     <div class="lesson-preview">
-      <span class="eyebrow">Lesson ${lesson.number}</span>
+      <span class="eyebrow">${lessonNumLabel}</span>
       <p class="lesson-preview-ar ar">${lesson.titleAr}</p>
-      <h1 class="lesson-preview-title">${lesson.titleEn}</h1>
+      <h1 class="lesson-preview-title">${qgLocalizedLessonTitle(lesson)}</h1>
 
       <div class="lesson-preview-block">
-        <h4>What you'll learn</h4>
-        <p>${lesson.desc}</p>
+        <h4>${qgT("router.lessonPreview.whatYoullLearn", "What you'll learn")}</h4>
+        <p>${qgLocalizedLessonDesc(lesson)}</p>
       </div>
 
       <div class="lesson-preview-grid">
         <div class="lesson-preview-block">
-          <h4>Learning objective</h4>
-          <p class="placeholder-text">[Placeholder — added in Phase 3]</p>
+          <h4>${qgT("router.lessonPreview.learningObjective", "Learning objective")}</h4>
+          <p class="placeholder-text">${qgT("router.lessonPreview.placeholderPhase3", "[Placeholder — added in Phase 3]")}</p>
         </div>
         <div class="lesson-preview-block">
-          <h4>Qur'an connection</h4>
-          <p class="placeholder-text">[Placeholder — added in Phase 4]</p>
+          <h4>${qgT("router.lessonPreview.quranConnection", "Qur'an connection")}</h4>
+          <p class="placeholder-text">${qgT("router.lessonPreview.placeholderPhase4", "[Placeholder — added in Phase 4]")}</p>
         </div>
         <div class="lesson-preview-block">
-          <h4>Estimated time</h4>
-          <p>~${lesson.durationMin} min &middot; estimate</p>
+          <h4>${qgT("router.lessonPreview.estimatedTime", "Estimated time")}</h4>
+          <p>${durationEstimate}</p>
         </div>
       </div>
 
       <div class="lesson-preview-actions">
-        <button class="btn btn-primary" disabled title="The real lesson experience arrives in Phase 3">Start Lesson</button>
+        <button class="btn btn-primary" disabled title="${qgT("router.lessonPreview.startLessonTooltip", "The real lesson experience arrives in Phase 3")}">${qgT("router.lessonPreview.startLessonButton", "Start Lesson")}</button>
         ${isCompleted
-          ? `<span class="qg-badge is-completed">${QG_ICON_CHECK} Completed</span>`
-          : `<button class="btn btn-tertiary" data-action="mark-complete" data-lesson-id="${lesson.id}" data-part-slug="${part.slug}" data-lesson-number="${lesson.number}">Mark lesson complete (demo)</button>`
+          ? `<span class="qg-badge is-completed">${QG_ICON_CHECK} ${qgT("render.statusBadge.completed", "Completed")}</span>`
+          : `<button class="btn btn-tertiary" data-action="mark-complete" data-lesson-id="${lesson.id}" data-part-slug="${part.slug}" data-lesson-number="${lesson.number}">${qgT("router.lessonPreview.markCompleteButton", "Mark lesson complete (demo)")}</button>`
         }
       </div>
-      <p class="lesson-preview-demo-note">The Start Lesson button is disabled on purpose — this screen only proves the navigation flow. "Mark complete" is a Phase 2 demo control standing in for real lesson completion, so you can see the sequential unlock behavior.</p>
+      <p class="lesson-preview-demo-note">${qgT("router.lessonPreview.demoNote", "The Start Lesson button is disabled on purpose — this screen only proves the navigation flow. \"Mark complete\" is a Phase 2 demo control standing in for real lesson completion, so you can see the sequential unlock behavior.")}</p>
     </div>
   `;
 }
@@ -204,12 +238,12 @@ function renderLessonPage(slug, lessonNumber) {
 function renderComingSoonPage(title, desc) {
   return `
     <div class="page-header">
-      <span class="eyebrow">Coming soon</span>
+      <span class="eyebrow">${qgT("router.comingSoonPageGeneric.eyebrow", "Coming soon")}</span>
       <h1>${title}</h1>
       <p>${desc}</p>
     </div>
     <div class="curriculum-card is-locked" style="max-width:520px;">
-      <p class="curriculum-card-desc" style="margin:0;">This screen is planned for a later build phase and isn't part of the current shell.</p>
+      <p class="curriculum-card-desc" style="margin:0;">${qgT("router.comingSoonPageGeneric.placardNote", "This screen is planned for a later build phase and isn't part of the current shell.")}</p>
     </div>
   `;
 }
@@ -217,10 +251,45 @@ function renderComingSoonPage(title, desc) {
 function renderNotFoundPage() {
   return `
     <div class="page-header">
-      <span class="eyebrow">Not found</span>
-      <h1>That page doesn't exist</h1>
-      <p><a href="#/home" class="btn btn-tertiary">Back to Home &rarr;</a></p>
+      <span class="eyebrow">${qgT("router.notFoundPage.eyebrow", "Not found")}</span>
+      <h1>${qgT("router.notFoundPage.heading", "That page doesn't exist")}</h1>
+      <p><a href="#/home" class="btn btn-tertiary">${qgT("router.notFoundPage.backHomeLink", "Back to Home &rarr;")}</a></p>
     </div>
+  `;
+}
+
+/**
+ * Settings page: a simple language selector, built from the existing
+ * button/card visual style — no new CSS. Clicking a language button is
+ * handled by the delegated click listener below (data-action="set-language"),
+ * which calls qgSetLanguage() and re-renders the current route (still
+ * "#/settings"), so the page simply redraws with the new language active.
+ */
+function renderSettingsPage() {
+  const lang = qgGetLanguage();
+  return `
+    <div class="page-header">
+      <span class="eyebrow">${qgT("router.staticRouteTitles.settings", "Settings")}</span>
+      <h1>${qgT("router.staticRouteTitles.settings", "Settings")}</h1>
+      <p>${qgT("router.comingSoonSettings.desc", "Preferences for QURRA Grammar.")}</p>
+    </div>
+    <section>
+      <div class="section-header">
+        <h2>${qgT("settingsPage.languageHeading", "Language")}</h2>
+      </div>
+      <div class="curriculum-card" style="max-width:420px; padding:1.25rem;">
+        <div style="display:flex; flex-direction:column; gap:0.6rem;">
+          <!-- "English" / "Bahasa Melayu" are language endonyms (each
+               language's own name for itself) and are intentionally not
+               routed through qgT() — a language picker conventionally
+               shows each option in its own language regardless of the
+               UI's current language, and ui-ms.json supplies no
+               translation for these labels anyway. -->
+          <button type="button" class="btn ${lang === "en" ? "btn-primary" : "btn-secondary"}" data-action="set-language" data-lang="en">English</button>
+          <button type="button" class="btn ${lang === "ms" ? "btn-primary" : "btn-secondary"}" data-action="set-language" data-lang="ms">Bahasa Melayu</button>
+        </div>
+      </div>
+    </section>
   `;
 }
 
@@ -230,14 +299,15 @@ function renderNotFoundPage() {
 
 function qgMatchRoute(hash) {
   if (QG_STATIC_ROUTES[hash]) {
-    return { title: QG_STATIC_ROUTES[hash].title, render: QG_STATIC_ROUTES[hash].render, navRoute: hash };
+    const route = QG_STATIC_ROUTES[hash];
+    return { title: qgT(route.titleKey, route.titleFallback), render: route.render, navRoute: hash };
   }
 
   const partMatch = hash.match(/^#\/learn\/([a-z0-9-]+)$/);
   if (partMatch) {
     const part = qgGetPartBySlug(partMatch[1]);
     return {
-      title: part ? part.titleEn : "Not found",
+      title: part ? qgLocalizedPartTitle(part) : qgT("router.notFoundFallbackTitle", "Not found"),
       render: () => renderPartPage(partMatch[1]),
       navRoute: "#/learning-path"
     };
@@ -248,13 +318,13 @@ function qgMatchRoute(hash) {
     const part = qgGetPartBySlug(lessonMatch[1]);
     const lesson = qgGetLessonInPart(part, lessonMatch[2]);
     return {
-      title: lesson ? lesson.titleEn : "Not found",
+      title: lesson ? qgLocalizedLessonTitle(lesson) : qgT("router.notFoundFallbackTitle", "Not found"),
       render: () => renderLessonPage(lessonMatch[1], lessonMatch[2]),
       navRoute: "#/learning-path"
     };
   }
 
-  return { title: "Home", render: renderHomePage, navRoute: "#/home" };
+  return { title: qgT("router.staticRouteTitles.home", "Home"), render: renderHomePage, navRoute: "#/home" };
 }
 
 function qgUpdateActiveNav(navRoute) {
@@ -288,6 +358,12 @@ function qgRerenderLessonBody(scrollTop) {
 }
 
 document.addEventListener("click", (event) => {
+  const langBtn = event.target.closest('[data-action="set-language"]');
+  if (langBtn) {
+    qgSetLanguage(langBtn.getAttribute("data-lang")); // re-renders the current route in place
+    return;
+  }
+
   const markCompleteBtn = event.target.closest('[data-action="mark-complete"]');
   if (markCompleteBtn) {
     qgMarkLessonComplete(markCompleteBtn.getAttribute("data-lesson-id"));

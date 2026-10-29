@@ -1,0 +1,1396 @@
+{
+  "6.1": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 93, Mutammimat al-Ajurrumiyyah",
+      "detail": "باب العوامل الداخلة على المبتدأ والخبر، وتُسمى: النواسخ، ونواسخ الابتداء (p. 93). Penggolongan tiga jenis yang diajar dalam pelajaran ini — رافع للمبتدأ/ناصب للخبر، ناصب للمبتدأ/رافع للخبر، ناصب لهما معًا — adalah peta pembukaan kitab itu sendiri, dipetik secara terus, bukan ciptaan QURRA. Versi asal kitab bagi kumpulan pertama turut menamakan الحروف المشبهة بـ'ليس' وأفعال المقاربة di samping كان وأخواتها; أفعال المقاربة sengaja tidak dibina dalam versi ini, mengikut arahan terus — dinyatakan secara jujur, bukan digugurkan secara senyap."
+    },
+    "intro": {
+      "titleEn": "Apakah Nawasikh?",
+      "statement": "Satu jenis hubungan baharu: sesuatu yang memasuki ayat nominal yang lengkap lalu mengubahnya."
+    },
+    "objective": [
+      "mengingat kembali keadaan asas ayat nominal daripada Bahagian 4: مبتدأ dan خبر, kedua-duanya مرفوعان",
+      "menyatakan nama dan definisi النواسخ seperti yang diberikan dalam kitab sendiri, serta maksud النسخ",
+      "menamakan peta tiga kategori النواسخ kitab sendiri tentang cara ia membentuk semula sesebuah ayat"
+    ],
+    "concept": {
+      "definitionEn": "النواسخ ialah 'amil yang memasuki ayat nominal — مبتدأ + خبر — lalu mengubah sesuatu padanya. ناسخ bermaksud tepat seperti bunyinya: sesuatu yang menghapuskan. Mutammimat al-Ajurrumiyyah mentafsirkan النسخ itu sendiri sebagai الإزالة, iaitu \"penghapusan\".",
+      "lead": "Mulakan dari tempat Bahagian 4 meninggalkan anda: زَيْدٌ قَائِمٌ — مبتدأ مرفوع، خبر مرفوع, kedua-duanya memperoleh رفع secara berasingan, tanpa apa-apa yang memisahkan antara keduanya. ناسخ ialah apa yang memasuki ayat itu dan mengubah keadaan tersebut."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "زَيْدٌ قَائِمٌ",
+        "explanation": "مبتدأ مرفوع + خبر مرفوع — asas yang telah ditetapkan dalam Bahagian 4. Belum ada apa-apa yang memasuki ayat ini lagi."
+      },
+      {
+        "glossEn": "كان وأخواتها (+ الحروف المشبهة بليس، وأفعال المقاربة)",
+        "explanation": "كَانَ زَيْدٌ قَائِمًا — زيد kekal مرفوعًا (kini dipanggil اسمها, bukan lagi مبتدأ), قائمًا menjadi منصوبًا (خبرها). Pelajaran 6.2–6.3. (أفعال المقاربة — tidak dibina dalam versi ini, lihat nota sumber.)"
+      },
+      {
+        "glossEn": "إنّ وأخواتها، و'لا' التي لنفي الجنس",
+        "explanation": "إِنَّ زَيْدًا قَائِمٌ — kebalikan tepat bagi Jenis 1. زيد kini منصوبًا (اسمها), قائمٌ kekal مرفوعًا (خبرها). Pelajaran 6.4–6.6."
+      },
+      {
+        "glossEn": "ظنّ وأخواتها",
+        "explanation": "ظَنَنْتُ زَيْدًا قَائِمًا — kedua-dua perkataan menjadi منصوبين, tetapi kini sebagai مفعول أول dan مفعول ثانٍ — satu jambatan terus kembali kepada المفعول به dalam Bahagian 4. Pelajaran 6.7–6.8."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "اسمها مرفوع، خبرها منصوب",
+          "children": [
+            {
+              "en": "Pelajaran 6.2–6.3"
+            }
+          ]
+        },
+        {
+          "en": "اسمها منصوب، خبرها مرفوع",
+          "children": [
+            {
+              "en": "Pelajaran 6.4"
+            },
+            {
+              "en": "Pelajaran 6.6"
+            }
+          ]
+        },
+        {
+          "en": "الاثنان منصوبان (مفعولان)",
+          "children": [
+            {
+              "en": "Pelajaran 6.7–6.8"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "tiga kesan struktur"
+      }
+    },
+    "example": {
+      "kindLabel": "Satu ayat yang sentiasa diulang sepanjang Bahagian ini",
+      "translation": "Zayd sedang berdiri",
+      "explanation": "Satu جملة اسمية yang lengkap, tepat seperti yang diajar dalam Bahagian 4: زَيْدٌ مبتدأ مرفوع، قَائِمٌ خبر مرفوع. Setiap pelajaran dalam Bahagian ini memasukkan satu ناسخ ke dalam ayat yang sama ini dan bertanya: ماذا يحدث إذا دخل الناسخ على هذه الجملة؟ — apa yang berlaku apabila ناسخ memasukinya?",
+      "contrast": {
+        "translation": "Zayd telah berdiri",
+        "explanation": "Satu pratonton, daripada Pelajaran 6.2: كان memasuki ayat, زيد kekal مرفوعًا, dan قائمٌ menjadi قائمًا — منصوبًا. Kandungan ayat tidak berubah; nahunya sahaja yang beralih."
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "في الجملة الاسمية الأصلية «زَيْدٌ قَائِمٌ»، كلا الكلمتين مرفوعتان.",
+        "explanation": "Betul — مبتدأ مرفوع وخبر مرفوع, iaitu asas yang ditetapkan dalam Bahagian 4, sebelum sebarang ناسخ memasuki ayat."
+      },
+      {
+        "id": "p2",
+        "prompt": "ما معنى «النسخ» بحسب كتابك؟",
+        "explanation": "Betul — النسخ: الإزالة. ناسخ menghapuskan corak اسمي asal ayat itu dan menggantikannya dengan coraknya sendiri.",
+        "options": [
+          {
+            "id": "a",
+            "labelEn": "Penghapusan (الإزالة)"
+          },
+          {
+            "id": "b",
+            "labelEn": "Penambahan"
+          },
+          {
+            "id": "c",
+            "labelEn": "Pengulangan"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "أي نوع من أنواع النواسخ الثلاثة ينصب المبتدأ والخبر معًا؟",
+        "explanation": "Betul — النوع الثالث (ظنّ وأخواتها) sahaja yang menjadikan kedua-duanya منصوبين.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "النواسخ memasuki جملة اسمية yang lengkap (مبتدأ + خبر, kedua-duanya مرفوعان) dan mengubah susunan nahunya.",
+      "ناسخ = penghapus; النسخ = الإزالة, berdasarkan tafsiran Mutammimat al-Ajurrumiyyah sendiri.",
+      "Tiga kesan struktur, tepat seperti yang digolongkan oleh kitab tersebut: رفع المبتدأ/نصب الخبر (كان)، نصب المبتدأ/رفع الخبر (إنّ ولا)، نصب الاثنين معًا (ظنّ).",
+      "Seterusnya: kumpulan paling kaya — كان وأخواتها."
+    ],
+    "completion": {
+      "statement": "الجملة الاسمية ← ناسخ ← تغيّر في البنية. Seterusnya: كان وأخواتها."
+    }
+  },
+  "6.2": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 95, Mutammimat al-Ajurrumiyyah",
+      "detail": "فَأَمَّا 'كَانَ' وَأَخَوَاتُهَا: فَإِنَّهَا تَرْفَعُ الْمُبْتَدَأَ تَشْبِيهًا بِالْفَاعِلِ، وَيُسَمَّى اسْمَهَا، وَتَنْصِبُ الْخَبَرَ تَشْبِيهًا بِالْمَفْعُولِ، وَيُسَمَّى خَبَرَهَا (p. 95). Senarai lapan kata kerja tanpa syarat serta petikan الفرقان:٧٠ kedua-duanya berasal daripada kitab asal. Terjemahan bagi setiap kata kerja adalah tambahan QURRA sendiri — makna bahasa Arab klasik yang standard, bukan kandungan nahu, ditambah untuk pelajar yang membaca dalam bahasa Inggeris."
+    },
+    "intro": {
+      "titleEn": "Kana dan Saudara-Saudaranya yang Tanpa Syarat",
+      "statement": "Keluarga النواسخ yang pertama dan terbesar — dan satu-satunya yang tidak mempunyai sebarang syarat."
+    },
+    "objective": [
+      "menyatakan kesan nahu كان sendiri: ترفع المبتدأ، وتنصب الخبر",
+      "menamakan lapan kata kerja yang beroperasi dengan cara ini tanpa sebarang syarat",
+      "mengaplikasikan transformasi ini pada زَيْدٌ قَائِمٌ, dan mengenalinya dalam satu frasa al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "كان dan saudara-saudaranya me-رفع-kan مبتدأ — menyamakannya dengan فاعل — dan kini menamakannya اسمها. Mereka meletakkan خبر dalam نصب — menyamakannya dengan مفعول — dan kini menamakannya خبرها.",
+      "lead": "اسمها kekal مرفوعًا, tepat di tempat مبتدأ berada sebelum ini. خبرها pula yang berubah — مرفوع menjadi منصوب. Itulah keseluruhan transformasinya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "dahulunya المبتدأ, kekal مرفوعًا",
+        "explanation": "Perkataan yang sama yang dahulunya مبتدأ — ia mengekalkan رفع, cuma namanya sahaja yang berubah."
+      },
+      {
+        "glossEn": "dahulunya الخبر, menjadi منصوبًا",
+        "explanation": "Satu-satunya perubahan sebenar: رفع asal الخبر digantikan dengan نصب."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "adalah / menjadi"
+        },
+        {
+          "en": "menjadi (pada waktu petang)"
+        },
+        {
+          "en": "menjadi (pada waktu pagi)"
+        },
+        {
+          "en": "menjadi (pada waktu dhuha)"
+        },
+        {
+          "en": "kekal (sepanjang siang)"
+        },
+        {
+          "en": "menjadi (semalaman)"
+        },
+        {
+          "en": "bertukar menjadi"
+        },
+        {
+          "en": "bukanlah"
+        }
+      ],
+      "root": {
+        "en": "tiada syarat diperlukan"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh berulang Bahagian ini, selepas كان memasuki ayat",
+      "translation": "Zayd telah berdiri",
+      "explanation": "زَيْدٌ — اسم كان, masih مرفوعًا, tepat seperti ketika ia menjadi مبتدأ. قَائِمًا — خبر كان, kini منصوبًا, sedangkan dahulu ia مرفوعًا sebagai خبر biasa.",
+      "contrast": {
+        "translation": "Zayd sedang berdiri",
+        "explanation": "Keadaan asas, tanpa sebarang ناسخ — kedua-dua perkataan مرفوعان. كان-lah yang mengubah قَائِمٌ menjadi قَائِمًا, dan tiada apa-apa lagi dalam ayat itu yang berubah."
+      }
+    },
+    "quranExample": {
+      "notice": "اللَّهُ — اسم كان, مرفوع. غَفُورًا — خبر كان, منصوب. Satu lagi خبر, رَحِيمًا, mengikutinya — turut منصوب, selaras dengan yang pertama.",
+      "wordNotes": {
+        "25-70-w2": {
+          "conceptLabel": "اسم كان",
+          "explanation": "اللَّهُ — مرفوع، يحمل نفس رفع المبتدأ الأصلي."
+        },
+        "25-70-w3": {
+          "conceptLabel": "خبر كان",
+          "explanation": "غَفُورًا — منصوب؛ كان خبرًا مرفوعًا قبل دخول كان."
+        }
+      },
+      "translation": "Dan Allah Maha Pengampun, lagi Maha Mengasihani."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Furqan 25:70",
+      "question": "Ketik اسم كان — perkataan yang kekal مرفوعًا.",
+      "correctFeedback": "Betul — اللَّهُ ialah اسم كان, masih مرفوعًا, sama seperti ketika ia menjadi مبتدأ sebelum كان memasuki ayat.",
+      "incorrectFeedback": "Belum tepat — اسم كان ialah perkataan sejurus selepas كان itu sendiri.",
+      "wordNotes": {
+        "25-70-w2": {
+          "conceptLabel": "اسم كان",
+          "explanation": "اللَّهُ — مرفوع."
+        },
+        "25-70-w3": {
+          "conceptLabel": "خبر كان",
+          "explanation": "غَفُورًا — منصوب."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "كان وأخواتها ترفع الخبر وتنصب المبتدأ.",
+        "explanation": "Tidak — sebaliknya: ترفع المبتدأ (اسمها) وتنصب الخبر (خبرها)."
+      },
+      {
+        "id": "p2",
+        "prompt": "في «كَانَ زَيْدٌ قَائِمًا»، ما إعراب «زَيْدٌ»؟",
+        "explanation": "Betul — زَيْدٌ mengekalkan رفع yang dimilikinya sebagai مبتدأ; ia cuma dinamakan semula sebagai اسم كان.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "أي الأفعال التالية من أخوات كان غير المشروطة؟",
+        "explanation": "Betul — أَصْبَحَ tidak memerlukan sebarang syarat. زَالَ dan دَامَ pula tergolong dalam dua kumpulan bersyarat dalam Pelajaran 6.3.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما إعراب «رَحِيمًا» هنا؟",
+      "explanation": "Betul — خبر kedua لكان, منصوب seperti yang pertama.",
+      "translation": "Dan Allah Maha Pengampun, lagi Maha Mengasihani.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "كان وأخواتها: ترفع المبتدأ (اسمها)، وتنصب الخبر (خبرها) — اسمها kekal di tempat مبتدأ berada; خبرها pula yang beralih daripada رفع kepada نصب.",
+      "Lapan kata kerja beroperasi dengan cara ini tanpa syarat: كان، أمسى، أصبح، أضحى، ظلّ، بات، صار، ليس.",
+      "Seterusnya: dua lagi kumpulan أخوات كان — kumpulan ini hanya beroperasi dengan syarat tertentu."
+    ],
+    "completion": {
+      "statement": "اسمها مرفوع، خبرها منصوب. Seterusnya: أخوات كان المشروطة."
+    }
+  },
+  "6.3": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 95–97, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَالثَّانِي: مَا يَعْمَلُ هَذَا الْعَمَلَ بِشَرْطِ أَنْ يَتَقَدَّمَهُ نَفْيٌ، أَوْ شِبْهُهُ، أَوْ نَهْيٌ، وَهُوَ: 'زَالَ'، وَ'بَرِحَ'، وَ'فَتِئَ'، وَ'انْفَكَّ' (p. 96). وَالثَّالِثُ: مَا يَعْمَلُ هَذَا الْعَمَلَ بِشَرْطِ أَنْ يَتَقَدَّمَهُ 'مَا' الْمَصْدَرِيَّةُ الظَّرْفِيَّةُ، وَهُوَ: 'دَامَ' (p. 97). Ketiga-tiga petikan al-Quran (هود:١١٨، طه:٩١، مريم:٣١) berasal daripada kitab asal, dinyatakan pada muka surat yang sama."
+    },
+    "intro": {
+      "titleEn": "Saudara-Saudara Kana yang Bersyarat",
+      "statement": "Kesan yang sama seperti كان — اسمها مرفوع، خبرها منصوب — tetapi lima kata kerja ini hanya beroperasi dengan syarat tertentu."
+    },
+    "objective": [
+      "menamakan empat kata kerja yang memerlukan نفي، شبهه، atau نهي mendahuluinya",
+      "menamakan satu kata kerja yang memerlukan ما المصدرية الظرفية mendahuluinya",
+      "mengenali kedua-dua kumpulan ini dalam frasa-frasa al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "Dua lagi kumpulan, dengan عمل yang sama seperti Pelajaran 6.2 (اسمها مرفوع، خبرها منصوب) — tetapi setiap satu memerlukan perkataan tertentu di hadapannya untuk mengaktifkannya.",
+      "lead": "Kumpulan 2 memerlukan نفي (لا/لن/لم) atau نهي (لا الناهية) sejurus sebelumnya. Kumpulan 3 — iaitu دَامَ sahaja — memerlukan ما المصدرية الظرفية (bermaksud \"selagi\") sejurus sebelumnya."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "لا يَزَالُ، لَنْ يَبْرَحَ...",
+        "explanation": "Keempat-empatnya kira-kira bermaksud \"tidak berhenti\" — dan keempat-empatnya hanya berfungsi sebagai ناسخ apabila didahului oleh نفي، شبهه، atau نهي."
+      },
+      {
+        "glossEn": "ما دُمْتُ...",
+        "explanation": "Bermaksud \"selagi...\" — دام hanya berfungsi sebagai ناسخ dalam bentuk ما + دام."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "children": [
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "children": [
+            {
+              "en": "ما دُمْتُ = selagi aku"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "dua syarat"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh berulang yang sama, kali ini dengan penafian terlebih dahulu",
+      "translation": "Zayd masih berdiri",
+      "explanation": "لا — نفي yang diperlukan, sejurus sebelum يزال. زَيْدٌ — اسم يزال, مرفوع. قَائِمًا — خبرها, منصوب — transformasi yang tepat sama seperti كان, sebaik sahaja syaratnya dipenuhi.",
+      "contrast": {
+        "translation": "(tidak sah tanpa penafian mendahuluinya)",
+        "explanation": "Tanpa نفي، شبهه، atau نهي terlebih dahulu, زال langsung tidak boleh bertindak sebagai ناسخ dengan cara ini — syarat ini bukanlah pilihan."
+      }
+    },
+    "quranExample": {
+      "notice": "لا — النفي الذي يشترطه يزال. واو الجماعة dalam يَزَالُونَ — اسمها, في محل رفع. مُخْتَلِفِينَ — خبرها, منصوب (علامة نصبه الياء؛ جمع مذكر سالم). Satu lagi contoh yang dipetik daripada kitab, pada muka surat yang sama: ﴿لَن نَّبْرَحَ عَلَيْهِ عَاكِفِينَ﴾ [طه:٩١] — corak yang sama, dengan بَرِحَ pula, selepas نفي لَن. Satu lagi: ﴿مَا دُمْتُ حَيًّا﴾ [مريم:٣١] — دام selepas ما المصدرية.",
+      "wordNotes": {
+        "11-118-w2": {
+          "conceptLabel": "اسمها",
+          "explanation": "واو الجماعة في يَزَالُونَ — في محل رفع اسمها."
+        },
+        "11-118-w3": {
+          "conceptLabel": "خبرها",
+          "explanation": "مُخْتَلِفِينَ — منصوب، علامة نصبه الياء."
+        }
+      },
+      "translation": "Dan mereka tidak akan berhenti berselisih faham."
+    },
+    "noticeInteraction": {
+      "promptContext": "Ta-Ha 20:91",
+      "question": "ما الشرط الذي سمح لـ«نَبْرَحَ» بالعمل عمل كان هنا؟",
+      "correctFeedback": "Betul — لَن ialah penafian yang mendahuluinya dan mengaktifkan عمل بَرِحَ.",
+      "incorrectFeedback": "Belum tepat — بَرِحَ memerlukan نفي، شبهه، atau نهي sejurus sebelumnya; lihat perkataan sejurus sebelum نَبْرَحَ.",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "penafian yang mendahuluinya"
+        },
+        {
+          "id": "b",
+          "labelEn": "tiada apa-apa — ia sentiasa berfungsi"
+        },
+        {
+          "id": "c",
+          "labelEn": "kata sendi nama عَلَيْهِ"
+        }
+      ]
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "تعمل «زَالَ» و«بَرِحَ» و«فَتِئَ» و«انْفَكَّ» عمل كان بلا أي شرط.",
+        "explanation": "Tidak — كلها تشترط تقدم نفي أو شبهه أو نهي عليها، بخلاف المجموعة غير المشروطة في الدرس السابق."
+      },
+      {
+        "id": "p2",
+        "prompt": "ما الشرط الذي تحتاجه «دَامَ» لتعمل عمل كان؟",
+        "explanation": "Betul — دام hanya berfungsi dalam bentuk ما دُمْتُ / ما دَامَ, dengan ما المصدرية الظرفية sejurus sebelumnya.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "في ﴿وَلَا يَزَالُونَ مُخْتَلِفِينَ﴾، ما إعراب «مُخْتَلِفِينَ»؟",
+        "explanation": "Betul — خبرها, منصوب, علامة نصبه الياء لأنه جمع مذكر سالم.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما الذي سبق «دُمْتُ» هنا وسمح لها بالعمل؟",
+      "explanation": "Betul — ما دُمْتُ حَيًّا bermaksud \"selagi aku hidup\" — ما المصدرية الظرفية ialah satu-satunya syarat bagi دام.",
+      "translation": "Dan Dia memerintahkanku mendirikan solat dan menunaikan zakat selagi aku hidup.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "عمل yang sama seperti كان (اسمها مرفوع، خبرها منصوب) — tetapi hanya diaktifkan oleh satu syarat.",
+      "Kumpulan 2 — زال، برح، فتئ، انفك — memerlukan نفي، شبهه، atau نهي mendahuluinya.",
+      "Kumpulan 3 — دام — memerlukan ما المصدرية الظرفية (bermaksud \"selagi\") mendahuluinya.",
+      "Kesemua tiga belas أخوات كان kini telah dibincangkan. Seterusnya: kesan yang bertentangan — إنّ وأخواتها."
+    ],
+    "completion": {
+      "statement": "عمل yang sama seperti كان, diaktifkan oleh satu syarat. Seterusnya: إنّ وأخواتها."
+    }
+  },
+  "6.4": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 108, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَأَمَّا 'إِنَّ' وَأَخَوَاتُهَا: فَتَنْصِبُ الْمُبْتَدَأَ، وَيُسَمَّى اسْمَهَا، وَتَرْفَعُ الْخَبَرَ، وَيُسَمَّى خَبَرَهَا، وَهِيَ سِتَّةُ أَحْرُفٍ (p. 108). Enam huruf tersebut, makna masing-masing (توكيد، تشبيه، استدراك، تمنٍّ، ترجٍّ/توقع), dan petikan البقرة:١٩٢ kesemuanya berasal daripada kitab asal."
+    },
+    "intro": {
+      "titleEn": "Inna dan Saudara-Saudaranya",
+      "statement": "Kebalikan tepat bagi كان: keluarga ini menjadikan المبتدأ منصوبًا, dan membiarkan الخبر kekal مرفوعًا."
+    },
+    "objective": [
+      "menyatakan kesan إنّ: تنصب المبتدأ، وترفع الخبر",
+      "menamakan keenam-enam huruf dan makna yang diberikan oleh Mutammimat al-Ajurrumiyyah bagi setiap satu",
+      "mengaplikasikan transformasi ini pada زَيْدٌ قَائِمٌ, dan mengenalinya dalam satu frasa al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "إنّ dan saudara-saudaranya meletakkan مبتدأ dalam نصب — kini dipanggil اسمها — dan membiarkan الخبر kekal مرفوعًا — kini dipanggil خبرها.",
+      "lead": "Bayangan cermin yang tepat bagi كان: di sana, اسمها kekal مرفوعًا dan خبرها menjadi منصوبًا. Di sini pula, اسمها menjadi منصوبًا, dan خبرها kekal مرفوعًا."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "sesungguhnya, pastinya",
+        "explanation": "Dua saudara yang paling lazim digunakan — menguatkan ayat dan menghilangkan sebarang keraguan terhadapnya."
+      },
+      {
+        "glossEn": "seolah-olah, seperti",
+        "explanation": "كَأَنَّ زَيْدًا أَسَدٌ — bermaksud \"Zayd seperti seekor singa\": satu perbandingan yang ditekankan."
+      },
+      {
+        "glossEn": "tetapi, namun",
+        "explanation": "زَيْدٌ شُجَاعٌ لَكِنَّهُ بَخِيلٌ — membetulkan atau melayakkan apa yang disebut sebelumnya."
+      },
+      {
+        "glossEn": "kalaulah, aku berharap",
+        "explanation": "لَيْتَ الشَّبَابَ عَائِدٌ — mengharapkan sesuatu, biasanya yang sukar dicapai."
+      },
+      {
+        "glossEn": "mudah-mudahan, semoga",
+        "explanation": "Mengharapkan, atau menjangkakan, sesuatu akan berlaku."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "توكيد"
+        },
+        {
+          "en": "تشبيه"
+        },
+        {
+          "en": "استدراك"
+        },
+        {
+          "en": "تمنٍّ"
+        },
+        {
+          "en": "ترجٍّ / توقع"
+        }
+      ],
+      "root": {
+        "en": "enam huruf"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh berulang yang sama, kali ini dengan إنّ memasuki ayat",
+      "translation": "Sesungguhnya Zayd sedang berdiri",
+      "explanation": "زَيْدًا — اسم إنّ, kini منصوبًا — bertentangan dengan apa yang كان lakukan pada perkataan yang sama. قَائِمٌ — خبر إنّ, kekal مرفوعًا, tepat seperti ketika ia menjadi خبر biasa sebelum إنّ memasuki ayat.",
+      "contrast": {
+        "translation": "Zayd telah berdiri",
+        "explanation": "Transformasi dalam Pelajaran 6.2 sendiri, untuk perbandingan langsung: di sana زيد kekal مرفوعًا dan قائم menjadi منصوبًا — kebalikan tepat daripada apa yang dilakukan oleh إنّ."
+      }
+    },
+    "quranExample": {
+      "notice": "اللَّهَ — اسم إنّ, منصوب. غَفُورٌ — خبر إنّ, مرفوع. Bandingkan ini terus dengan وَكَانَ اللَّهُ غَفُورًا رَحِيمًا daripada Pelajaran 6.2 — dua perkataan yang sama, الله dan غفور, tetapi إعراب yang bertentangan, kerana ناسخ yang berbeza telah memasuki ayat.",
+      "wordNotes": {
+        "2-192-w2": {
+          "conceptLabel": "اسم إنّ",
+          "explanation": "اللَّهَ — منصوب، بخلاف اللَّهُ المرفوعة بعد كان."
+        },
+        "2-192-w3": {
+          "conceptLabel": "خبر إنّ",
+          "explanation": "غَفُورٌ — مرفوع."
+        }
+      },
+      "translation": "Maka sesungguhnya Allah Maha Pengampun, lagi Maha Mengasihani."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Baqarah 2:192",
+      "question": "Ketik اسم إنّ — perkataan yang menjadi منصوبًا.",
+      "correctFeedback": "Betul — اللَّهَ ialah اسم إنّ, منصوب — perkataan yang sama yang kekal مرفوعًا selepas كان dalam Pelajaran 6.2.",
+      "incorrectFeedback": "Belum tepat — اسم إنّ ialah perkataan sejurus selepas إنّ itu sendiri.",
+      "wordNotes": {
+        "2-192-w2": {
+          "conceptLabel": "اسم إنّ",
+          "explanation": "اللَّهَ — منصوب."
+        },
+        "2-192-w3": {
+          "conceptLabel": "خبر إنّ",
+          "explanation": "غَفُورٌ — مرفوع."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "إنّ وأخواتها تنصب المبتدأ وترفع الخبر.",
+        "explanation": "Betul — تنصب الاسم (اسمها)، وترفع الخبر (خبرها) — عكس كان تمامًا."
+      },
+      {
+        "id": "p2",
+        "prompt": "أي الأحرف التالية للتمنّي؟",
+        "explanation": "Betul — لَيْتَ للتمنّي؛ لَعَلَّ للترجّي أو التوقع؛ لَكِنَّ للاستدراك.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "في «إِنَّ زَيْدًا قَائِمٌ»، ما إعراب «قَائِمٌ»؟",
+        "explanation": "Betul — خبرها kekal مرفوعًا, tepat seperti الخبر biasa sebelum إنّ memasuki ayat.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما إعراب «رَحِيمٌ» هنا؟",
+      "explanation": "Betul — خبر ثانٍ, مرفوع مثل الأول — غَفُورٌ ورَحِيمٌ كلاهما خبران لإنّ.",
+      "translation": "Maka sesungguhnya Allah Maha Pengampun, lagi Maha Mengasihani.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "إنّ وأخواتها: تنصب المبتدأ (اسمها)، وترفع الخبر (خبرها) — عكس كان تمامًا.",
+      "ستة أحرف: إنّ/أنّ (توكيد)، كأنّ (تشبيه)، لكنّ (استدراك)، ليت (تمنٍّ)، لعلّ (ترجٍّ/توقع).",
+      "Seterusnya: perbandingan langsung, sisi-bersisi, antara كان dan إنّ — salah satu kontras paling penting dalam keseluruhan Bahagian ini."
+    ],
+    "completion": {
+      "statement": "اسمها منصوب، خبرها مرفوع — عكس كان. Seterusnya: المقارنة بين كان وإنّ."
+    }
+  },
+  "6.5": {
+    "intro": {
+      "titleEn": "Kana lawan Inna: Kontras Utama",
+      "statement": "Ayat asas yang sama, dua transformasi yang bertentangan. Inilah perbandingan yang perlu benar-benar difahami."
+    },
+    "objective": [
+      "menyatakan kedua-dua corak secara bersisi: كان (رفع/نصب) dan إنّ (نصب/رفع)",
+      "mengenal pasti ناسخ yang terlibat hanya dengan melihat perkataan mana yang منصوب",
+      "melihat pasangan al-Quran yang sama — الله غفور/رحيم — diubah dengan dua cara yang berbeza"
+    ],
+    "concept": {
+      "definitionEn": "Dua keluarga, dua kesan yang bertentangan ke atas asas نواسخ yang sama persis. Mengetahui satu secara automatik memberitahu anda yang satu lagi.",
+      "lead": "Jika اسمها itu مرفوع, anda sedang melihat keluarga كان. Jika اسمها itu منصوب, anda sedang melihat keluarga إنّ (atau لا النافية للجنس, pelajaran seterusnya). Perkataan yang منصوب itu sentiasa memberitahu anda perkataan mana yang berubah."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "كَانَ زَيْدٌ قَائِمًا",
+        "explanation": "اسمها mengekalkan رفع asal مبتدأ; خبرها pula yang beralih."
+      },
+      {
+        "glossEn": "إِنَّ زَيْدًا قَائِمٌ",
+        "explanation": "اسمها pula yang beralih kali ini; خبرها mengekalkan رفع asal الخبر."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "اسمها مرفوع / خبرها منصوب",
+          "children": [
+            {}
+          ]
+        },
+        {
+          "en": "اسمها منصوب / خبرها مرفوع",
+          "children": [
+            {}
+          ]
+        }
+      ],
+      "root": {
+        "en": "kesan bayangan cermin"
+      }
+    },
+    "example": {
+      "kindLabel": "Kedua-dua transformasi, secara bersisi",
+      "translation": "Zayd telah berdiri",
+      "explanation": "زَيْدٌ مرفوع (اسم كان)، قَائِمًا منصوب (خبر كان).",
+      "contrast": {
+        "translation": "Sesungguhnya Zayd sedang berdiri",
+        "explanation": "زَيْدًا منصوب الآن (اسم إنّ)، قَائِمٌ مرفوع (خبر إنّ) — نفس الجملة الأصلية، نفس الكلمتين، إعراب معكوس تمامًا."
+      }
+    },
+    "quranExample": {
+      "notice": "Letakkan ini di sebelah ﴿فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ﴾ [البقرة:١٩٢] daripada Pelajaran 6.4. Dua konsep yang sama — الله، غفور/رحيم — tetapi di sini اللَّهُ itu مرفوع (اسم كان) dan غَفُورًا منصوب (خبرها); di sana اللَّهَ pula منصوب (اسم إنّ) dan غَفُورٌ مرفوع (خبرها). Dua petikan al-Quran yang benar dan berasingan daripada Mutammimat al-Ajurrumiyyah sendiri, membentuk satu pasangan kontras semula jadi yang sempurna.",
+      "wordNotes": {
+        "25-70-w2": {
+          "conceptLabel": "اسم كان",
+          "explanation": "اللَّهُ — مرفوع. قارن باللَّهَ المنصوبة بعد إنّ."
+        },
+        "25-70-w3": {
+          "conceptLabel": "خبر كان",
+          "explanation": "غَفُورًا — منصوب. قارن بغَفُورٌ المرفوعة بعد إنّ."
+        }
+      },
+      "translation": "Dan Allah Maha Pengampun, lagi Maha Mengasihani."
+    },
+    "noticeInteraction": {
+      "promptContext": "Membandingkan kedua-dua ayat",
+      "question": "لماذا جاءت «اللَّهُ» مرفوعة في الأولى و«اللَّهَ» منصوبة في الثانية؟",
+      "correctFeedback": "Betul — كان رفعت اسمها، وإنّ نصبت اسمها. نفس الكلمة، ناسخ مختلف، إعراب مختلف.",
+      "incorrectFeedback": "Belum tepat — lihat ناسخ mana yang membuka setiap ayat: كان في الأولى، إنّ في الثانية.",
+      "options": [
+        {
+          "id": "a",
+          "labelEn": "ناسخ yang berbeza memasuki setiap ayat"
+        },
+        {
+          "id": "b",
+          "labelEn": "kesilapan ejaan"
+        },
+        {
+          "id": "c",
+          "labelEn": "tiada perbezaan yang sebenar"
+        }
+      ]
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "إذا كان اسم الناسخ مرفوعًا، فالناسخ على الأرجح من أخوات كان لا من أخوات إنّ.",
+        "explanation": "Betul — اسمها مرفوع هو بالضبط أثر كان وأخواتها، لا إنّ."
+      },
+      {
+        "id": "p2",
+        "prompt": "في «إِنَّ زَيْدًا قَائِمٌ» مقابل «كَانَ زَيْدٌ قَائِمًا»، ما الذي تغيّر؟",
+        "explanation": "Betul — زيد: مرفوع ← منصوب. قائم: منصوب ← مرفوع. انعكاس كامل.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "ما القاعدة السريعة لمعرفة أي ناسخ دخل، بالنظر إلى اسمه فقط؟",
+        "explanation": "Betul — هذا هو بالضبط الفرق البنيوي بين العائلتين.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "لو حُذفت «إنّ» ودخلت «كان» بدلًا منها، ماذا سيحدث لإعراب «اللَّهَ»؟",
+      "explanation": "Betul — كان ترفع اسمها دائمًا، بعكس إنّ.",
+      "translation": "Maka sesungguhnya Allah Maha Pengampun, lagi Maha Mengasihani.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "كان: اسمها مرفوع، خبرها منصوب. إنّ: اسمها منصوب، خبرها مرفوع — صورتان متعاكستان تمامًا لنفس الجملة الاسمية الأصلية.",
+      "القاعدة السريعة: اسم الناسخ مرفوع ← من أخوات كان؛ اسمه منصوب ← من أخوات إنّ (أو 'لا' في الدرس القادم).",
+      "Seterusnya: satu lagi ahli dalam kesan keluarga إنّ — لا النافية للجنس."
+    ],
+    "completion": {
+      "statement": "رفع مقابل نصب، في نفس الجملة بالضبط. Seterusnya: لا النافية للجنس."
+    }
+  },
+  "6.6": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 120, 124, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَأَمَّا (لَا) الَّتِي لِنَفْيِ الْجِنْسِ: فَهِيَ الَّتِي يُرَادُ بِهَا نَفْيُ الْجِنْسِ عَلَى سَبِيلِ التَّنْصِيصِ (p. 120); تَعْمَلُ عَمَلَ 'إِنَّ': تَنْصِبُ الِاسْمَ، وَتَرْفَعُ الْخَبَرَ، بِشَرْطِ أَنْ يَكُونَ اسْمُهَا وَخَبَرُهَا نَكِرَتَيْنِ، وَأَنْ يَكُونَ اسْمُهَا مُتَّصِلًا بِهَا. Mutammimat al-Ajurrumiyyah turut membahagikan بناء اسمها mengikut sama ada ia مضاف, مشبّه بالمضاف, مفرد, مثنى, atau jamak salim — pelajaran ini mengajar dua kes yang paling jelas dan paling meyakinkan (مضاف/مشبّه بالمضاف → معرب منصوب; مفرد → مبني على الفتح) terus daripada imej muka surat tersebut. Sub-kes bentuk مثنى dan jamak memang wujud dalam sumber asal tetapi cetakannya terlalu padat pada resolusi ini untuk ditranskripsikan dengan penuh keyakinan, maka ia ditinggalkan untuk semakan akan datang berbanding mengambil risiko menyatakan baris بناء yang salah — dinyatakan dalam laporan akhir, bukan digugurkan secara senyap. Peraturan حذف bagi خبرها (ms. 124) dan kedua-dua petikan al-Quran berasal daripada kitab asal."
+    },
+    "intro": {
+      "titleEn": "La bagi Penafian Kategorikal",
+      "statement": "Satu lagi laluan kepada kesan إنّ sendiri — tetapi yang ini menafikan keseluruhan kategori dalam satu perkataan sahaja."
+    },
+    "objective": [
+      "menyatakan kesan لا النافية للجنس: تنصب الاسم، وترفع الخبر — sama seperti إنّ",
+      "menamakan kedua-dua syaratnya, dan dua corak اسم paling jelas yang diajar oleh Mutammimat al-Ajurrumiyyah",
+      "mengenal pasti bila خبرnya digugurkan, dan mengenalinya dalam dua frasa al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "لا ini bukan sekadar menafikan satu perkara — ia menafikan keseluruhan kategori sekali gus, secara jelas. \"لا رجلَ في الدار\" tidak bermaksud \"seorang lelaki tiada di sana\"; ia bermaksud tiada seorang pun lelaki di sana, titik. Dan ia berfungsi tepat seperti إنّ: تنصب الاسم، وترفع الخبر.",
+      "lead": "Dua syarat, kedua-duanya wajib: اسمها وخبرها نكرتان (tidak tentu/nakirah), dan اسمها متصل بها — tiada apa-apa sama sekali boleh berada antara لا dengan اسمها."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "اسمها dan خبرها kedua-duanya tidak tentu (نكرة)",
+        "explanation": "لا النافية للجنس hanya berfungsi pada نكرة + نكرة. Kata nama tentu (معرفة) mematikan fungsinya sepenuhnya (lihat إهمالها di bawah)."
+      },
+      {
+        "glossEn": "tiada apa-apa antara لا dengan اسمها",
+        "explanation": "Tiada جار ومجرور, tiada ظرف, tiada apa-apa sama sekali boleh memisahkan لا daripada kata nama sejurus selepasnya."
+      },
+      {
+        "glossEn": "لا صَاحِبَ عِلْمٍ مَمْقُوتٌ",
+        "explanation": "Jika اسمها itu sendiri adalah مضاف (atau bertindak seperti satu), ia kekal mu'rab sepenuhnya — cuma منصوب, dengan tanda نصب yang biasa."
+      },
+      {
+        "glossEn": "لا رَجُلَ حَاضِرٌ",
+        "explanation": "اسم مفرد biasa (bukan مضاف, bukan شبيه بالمضاف) adalah مبني atas الفتح, في محل نصب."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "children": [
+            {},
+            {}
+          ]
+        },
+        {
+          "en": "معرب منصوب"
+        },
+        {
+          "en": "مبني على الفتح"
+        },
+        {
+          "children": [
+            {},
+            {}
+          ]
+        }
+      ],
+      "root": {
+        "en": "عمل إنّ"
+      }
+    },
+    "example": {
+      "kindLabel": "Kedua-dua corak اسم, terus daripada kitab",
+      "translation": "Tiada pemilik ilmu yang dipandang hina",
+      "explanation": "صَاحِبَ — مضاف (إلى عِلْمٍ), فاسمها معرب منصوب بالفتحة الظاهرة. مَمْقُوتٌ — خبرها, مرفوع.",
+      "contrast": {
+        "translation": "Tiada seorang lelaki pun yang hadir",
+        "explanation": "رَجُلَ هنا مفرد — ليس مضافًا ولا شبيهًا بالمضاف — فهو مبني على الفتح في محل نصب، لا معربًا."
+      }
+    },
+    "quranExample": {
+      "notice": "فَوْتَ — اسم لا, مبني على الفتح في محل نصب (مفرد). خبرها محذوف هنا — تقديره: لهم — لأنه معلوم من السياق. كتابك يعطي مثالًا آخر لهذا الحذف أيضًا: ﴿لَا ضَيْرَ﴾ [الشعراء:٥٠] — خبرها محذوف تقديره: علينا.",
+      "wordNotes": {
+        "34-51-w2": {
+          "conceptLabel": "اسم لا",
+          "explanation": "فَوْتَ — مبني على الفتح في محل نصب؛ خبرها محذوف تقديره: لهم."
+        }
+      },
+      "translation": "Tiada jalan untuk terlepas."
+    },
+    "noticeInteraction": {
+      "promptContext": "Saba 34:51",
+      "question": "Ketik اسم لا — perkataan yang dibina atas الفتح.",
+      "correctFeedback": "Betul — فَوْتَ ialah اسم لا, مبني على الفتح في محل نصب. خبرnya pun tidak ditulis di sini — ia محذوف, تقديره: لهم.",
+      "incorrectFeedback": "Belum tepat — اسم لا ialah perkataan sejurus selepas لا itu sendiri.",
+      "wordNotes": {
+        "34-51-w2": {
+          "conceptLabel": "اسم لا",
+          "explanation": "فَوْتَ — مبني على الفتح في محل نصب."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "لا النافية للجنس تعمل حتى لو كان اسمها وخبرها معرفتين.",
+        "explanation": "Tidak — تشترط أن يكون اسمها وخبرها نكرتين؛ وإلا وجب إهمالها."
+      },
+      {
+        "id": "p2",
+        "prompt": "في «لَا رَجُلَ حَاضِرٌ»، ما إعراب «رَجُلَ»؟",
+        "explanation": "Betul — رجل مفرد، غير مضاف، فهو مبني على الفتح، لا معربًا.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "متى يجب ذكر خبر «لا» بدل حذفه؟",
+        "explanation": "Betul — إذا جُهل خبرها وجب ذكره؛ أما إذا عُلم من السياق فالأكثر حذفه، كما في فَلَا فَوْتَ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما إعراب «ضَيْرَ» هنا؟",
+      "explanation": "Betul — ضَيْرَ مفرد، اسم لا مبني على الفتح؛ وخبرها محذوف هنا تقديره: علينا.",
+      "translation": "Tiada mudarat.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "لا النافية للجنس تعمل عمل إنّ: تنصب الاسم، وترفع الخبر — بشرط أن يكونا نكرتين، وأن يتصل اسمها بها مباشرة.",
+      "اسمها: مضاف أو شبيه بالمضاف ← معرب منصوب؛ مفرد ← مبني على الفتح في محل نصب.",
+      "خبرها يُحذف كثيرًا إذا عُلم من السياق — كما في فَلَا فَوْتَ ولَا ضَيْرَ.",
+      "Seterusnya: satu jenis ناسخ yang sama sekali berbeza — ظنّ وأخواتها, yang menjadikan kedua-dua perkataan نصب serentak."
+    ],
+    "completion": {
+      "statement": "عمل إنّ، بشرط النكرة والاتصال. Seterusnya: ظنّ وأخواتها."
+    }
+  },
+  "6.7": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 125–127, Mutammimat al-Ajurrumiyyah",
+      "detail": "وَأَمَّا 'ظَنَّ' وَأَخَوَاتُهَا: فَإِنَّهَا تَدْخُلُ عَلَى الْمُبْتَدَأِ وَالْخَبَرِ فَتَنْصِبُهُمَا (p. 125). Dua belas kata kerja di bawah dibaca terus daripada senarai berangka kitab itu sendiri pada ms. 125. Satu nota kaki pada muka surat yang sama menyebut kumpulan ini sebagai 'أربعة عشر فعلًا' (empat belas kata kerja) — kiraan terus kami terhadap senarai prosa yang jelas dibaca hanya mencapai dua belas; berbanding meneka dua yang hilang, ini dinyatakan secara jujur sebagai percanggahan sumber dalam laporan akhir. Petikan المعارج:٦-٧ berasal daripada kitab asal."
+    },
+    "intro": {
+      "titleEn": "Zanna dan Saudara-Saudaranya: Kata Kerja Hati",
+      "statement": "Satu jenis ناسخ yang sama sekali berbeza: ini bukan sekadar membentuk semula المبتدأ والخبر — ia menukarkan kedua-duanya menjadi dua مفعولان."
+    },
+    "objective": [
+      "menyatakan kesan ظنّ: تدخل على المبتدأ والخبر فتنصبهما، مفعولين لها",
+      "menamakan kata kerja hati yang disenaraikan dalam Mutammimat al-Ajurrumiyyah, dan menghubungkan مفعول أول/ثانٍ kembali kepada المفعول به dalam Bahagian 4",
+      "mengaplikasikan transformasi ini pada زَيْدٌ قَائِمٌ, dan mengenalinya dalam sepasang ayat al-Quran"
+    ],
+    "concept": {
+      "definitionEn": "ظنّ dan saudara-saudaranya adalah نواسخ من نوع ثالث: ia tidak membiarkan satu perkataan pun kekal مرفوعًا seperti yang dilakukan كان atau إنّ. المبتدأ والخبر kedua-duanya menjadi منصوبين — dan namanya turut berubah sepenuhnya, menjadi مفعول أول dan مفعول ثانٍ.",
+      "lead": "Inilah jambatan kembali kepada المفعول به dalam Bahagian 4 sendiri: ظننت tidak mencipta satu jenis نصب yang baharu. Ia adalah مفعول به yang sama seperti yang telah anda ketahui — cuma ظنّ mengambil dua daripadanya sekali gus."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "ظَنَنْتُ زَيْدًا...",
+        "explanation": "Perkataan yang dahulunya مبتدأ kini menjadi مفعول أول — منصوب, iaitu penghujung مفعول به yang biasa."
+      },
+      {
+        "glossEn": "...قَائِمًا",
+        "explanation": "Perkataan yang dahulunya الخبر kini menjadi مفعول ثانٍ — turut منصوب."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+          "en": "(افرِض)"
+        },
+        {
+          "en": "(اعلَمْ)"
+        },
+        {},
+        {},
+        {}
+      ],
+      "root": {
+        "en": "النوع الأول من ظنّ وأخواتها"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh berulang, kini dengan ظنّ memasuki ayat",
+      "translation": "Aku menyangka Zayd berdiri",
+      "explanation": "زَيْدًا — مفعول أول, منصوب (كان مبتدأ مرفوعًا). قَائِمًا — مفعول ثانٍ, منصوب (كان خبرًا مرفوعًا). Kedua-dua perkataan beralih daripada رفع kepada نصب — berbeza daripada كان atau إنّ, yang mana hanya satu perkataan sahaja berubah setiap kali.",
+      "contrast": {
+        "translation": "Zayd sedang berdiri",
+        "explanation": "Keadaan asas yang asli, tanpa apa-apa yang memasuki ayat lagi — kedua-duanya مرفوعان. ظننت-lah yang menarik kedua-duanya ke dalam نصب serentak."
+      }
+    },
+    "quranExample": {
+      "notice": "يَرَوْنَهُ — رأى من أفعال القلوب؛ الهاء الملحقة به: مفعول أول, في محل نصب. بَعِيدًا — مفعول ثانٍ, منصوب. كتابك يذكر هذه الآية مع الآية التالية مباشرة: ﴿وَنَرَاهُ قَرِيبًا﴾ [المعارج:٧] — نفس البنية بالضبط: الهاء مفعول أول، قَرِيبًا مفعول ثانٍ — تناقض مقصود بين كيف يراه الكافرون وكيف يراه الله.",
+      "wordNotes": {
+        "70-6-w2": {
+          "conceptLabel": "رأى + مفعول أول",
+          "explanation": "يَرَوْنَهُ — الهاء: مفعول أول في محل نصب."
+        },
+        "70-6-w3": {
+          "conceptLabel": "مفعول ثانٍ",
+          "explanation": "بَعِيدًا — منصوب."
+        }
+      },
+      "translation": "Sesungguhnya mereka melihatnya sebagai sesuatu yang jauh."
+    },
+    "noticeInteraction": {
+      "promptContext": "Al-Ma'arij 70:6",
+      "question": "Ketik المفعول الثاني — perkataan yang dahulunya الخبر sebelum رأى memasuki ayat.",
+      "correctFeedback": "Betul — بَعِيدًا ialah مفعول ثانٍ, منصوب — ia sepatutnya menjadi الخبر sekiranya tiada رأى.",
+      "incorrectFeedback": "Belum tepat — المفعول الثاني terletak di akhir frasa, selepas kata ganti yang melekat pada يَرَوْنَهُ.",
+      "wordNotes": {
+        "70-6-w2": {
+          "conceptLabel": "مفعول أول",
+          "explanation": "الهاء في يَرَوْنَهُ — في محل نصب."
+        },
+        "70-6-w3": {
+          "conceptLabel": "مفعول ثانٍ",
+          "explanation": "بَعِيدًا — منصوب."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "ظنّ وأخواتها تترك أحد العنصرين مرفوعًا، كما تفعل كان وإنّ.",
+        "explanation": "Tidak — ظنّ تنصب الاثنين معًا، بخلاف كان وإنّ اللتين تتركان أحد العنصرين مرفوعًا."
+      },
+      {
+        "id": "p2",
+        "prompt": "في «ظَنَنْتُ زَيْدًا قَائِمًا»، ما كان «قَائِمًا» قبل دخول ظنّ؟",
+        "explanation": "Betul — كان خبرًا مرفوعًا، وأصبح مفعولًا ثانيًا منصوبًا بعد دخول ظنّ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "أي الأفعال التالية من أفعال القلوب التي يذكرها كتابك؟",
+        "explanation": "Betul — حَسِبْتُ من أفعال القلوب التي تعمل عمل ظنّ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما إعراب الهاء المتصلة بـ«يَرَوْنَهُ»؟",
+      "explanation": "Betul — الهاء هي المفعول الأول لرأى؛ بَعِيدًا هو المفعول الثاني.",
+      "translation": "Sesungguhnya mereka melihatnya sebagai sesuatu yang jauh.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "ظنّ وأخواتها تدخل على المبتدأ والخبر فتنصبهما، كمفعولين: مفعول أول (كان مبتدأ) ومفعول ثانٍ (كان خبرًا).",
+      "هذا يربط مباشرة بمفعول به من Bahagian 4 — نفس النصب، مجرد اسم جديد ودور جديد.",
+      "أفعال القلوب (اثنا عشر فعلًا واضحًا في كتابك؛ حاشيته تذكر أربعة عشر): ظننت، حسبت، خلت، رأيت، علمت، جعلت، عددت، هب، تعلّم، ألفيت، دريت، وجدت.",
+      "Seterusnya: keluarga kedua ظنّ — أفعال التصيير, kata kerja yang mengubah sesuatu menjadi sesuatu yang lain."
+    ],
+    "completion": {
+      "statement": "مفعول أول + مفعول ثانٍ. Seterusnya: أفعال التصيير."
+    }
+  },
+  "6.8": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Berdasarkan ms. 131–132, Mutammimat al-Ajurrumiyyah",
+      "detail": "النَّوْعُ الثَّانِي: أَفْعَالُ التَّصْيِيرِ، نَحْوُ: 'جَعَلَ'، وَ'رَدَّ'، وَ'تَرَكَ'، وَ'اتَّخَذَ'، وَ'صَيَّرَ' (p. 131), سُمِّيَتْ بِذَلِكَ لِدَلَالَتِهَا عَلَى تَحْوِيلِ الشَّيْءِ مِنْ حَالَةٍ إِلَى حَالَةٍ أُخْرَى. Ketiga-tiga petikan al-Quran (الفيل:٥، البقرة:١٠٩، النساء:١٢٥) berasal daripada kitab asal, dinyatakan pada muka surat yang sama. Dua daripada petikan ini telah dibaca semula secara terus daripada imej sumber untuk membetulkan kesilapan bacaan pada percubaan pertama (kekeliruan و/ا) — lihat laporan akhir Bahagian 6."
+    },
+    "intro": {
+      "titleEn": "Zanna dan Saudara-Saudaranya: Kata Kerja Transformasi",
+      "statement": "Kesan نصب yang sama ke atas kedua-dua مفعولين — tetapi keluarga ini membawa makna yang berbeza: benar-benar mengubah satu perkara menjadi perkara yang lain."
+    },
+    "objective": [
+      "menamakan lima أفعال التصيير yang disenaraikan dalam Mutammimat al-Ajurrumiyyah",
+      "menyatakan apa yang membezakan maknanya daripada أفعال القلوب, berdasarkan tafsiran Mutammimat al-Ajurrumiyyah sendiri",
+      "mengenali corak ini dalam tiga petikan al-Quran yang berasingan"
+    ],
+    "concept": {
+      "definitionEn": "عمل yang sama seperti أفعال القلوب — menjadikan kedua-dua مفعولين نصب — tetapi dengan makna yang sama sekali berbeza: kata kerja ini menggambarkan perubahan atau peralihan sebenar sesuatu menjadi sesuatu yang lain, bukan sekadar berfikir atau mempercayai sesuatu tentangnya.",
+      "lead": "جَعَلَ، رَدَّ، تَرَكَ، اتَّخَذَ، صَيَّرَ — lima kata kerja, satu idea yang dikongsi: من حالة إلى حالة أخرى."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍ",
+        "explanation": "Dia menjadikan mereka seperti jerami yang dimakan — satu transformasi sebenar, bukan pendapat."
+      },
+      {
+        "glossEn": "وَاتَّخَذَ اللَّهُ إِبْرَاهِيمَ خَلِيلًا",
+        "explanation": "Allah menjadikan Ibrahim sebagai kekasih-Nya — satu hubungan yang benar dan berkekalan, bukan sekadar fikiran sekelip mata."
+      },
+      {
+        "glossEn": "صَيَّرْتُ الطِّينَ خَزَفًا",
+        "explanation": "Aku mengubah tanah liat itu menjadi tembikar — contoh binaan Mutammimat al-Ajurrumiyyah sendiri bagi صيّر, mengikut corak yang sama."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "menjadikan"
+        },
+        {
+          "en": "mengembalikan"
+        },
+        {
+          "en": "membiarkan sebagai"
+        },
+        {
+          "en": "menjadikan sebagai / mengambil sebagai"
+        },
+        {
+          "en": "mengubah menjadi"
+        }
+      ],
+      "root": {
+        "en": "النوع الثاني من ظنّ وأخواتها"
+      }
+    },
+    "example": {
+      "kindLabel": "Contoh binaan kitab itu sendiri",
+      "translation": "Aku mengubah tanah liat itu menjadi tembikar",
+      "explanation": "الطِّينَ — مفعول أول, منصوب. خَزَفًا — مفعول ثانٍ, منصوب. Satu perubahan keadaan yang sebenar — tanah liat itu secara fizikal menjadi tembikar — dan inilah tepatnya yang membezakan أفعال التصيير daripada أفعال القلوب.",
+      "contrast": {
+        "translation": "Aku menyangka tanah liat itu adalah tembikar",
+        "explanation": "نصب على المفعولين yang sama, إعراب yang serupa — tetapi kini ia hanyalah satu sangkaan, mungkin salah. Tanah liat itu sendiri tidak pernah berubah."
+      }
+    },
+    "quranExample": {
+      "notice": "إِبْرَاهِيمَ — مفعول أول, منصوب. خَلِيلًا — مفعول ثانٍ, منصوب. كتابك يذكر مثالين آخرين لنفس المجموعة: ﴿فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍ﴾ [الفيل:٥]، و﴿لَوْ يَرُدُّونَكُم مِّن بَعْدِ إِيمَانِكُمْ كُفَّارًا﴾ [البقرة:١٠٩].",
+      "wordNotes": {
+        "4-125-w3": {
+          "conceptLabel": "مفعول أول",
+          "explanation": "إِبْرَاهِيمَ — منصوب."
+        },
+        "4-125-w4": {
+          "conceptLabel": "مفعول ثانٍ",
+          "explanation": "خَلِيلًا — منصوب."
+        }
+      },
+      "translation": "Dan Allah menjadikan Ibrahim sebagai kekasih-Nya."
+    },
+    "noticeInteraction": {
+      "promptContext": "An-Nisa 4:125",
+      "question": "Ketik المفعول الأول لـ«اتَّخَذَ».",
+      "correctFeedback": "Betul — إِبْرَاهِيمَ ialah مفعول أول, منصوب.",
+      "incorrectFeedback": "Belum tepat — المفعول الأول terletak sejurus selepas اللَّهُ, sebelum خَلِيلًا.",
+      "wordNotes": {
+        "4-125-w3": {
+          "conceptLabel": "مفعول أول",
+          "explanation": "إِبْرَاهِيمَ — منصوب."
+        },
+        "4-125-w4": {
+          "conceptLabel": "مفعول ثانٍ",
+          "explanation": "خَلِيلًا — منصوب."
+        }
+      }
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "أفعال التصيير تدل على اعتقاد أو ظنّ، لا على تحويل فعلي.",
+        "explanation": "Tidak — العكس تمامًا: سُمِّيت بذلك لدلالتها على تحويل الشيء فعلًا من حالة إلى حالة أخرى، لا على مجرد اعتقاد."
+      },
+      {
+        "id": "p2",
+        "prompt": "ما إعراب «خَزَفًا» في «صَيَّرْتُ الطِّينَ خَزَفًا»؟",
+        "explanation": "Betul — مفعول ثانٍ, منصوب, مثل كل أفعال التصيير وأفعال القلوب.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "أي الأفعال التالية من أفعال التصيير التي يذكرها كتابك؟",
+        "explanation": "Betul — اتَّخَذَ من أفعال التصيير؛ ظَنَّ من أفعال القلوب؛ كَانَ من أخواتها لا من ظنّ.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      }
+    ],
+    "quranChallenge": {
+      "question": "ما إعراب الهاء والميم المتصلتين بـ«جَعَلَهُمْ»؟",
+      "explanation": "Betul — هم: مفعول أول في محل نصب؛ كَعَصْفٍ مَّأْكُولٍ (الجار والمجرور) متعلق بمحذوف هو المفعول الثاني.",
+      "translation": "Lalu Dia jadikan mereka seperti daun-daun jerami yang dimakan.",
+      "options": [
+        {
+          "id": "a"
+        },
+        {
+          "id": "b"
+        },
+        {
+          "id": "c"
+        }
+      ]
+    },
+    "summary": [
+      "أفعال التصيير: نفس عمل أفعال القلوب (نصب مفعولين)، لكن المعنى مختلف — تحويل فعلي من حالة إلى أخرى، لا مجرد اعتقاد.",
+      "خمسة أفعال: جَعَلَ، رَدَّ، تَرَكَ، اتَّخَذَ، صَيَّرَ.",
+      "Seterusnya: peta lengkap, ketiga-tiga jenis النواسخ dalam satu pandangan."
+    ],
+    "completion": {
+      "statement": "نصب مفعولين، تحويل فعلي من حالة لأخرى. Seterusnya: الخريطة الكاملة للنواسخ."
+    }
+  },
+  "6.9": {
+    "sourceNote": {
+      "status": "book-cited",
+      "label": "Rumusan penutup merentasi ms. 93–132 — keseluruhan باب العوامل الداخلة على المبتدأ والخبر",
+      "detail": "Pelajaran ini tidak memperkenalkan sebarang kandungan baharu daripada kitab. Ia adalah rumusan yang disusun oleh QURRA bagi ketiga-tiga jenis النواسخ yang diajar dalam Pelajaran 6.1–6.8, dengan semangat yang sama seperti peta penutup Pelajaran 5.9 sendiri bagi التوابع — menghimpunkan bahan yang telah pun disumberkan dan dipetik secara berasingan."
+    },
+    "intro": {
+      "titleEn": "Peta Lengkap Nawasikh",
+      "statement": "Satu ayat nominal, tiga transformasi yang berbeza. Segala-galanya daripada Bahagian ini, dalam satu peta sahaja."
+    },
+    "objective": [
+      "mengingat kembali ketiga-tiga jenis النواسخ dan kesan strukturnya ke atas المبتدأ والخبر",
+      "menyatakan semula satu idea yang dikongsi oleh ketiga-tiganya: الجملة الاسمية ← ناسخ ← تغيّر في البنية",
+      "menghubungkan setiap jenis kembali kepada model PERANAN → KEADAAN → TANDA daripada Bahagian 2–4"
+    ],
+    "concept": {
+      "definitionEn": "Tiga kesan struktur, satu cerita yang dikongsi: satu ناسخ memasuki الجملة الاسمية yang lengkap — مبتدأ مرفوع + خبر مرفوع — lalu membentuknya semula.",
+      "lead": "الجملة الاسمية ← ناسخ ← تغيّر في البنية والعلاقات الإعرابية — ayat yang sama, زَيْدٌ قَائِمٌ, dibentuk semula dengan tiga cara yang sama sekali berbeza sepanjang Bahagian ini."
+    },
+    "definitionBreakdown": [
+      {
+        "glossEn": "اسمها مرفوع، خبرها منصوب",
+        "explanation": "ثلاثة عشر فعلًا: ثمانية بلا شرط، وأربعة بشرط النفي، وواحد (دام) بشرط «ما» المصدرية."
+      },
+      {
+        "glossEn": "اسمها منصوب، خبرها مرفوع",
+        "explanation": "ستة أحرف لإنّ، وأداة سابعة بشرطين (لا النافية للجنس) — نفس الأثر البنيوي بالضبط."
+      },
+      {
+        "glossEn": "الاثنان منصوبان (مفعولان)",
+        "explanation": "أفعال القلوب (اعتقاد) وأفعال التصيير (تحويل فعلي) — كلاهما ينصب مفعولين، معنى مختلف."
+      }
+    ],
+    "conceptTree": {
+      "branches": [
+        {
+          "en": "اسمها مرفوع / خبرها منصوب",
+          "children": [
+            {
+              "en": "8 أفعال"
+            },
+            {
+              "en": "4 أفعال"
+            },
+            {
+              "en": "فعل واحد"
+            }
+          ]
+        },
+        {
+          "en": "اسمها منصوب / خبرها مرفوع",
+          "children": [
+            {
+              "en": "6 أحرف"
+            },
+            {}
+          ]
+        },
+        {
+          "en": "الاثنان منصوبان",
+          "children": [
+            {
+              "en": "اعتقاد"
+            },
+            {
+              "en": "تحويل فعلي"
+            }
+          ]
+        }
+      ],
+      "root": {
+        "en": "peta lengkap"
+      }
+    },
+    "example": {
+      "kindLabel": "Ayat yang sama, ketiga-tiga transformasi sekali gus",
+      "translation": "Zayd telah berdiri",
+      "explanation": "النوع الأول: اسمها (زَيْدٌ) مرفوع، خبرها (قَائِمًا) منصوب.",
+      "contrast": {
+        "translation": "Sesungguhnya Zayd sedang berdiri — Aku menyangka Zayd berdiri",
+        "explanation": "النوع الثاني (إنّ): زَيْدًا منصوب، قَائِمٌ مرفوع. النوع الثالث (ظنّ): كلاهما منصوب، مفعولان. ثلاث بنى مختلفة تمامًا، من نفس الجملة الاسمية الواحدة."
+      }
+    },
+    "quranExample": {
+      "notice": "Satu penutup yang sesuai: آية yang sama yang membuka tinjauan Pelajaran 6.2 terhadap كان وأخواتها. Kini setelah ketiga-tiga jenis النواسخ telah dipelajari, anda boleh mengesan bayangan cermin frasa ini daripada Bahagian ini sahaja: فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ [البقرة:١٩٢] daripada Pelajaran 6.4/6.5, dengan اللَّهَ beralih kepada منصوب pula.",
+      "translation": "Dan Allah Maha Pengampun, lagi Maha Mengasihani."
+    },
+    "practiceQuestions": [
+      {
+        "id": "p1",
+        "prompt": "أي أنواع النواسخ الثلاثة يترك المبتدأ (اسمه) مرفوعًا؟",
+        "explanation": "Betul — النوع الأول وحده يترك اسمه مرفوعًا؛ النوعان الآخران ينصبانه.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "أي الأنواع الثلاثة ينصب كلا العنصرين معًا؟",
+        "explanation": "Betul — ظنّ وحدها تنصب الاثنين معًا، كمفعولين.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "أي أداتين من هذا الباب تشتركان في نفس الأثر البنيوي (نصب الاسم ورفع الخبر)؟",
+        "explanation": "Betul — إنّ ولا النافية للجنس كلاهما من النوع الثاني: تنصبان الاسم وترفعان الخبر.",
+        "options": [
+          {
+            "id": "a"
+          },
+          {
+            "id": "b"
+          },
+          {
+            "id": "c"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "prompt": "جميع النواسخ تحوّل المبتدأ والخبر إلى مفعولين.",
+        "explanation": "Tidak — هذا أثر ظنّ وأخواتها فقط. كان تترك اسمها مرفوعًا، وإنّ ولا ترفعان الخبر، لا تنصبانه."
+      }
+    ],
+    "summary": [
+      "ثلاثة أنواع من النواسخ، أثر بنيوي واحد في كل نوع: الجملة الاسمية ← ناسخ ← تغيّر في البنية.",
+      "كان (اسمها مرفوع/خبرها منصوب)، إنّ ولا (اسمها منصوب/خبرها مرفوع)، ظنّ (الاثنان منصوبان، مفعولان).",
+      "كل تغيّر في الإعراب يعود مباشرة إلى PERANAN → KEADAAN → TANDA من Bahagian 2–4 — النواسخ تغيّر الدور، لا تخترع نظامًا جديدًا.",
+      "Bahagian 6 selesai. Seterusnya: Bahagian 7."
+    ],
+    "completion": {
+      "statement": "Bahagian 6 selesai — كان، إنّ ولا، وظنّ, tiga transformasi struktur kini telah difahami. Bahagian 7 seterusnya."
+    }
+  }
+}
