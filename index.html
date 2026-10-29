@@ -26,6 +26,14 @@
       </div>
     </div>
 
+    <div class="sidebar-lang-row">
+      <div class="lang-switch" data-lang-switch role="group" aria-label="Language">
+        <button type="button" class="lang-switch-btn" data-action="set-language" data-lang="en">EN</button>
+        <span class="lang-switch-sep" aria-hidden="true"></span>
+        <button type="button" class="lang-switch-btn" data-action="set-language" data-lang="ms">BM</button>
+      </div>
+    </div>
+
     <nav class="sidebar-nav">
       <a class="sidebar-link" data-nav-link href="#/home">
         <svg class="sidebar-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11.5 12 4l9 7.5M5.5 10v9a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1v-9"/></svg>
@@ -48,19 +56,17 @@
         Progress
       </a>
     </nav>
-
-    <div class="sidebar-footer">
-      <a class="sidebar-link" data-nav-link href="#/settings">
-        <svg class="sidebar-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="2.8"/><path d="M12 4v2.2M12 17.8V20M4 12h2.2M17.8 12H20M6.3 6.3l1.5 1.5M16.2 16.2l1.5 1.5M6.3 17.7l1.5-1.5M16.2 7.8l1.5-1.5"/></svg>
-        Settings
-      </a>
-    </div>
   </aside>
 
   <!-- Mobile top bar -->
   <header class="mobile-topbar">
     <span class="sidebar-brand-mark">Q</span>
     <span class="mobile-topbar-word">QURRA Grammar</span>
+    <div class="lang-switch lang-switch-mobile" data-lang-switch role="group" aria-label="Language">
+      <button type="button" class="lang-switch-btn" data-action="set-language" data-lang="en">EN</button>
+      <span class="lang-switch-sep" aria-hidden="true"></span>
+      <button type="button" class="lang-switch-btn" data-action="set-language" data-lang="ms">BM</button>
+    </div>
   </header>
 
   <!-- Main content -->

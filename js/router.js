@@ -1,8 +1,11 @@
 /* ==========================================================================
    QURRA Grammar — Hash router
    Phase 2 adds two dynamic routes (Part detail, Lesson preview) on top of
-   the Phase 1 static shell routes. Qur'an / Practice / Progress / Settings
-   are still placeholders — those screens belong to later phases.
+   the Phase 1 static shell routes. Qur'an / Practice / Progress are still
+   placeholders — those screens belong to later phases. The dedicated
+   Settings route/page was removed (its only content, the language
+   selector, was replaced by the persistent EN|BM switch in the header —
+   see index.html's .lang-switch and js/i18n.js's qgSetLanguage()).
    ========================================================================== */
 
 const QG_STATIC_ROUTES = {
@@ -28,8 +31,7 @@ const QG_STATIC_ROUTES = {
       qgT("router.comingSoonProgress.title", "Progress"),
       qgT("router.comingSoonProgress.desc", "Track mastery across all nine parts of the curriculum.")
     )
-  },
-  "#/settings": { titleKey: "router.staticRouteTitles.settings", titleFallback: "Settings", render: renderSettingsPage }
+  }
 };
 
 /* ---------------------------------------------------------------------- */
@@ -255,41 +257,6 @@ function renderNotFoundPage() {
       <h1>${qgT("router.notFoundPage.heading", "That page doesn't exist")}</h1>
       <p><a href="#/home" class="btn btn-tertiary">${qgT("router.notFoundPage.backHomeLink", "Back to Home &rarr;")}</a></p>
     </div>
-  `;
-}
-
-/**
- * Settings page: a simple language selector, built from the existing
- * button/card visual style — no new CSS. Clicking a language button is
- * handled by the delegated click listener below (data-action="set-language"),
- * which calls qgSetLanguage() and re-renders the current route (still
- * "#/settings"), so the page simply redraws with the new language active.
- */
-function renderSettingsPage() {
-  const lang = qgGetLanguage();
-  return `
-    <div class="page-header">
-      <span class="eyebrow">${qgT("router.staticRouteTitles.settings", "Settings")}</span>
-      <h1>${qgT("router.staticRouteTitles.settings", "Settings")}</h1>
-      <p>${qgT("router.comingSoonSettings.desc", "Preferences for QURRA Grammar.")}</p>
-    </div>
-    <section>
-      <div class="section-header">
-        <h2>${qgT("settingsPage.languageHeading", "Language")}</h2>
-      </div>
-      <div class="curriculum-card" style="max-width:420px; padding:1.25rem;">
-        <div style="display:flex; flex-direction:column; gap:0.6rem;">
-          <!-- "English" / "Bahasa Melayu" are language endonyms (each
-               language's own name for itself) and are intentionally not
-               routed through qgT() — a language picker conventionally
-               shows each option in its own language regardless of the
-               UI's current language, and ui-ms.json supplies no
-               translation for these labels anyway. -->
-          <button type="button" class="btn ${lang === "en" ? "btn-primary" : "btn-secondary"}" data-action="set-language" data-lang="en">English</button>
-          <button type="button" class="btn ${lang === "ms" ? "btn-primary" : "btn-secondary"}" data-action="set-language" data-lang="ms">Bahasa Melayu</button>
-        </div>
-      </div>
-    </section>
   `;
 }
 

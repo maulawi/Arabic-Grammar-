@@ -64,6 +64,56 @@
   color: var(--qg-text-onDark-faint);
 }
 
+/* ---------------------------------------------------------------------- */
+/* Language switch (EN | BM) — replaces the old Settings entry             */
+/* ---------------------------------------------------------------------- */
+
+.sidebar-lang-row {
+  padding: 0 var(--space-2) var(--space-5);
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  border-radius: var(--radius-pill);
+  border: var(--border-gold-subtle);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.lang-switch-btn {
+  padding: 7px 13px;
+  min-width: 36px;
+  background: transparent;
+  border: none;
+  font-family: var(--qg-font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--qg-text-onDark-muted);
+  transition: background var(--duration-fast) var(--ease-standard),
+              color var(--duration-fast) var(--ease-standard);
+}
+
+.lang-switch-btn:hover:not(.is-active) {
+  color: var(--qg-text-onDark);
+  background: rgba(243, 236, 218, 0.06);
+}
+
+.lang-switch-btn.is-active {
+  background: rgba(212, 175, 106, 0.16);
+  color: var(--qg-gold-400);
+}
+
+.lang-switch-sep {
+  width: 1px;
+  background: rgba(212, 175, 106, 0.3);
+}
+
+.lang-switch-mobile {
+  margin-left: auto;
+}
+
 .sidebar-nav {
   display: flex;
   flex-direction: column;
@@ -102,11 +152,6 @@
   box-shadow: inset 3px 0 0 var(--qg-gold-500);
 }
 
-.sidebar-footer {
-  border-top: 1px solid rgba(243, 236, 218, 0.08);
-  padding-top: var(--space-3);
-  margin-top: var(--space-3);
-}
 
 /* ---------------------------------------------------------------------- */
 /* Mobile top bar / bottom nav                                            */

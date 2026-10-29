@@ -45,6 +45,7 @@ function qgSetLanguage(lang) {
   }
   qgApplyDocumentLang();
   qgApplyStaticNavStrings();
+  qgApplyLangSwitchUI();
   if (typeof qgRenderRoute === "function") qgRenderRoute();
 }
 
@@ -62,16 +63,14 @@ function qgApplyStaticNavStrings() {
     "#/learning-path": "indexHtml.navLearningPath",
     "#/quran": "indexHtml.navQuran",
     "#/practice": "indexHtml.navPractice",
-    "#/progress": "indexHtml.navProgress",
-    "#/settings": "indexHtml.navSettings"
+    "#/progress": "indexHtml.navProgress"
   };
   const NAV_FALLBACK_BY_HASH = {
     "#/home": "Home",
     "#/learning-path": "Learning Path",
     "#/quran": "Qur'an",
     "#/practice": "Practice",
-    "#/progress": "Progress",
-    "#/settings": "Settings"
+    "#/progress": "Progress"
   };
 
   document.querySelectorAll("[data-nav-link]").forEach((el) => {
@@ -93,6 +92,23 @@ function qgApplyStaticNavStrings() {
       (n) => n.nodeType === Node.TEXT_NODE && n.textContent.trim().length > 0
     );
     if (textNode) textNode.textContent = " " + label;
+  });
+}
+
+/**
+ * Toggles the .is-active state (and aria-pressed) on every EN|BM switch
+ * button to match the current language — there are two instances in the
+ * DOM (desktop sidebar + mobile top bar), both wired the same generic
+ * way via data-action="set-language"/data-lang, so one selector updates
+ * both at once. The "EN"/"BM" labels themselves never change — they are
+ * language codes, not translated strings (see index.html).
+ */
+function qgApplyLangSwitchUI() {
+  const lang = qgGetLanguage();
+  document.querySelectorAll('[data-action="set-language"]').forEach((btn) => {
+    const isActive = btn.getAttribute("data-lang") === lang;
+    btn.classList.toggle("is-active", isActive);
+    btn.setAttribute("aria-pressed", String(isActive));
   });
 }
 
@@ -233,6 +249,7 @@ function qgI18nInit() {
       // qgT() simply returns each fallback, which is the English label
       // already sitting in index.html, so this is a harmless no-op then.
       qgApplyStaticNavStrings();
+      qgApplyLangSwitchUI();
     });
 }
 
