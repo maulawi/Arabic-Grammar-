@@ -88,6 +88,10 @@ p {
   font-family: var(--qg-font-arabic);
   direction: rtl;
   line-height: 1.9;
+  /* Lay Arabic out on its own so neighbouring punctuation and other Arabic
+     spans cannot fuse with it into one right-to-left run (see
+     qgIsolateArabicText in js/render.js). */
+  unicode-bidi: isolate;
 }
 
 .ar-title {

@@ -41,7 +41,7 @@
       },
       {
         "glossEn": "satu pelajaran akan datang",
-        "explanation": "Empat cara sesuatu perkataan boleh sekadar MENIRU i'rab perkataan lain berbanding memperolehnya secara bebas — belum lagi dirangkumi oleh muka surat sumber yang ada setakat ini."
+        "explanation": "Empat cara sesuatu perkataan boleh sekadar MENIRU i'rab perkataan lain berbanding memperolehnya secara bebas — semuanya diajar bersama dalam Bahagian 5, التوابع."
       }
     ],
     "conceptTree": {
@@ -137,7 +137,7 @@
     ],
     "summary": [
       "Mutammimat al-Ajurrumiyyah menyenaraikan sepuluh kategori مرفوعات kesemuanya. Set pelajaran ini merangkumi empat daripadanya: الفاعل، نائب الفاعل، المبتدأ، والخبر.",
-      "اسم كان/خبر إن/خبر لا النافية للجنس (النواسخ) disimpan untuk bahagiannya sendiri kemudian; التابع للمرفوع belum lagi dirangkumi oleh muka surat sumber yang ada setakat ini.",
+      "اسم كان/خبر إن/خبر لا النافية للجنس (النواسخ) disimpan untuk bahagiannya sendiri kemudian; التابع للمرفوع diajar bersama التوابع yang lain dalam Bahagian 5.",
       "Mulai dari sini: PERANAN → KEADAAN → TANDA. Pelajari peranannya; anda sudah tahu selebihnya.",
       "Seterusnya: الفاعل — yang pertama, dan paling asas, daripada keempat-empat peranan ini."
     ],
@@ -701,10 +701,10 @@
       "الخبر: bahagian yang, bersama المبتدأ, menyempurnakan makna ayat.",
       "Tiga bentuk: الخبر المفرد (benar-benar مرفوع, tanda yang kelihatan), الخبر شبه الجملة (ظرف أو جار ومجرور, في محل رفع), dan الخبر الجملة (اسمية أو فعلية, في محل رفع).",
       "Hanya الخبر المفرد sahaja yang mengambil salah satu tanda kelihatan Bahagian 3 secara terus — dua bentuk yang lain sebaliknya memegang KEDUDUKAN رفع.",
-      "Ini menutup kumpulan pertama الاسم المعرب — المرفوعات itu sendiri. Seterusnya: المنصوبات, sebaik sahaja muka surat sumber baginya diperoleh."
+      "Ini menutup kumpulan pertama الاسم المعرب — المرفوعات itu sendiri. Seterusnya: المنصوبات, iaitu peranan-peranan isim yang mengambil نصب."
     ],
     "completion": {
-      "statement": "Empat peranan مرفوعات selesai — الفاعل، نائب الفاعل، المبتدأ، والخبر. المنصوبات seterusnya, sebaik sahaja muka surat sumbernya tiba."
+      "statement": "Empat peranan مرفوعات selesai — الفاعل، نائب الفاعل، المبتدأ، والخبر. Seterusnya: المنصوبات, bermula dengan gambaran keseluruhan dalam Pelajaran 4.6."
     }
   },
   "4.6": {
@@ -1771,10 +1771,10 @@
     "summary": [
       "المستثنى: isim yang dikecualikan daripada sesuatu pernyataan am, biasanya oleh إلا — lapan alat wujud kesemuanya.",
       "Hukum teras yang dirangkumi di sini: dalam ayat تام موجب, المستثنى selepas إلا adalah واجب النصب.",
-      "Ini menutup kumpulan kedua الاسم المعرب — المنصوبات. المجرورات seterusnya, sebaik sahaja muka surat sumbernya tiba, dan ظن وأخواتها sebaik sahaja dihantar."
+      "Ini menutup kumpulan kedua الاسم المعرب — المنصوبات. Seterusnya: المجرورات, iaitu cara-cara sesuatu isim menjadi مجرور; ظن وأخواتها menyusul kemudian, dalam Bahagian 6."
     ],
     "completion": {
-      "statement": "Sembilan peranan منصوبات selesai. المجرورات seterusnya, sebaik sahaja muka surat sumbernya tiba."
+      "statement": "Sembilan peranan منصوبات selesai. Seterusnya: المجرورات, bermula dengan gambaran keseluruhan dalam Pelajaran 4.15."
     }
   },
   "4.15": {

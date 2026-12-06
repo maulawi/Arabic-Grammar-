@@ -4175,7 +4175,7 @@ const QG_LESSON_CONTENT = {
         termAr: "التابع للمرفوع: النعت، العطف، التوكيد، البدل",
         termEn: "followers",
         glossEn: "a future lesson",
-        explanation: "Four ways a word can simply COPY another word's case rather than earning it independently — not yet covered by the source pages in hand."
+        explanation: "Four ways a word can simply COPY another word's case rather than earning it independently — they are taught together in Part 5, التوابع."
       }
     ],
 
@@ -4257,7 +4257,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "Your book lists ten مرفوعات categories in total. This lesson set covers four of them: الفاعل، نائب الفاعل، المبتدأ، والخبر.",
-      "اسم كان/خبر إن/خبر لا النافية للجنس (النواسخ) are reserved for their own later part; التابع للمرفوع isn't yet covered by the source pages in hand.",
+      "اسم كان/خبر إن/خبر لا النافية للجنس (النواسخ) are reserved for their own later part; التابع للمرفوع is taught with the other التوابع in Part 5.",
       "From here on: ROLE → STATE → SIGN. Learn the role; you already know the rest.",
       "Next: الفاعل — the first, and most basic, of the four."
     ],
@@ -4892,12 +4892,12 @@ const QG_LESSON_CONTENT = {
       "الخبر: the part that, with المبتدأ, completes the sentence's meaning.",
       "Three shapes: الخبر المفرد (genuinely مرفوع, a visible sign), الخبر شبه الجملة (ظرف أو جار ومجرور, في محل رفع), and الخبر الجملة (اسمية أو فعلية, في محل رفع).",
       "Only الخبر المفرد takes one of Part 3's visible signs directly — the other two shapes hold رفع's POSITION instead.",
-      "This closes the first batch of الاسم المعرب — المرفوعات proper. Next: المنصوبات, once the source pages for it are in hand."
+      "This closes the first batch of الاسم المعرب — المرفوعات proper. Next: المنصوبات, the noun roles that take نصب."
     ],
 
     completion: {
       titleAr: "الخبر",
-      statement: "Four مرفوعات roles complete — الفاعل، نائب الفاعل، المبتدأ، والخبر. المنصوبات is next, once its source pages arrive."
+      statement: "Four مرفوعات roles complete — الفاعل، نائب الفاعل، المبتدأ، والخبر. Next: المنصوبات, beginning with an overview in Lesson 4.6."
     }
   },
 
@@ -6167,12 +6167,12 @@ const QG_LESSON_CONTENT = {
     summary: [
       "المستثنى: the noun excluded from a general statement, usually by إلا — eight tools exist in total.",
       "Core rule covered here: in a تام موجب sentence, المستثنى after إلا is واجب النصب.",
-      "This closes the second batch of الاسم المعرب — المنصوبات. المجرورات is next, once its source pages arrive, and ظن وأخواتها once sent."
+      "This closes the second batch of الاسم المعرب — المنصوبات. Next: المجرورات, the ways a noun becomes مجرور; ظن وأخواتها follows later, in Part 6."
     ],
 
     completion: {
       titleAr: "المستثنى",
-      statement: "Nine منصوبات roles complete. المجرورات is next, once its source pages arrive."
+      statement: "Nine منصوبات roles complete. Next: المجرورات, beginning with an overview in Lesson 4.15."
     }
   },
 
@@ -13059,7 +13059,7 @@ const QG_LESSON_CONTENT = {
         termAr: "تعريفه — بالاستثناء",
         termEn: "Lesson 1.6, p. 14",
         glossEn: "هَلْ، فِي، لَمْ",
-        explanation: "الاسم has a positive test; الفعل has a positive test. الحرف has neither — it's only ever what's left over once both fail."
+        explanation: "الاسم has its own signs, and so does الفعل. الحرف has neither — it is simply the word that admits neither set of signs."
       },
       {
         termAr: "بناؤه — بلا استثناء",
@@ -13102,9 +13102,9 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "true-false",
-        prompt: "الحرف has its own positive test, the same way الاسم and الفعل do.",
+        prompt: "الحرف has its own sign, the same way الاسم and الفعل do.",
         correct: false,
-        explanation: "No — Lesson 1.6, p. 14: الحرف is defined by exclusion, by failing BOTH other tests. It has no test of its own."
+        explanation: "No — Lesson 1.6, p. 14: الحرف is defined by exclusion: it admits neither the sign of a noun nor the sign of a verb. It has no sign of its own — that absence is how it is recognized."
       },
       {
         id: "p2",
@@ -14324,7 +14324,7 @@ const QG_LESSON_CONTENT = {
       termAr: "الحروف: الخريطة الكاملة",
       kind: "book-cited",
       definitionAr: "الحَرْفُ: مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ، وَهُوَ مَبْنِيٌّ دَائِمًا. وَمِنْهُ مَا هُوَ عَامِلٌ، وَمِنْهُ مَا لَيْسَ كَذَلِكَ.",
-      definitionEn: "A particle fails both other tests (p. 14) and is always مبني (p. 20). Some particles are عامل — they force a new إعراب state on what follows; others aren't. Every lesson in this Part placed one more حرف group on that one map.",
+      definitionEn: "A particle admits neither the sign of a noun nor the sign of a verb (p. 14) and is always مبني (p. 20). Some particles are عامل — they force a new إعراب state on what follows; others aren't. Every lesson in this Part placed one more حرف group on that one map.",
       lead: "الحرف → العامل / غير عامل → المعمول → الأثر — one chain, repeated nine times, across nine different particle groups and five different earlier Parts."
     },
 

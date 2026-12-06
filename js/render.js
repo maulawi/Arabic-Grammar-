@@ -200,7 +200,7 @@ function renderContinueCard(lesson, part, progressPct, isFresh) {
 function renderCompletedCard(totalLessons) {
   const desc = qgT(
     "render.completedCard.desc",
-    `You've completed all ${totalLessons} lessons in the QURRA Grammar V1 path. Real lesson content and review tools arrive in later phases.`,
+    `You've completed all ${totalLessons} lessons of the QURRA Grammar curriculum. Every lesson stays open, so you can return to any part to review.`,
     { total: totalLessons }
   );
   return `
@@ -227,4 +227,204 @@ function renderCurriculumMap(parts, completedSet, flatLessons) {
   }).join(`<span class="curriculum-map-sep">&darr;</span>`);
 
   return `<div class="curriculum-map">${items}</div>`;
+}
+
+/* ==========================================================================
+   Arabic inside English/Malay text — bidirectional isolation
+   --------------------------------------------------------------------------
+   Lesson and UI strings embed Arabic directly in English/Malay sentences,
+   e.g. "In قُلْ هُوَ اللَّهُ أَحَدٌ, هُوَ is a فعل." Under the Unicode
+   Bidirectional Algorithm, punctuation and spaces sitting BETWEEN two
+   Arabic segments take the Arabic (right-to-left) direction, so the two
+   segments fuse into one right-to-left run: the second is drawn to the
+   left of the first and the comma jumps between them.
+
+   qgIsolateArabicText() runs after each render and wraps every Arabic unit
+   found in left-to-right text in its own <bdi> (direction from its first
+   letter, i.e. right-to-left). Each unit is then laid out on its own and
+   takes its place in the sentence in the order it was written. The text
+   itself is never changed: no characters are added, removed or reordered.
+
+   A unit is either
+   - an Arabic passage — Arabic joined by Arabic punctuation (، ؛ ؟ « »
+     ﴿ ﴾) or the ← chain arrow — kept whole so it reads right-to-left,
+     split only where English/Malay punctuation (, ; ? !) separates items;
+   - an Arabic sentence whose two multi-word clauses are joined by a colon,
+     kept whole for the same reason;
+   - otherwise one Arabic word or space-joined phrase, so a gloss such as
+     "زَيْدٌ (اسم)" or a list "كَتَبَ / يَكْتُبُ" keeps its written order.
+   Text inside an element that is already right-to-left (.ar, dir="rtl",
+   Qur'an verse blocks) is left to that element.
+   ========================================================================== */
+
+const QG_AR_CHAR = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+const QG_LATIN_CHAR = /[A-Za-z\u00C0-\u024F]/;
+const QG_AR_PASSAGE_MARK = /[\u060C\u061B\u061F\u00AB\u00BB\uFD3E\uFD3F\u2190]/;
+const QG_LATIN_SEPARATOR = /[,;?!]/;
+const QG_JOINING_GAP = /^[\s\u200C\u200D]*$/;
+const QG_CLAUSE_COLON_GAP = /^\s*:\s+$/;
+const QG_BRACKET_PAIRS = [["(", ")"], ["[", "]"], ["{", "}"], ["\u00AB", "\u00BB"], ["\u201C", "\u201D"], ["\u2018", "\u2019"]];
+
+function qgCountChar(str, ch) {
+  let n = 0;
+  for (const c of str) if (c === ch) n++;
+  return n;
+}
+
+/* Widen [a, b) of s (a stretch with no Latin letters) so a bracket or quote
+   opened inside the unit closes inside it, e.g. "[الإخلاص:1]" stays whole. */
+function qgBalanceUnit(s, a, b) {
+  let changed = true;
+  while (changed) {
+    changed = false;
+    const u = s.slice(a, b);
+    for (const [open, close] of QG_BRACKET_PAIRS) {
+      const no = qgCountChar(u, open);
+      const nc = qgCountChar(u, close);
+      const after = s.indexOf(close, b);
+      const before = a > 0 ? s.lastIndexOf(open, a - 1) : -1;
+      if (no > nc && after >= 0) { b = after + 1; changed = true; break; }
+      if (nc > no && before >= 0) { a = before; changed = true; break; }
+    }
+    if (changed) continue;
+    for (const q of ['"', "'"]) {
+      if (qgCountChar(u, q) % 2 === 1) {
+        const after = s.indexOf(q, b);
+        const before = a > 0 ? s.lastIndexOf(q, a - 1) : -1;
+        if (after >= 0) { b = after + 1; changed = true; break; }
+        if (before >= 0) { a = before; changed = true; break; }
+      }
+    }
+  }
+  return [a, b];
+}
+
+/**
+ * [start, end) ranges of `text` to isolate as right-to-left units.
+ * wholeIsArabic: the containing element holds no Latin text, so everything
+ * from the first Arabic letter to the end (closing punctuation included)
+ * is one Arabic unit.
+ */
+function qgArabicIsolateRanges(text, wholeIsArabic) {
+  if (!QG_AR_CHAR.test(text)) return [];
+  if (wholeIsArabic) {
+    const end = text.replace(/\s+$/, "").length;
+    const first = text.search(QG_AR_CHAR);
+    return [qgBalanceUnit(text, first, end)];
+  }
+  const ranges = [];
+  // Only Arabic inside one stretch free of Latin letters can fuse.
+  for (const m of text.matchAll(/[^A-Za-z\u00C0-\u024F]+/g)) {
+    const st = m[0];
+    if (!QG_AR_CHAR.test(st)) continue;
+    const idx = [];
+    for (let i = 0; i < st.length; i++) if (QG_AR_CHAR.test(st[i])) idx.push(i);
+    const passage = QG_AR_PASSAGE_MARK.test(st.slice(idx[0], idx[idx.length - 1] + 1));
+    // Space-joined groups (whole pieces of a passage), as [start, end).
+    const groups = [];
+    let start = idx[0];
+    for (let k = 1; k <= idx.length; k++) {
+      const prev = idx[k - 1];
+      let joined = false;
+      if (k < idx.length) {
+        const gap = st.slice(prev + 1, idx[k]);
+        joined = QG_JOINING_GAP.test(gap) || (passage && !QG_LATIN_SEPARATOR.test(gap));
+      }
+      if (!joined) {
+        groups.push([start, prev + 1]);
+        if (k < idx.length) start = idx[k];
+      }
+    }
+    // Two multi-word clauses joined by a colon form one Arabic sentence.
+    const multiWord = ([a, b]) => /\s/.test(st.slice(a, b));
+    for (let g = groups.length - 1; g > 0; g--) {
+      const left = groups[g - 1];
+      const right = groups[g];
+      if (QG_CLAUSE_COLON_GAP.test(st.slice(left[1], right[0])) && multiWord(left) && multiWord(right)) {
+        groups.splice(g - 1, 2, [left[0], right[1]]);
+      }
+    }
+    const units = [];
+    for (const [ga, gb] of groups) {
+      const [a, b] = qgBalanceUnit(st, ga, gb);
+      const last = units[units.length - 1];
+      // a bracket pair spanning two groups keeps them as one unit
+      if (last && a < last[1]) last[1] = Math.max(last[1], b);
+      else units.push([a, b]);
+    }
+    for (const [a, b] of units) {
+      for (const [sa, sb] of qgSplitAtUnpairedBrackets(st, a, b)) ranges.push([m.index + sa, m.index + sb]);
+    }
+  }
+  return ranges;
+}
+
+/* A bracket whose partner lies outside [a, b) — e.g. "(تربط فقط، Lesson
+   10.8)" — belongs to the English/Malay sentence: cut the unit there so the
+   bracket keeps the sentence's direction, and keep the Arabic on each side. */
+function qgSplitAtUnpairedBrackets(s, a, b) {
+  const opens = new Map(QG_BRACKET_PAIRS);
+  const closes = new Map(QG_BRACKET_PAIRS.map(([o, c]) => [c, o]));
+  const stack = [];
+  const cuts = [];
+  for (let i = a; i < b; i++) {
+    if (opens.has(s[i])) stack.push(i);
+    else if (closes.has(s[i])) {
+      if (stack.length && s[stack[stack.length - 1]] === closes.get(s[i])) stack.pop();
+      else cuts.push(i);
+    }
+  }
+  if (!cuts.length && !stack.length) return [[a, b]];
+  cuts.push(...stack);
+  cuts.sort((x, y) => x - y);
+  const out = [];
+  let from = a;
+  for (const cut of [...cuts, b]) {
+    let x = from;
+    let y = cut;
+    while (x < y && !QG_AR_CHAR.test(s[x])) x++;
+    while (y > x && !QG_AR_CHAR.test(s[y - 1])) y--;
+    if (x < y) {
+      // brackets paired inside this piece stay with it
+      const [bx, by] = qgBalanceUnit(s, x, y);
+      out.push([Math.max(bx, from), Math.min(by, cut)]);
+    }
+    from = cut + 1;
+  }
+  return out;
+}
+
+function qgIsolateArabicText(root) {
+  if (!root) return;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const targets = [];
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    if (!QG_AR_CHAR.test(node.nodeValue)) continue;
+    const parent = node.parentElement;
+    if (!parent || parent.closest("bdi, script, style, textarea, svg")) continue;
+    const style = getComputedStyle(parent);
+    if (style.direction === "rtl") continue;
+    targets.push({ node, inFlexOrGrid: /flex|grid/.test(style.display) });
+  }
+  for (const { node, inFlexOrGrid } of targets) {
+    const text = node.nodeValue;
+    const wholeIsArabic = !QG_LATIN_CHAR.test(node.parentElement.textContent);
+    const ranges = qgArabicIsolateRanges(text, wholeIsArabic);
+    if (!ranges.length) continue;
+    // In a flex or grid container a bare text run is ONE item; split into
+    // several elements it would become several side-by-side items that can
+    // no longer wrap. Keep the run together in a single left-to-right box.
+    const frag = inFlexOrGrid ? document.createElement("bdi") : document.createDocumentFragment();
+    if (inFlexOrGrid) frag.dir = "ltr";
+    let pos = 0;
+    for (const [a, b] of ranges) {
+      if (a > pos) frag.appendChild(document.createTextNode(text.slice(pos, a)));
+      const bdi = document.createElement("bdi");
+      bdi.textContent = text.slice(a, b);
+      frag.appendChild(bdi);
+      pos = b;
+    }
+    if (pos < text.length) frag.appendChild(document.createTextNode(text.slice(pos)));
+    node.parentNode.replaceChild(frag, node);
+  }
 }

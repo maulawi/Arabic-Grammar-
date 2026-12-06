@@ -799,6 +799,14 @@
     justify-content: center;
   }
 
+  /* On a lesson's first step the back link carries the part's name, which
+     in Malay can be longer than half a phone screen: let it wrap instead
+     of pushing the Next button off-screen. */
+  .lesson-nav-row .btn-tertiary {
+    min-width: 0;
+    white-space: normal;
+  }
+
   .answer-options-row {
     flex-direction: column;
   }

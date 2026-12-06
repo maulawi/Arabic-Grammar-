@@ -25,8 +25,8 @@ const QG_CURRICULUM = {
         { id: "1.4", number: "04", titleAr: "الاسم", titleEn: "The Noun (Ism)", desc: "Recognizing nouns and what sets them apart from the other word types.", durationMin: 5 },
         { id: "1.5", number: "05", titleAr: "الفعل", titleEn: "The Verb (Fi'l)", desc: "Recognizing verbs and the three verb forms.", durationMin: 5 },
         { id: "1.6", number: "06", titleAr: "الحرف", titleEn: "The Particle (Harf)", desc: "Particles carry no meaning alone — only in relation to other words.", durationMin: 5 },
-        { id: "1.7", number: "07", titleAr: "علامات الاسم", titleEn: "Signs of a Noun", desc: "The tests that identify a noun: tanwin, al-, and more.", durationMin: 5 },
-        { id: "1.8", number: "08", titleAr: "علامات الفعل", titleEn: "Signs of a Verb", desc: "The tests that identify a verb, and how they differ from a noun's.", durationMin: 5 }
+        { id: "1.7", number: "07", titleAr: "علامات الاسم", titleEn: "Signs of a Noun", desc: "The signs that identify a noun: tanwin, al-, and more.", durationMin: 5 },
+        { id: "1.8", number: "08", titleAr: "علامات الفعل", titleEn: "Signs of a Verb", desc: "The signs that identify a verb, and how they differ from a noun's.", durationMin: 5 }
       ]
     },
     {

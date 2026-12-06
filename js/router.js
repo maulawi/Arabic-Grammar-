@@ -315,6 +315,7 @@ function qgRenderRoute() {
   const match = qgMatchRoute(hash);
   const mount = document.getElementById("page-content");
   mount.innerHTML = match.render();
+  qgIsolateArabicText(mount);
   document.title = `${match.title} · QURRA Grammar`;
   qgUpdateActiveNav(match.navRoute);
   window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
@@ -328,6 +329,7 @@ function qgRerenderLessonBody(scrollTop) {
   const mount = document.getElementById("lesson-step-mount");
   if (!mount) return;
   mount.innerHTML = qgLessonStepHTML();
+  qgIsolateArabicText(mount);
   if (scrollTop) {
     window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
   }

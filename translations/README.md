@@ -271,13 +271,14 @@ here for the project owner's attention:
    with spec section 11 ("if a source note is purely internal metadata,
    keep it internal"), but the app's current behavior here may not be
    intentional and is worth a look.
-2. **Stale "nine parts" references.** The Home/Learning Path copy and the
-   Progress placeholder screen (`js/router.js`) both say "Nine parts" /
-   "all nine parts of the curriculum," but the curriculum was later
-   expanded to **10** Parts (per `js/data.js`'s own renumbering comment).
-   Translated faithfully to match the existing English ("sembilan
-   bahagian") rather than silently corrected — see the `"flag"` notes
-   inside `ui-ms.json`.
+2. **Stale "nine parts" references — resolved.** The Home/Learning Path
+   copy and the Progress screen (`js/router.js`) originally said "Nine
+   parts" / "all nine parts of the curriculum," although the curriculum
+   has **10** Parts and **88** Lessons (per `js/data.js`). That copy has
+   since been corrected in both languages: it now takes the live part and
+   lesson counts from `js/data.js` through `{parts}` / `{lessons}`
+   placeholders, and the matching `ui-ms.json` entries carry a `"note"`
+   recording the correction.
 3. **Lesson 3.6** — `concept.lead` states khafd's substitute signs each
    cover "only one substitute-carrying category," but the lesson's own
    `definitionBreakdown` immediately after states the yā' substitute

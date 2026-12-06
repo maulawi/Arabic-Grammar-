@@ -125,7 +125,7 @@
     },
     "completedCard": {
       "eyebrow": { "en": "Curriculum Complete", "ms": "Kurikulum Selesai" },
-      "desc": { "en": "You've completed all {total} lessons in the QURRA Grammar V1 path. Real lesson content and review tools arrive in later phases.", "ms": "Anda telah menyelesaikan kesemua {total} pelajaran dalam laluan QURRA Grammar V1. Kandungan pelajaran sebenar dan alat ulang kaji akan disediakan pada fasa akan datang." }
+      "desc": { "en": "You've completed all {total} lessons of the QURRA Grammar curriculum. Every lesson stays open, so you can return to any part to review.", "ms": "Anda telah menyelesaikan kesemua {total} pelajaran dalam kurikulum QURRA Grammar. Semua pelajaran kekal terbuka, jadi anda boleh kembali ke mana-mana bahagian untuk mengulang kaji." }
     }
   },
 
@@ -236,8 +236,8 @@
       { "id": "1.4", "titleEn": "The Noun (Ism)", "titleMs": "Isim (Kata Nama)", "descEn": "Recognizing nouns and what sets them apart from the other word types.", "descMs": "Mengenal pasti isim dan apa yang membezakannya daripada jenis perkataan yang lain." },
       { "id": "1.5", "titleEn": "The Verb (Fi'l)", "titleMs": "Fi'il (Kata Kerja)", "descEn": "Recognizing verbs and the three verb forms.", "descMs": "Mengenal pasti fi'il dan tiga bentuk kata kerja." },
       { "id": "1.6", "titleEn": "The Particle (Harf)", "titleMs": "Huruf", "descEn": "Particles carry no meaning alone — only in relation to other words.", "descMs": "Huruf tidak membawa makna dengan sendirinya — ia hanya bermakna apabila berkait dengan perkataan lain." },
-      { "id": "1.7", "titleEn": "Signs of a Noun", "titleMs": "Tanda-Tanda Isim", "descEn": "The tests that identify a noun: tanwin, al-, and more.", "descMs": "Tanda-tanda yang mengenal pasti sesuatu isim: tanwin, al-, dan beberapa lagi." },
-      { "id": "1.8", "titleEn": "Signs of a Verb", "titleMs": "Tanda-Tanda Fi'il", "descEn": "The tests that identify a verb, and how they differ from a noun's.", "descMs": "Tanda-tanda yang mengenal pasti sesuatu fi'il, dan bagaimana ia berbeza daripada tanda isim." },
+      { "id": "1.7", "titleEn": "Signs of a Noun", "titleMs": "Tanda-Tanda Isim", "descEn": "The signs that identify a noun: tanwin, al-, and more.", "descMs": "Tanda-tanda yang mengenal pasti sesuatu isim: tanwin, al-, dan beberapa lagi." },
+      { "id": "1.8", "titleEn": "Signs of a Verb", "titleMs": "Tanda-Tanda Fi'il", "descEn": "The signs that identify a verb, and how they differ from a noun's.", "descMs": "Tanda-tanda yang mengenal pasti sesuatu fi'il, dan bagaimana ia berbeza daripada tanda isim." },
 
       { "id": "2.1", "titleEn": "Mu'rab or Mabni?", "titleMs": "Mu'rab atau Mabni?", "descEn": "Every kalimah is one of two kinds: one whose ending changes, and one whose ending never does.", "descMs": "Setiap kalimah tergolong dalam salah satu daripada dua jenis: yang hujungnya berubah, dan yang hujungnya tidak pernah berubah." },
       { "id": "2.2", "titleEn": "I'rab and the Mu'rab Word", "titleMs": "I'rab dan Perkataan Mu'rab", "descEn": "Why a word's ending changes, and what makes a word mu'rab.", "descMs": "Sebab hujung sesuatu perkataan berubah, dan apa yang menjadikan sesuatu perkataan itu mu'rab." },

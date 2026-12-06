@@ -21,7 +21,7 @@
     "definitionBreakdown": [
       {
         "glossEn": "هَلْ، فِي، لَمْ",
-        "explanation": "الاسم mempunyai dalil positifnya sendiri; begitu juga الفعل. الحرف tidak mempunyai dalil sedemikian — ia hanya sentiasa menjadi apa yang tertinggal apabila kedua-dua dalil itu gagal dipenuhi."
+        "explanation": "الاسم mempunyai tanda-tandanya sendiri, begitu juga الفعل. الحرف tidak mempunyai kedua-duanya — ia hanyalah perkataan yang tidak menerima tanda isim mahupun tanda fi'il."
       },
       {
         "glossEn": "وأما الحروف فمبنية كلها",
@@ -48,8 +48,8 @@
     "practiceQuestions": [
       {
         "id": "p1",
-        "prompt": "الحرف mempunyai dalil positifnya sendiri, sama seperti الاسم dan الفعل.",
-        "explanation": "Tidak — Pelajaran 1.6, ms. 14: الحرف ditakrifkan melalui pengecualian, iaitu apabila KEDUA-DUA dalil yang lain gagal dipenuhi. Ia tiada dalilnya sendiri."
+        "prompt": "الحرف mempunyai tandanya sendiri, sama seperti الاسم dan الفعل.",
+        "explanation": "Tidak — Pelajaran 1.6, ms. 14: الحرف ditakrifkan melalui pengecualian: ia tidak menerima tanda isim mahupun tanda fi'il. Ia tiada tandanya sendiri — ketiadaan itulah cara ia dikenali."
       },
       {
         "id": "p2",
@@ -1122,7 +1122,7 @@
       "melihat kesemua tiga sisi segi tiga الكلمة sendiri — اسم، فعل، حرف — lengkap akhirnya, dan struktur keseluruhan kurikulum ini sendiri dalam satu baris"
     ],
     "concept": {
-      "definitionEn": "Sesuatu huruf tidak memenuhi kedua-dua dalil yang lain (ms. 14) dan sentiasa مبني (ms. 20). Sesetengah huruf adalah عامل — ia memaksa satu keadaan إعراب yang baharu ke atas apa yang mengikutinya; yang lain tidak. Setiap pelajaran dalam Bahagian ini meletakkan satu lagi kumpulan حرف pada peta itu.",
+      "definitionEn": "Sesuatu huruf tidak menerima tanda isim mahupun tanda fi'il (ms. 14) dan sentiasa مبني (ms. 20). Sesetengah huruf adalah عامل — ia memaksa satu keadaan إعراب yang baharu ke atas apa yang mengikutinya; yang lain tidak. Setiap pelajaran dalam Bahagian ini meletakkan satu lagi kumpulan حرف pada peta itu.",
       "lead": "الحرف → العامل / غير عامل → المعمول → الأثر — satu rantaian, diulang sembilan kali, merentasi sembilan kumpulan huruf yang berbeza dan lima Bahagian sebelumnya yang berbeza."
     },
     "definitionBreakdown": [
