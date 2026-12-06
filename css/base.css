@@ -13,14 +13,23 @@ html, body {
   padding: 0;
 }
 
+html {
+  background: var(--qg-bg);
+  color-scheme: dark;
+}
+
 body {
-  background: var(--qg-ivory);
-  color: var(--qg-text-onLight);
+  background: var(--qg-bg);
+  color: var(--qg-text);
   font-family: var(--qg-font-sans);
   font-size: 16px;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  /* Cormorant's default old-style figures make "01" read as "oı" —
+     use lining figures everywhere (lesson/part numbers, percentages). */
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
 }
 
 img, svg {
@@ -51,7 +60,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
   line-height: 1.2;
   margin: 0 0 var(--space-3);
-  color: var(--qg-text-onLight);
+  color: var(--qg-text);
 }
 
 h1 { font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem); }
@@ -61,7 +70,7 @@ h4 { font-size: 1.125rem; font-family: var(--qg-font-sans); font-weight: 600; }
 
 p {
   margin: 0 0 var(--space-3);
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 .eyebrow {
@@ -70,7 +79,7 @@ p {
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
 }
 
 /* ---- Arabic text ---- */
@@ -105,7 +114,7 @@ p {
   height: 10px;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(212, 175, 106, 0.35);
+  background: rgba(216, 175, 78, 0.35);
   border-radius: var(--radius-pill);
 }
 ::-webkit-scrollbar-track {

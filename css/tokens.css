@@ -1,38 +1,57 @@
 /* ==========================================================================
    QURRA Grammar — Design Tokens
-   Source of truth: Phase 0 design system (Claude Doc, "Phase 0" tab)
+   Black & Gold scholarly identity. The whole app is now a dark surface:
+   there is no separate "light" theme any more, so every former
+   ivory/cream surface maps onto a dark card surface below.
    ========================================================================== */
 
 :root {
-  /* ---- Color: Green (surfaces, dark) ---- */
-  --qg-green-950: #0B211A;   /* deepest background */
-  --qg-green-900: #123024;   /* app shell / sidebar base */
-  --qg-green-800: #17392B;   /* raised dark surfaces, cards on dark */
-  --qg-green-700: #1F4433;   /* hover state on dark surfaces */
+  /* ---- Color: Backgrounds & surfaces (dark) ---- */
+  --qg-bg: #080A08;          /* main page background */
+  --qg-bg-2: #101510;        /* secondary background (sidebar, header) */
+  --qg-surface: #0E1611;     /* card background */
+  --qg-surface-2: #131E17;   /* raised / inset surface inside a card */
+  --qg-surface-hover: #172419;
+  --qg-green-deep: #092D20;  /* deep green accent (premium cards) */
 
-  /* ---- Color: Cream / Ivory (surfaces, light) ---- */
-  --qg-cream: #F3ECDA;       /* primary light surface */
-  --qg-ivory: #FAF6EC;       /* page background, lightest surface */
-  --qg-cream-dim: #E9DFC7;   /* subtle borders / dividers on light */
+  /* Legacy green names kept as aliases (shell + Qur'an cards use them) */
+  --qg-green-950: #080A08;
+  --qg-green-900: #0C120E;
+  --qg-green-800: #111C15;
+  --qg-green-700: #172419;
 
-  /* ---- Color: Gold (accent) ---- */
-  --qg-gold-400: #D4AF6A;    /* borders, icons, highlights */
-  --qg-gold-500: #C6A052;    /* mid accent */
-  --qg-gold-600: #B8923F;    /* primary button fill, strong accent */
-  --qg-gold-700: #9C7A32;    /* pressed / active gold */
+  /* ---- Color: Gold ---- */
+  --qg-gold: #D8AF4E;        /* primary gold — text accents, icons, active */
+  --qg-gold-bright: #F1D27B; /* highlight — used sparingly */
+  --qg-gold-2: #9F7A32;      /* secondary gold — hairlines, subdued accents */
+  --qg-gold-400: #D8AF4E;
+  --qg-gold-500: #C99E42;
+  --qg-gold-600: #B38A38;
+  --qg-gold-700: #9F7A32;
 
   /* ---- Color: Text ---- */
-  --qg-text-onDark: #F3ECDA;
-  --qg-text-onDark-muted: #A9B8AE;
-  --qg-text-onDark-faint: #6E8277;
-  --qg-text-onLight: #2B2B26;
-  --qg-text-onLight-muted: #5B5B50;
-  --qg-text-gold: #D4AF6A;
+  --qg-text: #F5F0E4;        /* primary (ivory) */
+  --qg-text-2: #B9B5A8;      /* secondary */
+  --qg-text-3: #77776E;      /* muted */
+  --qg-text-onDark: #F5F0E4;
+  --qg-text-onDark-muted: #B9B5A8;
+  --qg-text-onDark-faint: #77776E;
+  --qg-text-gold: #D8AF4E;
 
   /* ---- Color: Semantic states ---- */
-  --qg-state-completed: #7FA37A;
+  --qg-state-completed: #8DB38A;
   --qg-state-locked: #6E7A72;
-  --qg-state-active-glow: rgba(212, 175, 106, 0.25);
+  --qg-state-active-glow: rgba(216, 175, 78, 0.18);
+
+  /* ---- Lines ---- */
+  --qg-line: rgba(216, 175, 78, 0.35);       /* standard gold border */
+  --qg-line-strong: rgba(216, 175, 78, 0.7);
+  --qg-line-faint: rgba(216, 175, 78, 0.16);
+  --qg-hairline: rgba(245, 240, 228, 0.08);  /* neutral divider */
+
+  /* ---- Gold gradients (buttons, progress — used sparingly) ---- */
+  --qg-gold-gradient: linear-gradient(180deg, #F1D27B 0%, #D8AF4E 55%, #B8913D 100%);
+  --qg-gold-bar: linear-gradient(90deg, #9F7A32, #D8AF4E 70%, #F1D27B);
 
   /* ---- Fonts ---- */
   --qg-font-serif: "Cormorant Garamond", "Georgia", serif;
@@ -50,28 +69,44 @@
   --space-8: 64px;
   --space-9: 96px;
 
-  /* ---- Radius ---- */
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 20px;
+  /* ---- Radius (restrained — not pill-everything) ---- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
   --radius-pill: 999px;
 
   /* ---- Border ---- */
-  --border-gold-subtle: 1px solid rgba(212, 175, 106, 0.35);
-  --border-gold-strong: 1px solid rgba(212, 175, 106, 0.7);
-  --border-cream-subtle: 1px solid rgba(43, 43, 38, 0.08);
+  --border-gold-subtle: 1px solid var(--qg-line);
+  --border-gold-strong: 1px solid var(--qg-line-strong);
+  --border-subtle: 1px solid var(--qg-hairline);
 
   /* ---- Shadow ---- */
-  --shadow-sm: 0 1px 3px rgba(11, 33, 26, 0.08);
-  --shadow-md: 0 4px 16px rgba(11, 33, 26, 0.12);
-  --shadow-lg: 0 12px 32px rgba(11, 33, 26, 0.18);
-  --shadow-gold-glow: 0 0 0 1px rgba(212, 175, 106, 0.4), 0 4px 20px rgba(212, 175, 106, 0.15);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.55);
+  --shadow-gold-glow: 0 0 0 1px rgba(216, 175, 78, 0.45), 0 10px 32px rgba(216, 175, 78, 0.08);
+
+  /* ---- Decorative geometry (inline SVG, no external asset) ----
+     An eight-point star lattice drawn in thin gold lines. Applied at low
+     opacity in card corners / the sidebar foot only. */
+  --qg-geo-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23D8AF4E' stroke-width='1'%3E%3Cpath d='M40 8 L49 31 L72 40 L49 49 L40 72 L31 49 L8 40 L31 31 Z'/%3E%3Cpath d='M17.4 17.4 L40 26.8 L62.6 17.4 L53.2 40 L62.6 62.6 L40 53.2 L17.4 62.6 L26.8 40 Z'/%3E%3Cpath d='M0 0 L17.4 17.4 M80 0 L62.6 17.4 M0 80 L17.4 62.6 M80 80 L62.6 62.6 M40 0 L40 8 M40 72 L40 80 M0 40 L8 40 M72 40 L80 40'/%3E%3C/g%3E%3C/svg%3E");
+
+  /* ---- Home hero image slot ----
+     Architectural photograph (arch framing a domed mosque). The path is
+     relative to this stylesheet, so it resolves under Live Server and a
+     GitHub Pages sub-path alike. The gold line-drawn arch
+     (js/render.js QG_HERO_ART_SVG) stays in the markup as the fallback:
+     set --qg-hero-image: none and --qg-hero-art-opacity: 1 to restore it. */
+  --qg-hero-image: url("../assets/hero-arch.webp");
+  --qg-hero-art-opacity: 0;
 
   /* ---- Layout ---- */
   --sidebar-width: 264px;
-  --content-max-width: 960px;
-  --mobile-bottomnav-height: 64px;
-  --mobile-topbar-height: 56px;
+  --content-max-width: 1200px;
+  --reading-max-width: 720px;
+  --header-height: 72px;
+  --mobile-bottomnav-height: 68px;
+  --mobile-topbar-height: 64px;
 
   /* ---- Motion ---- */
   --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);

@@ -35,7 +35,7 @@
     },
     "comingSoonProgress": {
       "title": { "en": "Progress", "ms": "Kemajuan" },
-      "desc": { "en": "Track mastery across all nine parts of the curriculum.", "ms": "Jejaki penguasaan anda merentasi semua sembilan bahagian kurikulum.", "flag": "Source English says 'nine parts' though the curriculum now has 10 Parts (see README section 'Content issues found but not changed'). Translated faithfully to match the existing English rather than silently correcting the count." }
+      "desc": { "en": "Track mastery across all {parts} parts of the curriculum.", "ms": "Jejaki penguasaan anda merentasi kesemua {parts} bahagian kurikulum.", "note": "Corrected from the outdated 'nine parts'; {parts} is the live part count from js/data.js (currently 10)." }
     },
     "comingSoonSettings": {
       "title": { "en": "Settings", "ms": "Tetapan" },
@@ -51,12 +51,13 @@
       "heroDesc": { "en": "Learn how Arabic words work together to form sentences through real Qur'anic examples.", "ms": "Pelajari bagaimana perkataan bahasa Arab membentuk ayat melalui contoh daripada al-Quran.", "note": "Updated to the approved copy from the 'Correct Home Screen Positioning' task — both EN and MS explicitly supplied by the user. Previously 'Learn the grammar of the Qur'an the traditional way — one concept at a time, always grounded in a real verse.' / 'Pelajari nahu al-Quran mengikut kaedah tradisional — satu konsep pada satu masa, sentiasa berasaskan ayat yang sebenar.'" },
       "yourLearningPath": { "en": "Your Learning Path", "ms": "Laluan Pembelajaran Anda" },
       "viewFullPath": { "en": "View full path →", "ms": "Lihat laluan penuh →" },
-      "quranConnectionHeading": { "en": "Qur'an Connection", "ms": "Hubungan dengan al-Quran" }
+      "quranConnectionHeading": { "en": "Qur'an Connection", "ms": "Hubungan dengan al-Quran" },
+      "viewFullCurriculum": { "en": "View Full Curriculum", "ms": "Lihat Kurikulum Penuh", "note": "ADDED for the Black & Gold UI redesign — Home Learning Path preview link." }
     },
     "learningPathPage": {
       "eyebrowCurriculum": { "en": "Curriculum", "ms": "Kurikulum" },
       "heading": { "en": "Your Learning Path", "ms": "Laluan Pembelajaran Anda" },
-      "intro": { "en": "Nine parts, moving from the foundation of a sentence to the smallest particles that shape its meaning. Complete each part in order to unlock the next.", "ms": "Sembilan bahagian, bermula daripada asas sesuatu ayat sehingga ke huruf terkecil yang membentuk maknanya. Selesaikan setiap bahagian mengikut urutan untuk membuka bahagian seterusnya.", "flag": "Source English says 'Nine parts' though the curriculum now has 10 Parts — same pre-existing count issue as comingSoonProgress above. Translated faithfully, not corrected." },
+      "intro": { "en": "{parts} parts and {lessons} lessons, moving from the foundation of a sentence to the smallest particles that shape its meaning. Every lesson is open from the start — follow the path in order or go straight to any lesson. Your progress is saved as you complete each one.", "ms": "{parts} bahagian dan {lessons} pelajaran, bermula daripada asas sesuatu ayat sehingga ke huruf terkecil yang membentuk maknanya. Semua pelajaran terbuka sejak awal — ikuti laluan mengikut urutan atau terus ke mana-mana pelajaran. Kemajuan anda disimpan setiap kali anda menyelesaikan pelajaran.", "note": "Corrected from the outdated 'Nine parts … complete each part in order to unlock the next' — all lessons are accessible. {parts}/{lessons} come from js/data.js (currently 10 / 88)." },
       "overallProgressLine": { "en": "Overall progress: {completed} / {total} lessons", "ms": "Jumlah kemajuan: {completed} / {total} pelajaran" },
       "provisionalNote": { "en": "(lesson counts provisional — final counts land as each part is authored)", "ms": "(bilangan pelajaran bersifat sementara — bilangan akhir ditetapkan setelah setiap bahagian selesai disediakan)" }
     },
@@ -81,7 +82,7 @@
       "startLessonButton": { "en": "Start Lesson", "ms": "Mula Pelajaran" },
       "startLessonTooltip": { "en": "The real lesson experience arrives in Phase 3", "ms": "Pengalaman pelajaran sebenar akan disediakan pada Fasa 3" },
       "markCompleteButton": { "en": "Mark lesson complete (demo)", "ms": "Tandakan pelajaran selesai (demo)" },
-      "demoNote": { "en": "The Start Lesson button is disabled on purpose — this screen only proves the navigation flow. \"Mark complete\" is a Phase 2 demo control standing in for real lesson completion, so you can see the sequential unlock behavior.", "ms": "Butang Mula Pelajaran sengaja dinyahaktifkan — skrin ini hanya menunjukkan aliran navigasi semata-mata. \"Tandakan selesai\" ialah kawalan demo Fasa 2 yang mewakili penyelesaian pelajaran sebenar, supaya anda dapat melihat cara tingkah laku buka kunci berurutan berfungsi." }
+      "demoNote": { "en": "The Start Lesson button is disabled on purpose — this screen only proves the navigation flow. \"Mark complete\" is a Phase 2 demo control standing in for real lesson completion, so you can see progress tracking update.", "ms": "Butang Mula Pelajaran sengaja dinyahaktifkan — skrin ini hanya menunjukkan aliran navigasi semata-mata. \"Tandakan selesai\" ialah kawalan demo Fasa 2 yang mewakili penyelesaian pelajaran sebenar, supaya anda dapat melihat penjejakan kemajuan dikemas kini." }
     },
     "comingSoonPageGeneric": {
       "eyebrow": { "en": "Coming soon", "ms": "Akan Datang" },
@@ -101,7 +102,8 @@
       "notStarted": { "en": "Not started", "ms": "Belum Bermula" }
     },
     "curriculumCard": {
-      "lessonCount": { "en": "{n} lessons", "ms": "{n} pelajaran" }
+      "lessonCount": { "en": "{n} lessons", "ms": "{n} pelajaran" },
+      "percentCompleted": { "en": "{pct}% completed", "ms": "{pct}% selesai", "note": "ADDED for the Black & Gold UI redesign — Home curriculum preview card." }
     },
     "partCard": {
       "lessonsCompleteLine": { "en": "{completed} / {total} lessons complete", "ms": "{completed} / {total} pelajaran selesai" },
@@ -118,7 +120,8 @@
       "buttonContinueLearning": { "en": "Continue Learning", "ms": "Teruskan Pembelajaran" },
       "freshDesc": { "en": "Start your journey into Arabic grammar through the Qur'an.", "ms": "Mulakan perjalanan anda mempelajari nahu bahasa Arab menerusi al-Quran." },
       "partProgressDesc": { "en": "Part {num} · {partTitle}", "ms": "Bahagian {num} · {partTitle}" },
-      "lessonNumLabel": { "en": "Lesson {num}", "ms": "Pelajaran {num}" }
+      "lessonNumLabel": { "en": "Lesson {num}", "ms": "Pelajaran {num}" },
+      "partProgressLabel": { "en": "Part Progress", "ms": "Kemajuan Bahagian", "note": "ADDED for the Black & Gold UI redesign — label above the Continue card's progress bar (the value shown is the current Part's completion)." }
     },
     "completedCard": {
       "eyebrow": { "en": "Curriculum Complete", "ms": "Kurikulum Selesai" },

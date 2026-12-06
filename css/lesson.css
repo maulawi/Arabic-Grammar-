@@ -11,8 +11,8 @@
 
 .source-note {
   padding: var(--space-3) var(--space-4);
-  background: rgba(184, 146, 63, 0.08);
-  border: 1px dashed rgba(184, 146, 63, 0.4);
+  background: rgba(216, 175, 78, 0.08);
+  border: 1px dashed rgba(216, 175, 78, 0.4);
   border-radius: var(--radius-sm);
   margin-bottom: var(--space-5);
 }
@@ -22,22 +22,22 @@
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.02em;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   margin-bottom: 4px;
 }
 
 .source-note p {
   font-size: 0.8125rem;
   margin: 0;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 /* Phase 5: positive counterpart for a lesson sourced directly from the
    user's book — solid (not dashed) border, green (not amber) accent, so
    "book-cited" and "unverified" read as opposites at a glance. */
 .source-note-verified {
-  background: rgba(127, 163, 122, 0.08);
-  border: 1px solid rgba(127, 163, 122, 0.4);
+  background: rgba(141, 179, 138, 0.08);
+  border: 1px solid rgba(141, 179, 138, 0.4);
 }
 
 .source-note-verified .source-note-label {
@@ -54,13 +54,13 @@
   gap: var(--space-2);
   margin-bottom: var(--space-6);
   padding-bottom: var(--space-4);
-  border-bottom: var(--border-cream-subtle);
+  border-bottom: var(--border-subtle);
 }
 
 .lesson-progress-pos {
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 .lesson-progress-loop {
@@ -78,14 +78,14 @@
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 .lesson-progress-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: rgba(43, 43, 38, 0.15);
+  background: rgba(245, 240, 228, 0.15);
 }
 
 .lesson-progress-segment.is-done .lesson-progress-dot {
@@ -93,16 +93,16 @@
 }
 
 .lesson-progress-segment.is-done {
-  color: var(--qg-text-onLight);
+  color: var(--qg-text);
 }
 
 .lesson-progress-segment.is-current .lesson-progress-dot {
   background: var(--qg-gold-500);
-  box-shadow: 0 0 0 3px rgba(212, 175, 106, 0.22);
+  box-shadow: 0 0 0 3px rgba(216, 175, 78, 0.22);
 }
 
 .lesson-progress-segment.is-current {
-  color: var(--qg-green-900);
+  color: var(--qg-gold);
 }
 
 /* ---------------------------------------------------------------------- */
@@ -123,7 +123,7 @@
 }
 
 .lesson-step-lead {
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   max-width: 60ch;
 }
 
@@ -134,7 +134,7 @@
   max-width: 640px;
   margin-top: var(--space-7);
   font-size: 0.875rem;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
 }
 
 .lesson-nav-row {
@@ -145,7 +145,7 @@
   gap: var(--space-4);
   margin-top: var(--space-7);
   padding-top: var(--space-5);
-  border-top: var(--border-cream-subtle);
+  border-top: var(--border-subtle);
 }
 
 .lesson-nav-hint + .lesson-nav-row {
@@ -164,7 +164,7 @@
 
 .lesson-step-intro .lesson-step-ar {
   font-size: 2.25rem;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   margin: 4px 0 2px;
 }
 
@@ -176,7 +176,7 @@
   font-family: var(--qg-font-serif);
   font-style: italic;
   font-size: 1.1875rem;
-  color: var(--qg-text-onLight);
+  color: var(--qg-text);
   max-width: 56ch;
   margin-bottom: var(--space-5);
 }
@@ -190,15 +190,15 @@
 
 .lesson-meta-item {
   font-size: 0.8125rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   padding: 4px 12px;
-  background: var(--qg-cream);
+  background: var(--qg-surface-2);
   border-radius: var(--radius-pill);
 }
 
 .objective-card {
   padding: var(--space-5);
-  background: var(--qg-ivory);
+  background: var(--qg-surface);
   border: var(--border-gold-subtle);
   border-radius: var(--radius-md);
 }
@@ -209,7 +209,7 @@
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   margin-bottom: var(--space-3);
 }
 
@@ -242,7 +242,7 @@
 
 .concept-card {
   padding: var(--space-6);
-  background: linear-gradient(180deg, var(--qg-ivory), var(--qg-cream));
+  background: linear-gradient(180deg, var(--qg-surface), var(--qg-surface-2));
   border: var(--border-gold-subtle);
   border-radius: var(--radius-lg);
   text-align: center;
@@ -256,7 +256,7 @@
 }
 
 .concept-definition-en {
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   margin: 0;
 }
 
@@ -269,8 +269,8 @@
 
 .term-disclosure {
   padding: var(--space-4);
-  background: var(--qg-ivory);
-  border: var(--border-cream-subtle);
+  background: var(--qg-surface);
+  border: var(--border-subtle);
   border-radius: var(--radius-md);
 }
 
@@ -288,7 +288,7 @@
 
 .term-disclosure-ar {
   font-size: 1.25rem;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   min-width: 90px;
 }
 
@@ -296,7 +296,7 @@
   flex: 1;
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--qg-text-onLight);
+  color: var(--qg-text);
 }
 
 .term-disclosure-chevron {
@@ -313,7 +313,7 @@
 .term-disclosure p {
   margin: var(--space-3) 0 0;
   padding-top: var(--space-3);
-  border-top: var(--border-cream-subtle);
+  border-top: var(--border-subtle);
   font-size: 0.875rem;
 }
 
@@ -325,13 +325,13 @@
 .three-types-aside {
   margin-top: var(--space-5);
   padding: var(--space-4) var(--space-5);
-  background: var(--qg-cream);
+  background: var(--qg-surface-2);
   border-radius: var(--radius-md);
 }
 
 .three-types-lead {
   font-size: 0.875rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   margin-bottom: var(--space-3);
 }
 
@@ -347,8 +347,8 @@
   align-items: baseline;
   gap: 6px;
   padding: 6px 14px;
-  background: var(--qg-ivory);
-  border: 1px solid rgba(43, 43, 38, 0.12);
+  background: var(--qg-surface);
+  border: 1px solid rgba(245, 240, 228, 0.12);
   border-radius: var(--radius-pill);
 }
 
@@ -358,14 +358,14 @@
 
 .three-types-gloss {
   font-size: 0.75rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 .three-types-note {
   margin: 0;
   font-size: 0.8125rem;
   font-style: italic;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 /* ---------------------------------------------------------------------- */
@@ -380,27 +380,27 @@
 .concept-tree {
   margin-top: var(--space-5);
   padding: var(--space-5);
-  background: var(--qg-cream);
+  background: var(--qg-surface-2);
   border-radius: var(--radius-md);
   text-align: center;
 }
 
 .concept-tree-node-ar {
   font-size: 1.35rem;
-  color: var(--qg-green-900);
+  color: var(--qg-gold);
 }
 
 .concept-tree-node-en {
   display: block;
   font-size: 0.75rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   margin-top: 2px;
 }
 
 .concept-tree-connector {
   width: 1px;
   height: var(--space-4);
-  background: rgba(43, 43, 38, 0.18);
+  background: rgba(245, 240, 228, 0.18);
   margin: var(--space-2) auto;
 }
 
@@ -420,8 +420,8 @@
 
 .concept-tree-branch-pill {
   padding: 10px 18px;
-  background: var(--qg-ivory);
-  border: 1px solid rgba(184, 146, 63, 0.4);
+  background: var(--qg-surface);
+  border: 1px solid rgba(216, 175, 78, 0.4);
   border-radius: var(--radius-md);
   min-width: 84px;
 }
@@ -431,7 +431,7 @@
   max-width: 160px;
   font-size: 0.75rem;
   font-style: italic;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 .concept-tree-branch .concept-tree-connector {
@@ -487,20 +487,20 @@
   display: block;
   font-size: 0.75rem;
   font-style: italic;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   margin-bottom: var(--space-4);
 }
 
 .example-card {
   padding: var(--space-5);
-  background: var(--qg-ivory);
-  border: var(--border-cream-subtle);
+  background: var(--qg-surface);
+  border: var(--border-subtle);
   border-radius: var(--radius-md);
   margin-bottom: var(--space-4);
 }
 
 .example-card-contrast {
-  background: var(--qg-cream);
+  background: var(--qg-surface-2);
   opacity: 0.85;
 }
 
@@ -511,7 +511,7 @@
 
 .example-translit {
   font-size: 0.9375rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   margin-bottom: var(--space-3);
 }
 
@@ -526,7 +526,7 @@
 
 .notice-callout {
   padding: var(--space-4) var(--space-5);
-  background: var(--qg-cream);
+  background: var(--qg-surface-2);
   border-radius: var(--radius-md);
   border-left: 3px solid var(--qg-gold-500);
   margin-top: var(--space-4);
@@ -538,7 +538,7 @@
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   margin-bottom: 6px;
 }
 
@@ -549,7 +549,7 @@
 
 .notice-context {
   font-size: 0.8125rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   margin-bottom: var(--space-2);
 }
 
@@ -579,20 +579,20 @@
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-4) var(--space-5);
-  background: var(--qg-ivory);
-  border: 1px solid rgba(43, 43, 38, 0.14);
+  background: var(--qg-surface);
+  border: 1px solid rgba(245, 240, 228, 0.14);
   border-radius: var(--radius-md);
   text-align: left;
   font-family: var(--qg-font-sans);
   font-size: 0.9375rem;
-  color: var(--qg-text-onLight);
+  color: var(--qg-text);
   transition: border-color var(--duration-fast) var(--ease-standard),
               background var(--duration-fast) var(--ease-standard);
 }
 
 .answer-option:hover:not(:disabled) {
   border-color: var(--qg-gold-400);
-  background: var(--qg-cream);
+  background: var(--qg-surface-2);
 }
 
 .answer-option:disabled {
@@ -610,17 +610,17 @@
 
 .answer-option-en {
   font-size: 0.875rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 .answer-option.is-correct {
   border-color: var(--qg-state-completed);
-  background: rgba(127, 163, 122, 0.1);
+  background: rgba(141, 179, 138, 0.1);
 }
 
 .answer-option.is-incorrect {
   border-color: var(--qg-gold-600);
-  background: rgba(184, 146, 63, 0.08);
+  background: rgba(216, 175, 78, 0.08);
 }
 
 .answer-feedback {
@@ -634,8 +634,8 @@
 }
 
 .answer-feedback.is-correct {
-  background: rgba(127, 163, 122, 0.12);
-  color: var(--qg-text-onLight);
+  background: rgba(141, 179, 138, 0.12);
+  color: var(--qg-text);
 }
 
 .answer-feedback.is-correct strong {
@@ -643,12 +643,12 @@
 }
 
 .answer-feedback.is-incorrect {
-  background: rgba(184, 146, 63, 0.1);
-  color: var(--qg-text-onLight);
+  background: rgba(216, 175, 78, 0.1);
+  color: var(--qg-text);
 }
 
 .answer-feedback.is-incorrect strong {
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
 }
 
 /* ---------------------------------------------------------------------- */
@@ -657,8 +657,8 @@
 
 .practice-question {
   padding: var(--space-5);
-  background: var(--qg-ivory);
-  border: var(--border-cream-subtle);
+  background: var(--qg-surface);
+  border: var(--border-subtle);
   border-radius: var(--radius-md);
   margin-bottom: var(--space-4);
 }
@@ -668,7 +668,7 @@
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   margin-bottom: var(--space-2);
 }
 
@@ -704,8 +704,8 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: var(--qg-cream);
-  color: var(--qg-gold-700);
+  background: var(--qg-surface-2);
+  color: var(--qg-gold);
   font-family: var(--qg-font-serif);
   font-weight: 700;
   display: grid;
@@ -728,7 +728,7 @@
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  background: rgba(127, 163, 122, 0.14);
+  background: rgba(141, 179, 138, 0.14);
   color: var(--qg-state-completed);
   display: grid;
   place-items: center;
@@ -742,7 +742,7 @@
 
 .lesson-step-completion .lesson-step-ar {
   font-size: 2.5rem;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   margin: var(--space-2) 0;
 }
 

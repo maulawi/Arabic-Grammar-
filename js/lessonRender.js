@@ -439,7 +439,7 @@ function renderPracticeQuestion(q, index) {
     const label = opt.labelAr
       ? `<span class="answer-option-ar ar">${opt.labelAr}</span>`
       : `<span class="answer-option-en">${opt.labelEn}</span>`;
-    return `<button class="answer-option" data-action="practice-answer" data-question-id="${q.id}" data-value="${opt.id}" ${given !== undefined ? "disabled" : ""}>${label}</button>`;
+    return `<button class="answer-option ${cls}" data-action="practice-answer" data-question-id="${q.id}" data-value="${opt.id}" ${given !== undefined ? "disabled" : ""}>${label}</button>`;
   }).join("");
 
   const feedback = given !== undefined

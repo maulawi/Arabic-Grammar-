@@ -1,5 +1,5 @@
 /* ==========================================================================
-   QURRA Grammar — App shell & page layout
+   QURRA Grammar — App shell & page layout (Black & Gold)
    ========================================================================== */
 
 /* ---------------------------------------------------------------------- */
@@ -8,8 +8,67 @@
 
 .app-shell {
   display: grid;
-  grid-template-columns: var(--sidebar-width) 1fr;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
   min-height: 100vh;
+}
+
+.main-column {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Brand lockup (sidebar + mobile header share it)                        */
+/* ---------------------------------------------------------------------- */
+
+.sidebar-brand,
+.app-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--qg-text);
+}
+
+.sidebar-brand-mark {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: var(--qg-gold-gradient);
+  box-shadow: inset 0 0 0 1px rgba(255, 240, 200, 0.35), 0 4px 14px rgba(0, 0, 0, 0.5);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-family: var(--qg-font-serif);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: #1A1407;
+}
+
+.sidebar-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.sidebar-brand-word {
+  font-family: var(--qg-font-serif);
+  font-size: 1.875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--qg-text);
+}
+
+.sidebar-brand-sub {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--qg-font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--qg-gold);
 }
 
 /* ---------------------------------------------------------------------- */
@@ -17,171 +76,185 @@
 /* ---------------------------------------------------------------------- */
 
 .sidebar {
-  background: var(--qg-green-900);
-  color: var(--qg-text-onDark);
-  display: flex;
-  flex-direction: column;
-  padding: var(--space-5) var(--space-4);
   position: sticky;
   top: 0;
   height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6) var(--space-4) var(--space-5);
+  background: linear-gradient(180deg, #0B0E0B 0%, #080A08 100%);
+  border-right: 1px solid var(--qg-line-faint);
+  color: var(--qg-text);
+  overflow: hidden;
+  z-index: 10;
+}
+
+/* Restrained geometric lattice fading out of the sidebar's lower corner. */
+.sidebar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 46%;
+  background-image: var(--qg-geo-pattern);
+  background-size: 64px 64px;
+  opacity: 0.22;
+  -webkit-mask-image: radial-gradient(120% 100% at 0% 100%, #000 0%, transparent 70%);
+          mask-image: radial-gradient(120% 100% at 0% 100%, #000 0%, transparent 70%);
+  pointer-events: none;
 }
 
 .sidebar-brand {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-2) var(--space-2) var(--space-6);
+  padding: 0 var(--space-3);
 }
 
-.sidebar-brand-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
-  background: linear-gradient(160deg, var(--qg-gold-400), var(--qg-gold-600));
-  display: grid;
-  place-items: center;
-  font-family: var(--qg-font-serif);
-  font-weight: 700;
-  color: var(--qg-green-950);
-  font-size: 1.05rem;
+.sidebar-ornament {
+  position: relative;
+  height: 12px;
+  margin: var(--space-5) var(--space-5) var(--space-6);
 }
 
-.sidebar-brand-word {
-  font-family: var(--qg-font-serif);
-  font-size: 1.25rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--qg-text-onDark);
+.sidebar-ornament::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--qg-gold) 30%, var(--qg-gold) 70%, transparent);
+  opacity: 0.7;
 }
 
-.sidebar-brand-sub {
-  display: block;
-  font-family: var(--qg-font-sans);
-  font-size: 0.625rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--qg-text-onDark-faint);
-}
-
-/* ---------------------------------------------------------------------- */
-/* Language switch (EN | BM) — replaces the old Settings entry             */
-/* ---------------------------------------------------------------------- */
-
-.sidebar-lang-row {
-  padding: 0 var(--space-2) var(--space-5);
-}
-
-.lang-switch {
-  display: inline-flex;
-  align-items: stretch;
-  border-radius: var(--radius-pill);
-  border: var(--border-gold-subtle);
-  overflow: hidden;
-  flex-shrink: 0;
-}
-
-.lang-switch-btn {
-  padding: 7px 13px;
-  min-width: 36px;
-  background: transparent;
-  border: none;
-  font-family: var(--qg-font-sans);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: var(--qg-text-onDark-muted);
-  transition: background var(--duration-fast) var(--ease-standard),
-              color var(--duration-fast) var(--ease-standard);
-}
-
-.lang-switch-btn:hover:not(.is-active) {
-  color: var(--qg-text-onDark);
-  background: rgba(243, 236, 218, 0.06);
-}
-
-.lang-switch-btn.is-active {
-  background: rgba(212, 175, 106, 0.16);
-  color: var(--qg-gold-400);
-}
-
-.lang-switch-sep {
-  width: 1px;
-  background: rgba(212, 175, 106, 0.3);
-}
-
-.lang-switch-mobile {
-  margin-left: auto;
+.sidebar-ornament-diamond {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--qg-gold);
+  background: var(--qg-bg);
+  transform: translate(-50%, -50%) rotate(45deg);
 }
 
 .sidebar-nav {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  flex: 1;
+  gap: 6px;
 }
 
 .sidebar-link {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
-  padding: 11px var(--space-3);
-  border-radius: var(--radius-sm);
-  font-size: 0.9375rem;
-  font-weight: 500;
-  color: var(--qg-text-onDark-muted);
+  gap: 14px;
+  padding: 12px 16px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-family: var(--qg-font-serif);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--qg-text);
   transition: background var(--duration-fast) var(--ease-standard),
+              border-color var(--duration-fast) var(--ease-standard),
               color var(--duration-fast) var(--ease-standard);
 }
 
 .sidebar-link-icon {
-  width: 18px;
-  height: 18px;
+  width: 22px;
+  height: 22px;
   flex-shrink: 0;
-  opacity: 0.85;
+  color: var(--qg-text-2);
 }
 
 .sidebar-link:hover {
-  background: rgba(243, 236, 218, 0.06);
-  color: var(--qg-text-onDark);
+  background: rgba(216, 175, 78, 0.05);
+  border-color: var(--qg-line-faint);
 }
 
 .sidebar-link.is-active {
-  background: rgba(212, 175, 106, 0.12);
-  color: var(--qg-gold-400);
-  box-shadow: inset 3px 0 0 var(--qg-gold-500);
+  background: linear-gradient(90deg, rgba(216, 175, 78, 0.16), rgba(216, 175, 78, 0.04));
+  border-color: var(--qg-line-strong);
+  color: var(--qg-text);
 }
 
+.sidebar-link.is-active .sidebar-link-icon {
+  color: var(--qg-gold);
+}
 
 /* ---------------------------------------------------------------------- */
-/* Mobile top bar / bottom nav                                            */
+/* Top header + EN | BM switch                                            */
 /* ---------------------------------------------------------------------- */
 
-.mobile-topbar {
-  display: none;
+.app-header {
+  position: relative;
+  display: flex;
   align-items: center;
-  gap: var(--space-2);
-  height: var(--mobile-topbar-height);
-  padding: 0 var(--space-4);
-  background: var(--qg-green-900);
-  color: var(--qg-text-onDark);
-  position: sticky;
-  top: 0;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  height: var(--header-height);
+  padding: 0 var(--space-6);
+  background: var(--qg-bg);
   z-index: 20;
 }
 
-.mobile-topbar .sidebar-brand-mark {
-  width: 26px;
-  height: 26px;
-  font-size: 0.85rem;
-  border-radius: 8px;
+.app-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(216, 175, 78, 0.55), rgba(216, 175, 78, 0.25) 45%, rgba(216, 175, 78, 0.08));
 }
 
-.mobile-topbar-word {
-  font-family: var(--qg-font-serif);
-  font-size: 1.0625rem;
-  font-weight: 600;
+/* Brand inside the header is for mobile only (the sidebar carries it on desktop). */
+.app-header-brand {
+  display: none;
+  margin-right: auto;
 }
+
+.lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--qg-line);
+  background: rgba(245, 240, 228, 0.02);
+  flex-shrink: 0;
+}
+
+.lang-switch-btn {
+  min-width: 56px;
+  padding: 7px 16px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-family: var(--qg-font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--qg-text-2);
+  transition: background var(--duration-fast) var(--ease-standard),
+              color var(--duration-fast) var(--ease-standard),
+              border-color var(--duration-fast) var(--ease-standard);
+}
+
+.lang-switch-btn:hover:not(.is-active) {
+  color: var(--qg-text);
+}
+
+.lang-switch-btn.is-active {
+  background: linear-gradient(180deg, rgba(216, 175, 78, 0.24), rgba(216, 175, 78, 0.1));
+  border-color: var(--qg-gold);
+  color: var(--qg-gold-bright);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Mobile bottom nav                                                      */
+/* ---------------------------------------------------------------------- */
 
 .mobile-bottomnav {
   display: none;
@@ -189,43 +262,60 @@
   bottom: 0;
   left: 0;
   right: 0;
-  /* Total on-screen footprint = the design height plus whatever the
-     device's home-indicator / gesture-bar safe area adds below it.
-     box-sizing: border-box (base.css) means padding-bottom is carried
-     inside this height, so .mobile-bottomnav-inner's own fixed
-     height (--mobile-bottomnav-height) still fits exactly above the
-     reserved safe-area strip, instead of overflowing past bottom:0. */
+  /* Design height plus the device's home-indicator / gesture-bar safe
+     area; padding-bottom carries the safe-area strip inside that height
+     (box-sizing: border-box), so the inner row always fits above it. */
   height: calc(var(--mobile-bottomnav-height) + env(safe-area-inset-bottom));
-  background: var(--qg-green-900);
-  border-top: 1px solid rgba(212, 175, 106, 0.15);
+  padding: 0 var(--space-2) env(safe-area-inset-bottom);
+  background: linear-gradient(180deg, #0B0E0B, #060806);
+  border-top: 1px solid var(--qg-line);
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -12px 32px rgba(0, 0, 0, 0.55);
   z-index: 30;
-  padding-bottom: env(safe-area-inset-bottom);
 }
 
 .mobile-bottomnav-inner {
   display: flex;
+  align-items: center;
+  gap: 4px;
   height: var(--mobile-bottomnav-height);
 }
 
 .mobile-nav-link {
   flex: 1;
+  min-width: 0;
+  height: 54px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 4px;
+  border: 1px solid transparent;
+  border-radius: 12px;
   font-size: 0.6875rem;
-  font-weight: 600;
-  color: var(--qg-text-onDark-faint);
+  font-weight: 500;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: rgba(245, 240, 228, 0.86);
 }
 
 .mobile-nav-link-icon {
-  width: 20px;
-  height: 20px;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
 }
 
 .mobile-nav-link.is-active {
-  color: var(--qg-gold-400);
+  color: var(--qg-gold-bright);
+  border-color: var(--qg-line-strong);
+  background: linear-gradient(180deg, rgba(216, 175, 78, 0.22), rgba(216, 175, 78, 0.08));
+}
+
+.mobile-nav-link.is-active .mobile-nav-link-icon {
+  color: var(--qg-gold);
 }
 
 /* ---------------------------------------------------------------------- */
@@ -233,14 +323,15 @@
 /* ---------------------------------------------------------------------- */
 
 .main-content {
-  background: var(--qg-ivory);
+  flex: 1;
   min-width: 0;
+  background: var(--qg-bg);
 }
 
 .content-inner {
   max-width: var(--content-max-width);
   margin: 0 auto;
-  padding: var(--space-7) var(--space-5) var(--space-9);
+  padding: var(--space-5) var(--space-6) var(--space-9);
 }
 
 .page-header {
@@ -257,65 +348,170 @@
 }
 
 /* ---------------------------------------------------------------------- */
+/* Section header (Home: Learning Path / Qur'an Connection)               */
+/* ---------------------------------------------------------------------- */
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(1.75rem, 1.5rem + 0.6vw, 2.125rem);
+  font-weight: 600;
+}
+
+.section-title-icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  color: var(--qg-gold);
+}
+
+.section-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--qg-gold);
+  white-space: nowrap;
+}
+
+.section-link:hover {
+  color: var(--qg-gold-bright);
+}
+
+.qg-icon-arrow {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+/* ---------------------------------------------------------------------- */
 /* Home: hero                                                             */
 /* ---------------------------------------------------------------------- */
 
 .hero {
-  padding: var(--space-6) 0 var(--space-7);
-  border-bottom: var(--border-cream-subtle);
-  margin-bottom: var(--space-6);
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 330px;
+  padding: var(--space-4) 0 var(--space-6);
+  margin-bottom: var(--space-5);
 }
 
-/* Beta status pill — deliberately quiet: small, muted-gold outline, well
-   below the eyebrow/heading/desc in visual weight so it never competes
-   with them. Wraps naturally on narrow screens (inline-flex + flex-wrap). */
+.hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 660px;
+}
+
+/* Image slot. Bleeds to the content edge and up under the header line,
+   fading into the black background on its left and bottom edges. */
+.hero-media {
+  position: absolute;
+  top: calc(-1 * var(--space-5));
+  right: calc(-1 * var(--space-6));
+  bottom: calc(-1 * var(--space-4));
+  width: 46%;
+  background-image: var(--qg-hero-image, none);
+  background-size: cover;
+  /* Keep the arch and the dome framed inside it in view. */
+  background-position: 72% 30%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%), linear-gradient(0deg, transparent 0%, #000 26%);
+          mask-image: linear-gradient(90deg, transparent 0%, #000 38%), linear-gradient(0deg, transparent 0%, #000 26%);
+  -webkit-mask-composite: source-in;
+          mask-composite: intersect;
+  pointer-events: none;
+}
+
+.hero-media-art {
+  position: absolute;
+  inset: 0;
+  opacity: var(--qg-hero-art-opacity, 1);
+}
+
+/* Subtle dark overlay: tones the warm photograph down into the black page
+   and darkens its left edge further, behind where the hero copy runs. */
+.hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(8, 10, 8, 0.75) 0%, rgba(8, 10, 8, 0.25) 45%, rgba(8, 10, 8, 0.1) 100%),
+    linear-gradient(0deg, rgba(8, 10, 8, 0.6) 0%, rgba(8, 10, 8, 0) 40%);
+}
+
+.hero-media-art svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Beta status pill */
 .beta-badge {
   display: inline-flex;
   align-items: center;
   flex-wrap: wrap;
   row-gap: 2px;
-  column-gap: 7px;
-  padding: 4px 12px;
+  column-gap: 10px;
+  padding: 7px 18px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(184, 146, 63, 0.35);
-  background: rgba(184, 146, 63, 0.06);
-  margin-bottom: var(--space-4);
+  border: 1px solid var(--qg-line-strong);
+  background: rgba(216, 175, 78, 0.05);
+  margin-bottom: var(--space-5);
   font-family: var(--qg-font-sans);
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
   line-height: 1.3;
 }
 
 .beta-badge-label {
   font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--qg-gold-700);
+  letter-spacing: 0.1em;
+  color: var(--qg-gold);
 }
 
 .beta-badge-sep {
-  color: rgba(184, 146, 63, 0.45);
+  color: var(--qg-gold);
 }
 
 .beta-badge-status {
   font-weight: 500;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text);
 }
 
 .hero-eyebrow {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
   margin-bottom: var(--space-3);
+  font-size: 0.875rem;
+  letter-spacing: 0.2em;
+}
+
+.hero-eyebrow::after {
+  content: "";
+  flex: 0 0 120px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--qg-gold), transparent);
 }
 
 .hero-heading {
   font-family: var(--qg-font-serif);
-  font-size: clamp(2rem, 1.65rem + 1.6vw, 2.75rem);
-  line-height: 1.15;
-  max-width: 20ch;
-  margin-bottom: var(--space-3);
+  font-size: clamp(2.5rem, 1.7rem + 2.1vw, 3.75rem);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: 0.005em;
+  max-width: 10.6em; /* breaks as "Understand the Structure / of Arabic Sentences." */
+  margin-bottom: var(--space-4);
+  color: var(--qg-text);
 }
 
 .hero-desc {
-  max-width: 58ch;
-  font-size: 1.0625rem;
+  max-width: 56ch;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: rgba(245, 240, 228, 0.88);
+  margin: 0;
 }
 
 /* ---------------------------------------------------------------------- */
@@ -323,49 +519,113 @@
 /* ---------------------------------------------------------------------- */
 
 .continue-card {
+  position: relative;
+  padding: 28px 36px 32px;
+  margin-bottom: var(--space-7);
+  background:
+    radial-gradient(120% 160% at 100% 0%, rgba(9, 45, 32, 0.95) 0%, rgba(9, 45, 32, 0) 60%),
+    linear-gradient(100deg, #070D09 0%, #0A1A12 100%);
+  border: 1px solid rgba(216, 175, 78, 0.6);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 0 0 1px rgba(216, 175, 78, 0.08), 0 18px 48px rgba(0, 0, 0, 0.5);
+  color: var(--qg-text);
+  overflow: hidden;
+}
+
+/* Geometric ornament, top-right corner only */
+.continue-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 260px;
+  height: 180px;
+  background-image: var(--qg-geo-pattern);
+  background-size: 60px 60px;
+  background-position: right top;
+  opacity: 0.32;
+  -webkit-mask-image: radial-gradient(100% 100% at 100% 0%, #000 0%, transparent 75%);
+          mask-image: radial-gradient(100% 100% at 100% 0%, #000 0%, transparent 75%);
+  pointer-events: none;
+}
+
+.continue-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.continue-card-eyebrow {
+  display: block;
+  margin-bottom: var(--space-4);
+  font-size: 0.875rem;
+  letter-spacing: 0.24em;
+  color: var(--qg-gold);
+}
+
+.continue-card-body {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(240px, 340px);
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.continue-card.is-complete .continue-card-body {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.continue-card-lead {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-5);
-  padding: var(--space-5) var(--space-6);
-  background: linear-gradient(120deg, var(--qg-green-900), var(--qg-green-800));
-  border-radius: var(--radius-lg);
-  border: var(--border-gold-subtle);
-  color: var(--qg-text-onDark);
-  margin-bottom: var(--space-8);
+  gap: var(--space-6);
+  align-self: stretch;
 }
 
-.continue-card-info .eyebrow {
-  color: var(--qg-gold-400);
+.continue-card-medallion {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  display: grid;
+  place-items: center;
+  color: var(--qg-gold);
+  flex-shrink: 0;
 }
 
-.continue-card-headline {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: var(--space-3);
-  margin-top: var(--space-2);
+.continue-card-medallion-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 
 .continue-card-number {
+  position: relative;
   font-family: var(--qg-font-serif);
-  font-size: 1.75rem;
+  font-size: 2.5rem;
   font-weight: 700;
-  color: var(--qg-text-onDark);
-  flex-shrink: 0;
+  line-height: 1;
+  color: var(--qg-text);
 }
 
 .continue-card-divider {
   width: 1px;
   align-self: stretch;
-  background: rgba(212, 175, 106, 0.3);
+  min-height: 96px;
+  background: linear-gradient(180deg, transparent, var(--qg-gold) 20%, var(--qg-gold) 80%, transparent);
+  opacity: 0.8;
+}
+
+.continue-card-info {
+  min-width: 0;
 }
 
 .continue-card-lesson-ar {
   font-family: var(--qg-font-arabic);
   direction: rtl;
-  font-size: 2rem;
-  margin: 0;
+  text-align: left;
+  font-size: 2.375rem;
+  line-height: 1.5;
+  color: var(--qg-text);
+  margin: 0 0 2px;
 }
 
 .continue-card-partlabel {
@@ -373,36 +633,72 @@
   font-family: var(--qg-font-sans);
   font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--qg-text-onDark-faint);
-  margin: var(--space-2) 0 var(--space-3);
+  color: var(--qg-text-2);
+  margin-bottom: var(--space-2);
+}
+
+.continue-card-title {
+  font-family: var(--qg-font-serif);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--qg-text);
+  margin: 0 0 6px;
 }
 
 .continue-card-desc {
-  color: var(--qg-text-onDark-muted);
-  max-width: 44ch;
-  margin-bottom: var(--space-4);
-}
-
-.continue-card-progress {
-  max-width: 260px;
-  margin-bottom: var(--space-4);
+  color: rgba(245, 240, 228, 0.82);
+  max-width: 52ch;
+  margin: 0;
 }
 
 .continue-card-side {
-  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.continue-card-progress-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: 0.9375rem;
+  color: var(--qg-text);
+}
+
+.continue-card-progress-pct {
+  font-weight: 600;
+}
+
+.continue-card-side .qg-progress-track {
+  flex: none;
+  height: 8px;
+}
+
+.continue-card-btn {
+  margin-top: var(--space-4);
+  width: 100%;
+  min-height: 52px;
+  font-size: 1.0625rem;
 }
 
 /* ---------------------------------------------------------------------- */
-/* Card grid                                                              */
+/* Card grid (Home curriculum preview)                                    */
 /* ---------------------------------------------------------------------- */
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-4);
   margin-bottom: var(--space-8);
+}
+
+.card-grid-preview {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
 }
 
 /* ---------------------------------------------------------------------- */
@@ -413,21 +709,19 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
-  padding-left: var(--space-7);
+  gap: var(--space-4);
+  padding-left: var(--space-8);
+  max-width: 960px;
 }
 
 .journey::before {
   content: "";
   position: absolute;
-  left: 23px;
-  top: 12px;
-  bottom: 12px;
-  width: 2px;
-  background: linear-gradient(180deg,
-    rgba(212,175,106,0.55) 0%,
-    rgba(212,175,106,0.2) 60%,
-    rgba(212,175,106,0.08) 100%);
+  left: 21px;
+  top: 24px;
+  bottom: 24px;
+  width: 1px;
+  background: linear-gradient(180deg, rgba(216, 175, 78, 0.7) 0%, rgba(216, 175, 78, 0.25) 60%, rgba(216, 175, 78, 0.08) 100%);
 }
 
 .journey-item {
@@ -436,69 +730,84 @@
 
 .journey-node {
   position: absolute;
-  left: calc(-1 * var(--space-7));
+  left: calc(-1 * var(--space-8));
   top: var(--space-5);
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--qg-ivory);
-  border: var(--border-gold-strong);
+  width: 44px;
+  height: 44px;
   display: grid;
   place-items: center;
+  background: var(--qg-bg);
+  border: 1px solid var(--qg-line-strong);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--qg-bg);
   font-family: var(--qg-font-serif);
   font-weight: 700;
-  font-size: 0.8125rem;
-  color: var(--qg-gold-700);
+  font-size: 1.125rem;
+  color: var(--qg-gold);
   z-index: 1;
 }
 
 .journey-item.is-completed .journey-node {
-  background: var(--qg-state-completed);
+  background: rgba(141, 179, 138, 0.16);
   border-color: var(--qg-state-completed);
-  color: var(--qg-ivory);
-}
-
-.journey-item.is-locked .journey-node {
-  background: var(--qg-cream);
-  border: 1px solid rgba(43,43,38,0.15);
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-state-completed);
 }
 
 .journey-card {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-4);
-  padding: var(--space-5);
-  background: var(--qg-ivory);
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-5);
+  background: linear-gradient(100deg, #0B110D, #0D1812);
+  border: 1px solid var(--qg-line-faint);
   border-radius: var(--radius-lg);
-  border: var(--border-cream-subtle);
-  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: border-color var(--duration-standard) var(--ease-standard);
 }
 
-.journey-item.is-active .journey-card {
-  border: var(--border-gold-strong);
-  box-shadow: var(--shadow-gold-glow);
+.journey-card:hover {
+  border-color: var(--qg-line);
 }
 
-.journey-item.is-locked .journey-card {
-  opacity: 0.6;
+.journey-item.is-completed .journey-card {
+  border-color: rgba(141, 179, 138, 0.35);
 }
 
 .journey-card-main {
   display: flex;
   align-items: center;
   gap: var(--space-4);
+  min-width: 0;
+}
+
+.journey-card-titles {
+  min-width: 0;
+}
+
+.journey-card-titles .curriculum-card-title-en {
+  font-family: var(--qg-font-serif);
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--qg-text);
 }
 
 .journey-card-titles .curriculum-card-title-ar {
-  font-size: 1.5rem;
+  display: block;
+  text-align: left;
+  font-size: 1.625rem;
+  line-height: 1.7;
+  color: var(--qg-gold);
 }
 
 .journey-card-desc {
-  font-size: 0.875rem;
-  margin: 4px 0 0;
-  max-width: 42ch;
+  font-size: 0.9375rem;
+  margin: 2px 0 0;
+  max-width: 58ch;
+  color: var(--qg-text-2);
 }
 
 .journey-card-meta {
@@ -510,8 +819,21 @@
 
 .journey-card-lessoncount {
   font-size: 0.75rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   white-space: nowrap;
+}
+
+.journey-card-titleline {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.journey-card-progressline {
+  font-size: 0.8125rem;
+  color: var(--qg-text-3);
+  margin: var(--space-2) 0 0;
 }
 
 /* ---------------------------------------------------------------------- */
@@ -522,14 +844,14 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   margin-bottom: var(--space-5);
 }
 
 .back-link:hover {
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
 }
 
 /* ---------------------------------------------------------------------- */
@@ -539,7 +861,7 @@
 .overall-progress-line {
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--qg-text-onLight);
+  color: var(--qg-text);
   margin-top: var(--space-2);
 }
 
@@ -548,7 +870,7 @@
   font-size: 0.75rem;
   font-weight: 400;
   font-style: italic;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-3);
   margin-top: 2px;
 }
 
@@ -558,53 +880,42 @@
 
 .curriculum-map {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: 2px;
-  padding: var(--space-6) var(--space-4);
+  gap: 6px 10px;
+  padding: var(--space-5) var(--space-4);
   margin-bottom: var(--space-7);
-  border-top: var(--border-cream-subtle);
-  border-bottom: var(--border-cream-subtle);
+  border-top: 1px solid var(--qg-line-faint);
+  border-bottom: 1px solid var(--qg-line-faint);
+  max-width: 960px;
 }
 
 .curriculum-map-item {
   font-family: var(--qg-font-sans);
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
 }
 
 .curriculum-map-item.is-active {
-  color: var(--qg-green-900);
+  color: var(--qg-text);
 }
 
 .curriculum-map-item.is-completed {
   color: var(--qg-state-completed);
 }
 
+/* The data supplies a ↓ separator; in this horizontal flow it reads as a
+   small gold mark between items instead. */
 .curriculum-map-sep {
-  color: var(--qg-gold-400);
+  color: var(--qg-gold-2);
   font-size: 0.75rem;
-  line-height: 1.6;
-}
-
-/* ---------------------------------------------------------------------- */
-/* Journey card refinements (Learning Path rows)                          */
-/* ---------------------------------------------------------------------- */
-
-.journey-card-titleline {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  flex-wrap: wrap;
-}
-
-.journey-card-progressline {
-  font-size: 0.75rem;
-  color: var(--qg-text-onLight-muted);
-  margin: var(--space-2) 0 0;
+  line-height: 1;
+  display: inline-block;
+  transform: rotate(-90deg);
 }
 
 /* ---------------------------------------------------------------------- */
@@ -614,7 +925,7 @@
 .part-header-titles {
   display: flex;
   align-items: baseline;
-  gap: var(--space-3);
+  gap: var(--space-4);
   flex-wrap: wrap;
 }
 
@@ -623,30 +934,29 @@
 }
 
 .part-header-ar {
-  font-size: 1.75rem;
-  color: var(--qg-gold-700);
+  font-size: 2rem;
+  color: var(--qg-gold);
 }
 
 .lesson-list {
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
+  max-width: 960px;
 }
 
 .lesson-row {
   display: block;
   padding: var(--space-4) var(--space-5);
-  background: var(--qg-ivory);
-  border: var(--border-cream-subtle);
+  background: linear-gradient(100deg, #0B110D, #0D1812);
+  border: 1px solid var(--qg-line-faint);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
-  transition: box-shadow var(--duration-standard) var(--ease-standard),
-              border-color var(--duration-standard) var(--ease-standard);
+  transition: border-color var(--duration-standard) var(--ease-standard),
+              background var(--duration-standard) var(--ease-standard);
 }
 
 a.lesson-row:hover {
-  box-shadow: var(--shadow-md);
-  border-color: rgba(212, 175, 106, 0.4);
+  border-color: var(--qg-line-strong);
 }
 
 .lesson-row.is-locked {
@@ -655,50 +965,55 @@ a.lesson-row:hover {
 }
 
 .lesson-row.is-completed {
-  border-color: rgba(127, 163, 122, 0.35);
+  border-color: rgba(141, 179, 138, 0.35);
 }
 
 .lesson-row-top {
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .lesson-row-number {
   font-family: var(--qg-font-serif);
-  font-weight: 600;
-  color: var(--qg-gold-700);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--qg-gold);
   flex-shrink: 0;
+  min-width: 1.6em;
 }
 
 .lesson-row-titles {
   display: flex;
   align-items: baseline;
-  gap: var(--space-2);
+  gap: var(--space-3);
   flex-wrap: wrap;
   flex: 1;
   min-width: 0;
 }
 
 .lesson-row-title-en {
+  font-family: var(--qg-font-serif);
   font-weight: 600;
-  font-size: 0.9375rem;
+  font-size: 1.1875rem;
+  color: var(--qg-text);
 }
 
 .lesson-row-title-ar {
-  font-size: 1.125rem;
-  color: var(--qg-text-onLight-muted);
+  font-size: 1.25rem;
+  color: var(--qg-gold);
 }
 
 .lesson-row-desc {
   font-size: 0.875rem;
   margin: 0 0 4px;
+  color: var(--qg-text-2);
 }
 
 .lesson-row-duration {
   font-size: 0.75rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-3);
 }
 
 /* ---------------------------------------------------------------------- */
@@ -711,7 +1026,7 @@ a.lesson-row:hover {
 
 .lesson-preview-ar {
   font-size: 1.75rem;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   margin: 4px 0 2px;
 }
 
@@ -725,7 +1040,7 @@ a.lesson-row:hover {
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--qg-gold-700);
+  color: var(--qg-gold);
   margin-bottom: 6px;
 }
 
@@ -734,14 +1049,14 @@ a.lesson-row:hover {
 }
 
 .lesson-preview-block .placeholder-text {
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   font-style: italic;
 }
 
 .lesson-preview > .lesson-preview-block {
   padding-bottom: var(--space-5);
   margin-bottom: var(--space-5);
-  border-bottom: var(--border-cream-subtle);
+  border-bottom: var(--border-subtle);
 }
 
 .lesson-preview-grid {
@@ -761,7 +1076,7 @@ a.lesson-row:hover {
 
 .lesson-preview-demo-note {
   font-size: 0.8125rem;
-  color: var(--qg-text-onLight-muted);
+  color: var(--qg-text-2);
   max-width: 56ch;
 }
 
@@ -769,11 +1084,79 @@ a.lesson-row:hover {
 /* Responsive                                                             */
 /* ---------------------------------------------------------------------- */
 
-@media (max-width: 1024px) {
-  .card-grid {
-    grid-template-columns: repeat(2, 1fr);
+/* Wide screens: the content column stops short of the window edge, so the
+   photograph also fades out on its right instead of ending in a hard line. */
+@media (min-width: 1500px) {
+  .hero-media {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%, #000 86%, transparent 100%), linear-gradient(0deg, transparent 0%, #000 26%);
+            mask-image: linear-gradient(90deg, transparent 0%, #000 38%, #000 86%, transparent 100%), linear-gradient(0deg, transparent 0%, #000 26%);
   }
 }
+
+/* Narrow desktop / landscape tablet: the three-column Continue card
+   drops its progress column underneath, and the preview grid halves. */
+@media (max-width: 1180px) {
+  .continue-card-body {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .continue-card-side {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--space-6);
+    row-gap: var(--space-2);
+  }
+
+  .continue-card-side .continue-card-progress-head { grid-column: 1; grid-row: 1; }
+  .continue-card-side .qg-progress-track { grid-column: 1; grid-row: 2; }
+  .continue-card-btn {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin-top: 0;
+    width: auto;
+    min-width: 240px;
+  }
+
+  .card-grid-preview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Keep the image slot clear of the hero copy at mid widths. */
+  .hero-media {
+    width: 34%;
+  }
+
+  .hero-text {
+    max-width: 68%;
+  }
+
+  .hero-heading {
+    font-size: 2.625rem;
+  }
+
+  .hero-eyebrow {
+    letter-spacing: 0.14em;
+    font-size: 0.8125rem;
+  }
+
+  .hero-eyebrow::after {
+    flex: 0 1 80px;
+    min-width: 20px;
+  }
+}
+
+/* ---------------------------------------------------------------------- */
+/* Mobile (≤ 860px): no sidebar — brand moves into the header, bottom nav  */
+/* appears, and Home components switch to their stacked mobile forms.     */
+/* ---------------------------------------------------------------------- */
 
 @media (max-width: 860px) {
   .app-shell {
@@ -784,58 +1167,239 @@ a.lesson-row:hover {
     display: none;
   }
 
-  .mobile-topbar {
-    display: flex;
-  }
-
   .mobile-bottomnav {
     display: block;
   }
 
+  .app-header {
+    position: sticky;
+    top: 0;
+    justify-content: space-between;
+    height: calc(var(--mobile-topbar-height) + env(safe-area-inset-top));
+    padding: env(safe-area-inset-top) calc(var(--space-4) + env(safe-area-inset-right)) 0 calc(var(--space-4) + env(safe-area-inset-left));
+    background: rgba(8, 10, 8, 0.94);
+    -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+  }
+
+  .app-header-brand {
+    display: flex;
+    gap: 12px;
+  }
+
+  .app-header-brand .sidebar-brand-mark {
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+    border-radius: 9px;
+  }
+
+  .app-header-brand .sidebar-brand-word {
+    font-size: 1.5rem;
+  }
+
+  .app-header-brand .sidebar-brand-sub {
+    margin-top: 4px;
+    font-size: 0.625rem;
+    letter-spacing: 0.3em;
+  }
+
+  .lang-switch-btn {
+    min-width: 50px;
+    padding: 6px 12px;
+    font-size: 0.8125rem;
+  }
+
   .main-content {
-    /* Must match .mobile-bottomnav's true rendered footprint (design
-       height + safe-area-inset-bottom), not just the design height,
-       or the last bit of scrollable content sits exactly where the
-       safe-area strip pushes the nav down on notched/gesture-bar
-       devices. */
-    padding-bottom: calc(var(--mobile-bottomnav-height) + env(safe-area-inset-bottom));
+    /* Clears the bottom nav's true footprint (design height + safe area)
+       plus breathing room, so the last button never sits under the nav. */
+    padding-bottom: calc(var(--mobile-bottomnav-height) + env(safe-area-inset-bottom) + var(--space-4));
   }
 
   .content-inner {
-    padding: var(--space-5) var(--space-4) var(--space-8);
+    padding: var(--space-4) calc(var(--space-4) + env(safe-area-inset-right)) var(--space-7) calc(var(--space-4) + env(safe-area-inset-left));
   }
 
+  /* Hero */
+  .hero {
+    min-height: 0;
+    padding: var(--space-2) 0 var(--space-5);
+    margin-bottom: var(--space-4);
+  }
+
+  .hero-media {
+    top: calc(-1 * var(--space-4));
+    right: calc(-1 * var(--space-4));
+    bottom: 0;
+    width: 58%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%), linear-gradient(0deg, transparent 0%, #000 35%);
+            mask-image: linear-gradient(90deg, transparent 0%, #000 45%), linear-gradient(0deg, transparent 0%, #000 35%);
+    opacity: 0.6;
+    /* Narrow portrait slot: shift the crop right so the dome framed by the
+       arch stays in view. */
+    background-position: 84% 30%;
+  }
+
+  /* Undo the mid-width (≤1024px) narrowing — on phones the copy runs the
+     full width and the faded image sits behind it. */
+  .hero-text {
+    max-width: none;
+  }
+
+  .beta-badge {
+    padding: 6px 14px;
+    font-size: 0.75rem;
+    margin-bottom: var(--space-4);
+  }
+
+  .hero-eyebrow {
+    font-size: 0.6875rem;
+    letter-spacing: 0.1em;
+    gap: var(--space-3);
+  }
+
+  .hero-eyebrow::after {
+    flex: 0 1 48px;
+    min-width: 16px;
+  }
+
+  .hero-heading {
+    font-size: clamp(2rem, 1.2rem + 3.6vw, 2.5rem);
+    line-height: 1.08;
+    max-width: 13em;
+    /* The headline's end crosses the faded photograph on phones. */
+    text-shadow: 0 2px 16px rgba(8, 10, 8, 0.85);
+  }
+
+  .hero-desc {
+    text-shadow: 0 1px 12px rgba(8, 10, 8, 0.85);
+  }
+
+  .hero-desc {
+    font-size: 1rem;
+    max-width: 40ch;
+  }
+
+  /* Continue card → vertical */
   .continue-card {
-    flex-direction: column;
-    align-items: flex-start;
+    padding: var(--space-5) var(--space-5) var(--space-5);
+    margin-bottom: var(--space-6);
+  }
+
+  .continue-card::after {
+    width: 180px;
+    height: 140px;
+  }
+
+  .continue-card-eyebrow {
+    font-size: 0.8125rem;
+    letter-spacing: 0.2em;
+    margin-bottom: var(--space-3);
+  }
+
+  .continue-card-body {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-4) var(--space-4);
+  }
+
+  .continue-card-lead {
+    gap: var(--space-4);
+    align-self: start;
+    padding-top: 6px;
+  }
+
+  .continue-card-medallion {
+    width: 76px;
+    height: 76px;
+  }
+
+  .continue-card-number {
+    font-size: 1.875rem;
+  }
+
+  .continue-card-divider {
+    min-height: 72px;
+  }
+
+  .continue-card-lesson-ar {
+    font-size: 1.875rem;
+    line-height: 1.45;
+  }
+
+  .continue-card-partlabel {
+    font-size: 0.6875rem;
+    letter-spacing: 0.14em;
+  }
+
+  .continue-card-title {
+    font-size: 1.375rem;
+  }
+
+  .continue-card-desc {
+    font-size: 0.9375rem;
   }
 
   .continue-card-side {
-    width: 100%;
-  }
-  .continue-card-side .btn {
-    width: 100%;
-  }
-
-  .card-grid {
-    grid-template-columns: 1fr;
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2);
   }
 
+  .continue-card-btn {
+    width: 100%;
+    min-width: 0;
+    margin-top: var(--space-3);
+    min-height: 50px;
+  }
+
+  /* Curriculum preview → compact vertical list */
+  .card-grid,
+  .card-grid-preview {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  .section-title {
+    font-size: 1.625rem;
+  }
+
+  .section-title-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .section-link {
+    font-size: 0.875rem;
+  }
+
+  .section-header {
+    flex-wrap: wrap;
+  }
+
+  /* Learning Path journey */
   .journey {
-    padding-left: var(--space-6);
+    padding-left: var(--space-7);
+  }
+
+  .journey::before {
+    left: 17px;
   }
 
   .journey-node {
-    left: calc(-1 * var(--space-6));
-    width: 26px;
-    height: 26px;
-    font-size: 0.75rem;
+    left: calc(-1 * var(--space-7));
+    width: 36px;
+    height: 36px;
+    font-size: 0.9375rem;
   }
 
   .journey-card {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
     gap: var(--space-3);
+    padding: var(--space-4);
   }
 
   .journey-card-meta {
@@ -843,8 +1407,8 @@ a.lesson-row:hover {
     justify-content: space-between;
   }
 
-  .hero-heading {
-    font-size: 1.75rem;
+  .journey-card-titles .curriculum-card-title-en {
+    font-size: 1.25rem;
   }
 
   .lesson-preview-grid {
@@ -858,12 +1422,30 @@ a.lesson-row:hover {
   }
 
   .curriculum-map {
-    align-items: flex-start;
-    padding: var(--space-5) 0;
+    justify-content: flex-start;
+    padding: var(--space-4) 0;
   }
 
+  /* Number | titles (stacked) on one grid row, status badge beneath the
+     titles, so long titles get the full width instead of wrapping beside
+     the badge. */
   .lesson-row-top {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    column-gap: var(--space-3);
+    row-gap: 4px;
+  }
+
+  .lesson-row-titles {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .lesson-row-top .qg-badge {
+    grid-column: 2;
+    justify-self: start;
   }
 }
 
@@ -873,16 +1455,34 @@ a.lesson-row:hover {
     line-height: 1.9;
   }
 
-  /* On the narrowest phones, a long Arabic lesson title beside the number
-     and divider can get tight — fall back to stacking them instead of
-     risking overflow or an awkward mid-word wrap next to the divider. */
-  .continue-card-headline {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 4px;
+  .app-header-brand .sidebar-brand-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 1.375rem;
   }
 
-  .continue-card-divider {
-    display: none;
+  .app-header-brand .sidebar-brand-word {
+    font-size: 1.375rem;
+  }
+
+  .continue-card {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .continue-card-medallion {
+    width: 64px;
+    height: 64px;
+  }
+
+  .continue-card-number {
+    font-size: 1.5rem;
+  }
+
+  .continue-card-lead {
+    gap: var(--space-3);
+  }
+
+  .continue-card-body {
+    column-gap: var(--space-3);
   }
 }

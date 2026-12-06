@@ -29,7 +29,7 @@ const QG_STATIC_ROUTES = {
     titleKey: "router.staticRouteTitles.progress", titleFallback: "Progress",
     render: () => renderComingSoonPage(
       qgT("router.comingSoonProgress.title", "Progress"),
-      qgT("router.comingSoonProgress.desc", "Track mastery across all nine parts of the curriculum.")
+      qgT("router.comingSoonProgress.desc", `Track mastery across all ${QG_CURRICULUM.parts.length} parts of the curriculum.`, { parts: QG_CURRICULUM.parts.length })
     )
   }
 };
@@ -44,6 +44,7 @@ function renderHomePage() {
   const currentLesson = qgGetCurrentLesson(completedSet, flat);
 
   let continueBlock;
+  let currentPartId = null;
   if (!currentLesson) {
     continueBlock = renderCompletedCard(flat.length);
   } else {
@@ -51,16 +52,23 @@ function renderHomePage() {
     const partProgress = qgGetPartProgressPercent(part, completedSet);
     const isFresh = completedSet.size === 0;
     continueBlock = renderContinueCard(currentLesson, part, partProgress, isFresh);
+    currentPartId = part.id;
   }
 
-  const partsGrid = QG_CURRICULUM.parts.map((part) => {
+  // Home shows a preview of the first four parts (the full ten-part
+  // curriculum lives on the Learning Path page, linked right beside it).
+  // The part holding the learner's next lesson gets the highlighted state.
+  const QG_HOME_PREVIEW_PARTS = 4;
+  const partsGrid = QG_CURRICULUM.parts.slice(0, QG_HOME_PREVIEW_PARTS).map((part) => {
     const status = qgGetPartStatus(part, completedSet, flat);
     const pct = qgGetPartProgressPercent(part, completedSet);
-    return renderCurriculumCard(part, status, pct);
+    return renderCurriculumCard(part, status, pct, part.id === currentPartId);
   }).join("");
 
   return `
     <section class="hero">
+      <div class="hero-media" aria-hidden="true"><div class="hero-media-art">${QG_HERO_ART_SVG}</div></div>
+      <div class="hero-text">
       <span class="beta-badge">
         <span class="beta-badge-label">${qgT("router.homePage.betaLabel", "BETA VERSION")}</span>
         <span class="beta-badge-sep" aria-hidden="true">&middot;</span>
@@ -69,23 +77,24 @@ function renderHomePage() {
       <span class="eyebrow hero-eyebrow">${qgT("router.homePage.heroTagline", "Arabic Grammar Through the Qur'an")}</span>
       <h1 class="hero-heading">${qgT("router.homePage.heroHeading", "Understand the Structure of Arabic Sentences.")}</h1>
       <p class="hero-desc">${qgT("router.homePage.heroDesc", "Learn how Arabic words work together to form sentences through real Qur'anic examples.")}</p>
+      </div>
     </section>
 
     ${continueBlock}
 
-    <section>
+    <section class="home-path">
       <div class="section-header">
-        <h2>${qgT("router.homePage.yourLearningPath", "Your Learning Path")}</h2>
-        <a href="#/learning-path" class="btn btn-tertiary">${qgT("router.homePage.viewFullPath", "View full path &rarr;")}</a>
+        <h2 class="section-title">${QG_ICON_BOOK}<span>${qgT("indexHtml.navLearningPath", "Learning Path")}</span></h2>
+        <a href="#/learning-path" class="section-link">${qgT("router.homePage.viewFullCurriculum", "View Full Curriculum")} ${QG_ICON_ARROW_RIGHT}</a>
       </div>
-      <div class="card-grid">
+      <div class="card-grid card-grid-preview">
         ${partsGrid}
       </div>
     </section>
 
-    <section>
+    <section class="home-quran">
       <div class="section-header">
-        <h2>${qgT("router.homePage.quranConnectionHeading", "Qur'an Connection")}</h2>
+        <h2 class="section-title">${qgT("router.homePage.quranConnectionHeading", "Qur'an Connection")}</h2>
       </div>
       ${renderQuranCard(qgGetHomeQuranExample())}
     </section>
@@ -118,7 +127,7 @@ function renderLearningPathPage() {
     <div class="page-header">
       <span class="eyebrow">${qgT("router.learningPathPage.eyebrowCurriculum", "Curriculum")}</span>
       <h1>${qgT("router.learningPathPage.heading", "Your Learning Path")}</h1>
-      <p>${qgT("router.learningPathPage.intro", "Nine parts, moving from the foundation of a sentence to the smallest particles that shape its meaning. Complete each part in order to unlock the next.")}</p>
+      <p>${qgT("router.learningPathPage.intro", `${QG_CURRICULUM.parts.length} parts and ${totalLessons} lessons, moving from the foundation of a sentence to the smallest particles that shape its meaning. Every lesson is open from the start — follow the path in order or go straight to any lesson. Your progress is saved as you complete each one.`, { parts: QG_CURRICULUM.parts.length, lessons: totalLessons })}</p>
       <p class="overall-progress-line">${progressLine} ${provisionalHtml}</p>
     </div>
 
@@ -232,7 +241,7 @@ function renderLessonPage(slug, lessonNumber) {
           : `<button class="btn btn-tertiary" data-action="mark-complete" data-lesson-id="${lesson.id}" data-part-slug="${part.slug}" data-lesson-number="${lesson.number}">${qgT("router.lessonPreview.markCompleteButton", "Mark lesson complete (demo)")}</button>`
         }
       </div>
-      <p class="lesson-preview-demo-note">${qgT("router.lessonPreview.demoNote", "The Start Lesson button is disabled on purpose — this screen only proves the navigation flow. \"Mark complete\" is a Phase 2 demo control standing in for real lesson completion, so you can see the sequential unlock behavior.")}</p>
+      <p class="lesson-preview-demo-note">${qgT("router.lessonPreview.demoNote", "The Start Lesson button is disabled on purpose — this screen only proves the navigation flow. \"Mark complete\" is a Phase 2 demo control standing in for real lesson completion, so you can see progress tracking update.")}</p>
     </div>
   `;
 }
