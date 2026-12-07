@@ -200,7 +200,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 17–18, Mutammimat al-Ajurrumiyyah",
-      "detail": "Kaedah teras (“أَحَدُهُمَا: الْفِعْلُ الْمَاضِي، وَبِنَاؤُهُ عَلَى الْفَتْحِ، إِلَّا إِذَا اتَّصَلَ بِهِ وَاوُ الْجَمَاعَةِ فَيُضَمُّ ... أَوِ اتَّصَلَ بِهِ ضَمِيرُ رَفْعٍ مُتَحَرِّكٌ فَيُسَكَّنُ”), pasangan ضَرَبَ/دَعَا ظاهر/مقدر, contoh ضَرَبُوا dan ضَرَبْتَ, serta sebab empat harakat berturut-turut bagi kekecualian ضم, semuanya daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 17, nota kaki 4–7). Contoh-contoh al-Quran (19:103:3, 5:117) adalah pilihan QURRA sendiri, disahkan secara bebas — contoh daripada teks asal di sini (ضَرَبَ، دَعَا، ضَرَبُوا، ضَرَبْتَ) bukan daripada al-Quran."
+      "detail": "Kaedah teras (“أَحَدُهُمَا: الْفِعْلُ الْمَاضِي، وَبِنَاؤُهُ عَلَى الْفَتْحِ، إِلَّا إِذَا اتَّصَلَ بِهِ وَاوُ الْجَمَاعَةِ فَيُضَمُّ ... أَوِ اتَّصَلَ بِهِ ضَمِيرُ رَفْعٍ مُتَحَرِّكٌ فَيُسَكَّنُ”), pasangan ضَرَبَ/دَعَا ظاهر/مقدر, contoh ضَرَبُوا dan ضَرَبْتَ, serta sebab empat harakat berturut-turut bagi kekecualian ضم, semuanya daripada Mutammimat al-Ajurrumiyyah sendiri (ms. 17, nota kaki 4–7). Contoh-contoh al-Quran (103:3, 5:117) adalah pilihan QURRA sendiri, disahkan secara bebas — contoh daripada teks asal di sini (ضَرَبَ، دَعَا، ضَرَبُوا، ضَرَبْتَ) bukan daripada al-Quran."
     },
     "intro": {
       "titleEn": "Bagaimana Fi'il Madi Dibina",
@@ -382,7 +382,7 @@
       "mengenal pasti حذف حرف العلة sebagai perubahan bagi أمر yang معتل, serta keadaan فتح tambahan yang ditandakan secara berasingan oleh Mutammimat al-Ajurrumiyyah"
     ],
     "concept": {
-      "definitionEn": "Fi'il amr: keadaan pembinaan asalnya ialah السكون — kecuali apabila dhamir dua orang, jamak lelaki, atau penyapa perempuan bersambung (ia berubah kepada دhذف النون), atau fi'il itu lemah (ia berubah kepada حذف حرف العلة).",
+      "definitionEn": "Fi'il amr: keadaan pembinaan asalnya ialah السكون — kecuali apabila dhamir dua orang, jamak lelaki, atau penyapa perempuan bersambung (ia berubah kepada حذف النون), atau fi'il itu lemah (ia berubah kepada حذف حرف العلة).",
       "lead": "الأمر mempunyai keadaan asalnya sendiri — السكون, bukan فتح — serta dua perubahannya sendiri. Satu berkaitan dengan dhamir mana yang bersambung; satu lagi berkaitan dengan huruf akar fi'il itu sendiri."
     },
     "definitionBreakdown": [
@@ -692,7 +692,7 @@
       {
         "id": "p5",
         "prompt": "يَضْرِبُ kekal معرب. Apakah yang diberitahu oleh ini tentang sambungannya?",
-        "explanation": "Betul — kekal معرب bermaksud tiada satu pun daripada dua syarat pembinaan itu terpakai. Itulah keseluruhan shrط yang dinyatakan oleh Mutammimat al-Ajurrumiyyah.",
+        "explanation": "Betul — kekal معرب bermaksud tiada satu pun daripada dua syarat pembinaan itu terpakai. Itulah keseluruhan syarat yang dinyatakan oleh Mutammimat al-Ajurrumiyyah.",
         "options": [
           {
             "id": "a"

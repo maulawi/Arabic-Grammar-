@@ -15,7 +15,7 @@
       "menyatakan model utama yang akan diulang sepanjang Bahagian ini: المضارع مرفوع أبدًا حتى يدخل عليه ناصب أو جازم"
     ],
     "concept": {
-      "definitionEn": "Anda sudah mengetahui perkara ini daripada Bahagian 2: الماضي dan الأمر sentiasa مبني; المضارع ialah satu-satunya jenis fi'il yang biasanya معرب. Kitab rujukan kini menambah kaedah utama bagi keseluruhan Bahagian ini: المضارع adalah مرفوع secara lalai, buat selama-lamanya — sehingga satu ناصب memasukinya dan menjadikannya منصوب, atau satu جازم memasukinya dan menjadikannya مجزوم.",
+      "definitionEn": "Anda sudah mengetahui perkara ini daripada Bahagian 2: الماضي dan الأمر sentiasa مبني; المضارع ialah satu-satunya jenis fi'il yang biasanya معرب. Mutammimat al-Ajurrumiyyah kini menambah kaedah utama bagi keseluruhan Bahagian ini: المضارع adalah مرفوع secara lalai, buat selama-lamanya — sehingga satu ناصب memasukinya dan menjadikannya منصوب, atau satu جازم memasukinya dan menjadikannya مجزوم.",
       "lead": "رفع bukanlah satu pilihan antara tiga. Ia adalah keadaan rehat (lalai). نصب dan جزم hanya berlaku kerana sesuatu — iaitu عامل — masuk dan mengubahnya."
     },
     "definitionBreakdown": [
@@ -667,7 +667,7 @@
     "objective": [
       "menamakan فعل الشرط dan جواب الشرط/الجزاء, dan menyatakan bahawa KEDUA-DUANYA adalah مجزومان",
       "mengenal pasti إنْ، ما، مَنْ, dan أينَ sebagai أدوات شرط جازمة, setiap satu dengan contoh al-Quran yang dipetik daripada kitab",
-      "membezakan إنْ الشرطية (pelajaran ini) daripada إنّ الناسخة (Bahagian 6) — ejaan yang sama dalam bahasa Inggeris, tetapi zarah yang sama sekali berbeza"
+      "membezakan إِنْ (“jika”, pelajaran ini) daripada إِنَّ (“sesungguhnya”, Bahagian 6): kedua-duanya kelihatan hampir sama, tetapi makna dan fungsi tatabahasanya berbeza"
     ],
     "concept": {
       "definitionEn": "Jenis kedua جازم ini tidak bertindak ke atas satu fi'il sahaja — ia menghubungkan dua: فعل الشرط (syarat) dan جواب الشرط / الجزاء (hasil). Kedua-dua fi'il adalah مجزومان, oleh أداة yang SAMA.",
@@ -676,7 +676,7 @@
     "definitionBreakdown": [
       {
         "glossEn": "إِن يَشَأْ يُذْهِبْكُمْ [النساء:133]",
-        "explanation": "يَشَأْ (فعل الشرط) ويُذْهِبْكُمْ (جواب الشرط/الجزاء) — كلاهما مجزوم بإنْ. Berhati-hati: إنْ ini (سكون, شرطية) adalah zarah yang sama sekali berbeza daripada إنّ (شدّة, daripada النواسخ Bahagian 6) — ejaan yang sama dalam bahasa Inggeris, tiada persamaan lain."
+        "explanation": "Dalam ayat ini, إِنْ menjadikan kedua-dua fi'il مجزوم: يَشَأْ ialah syaratnya (فعل الشرط), dan يُذْهِبْكُمْ ialah jawapannya (جواب الشرط). Jangan kelirukan إِنْ dengan إِنَّ. إِنْ bermaksud “jika”: ia ialah zarah syarat (حرف شرط) yang digunakan untuk menunjukkan sesuatu syarat. إِنَّ bermaksud “sesungguhnya”: ia digunakan untuk memberikan penegasan dan merupakan salah satu الحروف الناسخة. Kedua-duanya kelihatan hampir sama, tetapi mempunyai makna dan fungsi tatabahasa yang berbeza."
       },
       {
         "glossEn": "وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللَّهُ [البقرة:197]",
@@ -834,7 +834,7 @@
     "summary": [
       "أدوات الشرط الجازمة تجزم فعلين: فعل الشرط وجوابه/جزاءه — نوع مختلف تمامًا عن الجوازم لفعل واحد.",
       "أربع أدوات مُدرَّسة بمثال قرآني من كتابك: إنْ (النساء:133)، ما (البقرة:197)، مَنْ (النساء:123)، أينَ (النساء:78).",
-      "إنْ الشرطية ليست إنّ الناسخة — أداتان مختلفتان، رغم تشابه الاسم بالإنجليزية.",
+      "إِنْ الشرطية حرف شرط، وإِنَّ الناسخة حرف توكيد — متشابهتان في الرسم، مختلفتان في المعنى والعمل.",
       "11 أداة إجمالًا بحسب كتابك؛ 8 أسماء منها مؤكدة من الصفحات المتوفرة، والتاسعة موثّقة كفجوة لا كتخمين."
     ],
     "completion": {
@@ -915,7 +915,7 @@
       "translation": "mereka berdua sujud — مرفوع بثبوت النون",
       "explanation": "Tiada عامل yang masuk. النون ثابتة — ذلك وحده هو علامة الرفع هنا.",
       "contrast": {
-        "translation": "(supaya) kamu bersedih — منصوب بحذف النون",
+        "translation": "(supaya) kamu tidak bersedih — منصوب بحذف النون",
         "explanation": "كي دخلت كناصب (الحديد:23). نفس شكل الفعل (الأفعال الخمسة)، لكن الآن النون غابت — وذلك هو علامة النصب."
       }
     },

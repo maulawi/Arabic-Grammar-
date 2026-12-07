@@ -3,7 +3,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 20–21, Mutammimat al-Ajurrumiyyah",
-      "detail": "Tajuk bab (بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ, ms. 20) dan ayat pembukaannya bagi رفع — لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ وَهِيَ الْأَصْلُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ، وَهِيَ نَائِبَةٌ عَنِ الضَّمَّةِ (ms. 21) — adalah daripada teks rujukan sendiri, dan menetapkan corak yang diikuti oleh setiap keadaan lain dalam Bahagian ini: satu tanda أصل (asal), ditambah satu atau lebih tanda نائبة (ganti) bagi jenis perkataan yang tidak dapat membawa tanda asal."
+      "detail": "Tajuk bab (بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ, ms. 20) dan ayat pembukaannya bagi رفع — لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ وَهِيَ الْأَصْلُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ، وَهِيَ نَائِبَةٌ عَنِ الضَّمَّةِ (ms. 21) — adalah daripada Mutammimat al-Ajurrumiyyah sendiri, dan menetapkan corak yang diikuti oleh setiap keadaan lain dalam Bahagian ini: satu tanda أصل (asal), ditambah satu atau lebih tanda نائبة (ganti) bagi jenis perkataan yang tidak dapat membawa tanda asal."
     },
     "intro": {
       "titleEn": "Apakah Tanda-tanda I'rab?",
@@ -11,7 +11,7 @@
     },
     "objective": [
       "menjelaskan perbezaan antara tanda الأصل (asal) dan tanda نائبة (ganti)",
-      "menyatakan berapa banyak tanda yang diberikan oleh teks rujukan bagi setiap satu daripada empat keadaan",
+      "menyatakan berapa banyak tanda yang diberikan oleh Mutammimat al-Ajurrumiyyah bagi setiap satu daripada empat keadaan",
       "mengenali bahawa setiap keadaan tetap mempunyai TEPAT SATU tanda lalai, tidak kira jenis perkataan yang membawanya"
     ],
     "concept": {
@@ -104,7 +104,7 @@
       },
       {
         "id": "p2",
-        "prompt": "Berapa banyak tanda yang diberikan oleh teks rujukan bagi رفع secara keseluruhan (asal + ganti)؟",
+        "prompt": "Berapa banyak tanda yang diberikan oleh Mutammimat al-Ajurrumiyyah bagi رفع secara keseluruhan (asal + ganti)؟",
         "explanation": "Betul — الضمة (الأصل) ditambah الواو، الألف، النون (نائبة) — empat secara keseluruhan.",
         "options": [
           {
@@ -123,7 +123,7 @@
       },
       {
         "id": "p3",
-        "prompt": "Mengikut teks rujukan, keadaan manakah yang mempunyai PALING BANYAK tanda؟",
+        "prompt": "Mengikut Mutammimat al-Ajurrumiyyah, keadaan manakah yang mempunyai PALING BANYAK tanda؟",
         "explanation": "Betul — النصب mempunyai lima: الفتحة (الأصل) ditambah empat tanda ganti.",
         "options": [
           {
@@ -173,7 +173,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 21–22, Mutammimat al-Ajurrumiyyah",
-      "detail": "فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ (ms. 21) berserta empat kedudukannya, setiap satu dengan petikan al-Quran daripada teks rujukan sendiri: الاسم المفرد (آل عمران:55), جمع التكسير (الشعراء:61), جمع المؤنث السالم (الممتحنة:12, ms. 22), والفعل المضارع الذي لم يتصل بآخره شيء (الأنعام:83, ms. 22)."
+      "detail": "فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ (ms. 21) berserta empat kedudukannya, setiap satu dengan petikan al-Quran daripada Mutammimat al-Ajurrumiyyah sendiri: الاسم المفرد (آل عمران:55), جمع التكسير (الشعراء:61), جمع المؤنث السالم (الممتحنة:12, ms. 22), والفعل المضارع الذي لم يتصل بآخره شيء (الأنعام:83, ms. 22)."
     },
     "intro": {
       "titleEn": "Tanda-tanda Raf': Damma",
@@ -181,17 +181,17 @@
     },
     "objective": [
       "menamakan empat kedudukan perkataan tempat الضمة menandakan رفع",
-      "memadankan setiap kedudukan dengan petikan al-Quran daripada teks rujukan baginya",
+      "memadankan setiap kedudukan dengan petikan al-Quran daripada Mutammimat al-Ajurrumiyyah baginya",
       "mengenali الضمة pada sesuatu perkataan dalam ayat al-Quran"
     ],
     "concept": {
       "definitionEn": "Damma menandakan raf' dalam tepat empat kedudukan.",
-      "lead": "Ketik setiap kedudukan di bawah — setiap satu disertai contoh al-Quran daripada teks rujukan."
+      "lead": "Ketik setiap kedudukan di bawah — setiap satu disertai contoh al-Quran daripada Mutammimat al-Ajurrumiyyah."
     },
     "definitionBreakdown": [
       {
         "glossEn": "kedudukan 1",
-        "explanation": "Contoh daripada teks rujukan sendiri: ﴿قَالَ اللَّهُ﴾ [آل عمران:55] — اللَّهُ ialah isim مفرد biasa, مرفوع بالضمة (فاعل)."
+        "explanation": "Contoh daripada Mutammimat al-Ajurrumiyyah sendiri: ﴿قَالَ اللَّهُ﴾ [آل عمران:55] — اللَّهُ ialah isim مفرد biasa, مرفوع بالضمة (فاعل)."
       },
       {
         "glossEn": "kedudukan 2",
@@ -216,7 +216,7 @@
       }
     },
     "quranExample": {
-      "notice": "Petikan daripada teks rujukan sendiri bagi kedudukan 1 (الاسم المفرد). اللَّهُ ialah فاعل مرفوع, dan رفع-nya ditandakan dengan cara lalai — الضمة الظاهرة.",
+      "notice": "Petikan daripada Mutammimat al-Ajurrumiyyah sendiri bagi kedudukan 1 (الاسم المفرد). اللَّهُ ialah فاعل مرفوع, dan رفع-nya ditandakan dengan cara lalai — الضمة الظاهرة.",
       "wordNotes": {
         "3-55-w2": {
           "conceptLabel": "مرفوع بالضمة",
@@ -288,7 +288,7 @@
       {
         "id": "p4",
         "prompt": "الْمُؤْمِنَاتُ dalam ﴿إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ﴾ ialah جمع مؤنث سالم, مرفوع بالضمة.",
-        "explanation": "Betul — kedudukan 3, tepat seperti yang dipetik oleh teks rujukan (ms. 22)."
+        "explanation": "Betul — kedudukan 3, tepat seperti yang dipetik oleh Mutammimat al-Ajurrumiyyah (ms. 22)."
       }
     ],
     "quranChallenge": {
@@ -309,7 +309,7 @@
     },
     "summary": [
       "الضمة ialah tanda lalai bagi رفع, dan ia merangkumi empat kedudukan: الاسم المفرد، جمع التكسير، جمع المؤنث السالم، والفعل المضارع الذي لم يتصل بآخره شيء.",
-      "Setiap kedudukan mempunyai petikan al-Quran tersendiri dalam teks rujukan: آل عمران:55، الشعراء:61، الممتحنة:12، الأنعام:83.",
+      "Setiap kedudukan mempunyai petikan al-Quran tersendiri dalam Mutammimat al-Ajurrumiyyah: آل عمران:55، الشعراء:61، الممتحنة:12، الأنعام:83.",
       "Seterusnya: tiga bentuk perkataan yang TIDAK DAPAT membawa الضمة, dan apa yang menggantikannya."
     ],
     "completion": {
@@ -320,7 +320,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 23, 25, 26, Mutammimat al-Ajurrumiyyah",
-      "detail": "نِيَابَةُ الوَاوِ عَنِ الضَّمَّةِ (ms. 23, جمع المذكر السالم والأسماء الستة, memetik يوسف:94), نِيَابَةُ الأَلِفِ عَنِ الضَّمَّةِ (ms. 25, المثنى, memetik المائدة:23), dan نِيَابَةُ النُّونِ عَنِ الضَّمَّةِ (ms. 26, الأفعال الخمسة, memetik الرحمن:6) — semua kedudukan dan petikan ini daripada teks rujukan sendiri."
+      "detail": "نِيَابَةُ الوَاوِ عَنِ الضَّمَّةِ (ms. 23, جمع المذكر السالم والأسماء الستة, memetik يوسف:94), نِيَابَةُ الأَلِفِ عَنِ الضَّمَّةِ (ms. 25, المثنى, memetik المائدة:23), dan نِيَابَةُ النُّونِ عَنِ الضَّمَّةِ (ms. 26, الأفعال الخمسة, memetik الرحمن:6) — semua kedudukan dan petikan ini daripada Mutammimat al-Ajurrumiyyah sendiri."
     },
     "intro": {
       "titleEn": "Tanda-tanda Ganti bagi Raf'",
@@ -338,7 +338,7 @@
     "definitionBreakdown": [
       {
         "glossEn": "أب، أخ، حم، فو، ذو، هن",
-        "explanation": "Teks rujukan memanggil kumpulan ini الأسماء السّتّة (enam isim, bukan lima seperti yang lebih lazim diajar). ﴿قَالَ أَبُوهُمْ﴾ [يوسف:94] — أَبُوهُمْ ialah مرفوع بالواو نيابة عن الضمة."
+        "explanation": "Mutammimat al-Ajurrumiyyah memanggil kumpulan ini الأسماء السّتّة (enam isim, bukan lima seperti yang lebih lazim diajar). ﴿قَالَ أَبُوهُمْ﴾ [يوسف:94] — أَبُوهُمْ ialah مرفوع بالواو نيابة عن الضمة."
       },
       {
         "glossEn": "e.g. المسلمون، المؤمنون",
@@ -382,7 +382,7 @@
       }
     },
     "quranExample": {
-      "notice": "أَبُوهُمْ ialah salah satu daripada الأسماء الستة (أب، أخ، حم، فو، ذو، هن) — satu kategori yang mengambil واو bagi رفع selain daripada ضمة. Petikan daripada teks rujukan sendiri bagi kedudukan ini (ms. 24).",
+      "notice": "أَبُوهُمْ ialah salah satu daripada الأسماء الستة (أب، أخ، حم، فو، ذو، هن) — satu kategori yang mengambil واو bagi رفع selain daripada ضمة. Petikan daripada Mutammimat al-Ajurrumiyyah sendiri bagi kedudukan ini (ms. 24).",
       "wordNotes": {
         "12-94-w2": {
           "conceptLabel": "مرفوع بالواو",
@@ -443,7 +443,7 @@
       {
         "id": "p3",
         "prompt": "الأسماء الستة mengambil الواو bagi رفع, sama seperti جمع المذكر السالم.",
-        "explanation": "Betul — teks rujukan mengelompokkan kedua-duanya di bawah نيابة الواو (ms. 23)."
+        "explanation": "Betul — Mutammimat al-Ajurrumiyyah mengelompokkan kedua-duanya di bawah نيابة الواو (ms. 23)."
       },
       {
         "id": "p4",
@@ -487,7 +487,7 @@
       ]
     },
     "summary": [
-      "الواو menandakan رفع pada جمع المذكر السالم dan الأسماء الستة (enam isim menurut teks rujukan sendiri: أب، أخ، حم، فو، ذو، هن).",
+      "الواو menandakan رفع pada جمع المذكر السالم dan الأسماء الستة (enam isim menurut Mutammimat al-Ajurrumiyyah sendiri: أب، أخ، حم، فو، ذو، هن).",
       "الألف menandakan رفع pada المثنى — mana-mana isim mutsanna.",
       "النون (ثبوت النون) menandakan رفع pada الأفعال الخمسة — fi'il مضارع yang membawa kata ganti nama tesni, jamak lelaki, atau kamu-perempuan.",
       "Setiap tanda ganti terikat kepada satu kategori perkataan yang dinamakan — tidak pernah rawak. Seterusnya: tanda lalai bagi نصب sendiri, iaitu الفتحة."
@@ -500,7 +500,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 26–28, Mutammimat al-Ajurrumiyyah",
-      "detail": "وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الفَتْحَةُ -وَهِيَ الأَصْلُ- ... (ms. 26) berserta tiga kedudukan مَوَاضِعُ الفَتْحَةِ dengan petikan daripada teks rujukan sendiri: الاسم المفرد (البقرة:189), جمع التكسير (النمل:88), والفعل المضارع المنصوب (الحج:37, ms. 28)."
+      "detail": "وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الفَتْحَةُ -وَهِيَ الأَصْلُ- ... (ms. 26) berserta tiga kedudukan مَوَاضِعُ الفَتْحَةِ dengan petikan daripada Mutammimat al-Ajurrumiyyah sendiri: الاسم المفرد (البقرة:189), جمع التكسير (النمل:88), والفعل المضارع المنصوب (الحج:37, ms. 28)."
     },
     "intro": {
       "titleEn": "Tanda-tanda Nasab: Fatha",
@@ -508,7 +508,7 @@
     },
     "objective": [
       "menamakan tiga kedudukan perkataan tempat الفتحة menandakan نصب",
-      "memadankan setiap kedudukan dengan petikan al-Quran daripada teks rujukan baginya",
+      "memadankan setiap kedudukan dengan petikan al-Quran daripada Mutammimat al-Ajurrumiyyah baginya",
       "mengenali الفتحة pada sesuatu perkataan dalam ayat al-Quran"
     ],
     "concept": {
@@ -539,7 +539,7 @@
       }
     },
     "quranExample": {
-      "notice": "Petikan daripada teks rujukan sendiri bagi kedudukan 1. اللَّهَ ialah مفعول به, isim مفرد biasa, منصوب بالفتحة الظاهرة.",
+      "notice": "Petikan daripada Mutammimat al-Ajurrumiyyah sendiri bagi kedudukan 1. اللَّهَ ialah مفعول به, isim مفرد biasa, منصوب بالفتحة الظاهرة.",
       "wordNotes": {
         "2-189-w2": {
           "conceptLabel": "منصوب بالفتحة",
@@ -652,7 +652,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 28–31, Mutammimat al-Ajurrumiyyah",
-      "detail": "نِيَابَةُ الأَلِفِ عَنِ الفَتْحَةِ (ms. 28–29, الأسماء الستة, memetik الأحزاب:40), نِيَابَةُ الكَسْرَةِ عَنِ الفَتْحَةِ (ms. 29, جمع المؤنث السالم, memetik العنكبوت:44), نِيَابَةُ اليَاءِ عَنِ الفَتْحَةِ (ms. 30–31, المثنى وجمع المذكر السالم, memetik البقرة:128 والأنبياء:88), dan نِيَابَةُ حَذْفِ النُّونِ عَنِ الفَتْحَةِ (ms. 31, الأفعال الخمسة, memetik البقرة:184) — semua kedudukan dan petikan ini daripada teks rujukan sendiri."
+      "detail": "نِيَابَةُ الأَلِفِ عَنِ الفَتْحَةِ (ms. 28–29, الأسماء الستة, memetik الأحزاب:40), نِيَابَةُ الكَسْرَةِ عَنِ الفَتْحَةِ (ms. 29, جمع المؤنث السالم, memetik العنكبوت:44), نِيَابَةُ اليَاءِ عَنِ الفَتْحَةِ (ms. 30–31, المثنى وجمع المذكر السالم, memetik البقرة:128 والأنبياء:88), dan نِيَابَةُ حَذْفِ النُّونِ عَنِ الفَتْحَةِ (ms. 31, الأفعال الخمسة, memetik البقرة:184) — semua kedudukan dan petikan ini daripada Mutammimat al-Ajurrumiyyah sendiri."
     },
     "intro": {
       "titleEn": "Tanda-tanda Ganti bagi Nasab",
@@ -718,7 +718,7 @@
       }
     },
     "quranExample": {
-      "notice": "أَبَا ialah خبر كان, salah satu daripada الأسماء الستة — منصوب بالألف نيابة عن الفتحة. Petikan daripada teks rujukan sendiri bagi kedudukan ini (ms. 28–29).",
+      "notice": "أَبَا ialah خبر كان, salah satu daripada الأسماء الستة — منصوب بالألف نيابة عن الفتحة. Petikan daripada Mutammimat al-Ajurrumiyyah sendiri bagi kedudukan ini (ms. 28–29).",
       "wordNotes": {
         "33-40-w4": {
           "conceptLabel": "منصوب بالألف",
@@ -852,7 +852,7 @@
     ],
     "concept": {
       "definitionEn": "Khafad mempunyai tiga tanda: kasrah, tanda asal; serta ya' dan fatha, kedua-duanya tanda ganti baginya.",
-      "lead": "Khafad lebih ringkas berbanding نصب — hanya satu kategori pembawa tanda ganti bagi setiap satu daripada kedua-dua tanda gantinya. Mulakan dengan tiga kedudukan الكسرة."
+      "lead": "Khafad lebih ringkas berbanding نصب — hanya dua tanda ganti, bukan empat: الياء (bagi tiga kategori) dan الفتحة (bagi satu kategori). Mulakan dengan tiga kedudukan الكسرة."
     },
     "definitionBreakdown": [
       {
@@ -905,7 +905,7 @@
       }
     },
     "quranExample": {
-      "notice": "Petikan daripada teks rujukan sendiri bagi kedudukan 1. اللَّهِ، الرَّحْمَٰنِ، dan الرَّحِيمِ kesemuanya مجرورة, ditandakan dengan cara lalai — بالكسرة الظاهرة.",
+      "notice": "Petikan daripada Mutammimat al-Ajurrumiyyah sendiri bagi kedudukan 1. اللَّهِ، الرَّحْمَٰنِ، dan الرَّحِيمِ kesemuanya مجرورة, ditandakan dengan cara lalai — بالكسرة الظاهرة.",
       "wordNotes": {
         "1-1-w2": {
           "conceptLabel": "مجرور بالكسرة",
@@ -982,7 +982,7 @@
       {
         "id": "p4",
         "prompt": "إِبْرَاهِيمَ dan إِسْمَاعِيلَ dalam ﴿وَأَوْحَيْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ﴾ adalah مجرورة بالفتحة kerana kedua-duanya ممنوعان من الصرف.",
-        "explanation": "Betul — petikan daripada teks rujukan sendiri bagi tanda ganti kedua خفض (ms. 34)."
+        "explanation": "Betul — petikan daripada Mutammimat al-Ajurrumiyyah sendiri bagi tanda ganti kedua خفض (ms. 34)."
       }
     ],
     "quranChallenge": {
@@ -1015,7 +1015,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 35, Mutammimat al-Ajurrumiyyah",
-      "detail": "وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ وَهُوَ الْأَصْلُ، وَالحَذْفُ وَهُوَ نَائِبٌ عَنْهُ, dengan مَوْضِعُ السُّكُونِ memetik الإخلاص:3-4 daripada teks rujukan sendiri. Satu catatan: contoh yang dikerjakan oleh teks rujukan sendiri bagi نِيَابَةُ الحَذْفِ عَنِ السُّكُونِ terletak di dalam blok nota kaki yang (dalam imej yang dibekalkan) bersambung daripada muka surat sebelumnya dan tidak dapat dibaca dengan yakin — maka contoh الحذف di bawah (الطلاق:2) adalah pilihan QURRA sendiri, dilabel dengan jelas, yang menggambarkan peraturan yang sama dinyatakan oleh teks rujukan (حذف حرف العلة) dan bukannya mengulangi satu petikan yang tidak pasti."
+      "detail": "وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ وَهُوَ الْأَصْلُ، وَالحَذْفُ وَهُوَ نَائِبٌ عَنْهُ, dengan مَوْضِعُ السُّكُونِ memetik الإخلاص:3-4 daripada Mutammimat al-Ajurrumiyyah sendiri. Satu catatan: contoh yang dikerjakan oleh kitab itu sendiri bagi نِيَابَةُ الحَذْفِ عَنِ السُّكُونِ terletak di dalam blok nota kaki yang (dalam imej yang dibekalkan) bersambung daripada muka surat sebelumnya dan tidak dapat dibaca dengan yakin — maka contoh الحذف di bawah (الطلاق:2) adalah pilihan QURRA sendiri, dilabel dengan jelas, yang menggambarkan peraturan yang sama dinyatakan oleh kitab itu (حذف حرف العلة) dan bukannya mengulangi satu petikan yang tidak pasti."
     },
     "intro": {
       "titleEn": "Tanda-tanda Jazam",
@@ -1065,7 +1065,7 @@
       }
     },
     "quranExample": {
-      "notice": "Petikan daripada teks rujukan sendiri bagi موضع السكون (ms. 35). يَلِدْ ialah مجزوم بـ«لم» وعلامة جزمه السكون — satu fi'il مضارع صحيح الآخر, ditandakan dengan cara lalai.",
+      "notice": "Petikan daripada Mutammimat al-Ajurrumiyyah sendiri bagi موضع السكون (ms. 35). يَلِدْ ialah مجزوم بـ«لم» وعلامة جزمه السكون — satu fi'il مضارع صحيح الآخر, ditandakan dengan cara lalai.",
       "wordNotes": {
         "112-3-w2": {
           "conceptLabel": "مجزوم بالسكون",
@@ -1142,7 +1142,7 @@
     ],
     "quranChallenge": {
       "question": "يَتَّقِ (أصله يَتَّقِي) mengikuti جازم مَن. ي akhirnya telah digugurkan. Tanda manakah yang menandakan جزم-nya؟",
-      "explanation": "Betul — يَتَّقِ ialah معتل الآخر (أصل-nya berakhir dengan ي), maka جزم ditandakan dengan menggugurkan huruf akhir yang lemah itu, tepat peraturan daripada pelajaran ini. (Petikan khusus ini adalah pilihan QURRA sendiri, menggambarkan peraturan daripada teks rujukan sendiri — lihat nota sumber pelajaran ini.)",
+      "explanation": "Betul — يَتَّقِ ialah معتل الآخر (أصل-nya berakhir dengan ي), maka جزم ditandakan dengan menggugurkan huruf akhir yang lemah itu, tepat peraturan daripada pelajaran ini. (Petikan khusus ini adalah pilihan QURRA sendiri, menggambarkan peraturan daripada Mutammimat al-Ajurrumiyyah sendiri — lihat nota sumber pelajaran ini.)",
       "translation": "Dan sesiapa yang bertakwa kepada Allah, Dia akan mengadakan jalan keluar baginya.",
       "options": [
         {
@@ -1156,7 +1156,7 @@
     },
     "summary": [
       "جزم mempunyai dua tanda: السكون (الأصل), bagi fi'il مضارع صحيح الآخر — dan الحذف (نائب), bagi yang معتل الآخر.",
-      "الإخلاص:3–4 ialah petikan daripada teks rujukan sendiri bagi موضع السكون — لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن.",
+      "الإخلاص:3–4 ialah petikan daripada Mutammimat al-Ajurrumiyyah sendiri bagi موضع السكون — لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن.",
       "Keempat-empat keadaan kini lengkap: رفع (4 tanda), نصب (5 tanda), خفض (3 tanda), جزم (2 tanda) — 14 tanda secara keseluruhan.",
       "Seterusnya: menggabungkan keseluruhan peta dalam satu pelajaran terakhir."
     ],
@@ -1168,20 +1168,20 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 35, Mutammimat al-Ajurrumiyyah",
-      "detail": "Teks rujukan menutup bab ini dengan rumusan dua bahagiannya sendiri (مُجْمَلُ الْمُعْرَبَاتِ السَّابِقَةِ). Bahagian kedua bermula: جَمِيعُ الْمُعْرَبَاتِ مِنَ الْأَسْمَاءِ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ — tetapi ayat ini terputus di bahagian paling bawah muka surat 35 dan bersambung ke muka surat 36 yang tidak dibekalkan, maka kata-kata penuhnya tidak tersedia di sini. Namun tiada apa-apa yang tertinggal dari segi kandungan: setiap tanda dalam kedua-dua kategori teks rujukan sendiri (رفع/نصب/خفض yang ditandakan oleh حركات — tanda baris biasa — berbanding tanda ganti berhuruf: و/ا/ي/ن) telah pun diajar secara penuh, dengan petikan daripada teks rujukan, sepanjang Pelajaran 3.2–3.7. Pelajaran ini menggunakan pembahagian dua-hala teks rujukan sendiri sebagai rangka penyusun bagi rumusan tersebut."
+      "detail": "Mutammimat al-Ajurrumiyyah menutup bab ini dengan rumusan dua bahagiannya sendiri (مُجْمَلُ الْمُعْرَبَاتِ السَّابِقَةِ). Bahagian kedua bermula: جَمِيعُ الْمُعْرَبَاتِ مِنَ الْأَسْمَاءِ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ — tetapi ayat ini terputus di bahagian paling bawah muka surat 35 dan bersambung ke muka surat 36 yang tidak dibekalkan, maka kata-kata penuhnya tidak tersedia di sini. Namun tiada apa-apa yang tertinggal dari segi kandungan: setiap tanda dalam kedua-dua kategori kitab itu sendiri (رفع/نصب/خفض yang ditandakan oleh حركات — tanda baris biasa — berbanding tanda ganti berhuruf: و/ا/ي/ن) telah pun diajar secara penuh, dengan petikan daripada kitab itu, sepanjang Pelajaran 3.2–3.7. Pelajaran ini menggunakan pembahagian dua-hala kitab itu sendiri sebagai rangka penyusun bagi rumusan tersebut."
     },
     "intro": {
       "titleEn": "Peta yang Lengkap",
-      "statement": "Setiap keadaan, setiap tanda, satu peta — menggunakan rangka penutup teks rujukan sendiri."
+      "statement": "Setiap keadaan, setiap tanda, satu peta — menggunakan rangka penutup Mutammimat al-Ajurrumiyyah sendiri."
     },
     "objective": [
       "mengingat kembali keempat belas tanda merentasi empat keadaan الإعراب",
-      "menyatakan semula pembahagian dua-hala teks rujukan sendiri: مُعرَب بالحركات berbanding مُعرَب بالحروف",
+      "menyatakan semula pembahagian dua-hala Mutammimat al-Ajurrumiyyah sendiri: مُعرَب بالحركات berbanding مُعرَب بالحروف",
       "mengenali tanda manakah yang terpakai kepada sesuatu perkataan yang dikenali serta-merta"
     ],
     "concept": {
       "definitionEn": "Setiap isim mu'rab termasuk dalam salah satu daripada dua jenis: satu yang ditandakan oleh tanda baris biasa, dan satu lagi yang ditandakan oleh huruf sebaliknya.",
-      "lead": "Itulah lensa akhir teks rujukan sendiri terhadap segala yang baru anda pelajari. Setiap tanda yang anda temui dalam Bahagian ini tersusun kemas ke dalam salah satu pihak."
+      "lead": "Itulah lensa akhir Mutammimat al-Ajurrumiyyah sendiri terhadap segala yang baru anda pelajari. Setiap tanda yang anda temui dalam Bahagian ini tersusun kemas ke dalam salah satu pihak."
     },
     "definitionBreakdown": [
       {
@@ -1247,7 +1247,7 @@
     "example": {
       "kindLabel": "Satu perkataan, keempat-empat keadaan",
       "translation": "مرفوع بالضمة  /  منصوب بالفتحة  /  مجرور بالكسرة",
-      "explanation": "Isim مفرد yang sama, tiga peranan, tiga daripada empat keadaan — setiap satu ditandakan بالحركات, tanda lalai. Inilah pihak paling mudah dalam pembahagian dua-hala teks rujukan.",
+      "explanation": "Isim مفرد yang sama, tiga peranan, tiga daripada empat keadaan — setiap satu ditandakan بالحركات, tanda lalai. Inilah pihak paling mudah dalam pembahagian dua-hala Mutammimat al-Ajurrumiyyah.",
       "contrast": {
         "translation": "مرفوع بالواو  /  منصوب بالألف  /  مجرور بالياء",
         "explanation": "الأسماء الستة, tiga keadaan yang sama — tetapi setiap satu ditandakan بالحروف sebaliknya. Satu kategori, tiga huruf yang berbeza, satu bagi setiap keadaan."
@@ -1260,8 +1260,8 @@
     "practiceQuestions": [
       {
         "id": "p1",
-        "prompt": "Teks rujukan mengelompokkan setiap isim مُعرَب ke dalam tepat dua jenis: مُعرَب بالحركات dan مُعرَب بالحروف.",
-        "explanation": "Betul — rangka penutup teks rujukan sendiri bagi keseluruhan bab ini (ms. 35)."
+        "prompt": "Mutammimat al-Ajurrumiyyah mengelompokkan setiap isim مُعرَب ke dalam tepat dua jenis: مُعرَب بالحركات dan مُعرَب بالحروف.",
+        "explanation": "Betul — rangka penutup Mutammimat al-Ajurrumiyyah sendiri bagi keseluruhan bab ini (ms. 35)."
       },
       {
         "id": "p2",
@@ -1306,7 +1306,7 @@
       {
         "id": "p5",
         "prompt": "جزم bagi fi'il المضارع ditandakan بالحركات atau بالحروف؟",
-        "explanation": "Betul — السكون tergolong dalam kumpulan حركات; hanya tanda gantinya (الحذف) berdiri berasingan, lebih hampir kepada pihak حروف dari segi konsep — pembahagian teks rujukan adalah khusus tentang ISIM, tetapi corak حركة/بديل yang sama turut berjalan merentasi الأفعال.",
+        "explanation": "Betul — السكون tergolong dalam kumpulan حركات; hanya tanda gantinya (الحذف) berdiri berasingan, lebih hampir kepada pihak حروف dari segi konsep — pembahagian Mutammimat al-Ajurrumiyyah adalah khusus tentang ISIM, tetapi corak حركة/بديل yang sama turut berjalan merentasi الأفعال.",
         "options": [
           {
             "id": "a",
@@ -1325,7 +1325,7 @@
     ],
     "summary": [
       "Empat belas tanda, empat keadaan, satu corak asas: satu tanda الأصل (tanda baris) ditambah tanda نائبة bagi bentuk perkataan yang tidak dapat membawanya.",
-      "Lensa akhir teks rujukan sendiri: setiap isim مُعرَب adalah sama ada مُعرَب بالحركات (kes biasa) atau مُعرَب بالحروف (satu senarai pendek dan dinamakan bagi bentuk-bentuk tertentu — المثنى، الجموع السالمة، الأسماء الستة، والممنوع من الصرف).",
+      "Lensa akhir Mutammimat al-Ajurrumiyyah sendiri: setiap isim مُعرَب adalah sama ada مُعرَب بالحركات (kes biasa) atau مُعرَب بالحروف (satu senarai pendek dan dinamakan bagi bentuk-bentuk tertentu — المثنى، الجموع السالمة، الأسماء الستة، والممنوع من الصرف).",
       "Kini anda memiliki keseluruhan sistem yang dijanjikan oleh Bahagian 2: bukan sekadar keadaan MANAKAH sesuatu perkataan berada, tetapi tepat bagaimana untuk MELIHATnya.",
       "Apa yang masih di hadapan: peranan nahu MANAKAH yang meletakkan sesuatu perkataan ke dalam sesuatu keadaan pada mulanya (الفاعل، المفعول به، المبتدأ...) — itulah Bahagian 4 dan seterusnya."
     ],

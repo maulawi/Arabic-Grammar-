@@ -458,6 +458,30 @@
   margin-bottom: var(--space-4);
 }
 
+/* "Selected Qur'anic excerpt" — tells learners the displayed text is part of
+   an ayah (owner-confirmed intentional excerpt). Used in quran-card, the
+   QuranVerse header and the choice Notice step. */
+.qg-excerpt-label {
+  position: relative;
+  display: inline-block;
+  padding: 2px 10px;
+  border: 1px solid rgba(216, 175, 78, 0.45);
+  border-radius: var(--radius-pill);
+  font-family: var(--qg-font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--qg-gold-bright);
+}
+
+.quran-card-ref + .qg-excerpt-label {
+  margin: calc(-1 * var(--space-2)) 0 var(--space-3);
+}
+
+.notice-context + .qg-excerpt-label {
+  margin-bottom: var(--space-3);
+}
+
 .quran-card-arabic {
   position: relative;
   font-family: var(--qg-font-arabic);

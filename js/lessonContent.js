@@ -322,7 +322,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from the reference text — page 11",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 11",
       detail: "This lesson follows page 11 of Mutammimat al-Ajurrumiyyah (“الكلمة وأنواعها”). The definition, the gloss of مفرد, and the examples below are the text's own."
     },
 
@@ -343,7 +343,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "الكلمة: قَوْلٌ مُفرَدٌ، وَهِيَ: اسمٌ، وَفِعْلٌ، وَحَرْفٌ جَاءَ لِمَعنَى",
       definitionEn: "Al-Kalimah is a single utterance — and it's always one of three things: a noun, a verb, or a particle that carries a meaning.",
-      lead: "The reference text defines الكلمة in one line. The key word is مُفرَد — tap it below to see exactly what that means. Keep in mind: الكلمة is just a count of words, while الكلام (Lesson 1) is about whether the meaning is grammatically complete. They don't map onto \"one word\" versus \"many\" as neatly as that sounds — the example ahead shows why."
+      lead: "Mutammimat al-Ajurrumiyyah defines الكلمة in one line. The key word is مُفرَد — tap it below to see exactly what that means. Keep in mind: الكلمة is just a count of words, while الكلام (Lesson 1) is about whether the meaning is grammatically complete. They don't map onto \"one word\" versus \"many\" as neatly as that sounds — the example ahead shows why."
     },
 
     definitionBreakdown: [
@@ -373,7 +373,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Example from the reference text (p. 11)",
+      kindLabel: "Example from Mutammimat al-Ajurrumiyyah (p. 11)",
       arabic: "زَيْدٌ",
       transliteration: "Zaydun",
       translation: "Zayd (a name)",
@@ -516,7 +516,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from the reference text — pages 11–14",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 11–14",
       detail: "The three-way classification (اسم، فعل، حرف) is the same line from page 11 you met in Lesson 2. The idea that each type has its own distinguishing signs comes directly from how the text organizes pages 12–14 itself: “أولاً: علامات الاسم” (p.12), “ثانيًا: علامات الفعل” (p.12), and “ثالثًا: علامة الحرف” (p.14) — those three headings are this lesson's roadmap for Lessons 4–6."
     },
 
@@ -572,7 +572,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Familiar example, plus one from the reference text (p. 14)",
+      kindLabel: "Familiar example, plus one from Mutammimat al-Ajurrumiyyah (p. 14)",
       arabic: "قَامَ زَيْدٌ",
       transliteration: "Qāma Zaydun",
       translation: "Zayd stood up.",
@@ -653,7 +653,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from the reference text — page 12 (footnote 1)",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 12 (footnote 1)",
       detail: "The definition (“الاسم: كلمة دلت على معنى في نفسها ولم تقترن بزمن”) is the text's own footnote on page 12. زَيْدٌ is the text's example from page 11, reused here as the noun illustration."
     },
 
@@ -674,7 +674,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "الاسمُ: كَلِمَةٌ دَلَّتْ عَلَى مَعْنًى فِي نَفْسِهَا وَلَمْ تَقْتَرِنْ بِزَمَنٍ",
       definitionEn: "A noun is a word that indicates a meaning in itself, without being tied to any particular time.",
-      lead: "The reference text packs this into one line. The second half — لم تقترن بزمن — is the real sign to look for. Tap each part below."
+      lead: "Mutammimat al-Ajurrumiyyah packs this into one line. The second half — لم تقترن بزمن — is the real sign to look for. Tap each part below."
     },
 
     definitionBreakdown: [
@@ -694,7 +694,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Example from the reference text (p. 11)",
+      kindLabel: "Example from Mutammimat al-Ajurrumiyyah (p. 11)",
       arabic: "زَيْدٌ",
       transliteration: "Zaydun",
       translation: "Zayd (a name)",
@@ -814,7 +814,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from the reference text — pages 12–14",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 12–14",
       detail: "The definition of الفعل (“كلمة دلت على معنى في نفسها واقترنت بأحد الأزمنة الثلاثة”) is the text's own footnote on page 12. The three verb types — ماضٍ، مضارع، أمر — and the examples قَامَ and قُومي are drawn directly from pages 13–14. Labeling قُلْ (in the Qur'an example below) as فعل أمر is QURRA's own application of the text's stated definition to a word the text itself doesn't explicitly categorize — flagged clearly in the lesson content itself, not presented as a direct citation."
     },
 
@@ -861,7 +861,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Example from the reference text (p. 13)",
+      kindLabel: "Example from Mutammimat al-Ajurrumiyyah (p. 13)",
       arabic: "قَامَ",
       transliteration: "Qāma",
       translation: "He stood (already happened)",
@@ -996,7 +996,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from the reference text — page 14",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 14",
       detail: "The definition (“ما لا يصلح معه دليل الاسم ولا دليل الفعل”) and all three examples — هَلْ، في، لَمْ — are the text's own, from page 14. لَمْ also happens to be the exact particle in the Qur'an example below, which is QURRA's own supplementary choice of verse (112:3)."
     },
 
@@ -1037,7 +1037,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Examples from the reference text (p. 14)",
+      kindLabel: "Examples from Mutammimat al-Ajurrumiyyah (p. 14)",
       arabic: "هَلْ",
       transliteration: "Hal",
       translation: "Is…? / Does…? (a question particle)",
@@ -1055,7 +1055,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "112:3",
       arabic: "لَمْ يَلِدْ وَلَمْ يُولَدْ",
       translation: "He neither begets nor is born.",
-      notice: "لَمْ appears twice in this ayah — and it's the exact particle the reference text uses as its own example of حرف (page 14). Notice how it never means anything by itself; it only works attached to the verb after it.",
+      notice: "لَمْ appears twice in this ayah — and it's the exact particle Mutammimat al-Ajurrumiyyah uses as its own example of حرف (page 14). Notice how it never means anything by itself; it only works attached to the verb after it.",
       wordNotes: {
         "112-3-w1": { conceptLabel: "حرف", explanation: "لَمْ — this is the text's own example of a حرف (page 14). By itself it means nothing; it only works attached to a verb, making it negative." },
         "112-3-w2": { conceptLabel: "فعل", explanation: "يَلِدْ (“he begets”) — carries a time/action. A فعل, made negative by the لَمْ before it." },
@@ -1069,7 +1069,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "112:3",
       instanceId: "1.6-notice",
       promptContext: "Al-Ikhlas 112:3",
-      question: "Tap the word that's a pure حرف — the same one the reference text uses as its own example.",
+      question: "Tap the word that's a pure حرف — the same one Mutammimat al-Ajurrumiyyah uses as its own example.",
       correctWordId: "112-3-w1",
       correctFeedback: "Right — لَمْ is the text's own حرف example. It means nothing alone; it only works attached to the فعل after it, making it negative. (وَلَمْ later in the ayah is the same حرف again, just joined to و — “and.”)",
       incorrectFeedback: "Not quite — that word either carries a time (فعل) or is joined with another particle. Look for the standalone لَمْ.",
@@ -1092,7 +1092,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p2",
         type: "multiple-choice",
-        prompt: "Which of these is the reference text's own example of a حرف?",
+        prompt: "Which of these is Mutammimat al-Ajurrumiyyah's own example of a حرف?",
         options: [
           { id: "a", labelAr: "هَلْ" },
           { id: "b", labelAr: "زَيْدٌ" },
@@ -1170,18 +1170,18 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from the reference text — page 12",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 12",
       detail: "All five signs (الإسناد إليه، الخفض، التنوين، دخول الألف واللام، حروف الخفض) are the text's own list, page 12. This lesson teaches ال and تنوين in full — the two that don't require i'rab or sentence-role knowledge — and names the other three so nothing is hidden, deferring them to a later Part where case (الخفض) and sentence roles (الإسناد) are properly covered. الكَلِمَةُ is used as a ال-example because it's a genuine word from the text's own page 11 heading."
     },
 
     intro: {
       titleAr: "علامات الاسم",
       titleEn: "Signs of a Noun",
-      statement: "You already know what an اسم means. Now learn the actual signs the reference text gives for spotting one."
+      statement: "You already know what an اسم means. Now learn the actual signs Mutammimat al-Ajurrumiyyah gives for spotting one."
     },
 
     objective: [
-      "name the reference text's five signs of an اسم",
+      "name Mutammimat al-Ajurrumiyyah's five signs of an اسم",
       "apply the two visual signs — ال and تنوين — to real words",
       "recognize the ال sign inside a Qur'anic expression"
     ],
@@ -1191,7 +1191,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "الاسمُ يُعرَفُ بـ: الإسنادِ إليه، وبالخَفْض، وبالتنوين، وبدخولِ الألفِ واللام، وحروفِ الخَفْض",
       definitionEn: "A noun is recognized by: being predicated of, accepting the genitive case, accepting nunation, taking the definite article (al-), or following a preposition.",
-      lead: "The reference text lists five signs. Two of them — ال and تنوين — you can spot immediately just by looking at a word. The other three depend on grammar you haven't learned yet, so this lesson focuses on the two visual ones and simply names the rest."
+      lead: "Mutammimat al-Ajurrumiyyah lists five signs. Two of them — ال and تنوين — you can spot immediately just by looking at a word. The other three depend on grammar you haven't learned yet, so this lesson focuses on the two visual ones and simply names the rest."
     },
 
     definitionBreakdown: [
@@ -1229,7 +1229,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Examples from the reference text (pp. 11–12)",
+      kindLabel: "Examples from Mutammimat al-Ajurrumiyyah (pp. 11–12)",
       arabic: "زَيْدٌ",
       transliteration: "Zaydun",
       translation: "Zayd — note the ٌ ending",
@@ -1247,7 +1247,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "112:2",
       arabic: "اللَّهُ الصَّمَدُ",
       translation: "Allah, the Eternal Refuge.",
-      notice: "Look at how both words in this ayah begin: ال. That's not decoration — it's literally one of the reference text's own signs of اسم.",
+      notice: "Look at how both words in this ayah begin: ال. That's not decoration — it's literally one of Mutammimat al-Ajurrumiyyah's own signs of اسم.",
       wordNotes: {
         "112-2-w1": { conceptLabel: "اسم — بال", explanation: "اللَّهُ starts with ال — one of the two visual noun-signs you just learned." },
         "112-2-w2": { conceptLabel: "اسم — بال", explanation: "الصَّمَدُ also starts with ال — same sign." }
@@ -1260,7 +1260,7 @@ const QG_LESSON_CONTENT = {
       instanceId: "1.7-notice",
       promptContext: "Al-Ikhlas 112:2",
       question: "Tap each word — both show the same sign. Which one do they share?",
-      correctFeedback: "Right — both start with ال, one of the reference text's own signs of an اسم (p. 12).",
+      correctFeedback: "Right — both start with ال, one of Mutammimat al-Ajurrumiyyah's own signs of an اسم (p. 12).",
       wordNotes: {
         "112-2-w1": { conceptLabel: "اسم — بال", explanation: "ال is attached to the front. That alone confirms اسم." },
         "112-2-w2": { conceptLabel: "اسم — بال", explanation: "Same sign here too — ال attached to the front." }
@@ -1297,7 +1297,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p4",
         type: "multiple-choice",
-        prompt: "The reference text lists five total signs for اسم. How many does this lesson teach in depth?",
+        prompt: "Mutammimat al-Ajurrumiyyah lists five total signs for اسم. How many does this lesson teach in depth?",
         options: [
           { id: "a", labelEn: "Two — ال and تنوين" },
           { id: "b", labelEn: "All five" },
@@ -1336,7 +1336,7 @@ const QG_LESSON_CONTENT = {
     },
 
     summary: [
-      "The reference text lists five signs of اسم: الإسناد إليه، الخفض، التنوين، ال، and حروف الخفض.",
+      "Mutammimat al-Ajurrumiyyah lists five signs of اسم: الإسناد إليه، الخفض، التنوين، ال، and حروف الخفض.",
       "This lesson taught the two you can spot on sight: تنوين (زَيْدٌ) and ال (الكَلِمَةُ).",
       "The other three signs depend on grammar (i'rab, sentence roles) you'll learn in later Parts.",
       "اللَّهُ and الصَّمَدُ both show the ال sign — easy to spot once you know to look for it."
@@ -1354,7 +1354,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from the reference text — pages 12–13",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 12–13",
       detail: "All four signs (قَدْ، السين، سوف، تاء التأنيث) and their examples (قَدْ قَامَ، قَامَتْ) are the text's own, page 12. سَيَصْلَىٰ (Al-Masad 3) and سَوْفَ نُصْلِيهِمْ (An-Nisa 4:56) are the text's own Qur'anic citations for السين and سوف respectively — footnote 7, continuing from page 12 onto page 13 — not QURRA's selection. Both citations happen to be verses about the Fire; that's the text's own choice, illustrating a purely grammatical point."
     },
 
@@ -1365,7 +1365,7 @@ const QG_LESSON_CONTENT = {
     },
 
     objective: [
-      "name the reference text's four signs of a فعل: قَدْ، السين، سوف، تاء التأنيث",
+      "name Mutammimat al-Ajurrumiyyah's four signs of a فعل: قَدْ، السين، سوف، تاء التأنيث",
       "apply the السين/سوف signs to two of the text's own Qur'anic citations",
       "recognize that any single one of the four signs is enough to confirm a فعل"
     ],
@@ -1407,7 +1407,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Example from the reference text (p. 12)",
+      kindLabel: "Example from Mutammimat al-Ajurrumiyyah (p. 12)",
       arabic: "قَدْ قَامَ",
       transliteration: "Qad qāma",
       translation: "[he] had indeed stood",
@@ -1425,7 +1425,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "111:3",
       arabic: "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ",
       translation: "He will [enter to] burn in a Fire of blazing flame.",
-      notice: "This is the reference text's own Qur'anic citation for السين (pp. 12–13, footnote). Look at the very first word: سَيَصْلَىٰ. The س attached to its front is exactly the sign you just learned — and it's what identifies this as a فعل, pushing its meaning toward the future.",
+      notice: "This is Mutammimat al-Ajurrumiyyah's own Qur'anic citation for السين (pp. 12–13, footnote). Look at the very first word: سَيَصْلَىٰ. The س attached to its front is exactly the sign you just learned — and it's what identifies this as a فعل, pushing its meaning toward the future.",
       wordNotes: {
         "111-3-w1": { conceptLabel: "فعل — بالسين", explanation: "سَيَصْلَىٰ — the س at the front is the sign. The text's own citation for this exact sign." },
         "111-3-w2": { conceptLabel: "اسم", explanation: "نَارًا — a noun (and notice its تنوين ending — the sign from Lesson 7!)." },
@@ -1441,7 +1441,7 @@ const QG_LESSON_CONTENT = {
       promptContext: "Al-Masad 111:3",
       question: "Tap the one word carrying the سين sign of a فعل.",
       correctWordId: "111-3-w1",
-      correctFeedback: "Right — سَيَصْلَىٰ. The س prefix is the reference text's own sign of a فعل, right here in its own Qur'anic citation.",
+      correctFeedback: "Right — سَيَصْلَىٰ. The س prefix is Mutammimat al-Ajurrumiyyah's own sign of a فعل, right here in its own Qur'anic citation.",
       incorrectFeedback: "Not quite — that word doesn't carry the س prefix. Look for the one word that begins with سَ.",
       wordNotes: {
         "111-3-w1": { conceptLabel: "فعل — بالسين", explanation: "سَيَصْلَىٰ — carries the سين sign at its front." },
@@ -1518,7 +1518,7 @@ const QG_LESSON_CONTENT = {
     summary: [
       "الفعل has four possible signs: قَدْ، السين، سوف، and تاء التأنيث — any ONE confirms it.",
       "قَدْ and السين attach to the FRONT; تاء التأنيث attaches to the END; سوف is a separate word before it.",
-      "The reference text cites its own Qur'anic examples for السين (سَيَصْلَىٰ, Al-Masad 3) and سوف (سَوْفَ نُصْلِيهِمْ, An-Nisa 4:56).",
+      "Mutammimat al-Ajurrumiyyah cites its own Qur'anic examples for السين (سَيَصْلَىٰ, Al-Masad 3) and سوف (سَوْفَ نُصْلِيهِمْ, An-Nisa 4:56).",
       "Between Lessons 4–8, you now have real signs — not guesses — for all three word types."
     ],
 
@@ -1534,7 +1534,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 16–17",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 16–17",
       detail: "“الاسم ضربان... معرب... ومبني” (p.16) and “الفعل ضربان: مبني... ومعرب” (p.17) are the book's own framing, word for word. مَنْ as a مبني example is the book's own (p.16, footnote 3)."
     },
 
@@ -1583,7 +1583,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "A preview from your reference book (pp. 16–17)",
+      kindLabel: "A preview from Mutammimat al-Ajurrumiyyah (pp. 16–17)",
       arabic: "زَيْدٌ",
       transliteration: "Zaydun",
       translation: "Zayd (a name)",
@@ -1591,7 +1591,7 @@ const QG_LESSON_CONTENT = {
       contrast: {
         arabic: "مَنْ",
         translation: "“who / whoever”",
-        explanation: "However it's used in a sentence, مَنْ never changes its form. That fixed shape is what makes it مبني — your book's own example (p. 16)."
+        explanation: "However it's used in a sentence, مَنْ never changes its form. That fixed shape is what makes it مبني — Mutammimat al-Ajurrumiyyah's own example (p. 16)."
       }
     },
 
@@ -1601,7 +1601,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "Every Arabic word is either معرب or مبني.",
         correct: true,
-        explanation: "Right — your book describes both الاسم and الفعل this way: كل منهما ضربان، معرب ومبني."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah describes both الاسم and الفعل this way: كل منهما ضربان، معرب ومبني."
       },
       {
         id: "p2",
@@ -1630,13 +1630,13 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "Only nouns can be مبني — every فعل is معرب.",
         correct: false,
-        explanation: "Not quite — your book says الفعل ضربان أيضًا: مبني (the original/default) ومعرب (the exception). You'll see exactly which verb type is معرب in Lesson 7."
+        explanation: "Not quite — Mutammimat al-Ajurrumiyyah says الفعل ضربان أيضًا: مبني (the original/default) ومعرب (the exception). You'll see exactly which verb type is معرب in Lesson 7."
       }
     ],
 
     summary: [
       "Every كلمة — noun or verb — is one of two kinds: معرب (its ending changes) or مبني (its ending stays fixed).",
-      "زَيْدٌ is معرب — its ending shifts with its role. مَنْ is مبني — it never changes, your book's own example.",
+      "زَيْدٌ is معرب — its ending shifts with its role. مَنْ is مبني — it never changes, Mutammimat al-Ajurrumiyyah's own example.",
       "الاسم ضربان: معرب ومبني. والفعل ضربان أيضًا: مبني ومعرب — notice the order is reversed, a hint about which is the “default” for each.",
       "Next: what الإعراب itself actually means, and how to recognize a معرب word."
     ],
@@ -1653,7 +1653,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 15–16",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 15–16",
       detail: "The definition of الإعراب and the لفظًا/تقديرًا distinction are the book's own, page 15 (and its footnotes 3–4). زَيْدٌ، مُوسَى، and الْفَتَى are the book's own examples, page 16."
     },
 
@@ -1700,7 +1700,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Example from your reference book (p. 16)",
+      kindLabel: "Example from Mutammimat al-Ajurrumiyyah (p. 16)",
       arabic: "زَيْدٌ",
       transliteration: "Zaydun",
       translation: "Zayd",
@@ -1825,7 +1825,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 15–17",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 15–17",
       detail: "البناء's lexical definition (الثبوت واللزوم) is the book's own, page 15, footnote 5. The four marks (ضم/فتح/كسر/سكون) and the examples حَيْثُ، أَيْنَ، أَمْسِ، كَمْ, plus المضمرات as the first مبني category, are drawn directly from pages 16–17. One clause of page 15's full technical بناء definition wasn't confidently legible in the supplied image, so this lesson relies on the book's unambiguous lexical definition and worked examples rather than guessing at that clause."
     },
 
@@ -1866,7 +1866,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Examples from your reference book (pp. 16–17)",
+      kindLabel: "Examples from Mutammimat al-Ajurrumiyyah (pp. 16–17)",
       arabic: "حَيْثُ",
       transliteration: "Ḥaythu",
       translation: "where (fixed on ـُ)",
@@ -1949,7 +1949,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p5",
         type: "multiple-choice",
-        prompt: "According to your book, what is “the default” mark most مبني words settle on?",
+        prompt: "According to Mutammimat al-Ajurrumiyyah, what is “the default” mark most مبني words settle on?",
         options: [
           { id: "a", labelEn: "سكون" },
           { id: "b", labelEn: "ضمّ" },
@@ -1994,7 +1994,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 15–20",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 15–20",
       detail: "This lesson is QURRA's own side-by-side comparison, built entirely from facts already cited in Lessons 2 and 3 — plus one new one: وأما الحروف فمبنية كلها (“as for particles, they are all مبني”), the book's own closing rule on page 20, right where its الإعراب والبناء chapter ends."
     },
 
@@ -2042,13 +2042,13 @@ const QG_LESSON_CONTENT = {
     conceptTree: {
       root: { ar: "الحرف", en: "every particle" },
       branches: [
-        { ar: "مبني", en: "always — no exceptions", note: "وأما الحروف فمبنية كلها — your book's own rule, page 20." }
+        { ar: "مبني", en: "always — no exceptions", note: "وأما الحروف فمبنية كلها — Mutammimat al-Ajurrumiyyah's own rule, page 20." }
       ]
     },
 
     example: {
       kind: "book-example",
-      kindLabel: "Comparing your book's own examples (pp. 16, 20)",
+      kindLabel: "Comparing Mutammimat al-Ajurrumiyyah's own examples (pp. 16, 20)",
       arabic: "زَيْدٌ",
       transliteration: "Zaydun",
       translation: "معرب",
@@ -2174,7 +2174,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 15",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 15",
       detail: "The four states (رفع، نصب، خفض، جزم) are the book's own list, page 15 — this lesson introduces them by name and by which word types they belong to, without yet teaching their markers (علامات), which the book covers in its next chapter (this project's Part 3)."
     },
 
@@ -2237,11 +2237,11 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Your reference book's own list (p. 15)",
+      kindLabel: "Mutammimat al-Ajurrumiyyah's own list (p. 15)",
       arabic: "رفعٌ، نصبٌ، خفضٌ، جزمٌ",
       transliteration: "raf', nasb, khafd, jazm",
       translation: "the four أقسام of الإعراب",
-      explanation: "Your book lists all four together, then immediately narrows down which apply to which word type — that's exactly what Lessons 6 and 7 will do.",
+      explanation: "Mutammimat al-Ajurrumiyyah lists all four together, then immediately narrows down which apply to which word type — that's exactly what Lessons 6 and 7 will do.",
       contrast: {
         arabic: "هُوَ",
         translation: "مبني — none of the four apply",
@@ -2307,7 +2307,7 @@ const QG_LESSON_CONTENT = {
     ],
 
     summary: [
-      "الإعراب has exactly four states: رفع، نصب، خفض، جزم — your book's own list (p. 15).",
+      "الإعراب has exactly four states: رفع، نصب، خفض، جزم — Mutammimat al-Ajurrumiyyah's own list (p. 15).",
       "Only معرب words are ever IN one of these states; a مبني word's ending doesn't participate at all.",
       "خفض belongs ONLY to nouns; جزم belongs ONLY to verbs — رفع and نصب are shared by both.",
       "Next: exactly which of these apply to nouns (Lesson 6), then to verbs (Lesson 7)."
@@ -2325,7 +2325,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 15",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 15",
       detail: "فللأسماء من ذلك: الرفع، والنصب، والخفض، ولا جزم فيها is the book's own line, page 15, stated immediately after it lists all four states."
     },
 
@@ -2372,7 +2372,7 @@ const QG_LESSON_CONTENT = {
         termAr: "جزم",
         termEn: "Jazm",
         glossEn: "NEVER for nouns",
-        explanation: "No — ولا جزمَ فيها: your book states this directly. جزم belongs exclusively to verbs (Lesson 7)."
+        explanation: "No — ولا جزمَ فيها: Mutammimat al-Ajurrumiyyah states this directly. جزم belongs exclusively to verbs (Lesson 7)."
       }
     ],
 
@@ -2387,7 +2387,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "From your reference book's own classification (p. 15)",
+      kindLabel: "From Mutammimat al-Ajurrumiyyah's own classification (p. 15)",
       arabic: "زَيْدٌ",
       transliteration: "Zaydun",
       translation: "a معرب noun",
@@ -2418,7 +2418,7 @@ const QG_LESSON_CONTENT = {
       ],
       correctOptionId: "no",
       correctFeedback: "Right — ولا جزمَ فيها: جزم simply doesn't exist as an option for any noun, ever. رَبِّ must be رفع، نصب، أو خفض.",
-      incorrectFeedback: "Not quite — your book states directly that nouns never take جزم. Whatever state رَبِّ is actually in, جزم isn't a possibility."
+      incorrectFeedback: "Not quite — Mutammimat al-Ajurrumiyyah states directly that nouns never take جزم. Whatever state رَبِّ is actually in, جزم isn't a possibility."
     },
 
     practiceQuestions: [
@@ -2434,7 +2434,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "A معرب noun can be مجزومًا.",
         correct: false,
-        explanation: "No — ولا جزمَ فيها: your book states this directly. جزم is exclusively a verb state."
+        explanation: "No — ولا جزمَ فيها: Mutammimat al-Ajurrumiyyah states this directly. جزم is exclusively a verb state."
       },
       {
         id: "p3",
@@ -2487,7 +2487,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "أسماء معربة take exactly three states: رفع، نصب، خفض.",
-      "ولا جزمَ فيها — your book's own words: nouns NEVER take جزم. Not rare — impossible.",
+      "ولا جزمَ فيها — Mutammimat al-Ajurrumiyyah's own words: nouns NEVER take جزم. Not rare — impossible.",
       "زَيْدٌ / زَيْدًا / زَيْدٍ shows all three noun states on the same word.",
       "Next: the mirror image — which states a معرب verb can take, and which is impossible FOR it."
     ],
@@ -2504,7 +2504,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 15, 17, 19–20",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 15, 17, 19–20",
       detail: "وللأفعال من ذلك: الرفع، والنصب، والجزم، ولا خفض فيها (p. 15); الفعل ضربان: مبني وهو الأصل، ومعرب وهو الفرع (p. 17); the المضارع's condition and both exceptions, with the book's own Qur'anic citations (وَالْوَالِدَاتُ يُرْضِعْنَ — Al-Baqarah 233; لَنَسْفَعًا بِالنَّاصِيَةِ — Al-'Alaq 15) (p. 19); and وإنما أُعرب المضارع؛ لمشابهته للاسم (p. 20) — all the book's own, not QURRA's."
     },
 
@@ -2566,7 +2566,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Your reference book's own examples (pp. 17, 19)",
+      kindLabel: "Mutammimat al-Ajurrumiyyah's own examples (pp. 17, 19)",
       arabic: "ضَرَبَ",
       transliteration: "Ḍaraba",
       translation: "he hit — ماضٍ, always مبني",
@@ -2574,7 +2574,7 @@ const QG_LESSON_CONTENT = {
       contrast: {
         arabic: "يَضْرِبُ",
         translation: "“he hits / is hitting” — مضارع, usually معرب",
-        explanation: "Same root, different form — and THIS one IS معرب: مرفوع here, with a visible ـُ ending (الضمة الظاهرة), your book's own example (p. 19)."
+        explanation: "Same root, different form — and THIS one IS معرب: مرفوع here, with a visible ـُ ending (الضمة الظاهرة), Mutammimat al-Ajurrumiyyah's own example (p. 19)."
       }
     },
 
@@ -2584,7 +2584,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "2:233",
       arabic: "وَالْوَالِدَاتُ يُرْضِعْنَ",
       translation: "And mothers nurse [their children].",
-      notice: "يُرْضِعْنَ is a فعل مضارع — normally معرب. But look closely: نون الإناث (ـْنَ) is attached to it. Your book states directly: attach نون الإناث, and the مضارع becomes مبني instead — fixed on سكون. This is the book's own citation for exactly that exception (p. 19)."
+      notice: "يُرْضِعْنَ is a فعل مضارع — normally معرب. But look closely: نون الإناث (ـْنَ) is attached to it. Mutammimat al-Ajurrumiyyah states directly: attach نون الإناث, and the مضارع becomes مبني instead — fixed on سكون. This is the book's own citation for exactly that exception (p. 19)."
     },
 
     noticeInteraction: {
@@ -2596,8 +2596,8 @@ const QG_LESSON_CONTENT = {
         { id: "murab", labelAr: "معرب", labelEn: "Mu'rab — changeable" }
       ],
       correctOptionId: "mabni",
-      correctFeedback: "Right — attaching نون الإناث turns even the مضارع مبني, fixed on سكون. This is your book's own example of that exact exception (p. 19).",
-      incorrectFeedback: "Not quite — your book states that نون الإناث attaching to the مضارع makes it مبني instead of معرب. That's exactly what's happening here."
+      correctFeedback: "Right — attaching نون الإناث turns even the مضارع مبني, fixed on سكون. This is Mutammimat al-Ajurrumiyyah's own example of that exact exception (p. 19).",
+      incorrectFeedback: "Not quite — Mutammimat al-Ajurrumiyyah states that نون الإناث attaching to the مضارع makes it مبني instead of معرب. That's exactly what's happening here."
     },
 
     practiceQuestions: [
@@ -2625,12 +2625,12 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "الماضي and الأمر are always مبني, with no exceptions.",
         correct: true,
-        explanation: "Right — from your book: الفعل الأصل مبني؛ only المضارع is the الفرع (exception) that's usually معرب."
+        explanation: "Right — from Mutammimat al-Ajurrumiyyah: الفعل الأصل مبني؛ only المضارع is the الفرع (exception) that's usually معرب."
       },
       {
         id: "p4",
         type: "multiple-choice",
-        prompt: "According to your book, WHY is the مضارع the one verb type that's معرب?",
+        prompt: "According to Mutammimat al-Ajurrumiyyah, WHY is the مضارع the one verb type that's معرب?",
         options: [
           { id: "a", labelEn: "لمشابهته للاسم — because it resembles the noun" },
           { id: "b", labelEn: "Because it's used more often" },
@@ -2645,7 +2645,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "Nothing can ever turn a مضارع verb مبني — it's always معرب, guaranteed.",
         correct: false,
-        explanation: "Not quite — your book gives two exceptions: نون الإناث attaching (→ مبني على السكون) and نون التوكيد المباشرة attaching (→ مبني على الفتح)."
+        explanation: "Not quite — Mutammimat al-Ajurrumiyyah gives two exceptions: نون الإناث attaching (→ مبني على السكون) and نون التوكيد المباشرة attaching (→ مبني على الفتح)."
       }
     ],
 
@@ -2655,7 +2655,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "96:15",
       arabic: "لَنَسْفَعًا بِالنَّاصِيَةِ",
       translation: "We will surely drag him by the forelock.",
-      question: "نَسْفَعًا has نون التوكيد المباشرة attached (the emphatic ـًا ending). Your book says that makes the مضارع مبني على الفتح here. Does that match what you just learned?",
+      question: "نَسْفَعًا has نون التوكيد المباشرة attached (the emphatic ـًا ending). Mutammimat al-Ajurrumiyyah says that makes the مضارع مبني على الفتح here. Does that match what you just learned?",
       options: [
         { id: "yes", labelEn: "Yes — matches" },
         { id: "no", labelEn: "No — contradicts it" }
@@ -2667,7 +2667,7 @@ const QG_LESSON_CONTENT = {
     summary: [
       "أفعال معربة take رفع، نصب، جزم — never خفض (the mirror image of nouns).",
       "But only ONE verb type is usually معرب at all: المضارع. الماضي and الأمر are always مبني.",
-      "لماذا؟ وإنما أُعرب المضارع لمشابهته للاسم — your book's own reason, page 20.",
+      "لماذا؟ وإنما أُعرب المضارع لمشابهته للاسم — Mutammimat al-Ajurrumiyyah's own reason, page 20.",
       "Even المضارع can become مبني: نون الإناث attaching → مبني على السكون (وَالْوَالِدَاتُ يُرْضِعْنَ); نون التوكيد المباشرة attaching → مبني على الفتح (لَنَسْفَعًا) — both the book's own Qur'anic citations."
     ],
 
@@ -2698,7 +2698,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 20–21",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 20–21",
       detail: "The chapter title (بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ, p. 20) and its opening line for رفع — لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ وَهِيَ الْأَصْلُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ، وَهِيَ نَائِبَةٌ عَنِ الضَّمَّةِ (p. 21) — are the book's own, and set the pattern every other state in this Part follows: one أصل (original) sign, plus one or more نائبة (substitute) signs for the word-types that can't take the original."
     },
 
@@ -2710,7 +2710,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "explain the difference between an الأصل (original) sign and a نائبة (substitute) sign",
-      "state how many signs your book gives for each of the four states",
+      "state how many signs Mutammimat al-Ajurrumiyyah gives for each of the four states",
       "recognize that every state still has exactly ONE default sign, whatever word type carries it"
     ],
 
@@ -2811,7 +2811,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p2",
         type: "multiple-choice",
-        prompt: "How many signs does your book give for رفع in total (original + substitutes)?",
+        prompt: "How many signs does Mutammimat al-Ajurrumiyyah give for رفع in total (original + substitutes)?",
         options: [
           { id: "a", labelEn: "4" },
           { id: "b", labelEn: "2" },
@@ -2823,7 +2823,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p3",
         type: "multiple-choice",
-        prompt: "Which state has the MOST signs, according to your book?",
+        prompt: "Which state has the MOST signs, according to Mutammimat al-Ajurrumiyyah?",
         options: [
           { id: "a", labelAr: "النصب" },
           { id: "b", labelAr: "الجزم" },
@@ -2872,7 +2872,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 21–22",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 21–22",
       detail: "فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ (p. 21) and its four positions, each with the book's own Qur'anic citations: الاسم المفرد (آل عمران:55), جمع التكسير (الشعراء:61), جمع المؤنث السالم (الممتحنة:12, p. 22), والفعل المضارع الذي لم يتصل بآخره شيء (الأنعام:83, p. 22)."
     },
 
@@ -2901,7 +2901,7 @@ const QG_LESSON_CONTENT = {
         termAr: "الاسم المفرد",
         termEn: "the singular noun",
         glossEn: "position 1",
-        explanation: "Your book's own example: ﴿قَالَ اللَّهُ﴾ [آل عمران:55] — اللَّهُ is a plain مفرد noun, مرفوع بالضمة (فاعل)."
+        explanation: "Mutammimat al-Ajurrumiyyah's own example: ﴿قَالَ اللَّهُ﴾ [آل عمران:55] — اللَّهُ is a plain مفرد noun, مرفوع بالضمة (فاعل)."
       },
       {
         termAr: "جمع التكسير",
@@ -3001,7 +3001,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "الْمُؤْمِنَاتُ in ﴿إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ﴾ is a جمع مؤنث سالم, مرفوع بالضمة.",
         correct: true,
-        explanation: "Right — position 3, exactly as your book cites it (p. 22)."
+        explanation: "Right — position 3, exactly as Mutammimat al-Ajurrumiyyah cites it (p. 22)."
       }
     ],
 
@@ -3023,7 +3023,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "الضمة is رفع's default sign, and it covers four positions: الاسم المفرد، جمع التكسير، جمع المؤنث السالم، والفعل المضارع الذي لم يتصل بآخره شيء.",
-      "Each position has its own Qur'anic citation in your book: آل عمران:55، الشعراء:61، الممتحنة:12، الأنعام:83.",
+      "Each position has its own Qur'anic citation in Mutammimat al-Ajurrumiyyah: آل عمران:55، الشعراء:61، الممتحنة:12، الأنعام:83.",
       "Next: the three word-shapes that CAN'T take الضمة, and what steps in for it instead."
     ],
 
@@ -3039,7 +3039,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 23, 25, 26",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 23, 25, 26",
       detail: "نِيَابَةُ الوَاوِ عَنِ الضَّمَّةِ (p. 23, جمع المذكر السالم والأسماء الستة, citing يوسف:94), نِيَابَةُ الأَلِفِ عَنِ الضَّمَّةِ (p. 25, المثنى, citing المائدة:23), and نِيَابَةُ النُّونِ عَنِ الضَّمَّةِ (p. 26, الأفعال الخمسة, citing الرحمن:6) — all book-cited positions and citations."
     },
 
@@ -3068,7 +3068,7 @@ const QG_LESSON_CONTENT = {
         termAr: "نيابة الواو — الأسماء الستة",
         termEn: "waw, for the Six Nouns",
         glossEn: "أب، أخ، حم، فو، ذو، هن",
-        explanation: "Your book calls this group الأسماء السّتّة (six nouns, not the more commonly taught five). ﴿قَالَ أَبُوهُمْ﴾ [يوسف:94] — أَبُوهُمْ is مرفوع بالواو نيابة عن الضمة."
+        explanation: "Mutammimat al-Ajurrumiyyah calls this group الأسماء السّتّة (six nouns, not the more commonly taught five). ﴿قَالَ أَبُوهُمْ﴾ [يوسف:94] — أَبُوهُمْ is مرفوع بالواو نيابة عن الضمة."
       },
       {
         termAr: "نيابة الواو — جمع المذكر السالم",
@@ -3170,7 +3170,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "الأسماء الستة take الواو for رفع, just like جمع المذكر السالم.",
         correct: true,
-        explanation: "Right — your book groups both under نيابة الواو (p. 23)."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah groups both under نيابة الواو (p. 23)."
       },
       {
         id: "p4",
@@ -3210,7 +3210,7 @@ const QG_LESSON_CONTENT = {
     },
 
     summary: [
-      "الواو marks رفع on جمع المذكر السالم and الأسماء الستة (your book's own six: أب، أخ، حم، فو، ذو، هن).",
+      "الواو marks رفع on جمع المذكر السالم and الأسماء الستة (Mutammimat al-Ajurrumiyyah's own six: أب، أخ، حم، فو، ذو، هن).",
       "الألف marks رفع on المثنى — any dual noun.",
       "النون (ثبوت النون) marks رفع on الأفعال الخمسة — a مضارع verb with a dual, plural-masculine, or feminine-you pronoun attached.",
       "Every substitute is tied to one named word category — never random. Next: نصب's own default sign, الفتحة."
@@ -3228,7 +3228,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 26–28",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 26–28",
       detail: "وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الفَتْحَةُ -وَهِيَ الأَصْلُ- ... (p. 26) and مَوَاضِعُ الفَتْحَةِ's three positions with the book's own citations: الاسم المفرد (البقرة:189), جمع التكسير (النمل:88), والفعل المضارع المنصوب (الحج:37, p. 28)."
     },
 
@@ -3392,7 +3392,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 28–31",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 28–31",
       detail: "نِيَابَةُ الأَلِفِ عَنِ الفَتْحَةِ (p. 28–29, الأسماء الستة, citing الأحزاب:40), نِيَابَةُ الكَسْرَةِ عَنِ الفَتْحَةِ (p. 29, جمع المؤنث السالم, citing العنكبوت:44), نِيَابَةُ اليَاءِ عَنِ الفَتْحَةِ (p. 30–31, المثنى وجمع المذكر السالم, citing البقرة:128 والأنبياء:88), and نِيَابَةُ حَذْفِ النُّونِ عَنِ الفَتْحَةِ (p. 31, الأفعال الخمسة, citing البقرة:184) — all book-cited positions and citations."
     },
 
@@ -3463,7 +3463,7 @@ const QG_LESSON_CONTENT = {
       contrast: {
         arabic: "أَن تَصُومُوا خَيْرٌ لَّكُمْ",
         translation: "منصوب بحذف النون — after أنْ",
-        explanation: "Same verb-family, but now أنْ (a ناصب) pushes it into نصب — and the SAME نون that marked رفع by staying is now دُروپed to mark نصب instead. One consistent rule, running in both directions."
+        explanation: "Same verb-family, but now أنْ (a ناصب) pushes it into نصب — and the SAME نون that marked رفع by staying is now dropped to mark نصب instead. One consistent rule, running in both directions."
       }
     },
 
@@ -3583,7 +3583,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 31–34",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 31–34",
       detail: "وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ (p. 31) with مَوَاضِعُ الكَسْرَةِ's three positions (citing النمل:30, النساء:32, النور:31), نِيَابَةُ اليَاءِ عَنِ الكَسْرَةِ (p. 32–34, الأسماء الستة والمثنى وجمع المذكر السالم, citing يوسف:81), and نِيَابَةُ الفَتْحَةِ عَنِ الكَسْرَةِ (p. 34, الاسم الممنوع من الصرف, citing النساء:163)."
     },
 
@@ -3604,7 +3604,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ: الكَسْرَةُ -وَهِيَ الأَصْلُ- وَالْيَاءُ، وَالفَتْحَةُ، وَهُمَا نَائِبَتَانِ عَنِ الكَسْرَةِ.",
       definitionEn: "Khafd has three signs: kasra, the original; and ya' and fatha, both substitutes for it.",
-      lead: "Khafd is simpler than نصب was — only one substitute-carrying category each for its two stand-ins. Start with الكسرة's three positions."
+      lead: "Khafd is simpler than نصب was — only two stand-ins instead of four: الياء (covering three categories) and الفتحة (covering one). Start with الكسرة's three positions."
     },
 
     definitionBreakdown: [
@@ -3768,7 +3768,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 35",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 35",
       detail: "وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ وَهُوَ الْأَصْلُ، وَالحَذْفُ وَهُوَ نَائِبٌ عَنْهُ, with مَوْضِعُ السُّكُونِ citing the book's own الإخلاص:3-4. One caveat: نِيَابَةُ الحَذْفِ عَنِ السُّكُونِ's own worked example fell inside a footnote block that (in the supplied image) carried over from the previous page and wasn't confidently legible — so the الحذف example below (الطلاق:2) is QURRA's own pick, clearly labeled, illustrating the same book-stated rule (حذف حرف العلة) rather than reproducing an uncertain citation."
     },
 
@@ -3914,7 +3914,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "جزم has two signs: السكون (الأصل), for a صحيح الآخر مضارع verb — and الحذف (نائب), for a معتل الآخر one.",
-      "الإخلاص:3–4 is your book's own citation for موضع السكون — لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن.",
+      "الإخلاص:3–4 is Mutammimat al-Ajurrumiyyah's own citation for موضع السكون — لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن.",
       "All four states are now complete: رفع (4 signs), نصب (5 signs), خفض (3 signs), جزم (2 signs) — 14 signs in total.",
       "Next: bring the whole map together in one final lesson."
     ],
@@ -3931,7 +3931,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 35",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 35",
       detail: "The book closes this chapter with its own two-part summary (مُجْمَلُ الْمُعْرَبَاتِ السَّابِقَةِ). The second part opens: جَمِيعُ الْمُعْرَبَاتِ مِنَ الْأَسْمَاءِ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ — but that sentence is cut off at the very bottom of page 35 and continues onto an unsupplied page 36, so its full wording isn't available here. Nothing is missing content-wise, though: every sign in both of the book's own two categories (رفع/نصب/خفض marked by حركات — the plain vowel-marks — versus the letter-marked substitutes: و/ا/ي/ن) was already taught in full, book-cited detail across Lessons 3.2–3.7. This lesson uses the book's own two-way split as the organizing frame for that recap."
     },
 
@@ -4031,7 +4031,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "true-false",
-        prompt: "Your book sorts every مُعرَب noun into exactly two kinds: مُعرَب بالحركات and مُعرَب بالحروف.",
+        prompt: "Mutammimat al-Ajurrumiyyah sorts every مُعرَب noun into exactly two kinds: مُعرَب بالحركات and مُعرَب بالحروف.",
         correct: true,
         explanation: "Right — the book's own closing framework for this whole chapter (p. 35)."
       },
@@ -4082,7 +4082,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "Fourteen signs, four states, one underlying pattern: an الأصل sign (a vowel-mark) plus نائبة signs for the word-shapes that can't carry it.",
-      "Your book's own final lens: every مُعرَب noun is either مُعرَب بالحركات (the ordinary case) or مُعرَب بالحروف (a short, named list of shapes — المثنى، الجموع السالمة، الأسماء الستة، والممنوع من الصرف).",
+      "Mutammimat al-Ajurrumiyyah's own final lens: every مُعرَب noun is either مُعرَب بالحركات (the ordinary case) or مُعرَب بالحروف (a short, named list of shapes — المثنى، الجموع السالمة، الأسماء الستة، والممنوع من الصرف).",
       "You now have the full system Part 2 promised: not just WHICH state a word is in, but exactly how to SEE it.",
       "What's still ahead: WHICH grammatical role puts a word into which state in the first place (الفاعل، المفعول به، المبتدأ...) — that's Part 4 and beyond."
     ],
@@ -4116,7 +4116,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — the chapter-opening page, immediately before p. 75",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — the chapter-opening page, immediately before p. 75",
       detail: "المَرْفُوعَاتُ عَشَرَةٌ: وَهِيَ: الفَاعِلُ، وَالمَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ، وَالمُبْتَدَأُ، وَخَبَرُهُ، وَاسْمُ كَانَ وَأَخَوَاتِهَا، وَخَبَرُ (إِنَّ) وَأَخَوَاتِهَا، وَخَبَرُ (لَا) الَّتِي لِنَفْيِ الجِنْسِ، وَالتَّابِعُ لِلْمَرْفُوعِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالعَطْفُ، وَالتَّوْكِيدُ، وَالبَدَلُ. — the book's own opening line for this chapter, listing all ten مرفوعات categories at once."
     },
 
@@ -4127,7 +4127,7 @@ const QG_LESSON_CONTENT = {
     },
 
     objective: [
-      "state how many مرفوعات categories your book lists, and name them",
+      "state how many مرفوعات categories Mutammimat al-Ajurrumiyyah lists, and name them",
       "explain the three-step logic: ROLE → STATE → SIGN",
       "know which categories this lesson set covers now, and which are reserved for later parts"
     ],
@@ -4218,7 +4218,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "true-false",
-        prompt: "Your book lists exactly ten مرفوعات categories.",
+        prompt: "Mutammimat al-Ajurrumiyyah lists exactly ten مرفوعات categories.",
         correct: true,
         explanation: "Right — الفاعل، نائب الفاعل، المبتدأ، خبره، اسم كان وأخواتها، خبر إن وأخواتها، خبر لا النافية للجنس، and the four التابع types."
       },
@@ -4256,7 +4256,7 @@ const QG_LESSON_CONTENT = {
     ],
 
     summary: [
-      "Your book lists ten مرفوعات categories in total. This lesson set covers four of them: الفاعل، نائب الفاعل، المبتدأ، والخبر.",
+      "Mutammimat al-Ajurrumiyyah lists ten مرفوعات categories in total. This lesson set covers four of them: الفاعل، نائب الفاعل، المبتدأ، والخبر.",
       "اسم كان/خبر إن/خبر لا النافية للجنس (النواسخ) are reserved for their own later part; التابع للمرفوع is taught with the other التوابع in Part 5.",
       "From here on: ROLE → STATE → SIGN. Learn the role; you already know the rest.",
       "Next: الفاعل — the first, and most basic, of the four."
@@ -4274,7 +4274,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 75–76",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 75–76",
       detail: "الفَاعِلُ: هُوَ الاسْمُ المَرْفُوعُ الَّذِي ذُكِرَ قَبْلَهُ فِعْلُهُ [-كـ\"قَامَ زَيْدٌ\"-] أَوْ مَا فِي تَأْوِيلِ الفِعْلِ (p. 75), وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ، وَمُضْمَرٌ — with the book's own ظاهر citations (وَجَاءَ المُعَذِّرُونَ [التوبة:90]، قَالَ رَجُلَانِ [المائدة:23]، يَقُومُ النَّاسُ [المطففين:6]) and its own مضمر examples on p. 76 (قَامَا / قَامُوا, ألف الاثنين and واو الجماعة as attached فاعل pronouns; the hidden ضمير مستتر in a bare قَامَ). أَحْكَامُ الفَاعِل (p. 76) are summarized at headline level only — its deeper morphological sub-cases are left for a future, more advanced part."
     },
 
@@ -4325,7 +4325,7 @@ const QG_LESSON_CONTENT = {
       arabic: "قَامَ زَيْدٌ",
       transliteration: "Qāma Zaydun",
       translation: "Zayd stood",
-      explanation: "قَامَ: فعل ماضٍ. زَيْدٌ: فاعل مرفوع، وعلامة رفعه الضمة الظاهرة على آخره — exactly as your book's own أحكام section explains it.",
+      explanation: "قَامَ: فعل ماضٍ. زَيْدٌ: فاعل مرفوع، وعلامة رفعه الضمة الظاهرة على آخره — exactly as Mutammimat al-Ajurrumiyyah's own أحكام section explains it.",
       contrast: {
         arabic: "قَامَ الزَّيْدَانِ",
         translation: "The two Zayds stood",
@@ -4436,7 +4436,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 80–83",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 80–83",
       detail: "المفعول الذي لم يسم فاعله (نائب الفاعل): الاسْمُ المَرْفُوعُ الَّذِي لَمْ يُذْكَرْ مَعَهُ فَاعِلُهُ، وَأُقِيمَ مَقَامَهُ، فَصَارَ مَرْفُوعًا بَعْدَ أَنْ كَانَ مَنْصُوبًا، وَصَارَ عُمْدَةً بَعْدَ أَنْ كَانَ فَضْلَةً (p. 80), with \"لِمَا يَنُوبُ عَنِ الفَاعِلِ\" (p. 83) naming four categories: المفعول به، الظرف، الجار والمجرور، والمصدر. Of the book's own citations for these four, المصدر's — فَإِذَا نُفِخَ فِي الصُّورِ نَفْخَةً وَاحِدَةً [الحاقة:13] — was the clearest and most confidently legible in the supplied image, so it anchors this lesson's worked example and Notice. The جار والمجرور Challenge below (الأعراف:149) is QURRA's own citation illustrating that same book-stated category, not a reproduction of the book's own example for it, which wasn't confidently legible on the page — see that citation's note in the Challenge below. The deeper morphological detail of HOW a verb is reshaped for the passive (pp. 81–82, تغيير الفعل الماضي/المضارع لبناء المجهول) is intentionally left out here — that's Sarf (morphology), not the noun-role system this Part teaches."
     },
 
@@ -4495,7 +4495,7 @@ const QG_LESSON_CONTENT = {
       contrast: {
         arabic: "ضُرِبَ عَمْرٌو",
         translation: "'Amr was hit",
-        explanation: "Drop زيدٌ, and the verb reshapes (ضَرَبَ → ضُرِبَ). عَمْرٌو — the old المفعول به — is promoted into the empty seat: منصوبًا أصبح مرفوعًا, exactly as your book's definition states."
+        explanation: "Drop زيدٌ, and the verb reshapes (ضَرَبَ → ضُرِبَ). عَمْرٌو — the old المفعول به — is promoted into the empty seat: منصوبًا أصبح مرفوعًا, exactly as Mutammimat al-Ajurrumiyyah's definition states."
       }
     },
 
@@ -4537,7 +4537,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p2",
         type: "multiple-choice",
-        prompt: "How many categories can rise to become نائب الفاعل, per your book?",
+        prompt: "How many categories can rise to become نائب الفاعل, per Mutammimat al-Ajurrumiyyah?",
         options: [
           { id: "a", labelEn: "4" },
           { id: "b", labelEn: "2" },
@@ -4602,7 +4602,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 84–85",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 84–85",
       detail: "المُبْتَدَأُ: هُوَ الاسْمُ المَرْفُوعُ العَارِي عَنِ العَوَامِلِ اللَّفْظِيَّةِ (p. 84) — رافعه عامل معنوي، هو الابتداء, on two kinds: 1) عامل في الاسم إلا أن يكون في موضع الابتداء (مبتدأ زيد-type), 2) عامل في المضارع كذلك (يضرب-type). وَهُوَ قِسْمَانِ: ظَاهِرٌ، وَمُضْمَرٌ (p. 85), plus \"بعض مسوغات الابتداء بالنكرة\" (when a نكرة can still open a sentence — p. 85's list of eight conditions) is summarized at headline level only, since its full case-by-case detail belongs to a more advanced treatment than this foundational lesson needs."
     },
 
@@ -4745,7 +4745,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 87–90",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 87–90",
       detail: "الخَبَرُ: هُوَ الجُزْءُ الَّذِي تَتِمُّ بِهِ الفَائِدَةُ مَعَ المُبْتَدَأِ (p. 87/88), divided into الخبر المفرد (p. 88) and الخبر شبه الجملة / الجملة (pp. 88–89), with the book's own Qur'anic citations for the جملة/شبه الجملة types: وَاللَّهُ يَقْبِضُ وَيَبْسُطُ [البقرة:245], اللَّهُ يَتَوَفَّى الأَنفُسَ [الزمر:42] (جملة فعلية), and وَالرَّكْبُ أَسْفَلَ مِنكُمْ [الأنفال:42] (شبه جملة ظرف), both on p. 88–89. \"بعض أحكام خبر المبتدأ\" (p. 90, rules about when خبر must precede its مبتدأ) is summarized at headline level only — its case-by-case detail belongs to a more advanced treatment."
     },
 
@@ -4835,7 +4835,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "multiple-choice",
-        prompt: "How many shapes can الخبر take, per your book?",
+        prompt: "How many shapes can الخبر take, per Mutammimat al-Ajurrumiyyah?",
         options: [
           { id: "a", labelEn: "3 — مفرد, جملة, شبه جملة" },
           { id: "b", labelEn: "1 — always a single word" },
@@ -4918,7 +4918,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 136–137",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 136–137",
       detail: "المَنْصُوبَاتُ خَمْسَةَ عَشَرَ: وَهِيَ: المَفْعُولُ بِهِ، وَالمَصْدَرُ -وَيُسَمَّى المَفْعُولَ المُطْلَقَ-، وَظَرْفُ الزَّمَانِ، وَظَرْفُ المَكَانِ -وَيُسَمَّى المَفْعُولَ فِيهِ-، وَالحَالُ، وَالتَّمْيِيزُ، وَالمُسْتَثْنَى، وَاسْمُ (لَيْسَ)، وَخَبَرُ (كَانَ)، وَالمَفْعُولُ لِأَجْلِهِ، وَالمَفْعُولُ مَعَهُ، وَخَبَرُ (إِنَّ) وَأَخَوَاتِهَا، وَاسْمُ (لَا) الَّتِي لِنَفْيِ الجِنْسِ، وَالتَّابِعُ لِلْمَنْصُوبِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالعَطْفُ، وَالتَّوْكِيدُ، وَالبَدَلُ — the book's own opening line, listing all fifteen منصوبات categories at once."
     },
 
@@ -4929,7 +4929,7 @@ const QG_LESSON_CONTENT = {
     },
 
     objective: [
-      "state how many منصوبات categories your book lists",
+      "state how many منصوبات categories Mutammimat al-Ajurrumiyyah lists",
       "name which ones this lesson set covers now, and which are reserved for later",
       "recognize that نصب, like رفع, is earned by a specific ROLE, not assigned at random"
     ],
@@ -4995,7 +4995,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "true-false",
-        prompt: "Your book lists exactly fifteen منصوبات categories.",
+        prompt: "Mutammimat al-Ajurrumiyyah lists exactly fifteen منصوبات categories.",
         correct: true,
         explanation: "Right — though several of them (النواسخ، التوابع) are reserved for later parts or lessons."
       },
@@ -5038,7 +5038,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 137–139",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 137–139",
       detail: "المفعول به: هُوَ الِاسْمُ الَّذِي يَقَعُ عَلَيْهِ فِعْلُ الفَاعِلِ (p. 137), with its own book-cited citation وَيُقِيمُونَ الصَّلَاةَ [البقرة:3]، وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ، وَمُضْمَرٌ (p. 138, the same ظاهر/مضمر split already familiar from الفاعل). باب الاشتغال (p. 138) is intentionally left out of this lesson — see this batch's own header note."
     },
 
@@ -5181,7 +5181,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 146–147",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 146–147",
       detail: "المصدر -ويسمى المفعول المطلق-: هُوَ اسْمُ الحَدَثِ الصَّادِرُ مِنَ الفَاعِلِ، وَتَقْرِيبُهُ أَنْ يُقَالَ: هُوَ الَّذِي يَجِيءُ ثَالِثًا فِي تَصْرِيفِ الفِعْلِ (p. 146), وَالمُؤَكِّدُ لِعَامِلِهِ ثَلَاثَةٌ: كَوْنُهُ مَصْدَرًا، وَاتِّحَادُهُ زَمَانُهُ وَعَامِلُهُ وَفَاعِلُهُ (p. 146), with the book's own citation وَكَلَّمَ اللَّهُ مُوسَىٰ تَكْلِيمًا [النساء:164]. Its three purposes (توكيد لعامله، بيان نوعه، بيان عدده) are given at headline level only."
     },
 
@@ -5325,7 +5325,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 148–149",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 148–149",
       detail: "ظرف الزمان والمكان -ويسمى المفعول فيه-: هُوَ اسْمُ الزَّمَانِ أَوِ المَكَانِ المَنْصُوبُ بِتَقْدِيرِ \"فِي\" (p. 148), divided into المختص (a specific, bounded span: يَوْمَ) and المبهم (a vague one: حِين). The fuller breakdown of أسماء الجهات الست and الظرفية بنزع الخافض (pp. 149–151) is summarized at headline level only."
     },
 
@@ -5467,7 +5467,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 152–154",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 152–154",
       detail: "المفعول لأجله: المَنْصُوبُ الَّذِي يُذْكَرُ بَيَانًا لِسَبَبِ وُقُوعِ الفِعْلِ (p. 152), with its three شروط (كونه مصدرًا، قلبيًا، واتحاد زمانه وفاعله مع عامله — p. 152) summarized at headline level. المفعول معه: الِاسْمُ المَنْصُوبُ الَّذِي يُذْكَرُ بَعْدَ \"وَاو\" بِمَعْنَى \"مَعَ\"؛ لِبَيَانِ مَن فُعِلَ مَعَهُ الفِعْلُ (p. 153), with the book's own invented example جَاءَ الأَمِيرُ وَالجَيْشَ. This page's own مفعول لأجله Qur'anic citation wasn't confidently legible in the supplied image, so this lesson's Qur'an widget uses QURRA's own independently-verified citation for the same book-stated category instead — see the note on its verse."
     },
 
@@ -5610,7 +5610,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 140–141, 145",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 140–141, 145",
       detail: "المنادى: ومنها: المنادى، نحو: يا عبدَ الله (p. 140), with خمسة أنواع (p. 140–141): المفرد العلم، النكرة المقصودة، النكرة غير المقصودة، المضاف، والشبيه بالمضاف. وإعرابه: المفرد العلم والنكرة المقصودة مبنيان على الضم في محل نصب، والباقي منصوب لفظًا. The book's own citation يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ [لقمان:13, p. 145] is used for this lesson. The fuller detail of نداء المضاف إلى ياء المتكلم's many accepted pronunciations (pp. 144–145) is summarized at headline level only."
     },
 
@@ -5701,7 +5701,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p2",
         type: "multiple-choice",
-        prompt: "How many types of المنادى does your book list?",
+        prompt: "How many types of المنادى does Mutammimat al-Ajurrumiyyah list?",
         options: [
           { id: "a", labelEn: "5" },
           { id: "b", labelEn: "3" },
@@ -5753,7 +5753,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 155–156",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 155–156",
       detail: "الحال: هُوَ الاسْمُ المَنْصُوبُ المُفَسِّرُ لِمَا انْبَهَمَ مِنَ الهَيْئَاتِ (p. 155), وضوابطه: أن يكون وصفًا منصوبًا بعد اسم معرفة، بشرط كون الاسم مشبهة فهو حال وإلا فهو تمييز (p. 155). الحال يكون إما من الفاعل أو من المفعول، كما تقدم (p. 156), with the book's own citation فَخَرَجَ مِنْهَا خَائِفًا يَتَرَقَّبُ [القصص:21]. The fuller detail of وقوع الحال جملة أو شبه جملة (pp. 157–159) is summarized at headline level only."
     },
 
@@ -5896,7 +5896,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 160–161",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 160–161",
       detail: "التمييز: هُوَ الِاسْمُ المَنْصُوبُ المُفَسِّرُ لِمَا انْبَهَمَ مِنَ الذَّوَاتِ (p. 160), with the book's own citation وَفَجَّرْنَا الأَرْضَ عُيُونًا [القمر:12]. ويسمى تمييز الذات، والذوات التي يفسرها هي المبهمة المفردة، نحو: عشرون، ورطل، ومثقال (p. 160). تمييز النسبة (p. 161–162, clarifying a whole سentence rather than a single word) is summarized at headline level only."
     },
 
@@ -6039,7 +6039,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 163–166",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 163–166",
       detail: "أدوات الاستثناء ثمانية: إلا، وغير، وسوى، وخلا، وعدا، وحاشا، وليس، ولا يكون (p. 163). حكم المستثنى بـ«إلا» (p. 166): إِنْ كَانَ الكَلَامُ تَامًّا مُوجَبًا وَجَبَ نَصْبُ مَا بَعْدَ «إِلَّا»، with the book's own citation فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِّنْهُمْ [البقرة:249]. The fuller case-by-case detail for تام منفي، ناقص (مفرّغ), and for غير/سوى/خلا/عدا/حاشا/ليس/لا يكون (pp. 163–168) is summarized at headline level only — a more advanced treatment than this foundational lesson needs."
     },
 
@@ -6123,7 +6123,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "true-false",
-        prompt: "إلا is the only tool your book lists for الاستثناء.",
+        prompt: "إلا is the only tool Mutammimat al-Ajurrumiyyah lists for الاستثناء.",
         correct: false,
         explanation: "No — eight tools in total: إلا، غير، سوى، خلا، عدا، حاشا، ليس، ولا يكون. إلا is simply the most common."
       },
@@ -6199,7 +6199,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 169",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 169",
       detail: "المَخْفُوضَاتُ ثَلَاثَةٌ: مَخْفُوضٌ بِالحَرْفِ، وَمَخْفُوضٌ بِالإِضَافَةِ، وَتَابِعٌ لِلْمَخْفُوضِ (p. 169) — the book's own opening line for this chapter, mirroring the exact three-way split already familiar from المرفوعات and المنصوبات."
     },
 
@@ -6210,7 +6210,7 @@ const QG_LESSON_CONTENT = {
     },
 
     objective: [
-      "state the three ways a noun becomes مجرور, per your book",
+      "state the three ways a noun becomes مجرور, per Mutammimat al-Ajurrumiyyah",
       "name which ones this lesson set covers now, and which is reserved for later",
       "recognize that خفض, like رفع and نصب, is earned by a specific ROLE"
     ],
@@ -6274,7 +6274,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "true-false",
-        prompt: "Your book lists exactly three ways a noun becomes مجرور.",
+        prompt: "Mutammimat al-Ajurrumiyyah lists exactly three ways a noun becomes مجرور.",
         correct: true,
         explanation: "Right — بالحرف، بالإضافة، وبالتبعية (following a مجرور word as its تابع)."
       },
@@ -6317,7 +6317,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 169–172",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 169–172",
       detail: "المخفوض بالحرف: هُوَ مَا يُخْفَضُ بِـ«مِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي» (p. 169), with the longer list on p. 170 adding «الباء، واللام، والكاف، وحتى، والواو، والتاء، ورُبَّ، ومُذْ، ومُنذُ». This lesson covers the common separate-word particles (من، إلى، عن، على، في) and the always-fused single-letter ones (الباء، اللام، الكاف) at headline level. The oath-particle shawahid and the detail on which particles تختص بالظاهر (pp. 170–173), plus زيادة \"ما\" after certain particles (pp. 174–176), are real book content but narrow sub-detail beyond this foundational lesson's scope — summarized here only as a passing note, not drilled. The book's own citations for this role are short oath-swearing fragments (تَاللَّهِ، وَرَبِّ الكَعْبَةِ، etc.) that don't make a clean single teaching example, so this lesson's Qur'an widget uses QURRA's own independently-verified citation instead — see the note on its verse."
     },
 
@@ -6421,9 +6421,9 @@ const QG_LESSON_CONTENT = {
       {
         id: "p3",
         type: "true-false",
-        prompt: "من، إلى، عن، على، and في are the only prepositions your book lists.",
+        prompt: "من، إلى، عن، على، and في are the only prepositions Mutammimat al-Ajurrumiyyah lists.",
         correct: false,
-        explanation: "No — your book lists several more (الباء، اللام، الكاف، حتى، الواو، التاء، رُبَّ، مُذْ، مُنذُ), summarized here at headline level only."
+        explanation: "No — Mutammimat al-Ajurrumiyyah lists several more (الباء، اللام، الكاف، حتى، الواو، التاء، رُبَّ، مُذْ، مُنذُ), summarized here at headline level only."
       }
     ],
 
@@ -6461,7 +6461,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 179–180",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 179–180",
       detail: "وَأَمَّا المَخْفُوضُ بِالْإِضَافَةِ، فَنَحْوُ: «غُلَامُ زَيْدٍ»، وَيَجِبُ تَجْرِيدُ المُضَافِ مِنَ التَّنْوِينِ، وَمِنْ نُونَيِ التَّثْنِيَةِ وَالجَمْعِ (p. 179), with أقسام الإضافة من حيث تقدير حرف الجر (باللام، وبِمن، وبِفي) and أنواعها من حيث الفائدة (لفظية ومعنوية) (p. 180) summarized at headline level. Page 181's own continuation moves into المراد بالصفة — the start of التابع للمخفوض (النعت) — intentionally not built here; see this batch's own header note."
     },
 
@@ -6552,7 +6552,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p2",
         type: "multiple-choice",
-        prompt: "In ﴿غُلَامُ زَيْدٍ﴾, why is زَيْدٍ مجرورة?",
+        prompt: "In «غُلَامُ زَيْدٍ», why is زَيْدٍ مجرورة?",
         options: [
           { id: "a", labelAr: "لأنه مضاف إليه" },
           { id: "b", labelAr: "لأنه مسبوق بحرف جر" },
@@ -6626,8 +6626,8 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 201, 208–211, 221–222",
-      detail: "Your book never states a single, general \"التابع is...\" sentence up front. Instead, the same two words — التَّابِعُ ... مَتْبُوعِهِ — reappear inside three of the four categories' own opening definitions: النعت (p. 201), عطف البيان (p. 208), and عطف النسق (p. ~211), plus البدل's own \"التَّابِعُ الْمَقْصُودُ بِالْحُكْمِ بِلَا وَاسِطَةٍ\" (pp. 221–222). This lesson's concept is built directly from that repeated pattern across the book's own four lines, not from an invented general theory. التوكيد (pp. 216–221) sits in the same chapter and follows the identical rule in practice, but its own opening line doesn't repeat that exact phrasing — see the honest note on it below."
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 201, 208–211, 221–222",
+      detail: "Mutammimat al-Ajurrumiyyah never states a single, general \"التابع is...\" sentence up front. Instead, the same two words — التَّابِعُ ... مَتْبُوعِهِ — reappear inside three of the four categories' own opening definitions: النعت (p. 201), عطف البيان (p. 208), and عطف النسق (p. ~211), plus البدل's own \"التَّابِعُ الْمَقْصُودُ بِالْحُكْمِ بِلَا وَاسِطَةٍ\" (pp. 221–222). This lesson's concept is built directly from that repeated pattern across the book's own four lines, not from an invented general theory. التوكيد (pp. 216–221) sits in the same chapter and follows the identical rule in practice, but its own opening line doesn't repeat that exact phrasing — see the honest note on it below."
     },
 
     intro: {
@@ -6638,7 +6638,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "state the general idea: a تابع follows its متبوع's grammatical state, rather than earning its own",
-      "name the four تابع categories your book covers, in the order it covers them",
+      "name the four تابع categories Mutammimat al-Ajurrumiyyah covers, in the order it covers them",
       "apply متبوع → حالته الإعرابية → تابع → يتبعه to a worked example"
     ],
 
@@ -6646,7 +6646,7 @@ const QG_LESSON_CONTENT = {
       termAr: "التابع والمتبوع",
       kind: "book-cited",
       definitionAr: "النَّعْتُ: هُوَ التَّابِعُ الْمُشْتَقُّ، أَوِ الْمُؤَوَّلُ بِهِ، لِلدَّلَالَةِ عَلَى مَعْنًى فِي مَتْبُوعِهِ.",
-      definitionEn: "Your book's very first التوابع definition already contains the whole idea: a تابع describes something about its متبوع — it doesn't carry a separate grammatical state of its own.",
+      definitionEn: "Mutammimat al-Ajurrumiyyah's very first التوابع definition already contains the whole idea: a تابع describes something about its متبوع — it doesn't carry a separate grammatical state of its own.",
       lead: "Watch the same two words — التَّابِعُ ... مَتْبُوعِهِ — reappear in the book's own opening line for three more categories. That repetition, not a textbook theory, is this lesson's whole point."
     },
 
@@ -6695,7 +6695,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "traditional-grammar-example",
-      kindLabel: "A constructed teaching example — not from your reference book's own text",
+      kindLabel: "A constructed teaching example — not from Mutammimat al-Ajurrumiyyah's own text",
       arabic: "جَاءَ زَيْدٌ الْعَالِمُ",
       transliteration: "Jā'a Zaydun al-'ālim",
       translation: "The learned Zayd came",
@@ -6759,7 +6759,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 201",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 201",
       detail: "النَّعْتُ: هُوَ التَّابِعُ الْمُشْتَقُّ، أَوِ الْمُؤَوَّلُ بِهِ، لِلدَّلَالَةِ عَلَى مَعْنًى فِي مَتْبُوعِهِ (p. 201), with المراد بالمشتق (اسم الفاعل، اسم المفعول، الصفة المشبهة، اسم التفضيل), المراد بالمؤوَّل بالمشتق (اسم الإشارة، الاسم الموصول), and شرط الجملة المنعوت بها (أن يكون منعوتها نكرة) — the book's own worked example for that last condition, البقرة 281, is used directly below."
     },
 
@@ -6770,7 +6770,7 @@ const QG_LESSON_CONTENT = {
     },
 
     objective: [
-      "define النعت exactly as your book gives it",
+      "define النعت exactly as Mutammimat al-Ajurrumiyyah gives it",
       "name the two shapes a نعت can take: مشتق or مؤوَّل بمشتق",
       "state the one condition a جملة must meet before it can serve as a نعت"
     ],
@@ -6794,7 +6794,7 @@ const QG_LESSON_CONTENT = {
         termAr: "المؤوَّل بالمشتق",
         termEn: "treated the same way",
         glossEn: "not literally derived",
-        explanation: "اسم الإشارة (هَذَا) واسم الموصول (الَّذِي) — neither is a true مشتق, but your book treats both as able to serve as نعت all the same."
+        explanation: "اسم الإشارة (هَذَا) واسم الموصول (الَّذِي) — neither is a true مشتق, but Mutammimat al-Ajurrumiyyah treats both as able to serve as نعت all the same."
       },
       {
         termAr: "شرط الجملة المنعوت بها",
@@ -6833,7 +6833,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "2:281",
       arabic: "وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ",
       translation: "And fear a Day when you will be returned to Allah.",
-      notice: "يَوْمًا — نكرة. تُرْجَعُونَ فِيهِ إِلَى اللَّهِ right after it is a whole جملة فعلية serving as its نعت — valid precisely because يومًا is نكرة, exactly the condition your book states."
+      notice: "يَوْمًا — نكرة. تُرْجَعُونَ فِيهِ إِلَى اللَّهِ right after it is a whole جملة فعلية serving as its نعت — valid precisely because يومًا is نكرة, exactly the condition Mutammimat al-Ajurrumiyyah states."
     },
 
     noticeInteraction: {
@@ -6881,7 +6881,7 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "لا شيء مما سبق" }
         ],
         correctOptionId: "a",
-        explanation: "Right — اسم التفضيل is one of the four shapes your book lists under المشتق."
+        explanation: "Right — اسم التفضيل is one of the four shapes Mutammimat al-Ajurrumiyyah lists under المشتق."
       }
     ],
 
@@ -6898,7 +6898,7 @@ const QG_LESSON_CONTENT = {
         { id: "sila", labelAr: "صلة موصول" }
       ],
       correctOptionId: "naat",
-      explanation: "Right — نعت لـ«يومًا» (نكرة), exactly the condition your book gives."
+      explanation: "Right — نعت لـ«يومًا» (نكرة), exactly the condition Mutammimat al-Ajurrumiyyah gives."
     },
 
     summary: [
@@ -6919,7 +6919,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 202–205",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 202–205",
       detail: "وَالنَّعْتُ يَتْبَعُ مَنْعُوتَهُ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَفِي تَعْرِيفِهِ وَتَنْكِيرِهِ، وَفِي تَذْكِيرِهِ وَتَأْنِيثِهِ، وَفِي إِفْرَادِهِ وَتَثْنِيَتِهِ وَجَمْعِهِ (pp. 202–203). The book then works through this across a large grid of examples (pp. 204–205: رجلٌ عاقلٌ، رجلان عاقلان، رجال عاقلون، امرأة عاقلة، and more besides). That full grid is real book content but highly repetitive once the pattern is clear — this lesson teaches the four dimensions with one representative pair rather than drilling every combination, the same 'do not over-teach' discipline already used elsewhere in this project."
     },
 
@@ -6930,7 +6930,7 @@ const QG_LESSON_CONTENT = {
     },
 
     objective: [
-      "list the four agreement dimensions your book gives for النعت الحقيقي",
+      "list the four agreement dimensions Mutammimat al-Ajurrumiyyah gives for النعت الحقيقي",
       "apply all four to a single phrase",
       "recognize a matching نعت in a Qur'anic phrase"
     ],
@@ -7092,7 +7092,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 205–207",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 205–207",
       detail: "النَّعْتُ السَّبَبِيُّ يَتْبَعُ مَنْعُوتَهُ فِي وَجْهٍ مِنَ الْإِعْرَابِ، وَفِي التَّعْرِيفِ أَوِ التَّنْكِيرِ، وَيَلْزَمُ الْإِفْرَادَ غَالِبًا، لَكِنَّهُ يُطَابِقُ مَا بَعْدَهُ فِي التَّذْكِيرِ وَالتَّأْنِيثِ — synthesized from the book's own rule and its worked examples (القَائِمُ أَبُوهُمَا، pp. 204–205). أغراض النعت وفوائده (p. 207) lists six: تخصيص، توضيح، مدح، ذم، ترحم، توكيد — each with the book's own example, reused below."
     },
 
@@ -7105,7 +7105,7 @@ const QG_LESSON_CONTENT = {
     objective: [
       "tell النعت السببي apart from النعت الحقيقي by what it actually agrees with",
       "state the one dimension where السببي breaks step with its متبوع",
-      "name the six purposes your book lists for النعت in general"
+      "name the six purposes Mutammimat al-Ajurrumiyyah lists for النعت in general"
     ],
 
     concept: {
@@ -7160,7 +7160,7 @@ const QG_LESSON_CONTENT = {
     },
 
     threeTypes: {
-      lead: "p. 207 — your book's own six أغراض النعت, each with its own example:",
+      lead: "p. 207 — Mutammimat al-Ajurrumiyyah's own six أغراض النعت, each with its own example:",
       items: [
         { termAr: "تخصيص", glossEn: "مَرَرْتُ بِرَجُلٍ صَالِحٍ" },
         { termAr: "توضيح", glossEn: "جَاءَ زَيْدٌ الْعَالِمُ" },
@@ -7169,7 +7169,7 @@ const QG_LESSON_CONTENT = {
         { termAr: "ترحم", glossEn: "اللَّهُمَّ ارْحَمْ عَبْدَكَ الْمِسْكِينَ" },
         { termAr: "توكيد", glossEn: "ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ" }
       ],
-      note: "The middle four are Arabic formulas and supplications, not standalone Qur'anic ayat in their own right — this lesson's live Qur'an widget below reuses بِسْمِ اللَّهِ for the مدح purpose specifically, exactly as your book frames it."
+      note: "The middle four are Arabic formulas and supplications, not standalone Qur'anic ayat in their own right — this lesson's live Qur'an widget below reuses بِسْمِ اللَّهِ for the مدح purpose specifically, exactly as Mutammimat al-Ajurrumiyyah frames it."
     },
 
     quranExample: {
@@ -7178,7 +7178,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "1:1",
       arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
       translation: "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
-      notice: "Lesson 5.3 looked at الرَّحْمَٰنِ والرَّحِيمِ as agreement in action. Your book also names this exact phrase for a second reason (p. 207): it's the given example for نعتٌ غرضه المدح — a نعت whose purpose is praise, not just distinguishing the منعوت from others."
+      notice: "Lesson 5.3 looked at الرَّحْمَٰنِ والرَّحِيمِ as agreement in action. Mutammimat al-Ajurrumiyyah also names this exact phrase for a second reason (p. 207): it's the given example for نعتٌ غرضه المدح — a نعت whose purpose is praise, not just distinguishing the منعوت from others."
     },
 
     noticeInteraction: {
@@ -7264,7 +7264,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 208–211",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 208–211",
       detail: "عَطْفُ الْبَيَانِ: هُوَ التَّابِعُ الْمُشَبَّهُ الصِّفَةِ فِي تَوْضِيحِ مَتْبُوعِهِ إِنْ كَانَ مَعْرِفَةً (p. 208), with the book's own example أَقْسَمَ بِاللَّهِ أَبُو حَفْصٍ عُمَرُ and its own إعراب note. وَأَمَّا عَطْفُ النَّسَقِ: فَهُوَ التَّابِعُ الَّذِي يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ حَرْفٌ مِنْ حُرُوفِ الْعَشَرَةِ (p. ~211), with the ten particles listed by name: الوَاوُ، وَالفَاءُ، وَثُمَّ، وَحَتَّى، وَأَوْ، وَأَمْ، وَإِمَّا، وَلَا، وَبَلْ، وَلَكِنْ."
     },
 
@@ -7277,7 +7277,7 @@ const QG_LESSON_CONTENT = {
     objective: [
       "define عطف البيان and see what makes عمر clarify, not just describe, in the book's own example",
       "define عطف النسق and name المعطوف، المعطوف عليه، and حرف العطف",
-      "list all ten حروف العطف your book gives, in order"
+      "list all ten حروف العطف Mutammimat al-Ajurrumiyyah gives, in order"
     ],
 
     concept: {
@@ -7285,7 +7285,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "عَطْفُ الْبَيَانِ: هُوَ التَّابِعُ الْمُشَبَّهُ الصِّفَةِ فِي تَوْضِيحِ مَتْبُوعِهِ إِنْ كَانَ مَعْرِفَةً. وَعَطْفُ النَّسَقِ: هُوَ التَّابِعُ الَّذِي يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ حَرْفٌ مِنْ حُرُوفِ الْعَشَرَةِ.",
       definitionEn: "Two very different mechanisms, both تابع. عطف بيان clarifies its متبوع directly, no particle involved. عطف نسق links to its متبوع through one of ten specific particles standing between them.",
-      lead: "Don't let the shared name fool you — your book treats these as genuinely different تابع types."
+      lead: "Don't let the shared name fool you — Mutammimat al-Ajurrumiyyah treats these as genuinely different تابع types."
     },
 
     definitionBreakdown: [
@@ -7305,7 +7305,7 @@ const QG_LESSON_CONTENT = {
         termAr: "حروف العطف العشرة",
         termEn: "the exact list",
         glossEn: "p. ~211",
-        explanation: "الوَاوُ، وَالفَاءُ، وَثُمَّ، وَحَتَّى، وَأَوْ، وَأَمْ، وَإِمَّا، وَلَا، وَبَلْ، وَلَكِنْ — your book's own ten, in this order."
+        explanation: "الوَاوُ، وَالفَاءُ، وَثُمَّ، وَحَتَّى، وَأَوْ، وَأَمْ، وَإِمَّا، وَلَا، وَبَلْ، وَلَكِنْ — Mutammimat al-Ajurrumiyyah's own ten, in this order."
       }
     ],
 
@@ -7423,8 +7423,8 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 211–215",
-      detail: "Your book devotes several dense pages to the fine semantic conditions of each of the ten حروف العطف — multiple sub-cases per particle, several with their own footnoted exceptions (e.g. أو's تخيير vs. إباحة vs. شك, بل's الإضراب conditions). That full detail is real book content but goes well beyond what a foundational lesson needs — this lesson keeps to each particle's core, headline meaning only, the same 'do not over-teach' discipline already used for المنادى's pronunciation variants (4.11) and المخفوض بالحرف's fuller particle list (4.16)."
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 211–215",
+      detail: "Mutammimat al-Ajurrumiyyah devotes several dense pages to the fine semantic conditions of each of the ten حروف العطف — multiple sub-cases per particle, several with their own footnoted exceptions (e.g. أو's تخيير vs. إباحة vs. شك, بل's الإضراب conditions). That full detail is real book content but goes well beyond what a foundational lesson needs — this lesson keeps to each particle's core, headline meaning only, the same 'do not over-teach' discipline already used for المنادى's pronunciation variants (4.11) and المخفوض بالحرف's fuller particle list (4.16)."
     },
 
     intro: {
@@ -7444,7 +7444,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "هَذِهِ الْحُرُوفُ الْعَشَرَةُ: الْوَاوُ، وَالْفَاءُ، وَثُمَّ، وَحَتَّى، وَأَوْ، وَأَمْ، وَإِمَّا، وَلَا، وَبَلْ، وَلَكِنْ.",
       definitionEn: "Each particle links its معطوف to its متبوع — but each adds its own shade of meaning on top of the link.",
-      lead: "Headline meanings only here — your book's own fuller conditions for each one (pp. 211–215) go well beyond this foundational pass."
+      lead: "Headline meanings only here — Mutammimat al-Ajurrumiyyah's own fuller conditions for each one (pp. 211–215) go well beyond this foundational pass."
     },
 
     definitionBreakdown: [
@@ -7556,7 +7556,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 216–221",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 216–221",
       detail: "وَالتَّوْكِيدُ: ضَرْبَانِ: لَفْظِيٌّ، وَمَعْنَوِيٌّ، فَاللَّفْظِيُّ: إِعَادَةُ اللَّفْظِ الْأَوَّلِ بِعَيْنِهِ (p. 216). وَالتَّوْكِيدُ الْمَعْنَوِيُّ: وَلَهُ أَلْفَاظٌ مَعْلُومَةٌ: النَّفْسُ، وَالْعَيْنُ، وَكُلٌّ، وَجَمِيعٌ، وَعَامَّةٌ، وَكِلَا، وَكِلْتَا (p. 217), with the requirement of a matching attached pronoun stated and worked through across an extensive agreement grid (pp. 218–220: الزيدان أنفسهما، الزيدون أنفسهم، الجيش كله، القبيلة كلها، etc.). That grid is condensed here to one representative example per dimension, same discipline as Lesson 5.3's النعت grid."
     },
 
@@ -7568,7 +7568,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "tell التوكيد اللفظي apart from التوكيد المعنوي",
-      "name the seven fixed ألفاظ your book gives for التوكيد المعنوي",
+      "name the seven fixed ألفاظ Mutammimat al-Ajurrumiyyah gives for التوكيد المعنوي",
       "state the one rule every معنوي توكيد must follow"
     ],
 
@@ -7629,7 +7629,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "15:30",
       arabic: "فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ",
       translation: "So the angels prostrated, all of them entirely.",
-      notice: "This verse isn't from your reference book's own pages for this chapter — a QURRA supplementary example, chosen because it stacks two توكيد معنوي words on one مؤكَّد, exactly as your book says is possible. كُلُّهُمْ (ضمير «هم» يطابق الملائكة في الجمع) is the first; أَجْمَعُونَ right after it is a second, reinforcing توكيد."
+      notice: "This verse isn't from Mutammimat al-Ajurrumiyyah's own pages for this chapter — a QURRA supplementary example, chosen because it stacks two توكيد معنوي words on one مؤكَّد, exactly as the book says is possible. كُلُّهُمْ (ضمير «هم» يطابق الملائكة في الجمع) is the first; أَجْمَعُونَ right after it is a second, reinforcing توكيد."
     },
 
     noticeInteraction: {
@@ -7716,7 +7716,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 221–224",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 221–224",
       detail: "البَدَلُ: هُوَ التَّابِعُ الْمَقْصُودُ بِالْحُكْمِ بِلَا وَاسِطَةٍ (pp. 221–222), وَالبَدَلُ عَلَى أَرْبَعَةِ أَقْسَامٍ: بَدَلُ الكُلِّ مِنَ الكُلِّ (ويسمى أيضًا بدل المطابقة), بَدَلُ البَعْضِ مِنَ الكُلِّ, بَدَلُ الِاشْتِمَالِ, وَالبَدَلُ المُبَايِنُ (بأنواعه الثلاثة: الغلط، النسيان، الإضراب) (pp. 222–224). Page 224's closing note that بدل also applies to أفعال (with its own Qur'anic citation, الفرقان 68–69) is real book content but a narrower extension beyond this foundational lesson's four noun-based types — documented here, not built as its own teaching example, per 'do not over-teach'."
     },
 
@@ -7728,7 +7728,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "define البدل and see how it differs from the other three تابع categories",
-      "name all four types your book gives, with one example each",
+      "name all four types Mutammimat al-Ajurrumiyyah gives, with one example each",
       "recognize بدل الكل من الكل across two linked Qur'anic ayat"
     ],
 
@@ -7804,7 +7804,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "1:6",
       arabic: "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
       translation: "Guide us to the straight path.",
-      notice: "The very next ayah (1:7) continues: «صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ...» — your book cites exactly this pair (p. 222) as بدل كل من كل: صراط الذين... stands directly for الصراط المستقيم here, clarifying precisely which صراط is meant, with no عطف particle or linking word at all."
+      notice: "The very next ayah (1:7) continues: «صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ...» — Mutammimat al-Ajurrumiyyah cites exactly this pair (p. 222) as بدل كل من كل: صراط الذين... stands directly for الصراط المستقيم here, clarifying precisely which صراط is meant, with no عطف particle or linking word at all."
     },
 
     noticeInteraction: {
@@ -7818,7 +7818,7 @@ const QG_LESSON_CONTENT = {
         { id: "c", labelAr: "نعت لـ«الصراط»", labelEn: "نعت for الصراط" }
       ],
       correctOptionId: "a",
-      correctFeedback: "Right — بدل كل من كل, exactly as your book names this pair (p. 222).",
+      correctFeedback: "Right — بدل كل من كل, exactly as Mutammimat al-Ajurrumiyyah names this pair (p. 222).",
       incorrectFeedback: "Not quite — there's no particle linking them at all, and صراط الذين doesn't describe a quality; it stands directly for the same صراط."
     },
 
@@ -7874,7 +7874,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "البدل: four types — الكل من الكل، البعض من الكل، الاشتمال، والمباين (بأنواعه الثلاثة: غلط، نسيان، إضراب).",
-      "The Fatihah's own اهدنا الصراط المستقيم → صراط الذين أنعمت عليهم is your book's own بدل كل من كل example.",
+      "The Fatihah's own اهدنا الصراط المستقيم → صراط الذين أنعمت عليهم is Mutammimat al-Ajurrumiyyah's own بدل كل من كل example.",
       "All four التوابع categories are now complete: النعت، العطف، التوكيد، والبدل. Next: a map pulling them all together."
     ],
 
@@ -8063,7 +8063,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 93",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 93",
       detail: "باب العوامل الداخلة على المبتدأ والخبر، وتُسمى: النواسخ، ونواسخ الابتداء (p. 93). The threefold classification taught in this lesson — رافع للمبتدأ/ناصب للخبر، ناصب للمبتدأ/رافع للخبر، ناصب لهما معًا — is the book's own opening map, quoted directly, not a QURRA invention. The source's own version of the first group also names الحروف المشبهة بـ'ليس' وأفعال المقاربة alongside كان وأخواتها; أفعال المقاربة is intentionally not built in this version, per direct instruction — noted honestly rather than silently dropped."
     },
 
@@ -8083,7 +8083,7 @@ const QG_LESSON_CONTENT = {
       termAr: "النواسخ",
       kind: "book-cited",
       definitionAr: "العَوَامِلُ الدَّاخِلَةُ عَلَى الْمُبْتَدَأِ وَالْخَبَرِ، وَتُسَمَّى: النَّوَاسِخَ، وَنَوَاسِخَ الِابْتِدَاءِ.",
-      definitionEn: "النواسخ are operators that enter the nominal sentence — مبتدأ + خبر — and change something about it. ناسخ means exactly what it sounds like: a remover. Your book glosses النسخ itself as الإزالة, \"removal.\"",
+      definitionEn: "النواسخ are operators that enter the nominal sentence — مبتدأ + خبر — and change something about it. ناسخ means exactly what it sounds like: a remover. Mutammimat al-Ajurrumiyyah glosses النسخ itself as الإزالة, \"removal.\"",
       lead: "Start from where Part 4 left you: زَيْدٌ قَائِمٌ — مبتدأ مرفوع، خبر مرفوع, both earning رفع independently, with nothing standing between them. A ناسخ is what enters that sentence and changes that."
     },
 
@@ -8173,7 +8173,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "النواسخ enter a complete جملة اسمية (مبتدأ + خبر, both مرفوعان) and change its grammar.",
-      "ناسخ = remover; النسخ = الإزالة, per your book's own gloss.",
+      "ناسخ = remover; النسخ = الإزالة, per Mutammimat al-Ajurrumiyyah's own gloss.",
       "Three structural effects, exactly as the book classifies them: رفع المبتدأ/نصب الخبر (كان)، نصب المبتدأ/رفع الخبر (إنّ ولا)، نصب الاثنين معًا (ظنّ).",
       "Next: the richest group — كان وأخواتها."
     ],
@@ -8190,7 +8190,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 95",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 95",
       detail: "فَأَمَّا 'كَانَ' وَأَخَوَاتُهَا: فَإِنَّهَا تَرْفَعُ الْمُبْتَدَأَ تَشْبِيهًا بِالْفَاعِلِ، وَيُسَمَّى اسْمَهَا، وَتَنْصِبُ الْخَبَرَ تَشْبِيهًا بِالْمَفْعُولِ، وَيُسَمَّى خَبَرَهَا (p. 95). The eight-verb unconditional list and the الفرقان:٧٠ citation are both the book's own. English glosses on each verb are QURRA's own addition — standard classical-Arabic meanings, not grammatical content, added for an English-reading learner."
     },
 
@@ -8353,7 +8353,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 95–97",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 95–97",
       detail: "وَالثَّانِي: مَا يَعْمَلُ هَذَا الْعَمَلَ بِشَرْطِ أَنْ يَتَقَدَّمَهُ نَفْيٌ، أَوْ شِبْهُهُ، أَوْ نَهْيٌ، وَهُوَ: 'زَالَ'، وَ'بَرِحَ'، وَ'فَتِئَ'، وَ'انْفَكَّ' (p. 96). وَالثَّالِثُ: مَا يَعْمَلُ هَذَا الْعَمَلَ بِشَرْطِ أَنْ يَتَقَدَّمَهُ 'مَا' الْمَصْدَرِيَّةُ الظَّرْفِيَّةُ، وَهُوَ: 'دَامَ' (p. 97). All three Qur'an citations (هود:١١٨، طه:٩١، مريم:٣١) are the book's own, given on these same pages."
     },
 
@@ -8511,7 +8511,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 108",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 108",
       detail: "وَأَمَّا 'إِنَّ' وَأَخَوَاتُهَا: فَتَنْصِبُ الْمُبْتَدَأَ، وَيُسَمَّى اسْمَهَا، وَتَرْفَعُ الْخَبَرَ، وَيُسَمَّى خَبَرَهَا، وَهِيَ سِتَّةُ أَحْرُفٍ (p. 108). The six particles, their individual meaning-glosses (توكيد، تشبيه، استدراك، تمنٍّ، ترجٍّ/توقع), and the البقرة:١٩٢ citation are all the book's own."
     },
 
@@ -8523,7 +8523,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "state إنّ's effect: تنصب المبتدأ، وترفع الخبر",
-      "name all six particles and the meaning your book gives each one",
+      "name all six particles and the meaning Mutammimat al-Ajurrumiyyah gives each one",
       "apply the transformation to زَيْدٌ قَائِمٌ, and recognize it in a Qur'anic phrase"
     ],
 
@@ -8690,7 +8690,7 @@ const QG_LESSON_CONTENT = {
     sourceNote: {
       status: "qurra-comparison",
       label: "A QURRA-built contrast — reusing material the book already cites individually on pp. 95 and 108",
-      detail: "Your book presents كان (p. 95) and إنّ (p. 108) as two separate sections, 13 pages apart, each with its own Qur'anic citation. It never places them side by side itself. This lesson does — reusing the exact two book-cited verses from Lessons 6.2 and 6.4, which happen to share the same two words (الله، غفور/رحيم), making the contrast unusually clean. No new content is introduced; this is organization, not invention."
+      detail: "Mutammimat al-Ajurrumiyyah presents كان (p. 95) and إنّ (p. 108) as two separate sections, 13 pages apart, each with its own Qur'anic citation. It never places them side by side itself. This lesson does — reusing the exact two book-cited verses from Lessons 6.2 and 6.4, which happen to share the same two words (الله، غفور/رحيم), making the contrast unusually clean. No new content is introduced; this is organization, not invention."
     },
 
     intro: {
@@ -8756,7 +8756,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "25:70",
       arabic: "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
       translation: "And Allah is ever Forgiving and Merciful.",
-      notice: "Set this beside Lesson 6.4's ﴿فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ﴾ [البقرة:١٩٢]. Same two concepts — الله، غفور/رحيم — but here اللَّهُ is مرفوع (اسم كان) and غَفُورًا منصوب (خبرها); there اللَّهَ was منصوب (اسم إنّ) and غَفُورٌ مرفوع (خبرها). Two real, independent Qur'anic citations from your own book, forming a perfect natural contrast pair.",
+      notice: "Set this beside Lesson 6.4's ﴿فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ﴾ [البقرة:١٩٢]. Same two concepts — الله، غفور/رحيم — but here اللَّهُ is مرفوع (اسم كان) and غَفُورًا منصوب (خبرها); there اللَّهَ was منصوب (اسم إنّ) and غَفُورٌ مرفوع (خبرها). Two real, independent Qur'anic citations from Mutammimat al-Ajurrumiyyah, forming a perfect natural contrast pair.",
       wordNotes: {
         "25-70-w2": { conceptLabel: "اسم كان", explanation: "اللَّهُ — مرفوع. قارن باللَّهَ المنصوبة بعد إنّ." },
         "25-70-w3": { conceptLabel: "خبر كان", explanation: "غَفُورًا — منصوب. قارن بغَفُورٌ المرفوعة بعد إنّ." }
@@ -8765,17 +8765,17 @@ const QG_LESSON_CONTENT = {
 
     noticeInteraction: {
       type: "choice",
-      promptContext: "Comparing both verses",
+      promptContext: "Comparing two examples",
       promptAr: "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا — فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
-      question: "لماذا جاءت «اللَّهُ» مرفوعة في الأولى و«اللَّهَ» منصوبة في الثانية؟",
+      question: "Why does the word الله have the grammatical state of marfū‘ (مرفوع) in the first example, but manṣūb (منصوب) in the second?",
       options: [
-        { id: "a", labelAr: "لأن الناسخ مختلف: كان ترفع اسمها، وإنّ تنصب اسمها", labelEn: "a different ناسخ entered each sentence" },
-        { id: "b", labelAr: "خطأ إملائي", labelEn: "a spelling mistake" },
-        { id: "c", labelAr: "لا فرق في المعنى بينهما", labelEn: "there's no real difference" }
+        { id: "a", labelEn: "Because the governing word is different: كان makes its ism marfū‘, while إنّ makes its ism manṣūb." },
+        { id: "b", labelEn: "There is a spelling mistake." },
+        { id: "c", labelEn: "There is no grammatical difference between them." }
       ],
       correctOptionId: "a",
-      correctFeedback: "Right — كان رفعت اسمها، وإنّ نصبت اسمها. نفس الكلمة، ناسخ مختلف، إعراب مختلف.",
-      incorrectFeedback: "Not quite — look at which ناسخ opens each sentence: كان في الأولى، إنّ في الثانية."
+      correctFeedback: "كان and إنّ have different grammatical effects. كان makes its ism marfū‘, while إنّ makes its ism manṣūb. That is why الله has a different grammatical state in the two examples.",
+      incorrectFeedback: "Look at the word that opens each example: كان in the first and إنّ in the second. Each one has a different grammatical effect on its ism."
     },
 
     practiceQuestions: [
@@ -8846,8 +8846,8 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 120, 124",
-      detail: "وَأَمَّا (لَا) الَّتِي لِنَفْيِ الْجِنْسِ: فَهِيَ الَّتِي يُرَادُ بِهَا نَفْيُ الْجِنْسِ عَلَى سَبِيلِ التَّنْصِيصِ (p. 120); تَعْمَلُ عَمَلَ 'إِنَّ': تَنْصِبُ الِاسْمَ، وَتَرْفَعُ الْخَبَرَ، بِشَرْطِ أَنْ يَكُونَ اسْمُهَا وَخَبَرُهَا نَكِرَتَيْنِ، وَأَنْ يَكُونَ اسْمُهَا مُتَّصِلًا بِهَا. Your book further splits اسمها's بناء by whether it's مضاف, مشبّه بالمضاف, مفرد, مثنى, or a sound plural — this lesson teaches the two clearest, highest-confidence cases (مضاف/مشبّه بالمضاف → معرب منصوب; مفرد → مبني على الفتح) directly from the page image. The dual- and plural-form sub-cases are genuinely present in the source but the print was too dense at this resolution to transcribe with full confidence, so they're left for a future pass rather than risk stating a wrong بناء vowel — flagged in the final report, not silently dropped. خبرها's حذف rule (pp. 124) and both Qur'anic citations are the book's own."
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 120, 124",
+      detail: "وَأَمَّا (لَا) الَّتِي لِنَفْيِ الْجِنْسِ: فَهِيَ الَّتِي يُرَادُ بِهَا نَفْيُ الْجِنْسِ عَلَى سَبِيلِ التَّنْصِيصِ (p. 120); تَعْمَلُ عَمَلَ 'إِنَّ': تَنْصِبُ الِاسْمَ، وَتَرْفَعُ الْخَبَرَ، بِشَرْطِ أَنْ يَكُونَ اسْمُهَا وَخَبَرُهَا نَكِرَتَيْنِ، وَأَنْ يَكُونَ اسْمُهَا مُتَّصِلًا بِهَا. Mutammimat al-Ajurrumiyyah further splits اسمها's بناء by whether it's مضاف, مشبّه بالمضاف, مفرد, مثنى, or a sound plural — this lesson teaches the two clearest, highest-confidence cases (مضاف/مشبّه بالمضاف → معرب منصوب; مفرد → مبني على الفتح) directly from the page image. The dual- and plural-form sub-cases are genuinely present in the source but the print was too dense at this resolution to transcribe with full confidence, so they're left for a future pass rather than risk stating a wrong بناء vowel — flagged in the final report, not silently dropped. خبرها's حذف rule (pp. 124) and both Qur'anic citations are the book's own."
     },
 
     intro: {
@@ -8858,7 +8858,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "state لا النافية للجنس's effect: تنصب الاسم، وترفع الخبر — same as إنّ",
-      "name its two conditions, and the two clearest اسم patterns your book teaches",
+      "name its two conditions, and the two clearest اسم patterns Mutammimat al-Ajurrumiyyah teaches",
       "recognize when its خبر is dropped, and recognize it in two Qur'anic phrases"
     ],
 
@@ -9016,7 +9016,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 125–127",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 125–127",
       detail: "وَأَمَّا 'ظَنَّ' وَأَخَوَاتُهَا: فَإِنَّهَا تَدْخُلُ عَلَى الْمُبْتَدَأِ وَالْخَبَرِ فَتَنْصِبُهُمَا (p. 125). The twelve verbs below are read directly from the book's own enumerated list on p. 125. A footnote on the same page describes this group as 'أربعة عشر فعلًا' (fourteen verbs) — our direct count of the clearly legible prose list reaches twelve; rather than guess at the missing two, this is flagged honestly as a source ambiguity in the final report. The المعارج:٦-٧ citation is the book's own."
     },
 
@@ -9028,7 +9028,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "state ظنّ's effect: تدخل على المبتدأ والخبر فتنصبهما، مفعولين لها",
-      "name the heart-verbs your book lists, and connect مفعول أول/ثانٍ back to Part 4's المفعول به",
+      "name the heart-verbs Mutammimat al-Ajurrumiyyah lists, and connect مفعول أول/ثانٍ back to Part 4's المفعول به",
       "apply the transformation to زَيْدٌ قَائِمٌ, and recognize it in a Qur'anic pair of verses"
     ],
 
@@ -9175,7 +9175,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 131–132",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 131–132",
       detail: "النَّوْعُ الثَّانِي: أَفْعَالُ التَّصْيِيرِ، نَحْوُ: 'جَعَلَ'، وَ'رَدَّ'، وَ'تَرَكَ'، وَ'اتَّخَذَ'، وَ'صَيَّرَ' (p. 131), سُمِّيَتْ بِذَلِكَ لِدَلَالَتِهَا عَلَى تَحْوِيلِ الشَّيْءِ مِنْ حَالَةٍ إِلَى حَالَةٍ أُخْرَى. All three Qur'an citations (الفيل:٥، البقرة:١٠٩، النساء:١٢٥) are the book's own, given on the same page. Two of these citations were re-read directly from the source image to correct a first-pass misreading (و/ا confusion) — see the Part 6 final report."
     },
 
@@ -9186,8 +9186,8 @@ const QG_LESSON_CONTENT = {
     },
 
     objective: [
-      "name the five أفعال التصيير your book lists",
-      "state what distinguishes them in meaning from أفعال القلوب, per your book's own gloss",
+      "name the five أفعال التصيير Mutammimat al-Ajurrumiyyah lists",
+      "state what distinguishes them in meaning from أفعال القلوب, per Mutammimat al-Ajurrumiyyah's own gloss",
       "recognize the pattern in three separate Qur'anic citations"
     ],
 
@@ -9216,7 +9216,7 @@ const QG_LESSON_CONTENT = {
         termAr: "رَدَّ، تَرَكَ، صَيَّرَ",
         termEn: "to turn back, to leave as, to turn into",
         glossEn: "صَيَّرْتُ الطِّينَ خَزَفًا",
-        explanation: "I turned the clay into pottery — your book's own constructed example for صيّر, matching the same pattern."
+        explanation: "I turned the clay into pottery — Mutammimat al-Ajurrumiyyah's own constructed example for صيّر, matching the same pattern."
       }
     ],
 
@@ -9483,7 +9483,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — the opening of باب إعراب الأفعال (p. 182)",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — the opening of باب إعراب الأفعال (p. 182)",
       detail: "تَقَدَّمَ أَنَّ الْفِعْلَ ثَلَاثَةُ أَنْوَاعٍ: مَاضٍ، وَأَمْرٌ، وَمُضَارِعٌ، وَأَنَّ الْمَاضِيَ وَالْأَمْرَ مَبْنِيَّانِ، وَأَنَّ الْمُعْرَبَ مِنَ الْأَفْعَالِ هُوَ الْمُضَارِعُ إِذَا لَمْ يَتَّصِلْ بِنُونِ الْإِنَاثِ، وَلَا بِنُونِ التَّوْكِيدِ الْمُبَاشِرَةِ لَهُ... فَالْإِعْرَابُ خَاصٌّ بِالْمُضَارِعِ، وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ فَيَنْصِبَهُ، أَوْ جَازِمٌ فَيَجْزِمَهُ (chapter opener, directly quoted — this is the book's own opening statement for the whole باب). The page number itself is not fully legible in the supplied image, but its position directly before the clearly-numbered p. 183 makes p. 182 all but certain."
     },
 
@@ -9503,7 +9503,7 @@ const QG_LESSON_CONTENT = {
       termAr: "الفعل المعرب",
       kind: "book-cited",
       definitionAr: "تَقَدَّمَ أَنَّ الْفِعْلَ ثَلَاثَةُ أَنْوَاعٍ: مَاضٍ، وَأَمْرٌ، وَمُضَارِعٌ، وَأَنَّ الْمَاضِيَ وَالْأَمْرَ مَبْنِيَّانِ، وَأَنَّ الْمُعْرَبَ مِنَ الْأَفْعَالِ هُوَ الْمُضَارِعُ. فَالْإِعْرَابُ خَاصٌّ بِالْمُضَارِعِ، وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ فَيَنْصِبَهُ، أَوْ جَازِمٌ فَيَجْزِمَهُ.",
-      definitionEn: "You already know this from Part 2: الماضي and الأمر are always مبني; المضارع is the one verb type that's usually معرب. Your book now adds the central rule for this whole Part: المضارع is مرفوع by default, forever — until a ناصب enters and makes it منصوب, or a جازم enters and makes it مجزوم.",
+      definitionEn: "You already know this from Part 2: الماضي and الأمر are always مبني; المضارع is the one verb type that's usually معرب. Mutammimat al-Ajurrumiyyah now adds the central rule for this whole Part: المضارع is مرفوع by default, forever — until a ناصب enters and makes it منصوب, or a جازم enters and makes it مجزوم.",
       lead: "رفع is not one option among three. It's the resting state. نصب and جزم only ever happen because something — a عامل — reached in and changed it."
     },
 
@@ -9622,7 +9622,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 182 (rule), 26 (p. 3.3, الأفعال الخمسة, reactivated)",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 182 (rule), 26 (p. 3.3, الأفعال الخمسة, reactivated)",
       detail: "وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ فَيَنْصِبَهُ، أَوْ جَازِمٌ فَيَجْزِمَهُ (p. 182) establishes رفع as the default. Its two signs — الضمة (already taught in Lesson 3.2) and ثبوت النون for الأفعال الخمسة (already taught in Lesson 3.3) — are reactivated here, applied specifically to المضارع's default state, not retaught from scratch."
     },
 
@@ -9695,7 +9695,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "1:5",
       arabic: "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
       translation: "It is You we worship and You we ask for help.",
-      notice: "Your book's own opening example for this entire باب (p. 182). نَعْبُدُ and نَسْتَعِينُ are both مضارع — and both مرفوع بالضمة الظاهرة. No ناصب, no جازم — just the default state.",
+      notice: "Mutammimat al-Ajurrumiyyah's own opening example for this entire باب (p. 182). نَعْبُدُ and نَسْتَعِينُ are both مضارع — and both مرفوع بالضمة الظاهرة. No ناصب, no جازم — just the default state.",
       wordNotes: {
         "1-5-w2": { conceptLabel: "مضارع مرفوع", explanation: "نَعْبُدُ — فعل مضارع, مرفوع بالضمة الظاهرة؛ لا عامل دخل عليه." },
         "1-5-w4": { conceptLabel: "مضارع مرفوع", explanation: "نَسْتَعِينُ — نفس الحالة: مضارع مرفوع بالضمة الظاهرة." }
@@ -9793,7 +9793,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 183",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 183",
       detail: "النَّوَاصِبُ الَّتِي تَنْصِبُهُ قِسْمَانِ: قِسْمٌ يَنْصِبُ بِنَفْسِهِ، وَقِسْمٌ يَنْصِبُ بِ«أَنْ» مُضْمَرَةً بَعْدَهُ، فَالْأَوَّلُ أَرْبَعَةٌ: «أَنْ» ... وَ«لَنْ» ... وَ«كَيْ» ... وَ«إِذَنْ» (p. 183). This lesson teaches only القسم الأول — the four نواصب that put المضارع into نصب by themselves — in their default/clearest usage. القسم الثاني (particles that nasb المضارع only through a HIDDEN «أن», pp. 184–189: لام الجحود، لام كي بلا لفظ اللام، حتى، فاء السببية، واو المعية، أو) is genuinely advanced material — each with its own conditions, several argued only from poetic shawāhid rather than plain usage — and is intentionally not built in this version, noted honestly rather than silently dropped. Two further nuances inside القسم الأول are also scoped out for the same reason: «أن» preceded by عِلْم (where it becomes مخففة من الثقيلة with a different parsing) and preceded by ظَنّ (where the book itself notes two valid readings, وجهان)."
     },
 
@@ -9840,7 +9840,7 @@ const QG_LESSON_CONTENT = {
         termAr: "إِذَنْ",
         termEn: "the fourth",
         glossEn: "the book's own (non-Qur'anic) example",
-        explanation: "أُكْرِمَكَ، إِذَنْ لَا أُخَيِّبَكَ (\"I will honor you — in that case, I will not disappoint you\") — your book's own illustration (p. 184), used when إذن opens the response and the verb after it is future-referring. No Qur'anic citation for this one appears in the pages provided, so it's taught with the book's own example rather than a forced Qur'anic substitute."
+        explanation: "أُكْرِمَكَ، إِذَنْ لَا أُخَيِّبَكَ (\"I will honor you — in that case, I will not disappoint you\") — Mutammimat al-Ajurrumiyyah's own illustration (p. 184), used when إذن opens the response and the verb after it is future-referring. No Qur'anic citation for this one appears in the pages provided, so it's taught with the book's own example rather than a forced Qur'anic substitute."
       }
     ],
 
@@ -9874,7 +9874,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "20:91",
       arabic: "قَالُوا لَن نَّبْرَحَ عَلَيْهِ عَاكِفِينَ",
       translation: "They said, \"We will never cease being devoted to it.\"",
-      notice: "Your book's own citation for «لن» (p. 183). نَّبْرَحَ follows لن directly — منصوب بالفتحة. لن is the عامل; the فتحة on نبرح is the علامة it leaves behind.",
+      notice: "Mutammimat al-Ajurrumiyyah's own citation for «لن» (p. 183). نَّبْرَحَ follows لن directly — منصوب بالفتحة. لن is the عامل; the فتحة on نبرح is the علامة it leaves behind.",
       wordNotes: {
         "20-91-w3": { conceptLabel: "مضارع منصوب", explanation: "نَّبْرَحَ — فعل مضارع منصوب بـ«لن» وعلامة نصبه الفتحة." }
       }
@@ -9954,7 +9954,7 @@ const QG_LESSON_CONTENT = {
         { id: "c", labelAr: "مجزوم بالسكون" }
       ],
       correctOptionId: "a",
-      explanation: "Right — أنْ ناصب، فـ يُخَفِّفَ منصوب بالفتحة الظاهرة. This is your book's own citation for «أن» (p. 183)."
+      explanation: "Right — أنْ ناصب، فـ يُخَفِّفَ منصوب بالفتحة الظاهرة. This is Mutammimat al-Ajurrumiyyah's own citation for «أن» (p. 183)."
     },
 
     summary: [
@@ -9976,7 +9976,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 190–192",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 190–192",
       detail: "وَالجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ نَوْعَانِ: جَازِمٌ لِفِعْلٍ وَاحِدٍ، وَجَازِمٌ لِفِعْلَيْنِ. فَالْأَوَّلُ سَبْعَةٌ (pp. 190–192). This lesson covers the first type — single-verb jawazim — teaching six of the book's seven directly: لم، لمّا، ألم، ألمّا، لام الأمر والدعاء، لا الناهية والدعائية. The seventh (الطلب إذا سقطت الفاء منه وقُصد به الجزاء, p. 192) is a genuinely advanced construction — a command-clause read as an implied condition — and is noted here rather than built, consistent with this Part's standing policy of not expanding into advanced exceptions. ألم and ألمّا are the book's own separate list entries (الهمزة + لم / لمّا), taught here as a brief variant of لم/لمّا rather than a fully separate drill, to avoid redundant repetition of the same jazm effect."
     },
 
@@ -10005,7 +10005,7 @@ const QG_LESSON_CONTENT = {
         termAr: "لَمْ",
         termEn: "plain negation of the past",
         glossEn: "لَمْ يَلِدْ وَلَمْ يُولَدْ [الإخلاص:3]",
-        explanation: "Negates a completed action — \"did not happen.\" يَلِدْ، يُولَدْ — مجزومان بالسكون. Already your book's own citation, from Lesson 3.7."
+        explanation: "Negates a completed action — \"did not happen.\" يَلِدْ، يُولَدْ — مجزومان بالسكون. Already Mutammimat al-Ajurrumiyyah's own citation, from Lesson 3.7."
       },
       {
         termAr: "لَمَّا",
@@ -10017,7 +10017,7 @@ const QG_LESSON_CONTENT = {
         termAr: "أَلَمْ / أَلَمَّا",
         termEn: "the same two, as a question",
         glossEn: "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ [الشرح:1]",
-        explanation: "Your book counts these as two further list entries: الهمزة (a question-mark prefix) attached to لم or لمّا. نَشْرَحْ — مجزوم بالسكون, exactly like plain لم — the همزة only adds a rhetorical question, it doesn't change the جزم."
+        explanation: "Mutammimat al-Ajurrumiyyah counts these as two further list entries: الهمزة (a question-mark prefix) attached to لم or لمّا. نَشْرَحْ — مجزوم بالسكون, exactly like plain لم — the همزة only adds a rhetorical question, it doesn't change the جزم."
       },
       {
         termAr: "لَام الأمر والدعاء",
@@ -10145,7 +10145,7 @@ const QG_LESSON_CONTENT = {
         { id: "c", labelAr: "مرفوع بالضمة" }
       ],
       correctOptionId: "a",
-      explanation: "Right — لا الناهية جازمة، فـ تَحْزَنْ مجزوم بالسكون — your book's own citation (p. 192)."
+      explanation: "Right — لا الناهية جازمة، فـ تَحْزَنْ مجزوم بالسكون — Mutammimat al-Ajurrumiyyah's own citation (p. 192)."
     },
 
     summary: [
@@ -10167,7 +10167,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 193–198",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 193–198",
       detail: "وَالثَّانِي – وَهُوَ مَا يَجْزِمُ فِعْلَيْنِ – أَحَدَ عَشَرَ (p. 193); the closing recap on p. 198 confirms: وَهَذِهِ الأَدَوَاتُ الإِحْدَى عَشَرَ كُلُّهَا أَسْمَاءٌ، إِلَّا «إِنْ» وَ«إِذْمَا»، فَإِنَّهُمَا حَرْفَانِ. This lesson deep-teaches four with clean Qur'anic citations from the supplied pages (إنْ، ما، مَنْ، أينَ) and lists the rest by name in the concept tree without individual drilling, since most of their book-given examples are poetic shawāhid rather than Qur'anic. One honest gap: the recap names 11 tools — 2 حروف (إنْ، إذما) + 9 أسماء — but the pages supplied contain only 8 أسماء (ما، مَنْ، مهما، أيّ، متى، أيّان، أين، أنّى). The missing 9th اسم almost certainly appears on p. 197, a page not included in the material provided — it has not been guessed or filled in from outside knowledge, consistent with this project's source-first discipline."
     },
 
@@ -10180,7 +10180,7 @@ const QG_LESSON_CONTENT = {
     objective: [
       "name فعل الشرط and جواب الشرط/الجزاء, and state that BOTH are مجزومان",
       "recognize إنْ، ما، مَنْ, and أينَ as أدوات شرط جازمة, each with its own book-cited Qur'anic example",
-      "tell إنْ الشرطية (this lesson) apart from إنّ الناسخة (Part 6) — same spelling in English, different particles entirely"
+      "tell إِنْ (“if”, this lesson) apart from إِنَّ (“indeed”, Part 6): they look similar, but their meanings and grammatical functions are different"
     ],
 
     concept: {
@@ -10196,7 +10196,7 @@ const QG_LESSON_CONTENT = {
         termAr: "إنْ",
         termEn: "the plainest شرط particle",
         glossEn: "إِن يَشَأْ يُذْهِبْكُمْ [النساء:133]",
-        explanation: "يَشَأْ (فعل الشرط) ويُذْهِبْكُمْ (جواب الشرط/الجزاء) — كلاهما مجزوم بإنْ. Careful: this إنْ (سكون, شرطية) is a completely different particle from إنّ (شدّة, from Part 6's النواسخ) — same English spelling, nothing else in common."
+        explanation: "In this ayah, إِنْ puts both verbs into جزم: يَشَأْ is the condition (فعل الشرط), and يُذْهِبْكُمْ is the result (جواب الشرط). Do not confuse إِنْ with إِنَّ. إِنْ means “if”: it is a conditional particle (حرف شرط) that introduces a condition. إِنَّ means “indeed”: it is an emphatic particle, one of الحروف الناسخة. They look similar, but their meanings and grammatical functions are different."
       },
       {
         termAr: "مَا",
@@ -10220,7 +10220,7 @@ const QG_LESSON_CONTENT = {
         termAr: "الباقي",
         termEn: "the rest, by name",
         glossEn: "مهما، إذما، أيّ، متى، أيّان، أنّى",
-        explanation: "Your book counts eleven in total — these six complete the list but are mostly illustrated with poetry rather than Qur'anic citations in the pages supplied, so they're named here rather than drilled individually. (See this lesson's source note for one further honestly-disclosed gap.)"
+        explanation: "Mutammimat al-Ajurrumiyyah counts eleven in total — these six complete the list but are mostly illustrated with poetry rather than Qur'anic citations in the pages supplied, so they're named here rather than drilled individually. (See this lesson's source note for one further honestly-disclosed gap.)"
       }
     ],
 
@@ -10252,7 +10252,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "4:133",
       arabic: "إِن يَشَأْ يُذْهِبْكُمْ أَيُّهَا النَّاسُ",
       translation: "If He wills, he can do away with you, O people.",
-      notice: "Your book's own first citation for «إنْ» (p. 193). يَشَأْ is فعل الشرط; يُذْهِبْكُمْ is جوابه. Both مجزومان — by the same إنْ.",
+      notice: "Mutammimat al-Ajurrumiyyah's own first citation for «إنْ» (p. 193). يَشَأْ is فعل الشرط; يُذْهِبْكُمْ is جوابه. Both مجزومان — by the same إنْ.",
       wordNotes: {
         "4-133-w2": { conceptLabel: "فعل الشرط، مجزوم", explanation: "يَشَأْ — فعل الشرط، مجزوم بإنْ وعلامة جزمه السكون." },
         "4-133-w3": { conceptLabel: "جواب الشرط، مجزوم", explanation: "يُذْهِبْكُمْ — جواب الشرط/الجزاء، مجزوم بإنْ أيضًا." }
@@ -10300,7 +10300,7 @@ const QG_LESSON_CONTENT = {
         type: "multiple-choice",
         prompt: "إنْ (الشرطية الجازمة) وإنّ (الناسخة من Part 6) — ما العلاقة بينهما؟",
         options: [
-          { id: "a", labelAr: "لا علاقة — أداتان مختلفتان تمامًا، رغم تشابه النطق بالإنجليزية" },
+          { id: "a", labelAr: "لا علاقة — أداتان مختلفتان تمامًا، وإن تشابهتا في الرسم" },
           { id: "b", labelAr: "نفس الأداة بالضبط" },
           { id: "c", labelAr: "إنْ هي شكل مخفف من إنّ" }
         ],
@@ -10334,7 +10334,7 @@ const QG_LESSON_CONTENT = {
     summary: [
       "أدوات الشرط الجازمة تجزم فعلين: فعل الشرط وجوابه/جزاءه — نوع مختلف تمامًا عن الجوازم لفعل واحد.",
       "أربع أدوات مُدرَّسة بمثال قرآني من كتابك: إنْ (النساء:133)، ما (البقرة:197)، مَنْ (النساء:123)، أينَ (النساء:78).",
-      "إنْ الشرطية ليست إنّ الناسخة — أداتان مختلفتان، رغم تشابه الاسم بالإنجليزية.",
+      "إِنْ الشرطية حرف شرط، وإِنَّ الناسخة حرف توكيد — متشابهتان في الرسم، مختلفتان في المعنى والعمل.",
       "11 أداة إجمالًا بحسب كتابك؛ 8 أسماء منها مؤكدة من الصفحات المتوفرة، والتاسعة موثّقة كفجوة لا كتخمين."
     ],
 
@@ -10350,7 +10350,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 26 (3.3, reactivated), 35 (3.7, reactivated), plus the نواصب/جوازم citations from pp. 183, 193",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 26 (3.3, reactivated), 35 (3.7, reactivated), plus the نواصب/جوازم citations from pp. 183, 193",
       detail: "Each piece of this lesson is independently book-cited — نيابة النون في الفعل المضارع...الأفعال الخمسة (p. 26), علامتا الجزم: السكون والحذف (p. 35) — but the side-by-side framing across all three states (رفع/نصب/جزم) is QURRA's own organizing structure, assembling citations the book presents separately across the chapter, the same approach used for Lesson 6.5's كان/إنّ contrast."
     },
 
@@ -10418,7 +10418,7 @@ const QG_LESSON_CONTENT = {
       explanation: "No عامل entered. النون ثابتة — ذلك وحده هو علامة الرفع هنا.",
       contrast: {
         arabic: "تَأْسَوْا",
-        translation: "(so that) you grieve — منصوب بحذف النون",
+        translation: "(so that) you do not grieve — منصوب بحذف النون",
         explanation: "كي دخلت كناصب (الحديد:23). نفس شكل الفعل (الأفعال الخمسة)، لكن الآن النون غابت — وذلك هو علامة النصب."
       }
     },
@@ -10679,7 +10679,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 16",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 16",
       detail: "The full مبني category list, and both the كم (مبني على السكون) and أين (مبني على الفتح) examples with their footnoted Qur'an citations, are the book's own (p. 16, main text and footnotes 3–8). The كم citation was re-verified against the printed page after an initial QURRA transcription slip — the book's own printed citation (قَالَ كَمْ لَبِثْتُمْ [23:112]) is correct. This Part develops three of the book's six listed categories in depth — الضمائر، أسماء الإشارة، الأسماء الموصولة — because those are the ones the supplied source pages develop in detail; أسماء الشرط، أسماء الأفعال، and the rest of أسماء الاستفهام are named in this overview list but not independently developed in the pages provided, so this course names them without teaching them further (documented below, not guessed at)."
     },
 
@@ -10691,7 +10691,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "reactivate the معرب/مبني distinction from Lesson 2.1, now applied fully to nouns",
-      "see your book's own complete map of مبني noun categories",
+      "see Mutammimat al-Ajurrumiyyah's own complete map of مبني noun categories",
       "recognize كم and أين as the book's own مبني examples, each built on a different vowel"
     ],
 
@@ -10714,19 +10714,19 @@ const QG_LESSON_CONTENT = {
         termAr: "مبني",
         termEn: "Mabni",
         glossEn: "ending fixed",
-        explanation: "Stays exactly the same no matter the عامل. مَنْ — your book's own example from Lesson 2.1 — never changes, whatever role it plays. This whole Part is about مبني nouns specifically."
+        explanation: "Stays exactly the same no matter the عامل. مَنْ — Mutammimat al-Ajurrumiyyah's own example from Lesson 2.1 — never changes, whatever role it plays. This whole Part is about مبني nouns specifically."
       }
     ],
 
     conceptTree: {
-      root: { ar: "الأسماء المبنية", en: "mabni nouns — your book's own map (p. 16)" },
+      root: { ar: "الأسماء المبنية", en: "mabni nouns — Mutammimat al-Ajurrumiyyah's own map (p. 16)" },
       branches: [
         { ar: "الضمائر", en: "pronouns", note: "Covered in depth: Lessons 8.2–8.4." },
         { ar: "أسماء الإشارة", en: "demonstratives", note: "Covered in depth: Lesson 8.5." },
         { ar: "الأسماء الموصولة", en: "relative nouns", note: "Covered in depth: Lessons 8.6–8.7." },
         { ar: "أسماء الاستفهام", en: "interrogatives", note: "Only كم and أين — the book's own examples, below. The source doesn't develop the rest of this category in the pages provided." },
-        { ar: "أسماء الشرط", en: "conditionals", note: "Named in your book's list (p. 16); not independently developed in the pages provided for this Part." },
-        { ar: "أسماء الأفعال", en: "verb-nouns", note: "Named in your book's list (p. 16); not independently developed in the pages provided for this Part." }
+        { ar: "أسماء الشرط", en: "conditionals", note: "Named in Mutammimat al-Ajurrumiyyah's list (p. 16); not independently developed in the pages provided for this Part." },
+        { ar: "أسماء الأفعال", en: "verb-nouns", note: "Named in Mutammimat al-Ajurrumiyyah's list (p. 16); not independently developed in the pages provided for this Part." }
       ]
     },
 
@@ -10753,7 +10753,7 @@ const QG_LESSON_CONTENT = {
       notice: "كَمْ here is a question word — “how long / how much.” Watch what happens to it: however it's used, in a question like this or anywhere else, its shape never changes. That's exactly what مبني means.",
       wordNotes: {
         "23-112-w1": { conceptLabel: "فعل", explanation: "قَالَ — “he said.” A plain فعل ماضٍ, not our focus here." },
-        "23-112-w2": { conceptLabel: "اسم استفهام، مبني على السكون", explanation: "كَمْ — your book's own example (p. 16): an اسم استفهام مبني على السكون. Its ending never shifts." },
+        "23-112-w2": { conceptLabel: "اسم استفهام، مبني على السكون", explanation: "كَمْ — Mutammimat al-Ajurrumiyyah's own example (p. 16): an اسم استفهام مبني على السكون. Its ending never shifts." },
         "23-112-w3": { conceptLabel: "فعل", explanation: "لَبِثْتُمْ — “you remained.” A verb, not our focus here." }
       }
     },
@@ -10763,9 +10763,9 @@ const QG_LESSON_CONTENT = {
       ayahRef: "23:112",
       instanceId: "8.1-notice",
       promptContext: "Al-Mu'minun 23:112",
-      question: "Tap the مبني noun your book cites in this ayah — the one whose ending stays fixed.",
+      question: "Tap the مبني noun Mutammimat al-Ajurrumiyyah cites in this ayah — the one whose ending stays fixed.",
       correctWordId: "23-112-w2",
-      correctFeedback: "Right — كَمْ. Your book names it directly (p. 16): اسم استفهام مبني على السكون.",
+      correctFeedback: "Right — كَمْ. Mutammimat al-Ajurrumiyyah names it directly (p. 16): اسم استفهام مبني على السكون.",
       incorrectFeedback: "Not quite — look for the question word. Its shape never changes, in this ayah or anywhere else.",
       wordNotes: {
         "23-112-w1": { conceptLabel: "فعل", explanation: "قَالَ — “he said.”" },
@@ -10816,7 +10816,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p5",
         type: "multiple-choice",
-        prompt: "Your book's own list (p. 16) includes المُضمَرَات among the مبني categories. What does that word mean?",
+        prompt: "Mutammimat al-Ajurrumiyyah's own list (p. 16) includes المُضمَرَات among the مبني categories. What does that word mean?",
         options: [
           { id: "a", labelAr: "الضمائر" },
           { id: "b", labelAr: "الأفعال" },
@@ -10833,7 +10833,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "6:22",
       arabic: "أَيْنَ شُرَكَاؤُكُمُ",
       translation: "Where are your [claimed] partners?",
-      question: "أَيْنَ is your book's own example (p. 16) of a مبني noun built on a different vowel than كَمْ. Which one?",
+      question: "أَيْنَ is Mutammimat al-Ajurrumiyyah's own example (p. 16) of a مبني noun built on a different vowel than كَمْ. Which one?",
       options: [
         { id: "a", labelAr: "مبني على الفتح" },
         { id: "b", labelAr: "مبني على السكون" },
@@ -10845,7 +10845,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "معرب: ending changes with العوامل. مبني: ending stays fixed. Everything up to now has been معرب; this whole Part is about مبني.",
-      "Your book's own map (p. 16): المضمرات، أسماء الشرط، أسماء الاستفهام، أسماء الإشارة، أسماء الأفعال، الأسماء الموصولة.",
+      "Mutammimat al-Ajurrumiyyah's own map (p. 16): المضمرات، أسماء الشرط، أسماء الاستفهام، أسماء الإشارة، أسماء الأفعال، الأسماء الموصولة.",
       "كَمْ (مبني على السكون) and أَيْنَ (مبني على الفتح) — the book's own examples — show البناء isn't one single vowel.",
       "Next: the first full category — الضمائر, starting with the ones you never even see."
     ],
@@ -10862,7 +10862,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 55",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 55",
       detail: "The الضمير definition, the مستتر وجوبًا/جوازًا distinction, every example (اضرب، قُمْ، تقومُ، تضربُ، أقومُ، أضربُ، نقومُ، نضربُ، زيدٌ يقومُ، هندٌ تقومُ), and the “رفع فقط” rule are the book's own (p. 55). Connecting this rule to قُلْ (Lesson 1.5) and نَشْرَحْ (Lesson 7.4) is QURRA's own application of the book's stated rule to ayahs already met in this course — not the book's own citation for this point."
     },
 
@@ -10883,7 +10883,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "الضُّمْرُ وَالضَّمِيرُ: اسْمَانِ لِمَا وُضِعَ لِمُتَكَلِّمٍ كَـ«أَنَا»، أَوْ مُخَاطَبٍ كَـ«أَنْتَ»، أَوْ غَائِبٍ كَـ«هُوَ».",
       definitionEn: "Damir — a noun standing in for a speaker (أنا), a listener (أنتَ), or someone/something spoken about (هو).",
-      lead: "Every single ضمير is مبني, without exception — the biggest مبني category in the language. Your book splits it into two kinds: مستتر (hidden — no visible letters) and بارز (visible). This lesson is the hidden one."
+      lead: "Every single ضمير is مبني, without exception — the biggest مبني category in the language. Mutammimat al-Ajurrumiyyah splits it into two kinds: مستتر (hidden — no visible letters) and بارز (visible). This lesson is the hidden one."
     },
 
     definitionBreakdown: [
@@ -10903,13 +10903,13 @@ const QG_LESSON_CONTENT = {
         termAr: "رفع فقط",
         termEn: "Raf' only",
         glossEn: "never نصب or جر",
-        explanation: "ولا يكون المستتر إلا ضمير رفع؛ إما فاعلًا، أو نائب الفاعل — your book's own rule. A hidden pronoun can NEVER be a hidden مفعول به or a hidden مضاف إليه."
+        explanation: "ولا يكون المستتر إلا ضمير رفع؛ إما فاعلًا، أو نائب الفاعل — Mutammimat al-Ajurrumiyyah's own rule. A hidden pronoun can NEVER be a hidden مفعول به or a hidden مضاف إليه."
       }
     ],
 
     example: {
       kind: "book-example",
-      kindLabel: "From your reference book's own examples (p. 55)",
+      kindLabel: "From Mutammimat al-Ajurrumiyyah's own examples (p. 55)",
       arabic: "اضْرِبْ",
       transliteration: "Iḍrib",
       translation: "Hit! (command, to one male)",
@@ -10959,7 +10959,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "A hidden ضمير مستتر can be a hidden مفعول به.",
         correct: false,
-        explanation: "No — ولا يكون المستتر إلا ضمير رفع؛ إما فاعلًا، أو نائب الفاعل — your book's own rule (p. 55)."
+        explanation: "No — ولا يكون المستتر إلا ضمير رفع؛ إما فاعلًا، أو نائب الفاعل — Mutammimat al-Ajurrumiyyah's own rule (p. 55)."
       },
       {
         id: "p2",
@@ -11018,7 +11018,7 @@ const QG_LESSON_CONTENT = {
         { id: "c", labelAr: "هم" }
       ],
       correctOptionId: "a",
-      explanation: "Right — a مضارع beginning with ن always hides نحن as its فاعل: مستتر وجوبًا, your book's own rule (p. 55)."
+      explanation: "Right — a مضارع beginning with ن always hides نحن as its فاعل: مستتر وجوبًا, Mutammimat al-Ajurrumiyyah's own rule (p. 55)."
     },
 
     summary: [
@@ -11040,7 +11040,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 56",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 56",
       detail: "The أقسام المتصل list (مرفوع/منصوب/مجرور) with its examples, the أكرمكم worked footnote (مبني على الضم في محل نصب مفعول به), and the general قاعدة footnote (“الضمير المتصل يأتي في محل رفع، وفي محل نصب، وفي محل جر... فإذا اتصل بالأفعال أعربته مفعولًا... وإذا اتصل بالأسماء أعربته مضافًا إليه”) are the book's own (p. 56). أعطيناك in the Qur'an step is QURRA's own application of this rule to a familiar ayah, not the book's own citation for this point."
     },
 
@@ -11061,7 +11061,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "الضَّمِيرُ المُتَّصِلُ يَأْتِي فِي مَحَلِّ رَفْعٍ، وَفِي مَحَلِّ نَصْبٍ، وَفِي مَحَلِّ جَرٍّ.",
       definitionEn: "The attached pronoun shows up in a raf' position, a nasb position, or a jarr position — depending on what it's attached to.",
-      lead: "Here is the idea behind this entire Part, stated as plainly as your book ever states anything: a مبني word has a fixed FORM (مبني على كذا) and, separately, a POSITION (في محل كذا). The two are not the same question."
+      lead: "Here is the idea behind this entire Part, stated as plainly as Mutammimat al-Ajurrumiyyah ever states anything: a مبني word has a fixed FORM (مبني على كذا) and, separately, a POSITION (في محل كذا). The two are not the same question."
     },
 
     definitionBreakdown: [
@@ -11081,15 +11081,15 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "From your reference book's own worked example (p. 56)",
+      kindLabel: "From Mutammimat al-Ajurrumiyyah's own worked example (p. 56)",
       arabic: "أَكْرَمَكُمْ",
       transliteration: "Akramakum",
       translation: "He honored you (pl.).",
-      explanation: "الكاف here is a ضمير متصل. Your book's own breakdown: مبني على الضم (its fixed form) في محل نصب مفعول به (its job — the one honored). والميم علامة الجمع — just a marker for “plural,” not part of the pronoun's own case.",
+      explanation: "الكاف here is a ضمير متصل. Mutammimat al-Ajurrumiyyah's own breakdown: مبني على الضم (its fixed form) في محل نصب مفعول به (its job — the one honored). والميم علامة الجمع — just a marker for “plural,” not part of the pronoun's own case.",
       contrast: {
         arabic: "دَارُهُ",
         translation: "“his house”",
-        explanation: "Attach a ضمير متصل to a NOUN instead of a فعل, and its محل changes: في محل جر مضاف إليه — your book's own general rule (p. 56): اتصالها بالأفعال → مفعول، واتصالها بالأسماء → مضاف إليه."
+        explanation: "Attach a ضمير متصل to a NOUN instead of a فعل, and its محل changes: في محل جر مضاف إليه — Mutammimat al-Ajurrumiyyah's own general rule (p. 56): اتصالها بالأفعال → مفعول، واتصالها بالأسماء → مضاف إليه."
       }
     },
 
@@ -11134,14 +11134,14 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "في محل رفع فاعل" }
         ],
         correctOptionId: "a",
-        explanation: "Right — اتصالها بالأسماء أعربته مضافًا إليه، your book's own rule (p. 56)."
+        explanation: "Right — اتصالها بالأسماء أعربته مضافًا إليه، Mutammimat al-Ajurrumiyyah's own rule (p. 56)."
       },
       {
         id: "p3",
         type: "true-false",
         prompt: "مبني describes the word's fixed FORM; في محل describes its grammatical POSITION — two separate questions.",
         correct: true,
-        explanation: "Right — this is the central idea of this whole lesson, straight from your book's own worked example."
+        explanation: "Right — this is the central idea of this whole lesson, straight from Mutammimat al-Ajurrumiyyah's own worked example."
       },
       {
         id: "p4",
@@ -11153,7 +11153,7 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "الكسر" }
         ],
         correctOptionId: "a",
-        explanation: "Right — your book's own worked example (p. 56): مبني على الضم."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah's own worked example (p. 56): مبني على الضم."
       },
       {
         id: "p5",
@@ -11165,7 +11165,7 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "رفع" }
         ],
         correctOptionId: "a",
-        explanation: "Right — a متصل pronoun after a حرف جر is في محل جر. مَرَّ بِي is your book's own example (p. 56)."
+        explanation: "Right — a متصل pronoun after a حرف جر is في محل جر. مَرَّ بِي is Mutammimat al-Ajurrumiyyah's own example (p. 56)."
       }
     ],
 
@@ -11186,7 +11186,7 @@ const QG_LESSON_CONTENT = {
     },
 
     summary: [
-      "الضمير المتصل يأتي في محل رفع، وفي محل نصب، وفي محل جر — your book's own rule (p. 56).",
+      "الضمير المتصل يأتي في محل رفع، وفي محل نصب، وفي محل جر — Mutammimat al-Ajurrumiyyah's own rule (p. 56).",
       "أَكْرَمَكُمْ: الكاف مبني على الضم (الشكل) في محل نصب مفعول به (الوظيفة) — the two-part pattern behind every مبني word.",
       "اتصالها بالأفعال → مفعول به. اتصالها بالأسماء → مضاف إليه. اتصالها بحرف الجر → في محل جر.",
       "Next: the detached pronoun — not attached to anything, standing completely alone."
@@ -11204,14 +11204,14 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 57",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 57",
       detail: "The full مرفوع (12 words) and منصوب (12 words) lists, the “وليس في المنفصل مجرورًا” rule, and all four worked Qur'an examples (أَنَا رَبُّكُمُ، نَحْنُ الْوَارِثُونَ، أَنتَ مَوْلَانَا، إِيَّاكُمْ كَانُوا يَعْبُدُونَ) with their full إعراب breakdowns are the book's own (p. 57). The إِيَّاكُمْ كَانُوا يَعْبُدُونَ citation was re-verified word-for-word against the printed page after an initial QURRA transcription omitted كَانُوا — the book's own printed citation is correct in full."
     },
 
     intro: {
       titleAr: "الضمير المنفصل",
       titleEn: "The Detached Pronoun",
-      statement: "Not attached to anything — these pronouns stand completely alone. Your book gives you four fully worked Qur'anic examples to prove every claim about them."
+      statement: "Not attached to anything — these pronouns stand completely alone. Mutammimat al-Ajurrumiyyah gives you four fully worked Qur'anic examples to prove every claim about them."
     },
 
     objective: [
@@ -11233,29 +11233,29 @@ const QG_LESSON_CONTENT = {
         termAr: "المرفوع — 12 كلمة",
         termEn: "Raf' set",
         glossEn: "always مبتدأ when opening a sentence",
-        explanation: "أنا، نحن، أنتَ، أنتِ، أنتما، أنتم، أنتنَّ، هو، هي، هما، هم، هنَّ — your book's own rule: whichever one opens a sentence is its مبتدأ."
+        explanation: "أنا، نحن، أنتَ، أنتِ، أنتما، أنتم، أنتنَّ، هو، هي، هما، هم، هنَّ — Mutammimat al-Ajurrumiyyah's own rule: whichever one opens a sentence is its مبتدأ."
       },
       {
         termAr: "المنصوب — 12 كلمة",
         termEn: "Nasb set",
         glossEn: "always مفعول به",
-        explanation: "إيّايَ، إيّانا، إيّاكَ، إيّاكِ، إيّاكما، إيّاكم، إيّاكنّ، إيّاهُ، إيّاها، إيّاهما، إيّاهم، إيّاهنّ — your book's own rule: these can ONLY ever be a مفعول به."
+        explanation: "إيّايَ، إيّانا، إيّاكَ، إيّاكِ، إيّاكما، إيّاكم، إيّاكنّ، إيّاهُ، إيّاها، إيّاهما، إيّاهم، إيّاهنّ — Mutammimat al-Ajurrumiyyah's own rule: these can ONLY ever be a مفعول به."
       },
       {
         termAr: "ليس في المنفصل مجرورًا",
         termEn: "No jarr column",
         glossEn: "24 words, zero جر",
-        explanation: "Your book states this directly. A detached pronoun is never مجرور — Arabic uses the متصل kind instead whenever جر is needed."
+        explanation: "Mutammimat al-Ajurrumiyyah states this directly. A detached pronoun is never مجرور — Arabic uses the متصل kind instead whenever جر is needed."
       }
     ],
 
     example: {
       kind: "book-example",
-      kindLabel: "From your reference book (p. 57)",
+      kindLabel: "From Mutammimat al-Ajurrumiyyah (p. 57)",
       arabic: "أَنَا رَبُّكُمُ",
       transliteration: "Anā rabbukum",
       translation: "I am your Lord.",
-      explanation: "أَنَا: a ضمير منفصل مرفوع. Opens the sentence, so — your book's own rule — it's a مبتدأ. رَبُّكُمُ, right after it, is its خبر.",
+      explanation: "أَنَا: a ضمير منفصل مرفوع. Opens the sentence, so — Mutammimat al-Ajurrumiyyah's own rule — it's a مبتدأ. رَبُّكُمُ, right after it, is its خبر.",
       contrast: {
         arabic: "إِيَّاكَ نَعْبُدُ",
         translation: "“You alone we worship.”",
@@ -11269,7 +11269,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "2:286",
       arabic: "أَنتَ مَوْلَانَا",
       translation: "You are our Protector.",
-      notice: "أَنْتَ: a ضمير منفصل مرفوع — مبني على الفتح، في محل رفع مبتدأ. مَوْلَانَا is its خبر. Your book even notes: the ت here is just a حرف خطاب (marking “you, male”) — it has no محل of its own at all."
+      notice: "أَنْتَ: a ضمير منفصل مرفوع — مبني على الفتح، في محل رفع مبتدأ. مَوْلَانَا is its خبر. Mutammimat al-Ajurrumiyyah even notes: the ت here is just a حرف خطاب (marking “you, male”) — it has no محل of its own at all."
     },
 
     noticeInteraction: {
@@ -11282,7 +11282,7 @@ const QG_LESSON_CONTENT = {
         { id: "c", labelAr: "في محل جر مضاف إليه" }
       ],
       correctOptionId: "a",
-      correctFeedback: "Right — your book's own rule: any of the 12 مرفوع detached pronouns, when it opens a sentence, is a مبتدأ. أَنْتَ: مبني على الفتح في محل رفع مبتدأ.",
+      correctFeedback: "Right — Mutammimat al-Ajurrumiyyah's own rule: any of the 12 مرفوع detached pronouns, when it opens a sentence, is a مبتدأ. أَنْتَ: مبني على الفتح في محل رفع مبتدأ.",
       incorrectFeedback: "Not quite — أَنْتَ is from the مرفوع set, and it opens this expression. That makes it a مبتدأ."
     },
 
@@ -11292,7 +11292,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "The detached pronoun has a جر column, just like the متصل kind.",
         correct: false,
-        explanation: "No — وليس في المنفصل مجرورًا، your book's own words (p. 57). Only متصل pronouns can be في محل جر."
+        explanation: "No — وليس في المنفصل مجرورًا، Mutammimat al-Ajurrumiyyah's own words (p. 57). Only متصل pronouns can be في محل جر."
       },
       {
         id: "p2",
@@ -11304,14 +11304,14 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "أربعة عشر" }
         ],
         correctOptionId: "a",
-        explanation: "Right — twelve, your book's own list (p. 57)."
+        explanation: "Right — twelve, Mutammimat al-Ajurrumiyyah's own list (p. 57)."
       },
       {
         id: "p3",
         type: "true-false",
         prompt: "إيّاكَ can be a مبتدأ, just like أنتَ.",
         correct: false,
-        explanation: "No — إيّاكَ belongs to the منصوب set. Your book's rule: it can only ever be مفعول به."
+        explanation: "No — إيّاكَ belongs to the منصوب set. Mutammimat al-Ajurrumiyyah's rule: it can only ever be مفعول به."
       },
       {
         id: "p4",
@@ -11323,7 +11323,7 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "في محل جر" }
         ],
         correctOptionId: "a",
-        explanation: "Right — your book's own worked example (p. 57): نحن: ضمير منفصل مبني على الضم في محل رفع مبتدأ."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah's own worked example (p. 57): نحن: ضمير منفصل مبني على الضم في محل رفع مبتدأ."
       },
       {
         id: "p5",
@@ -11356,7 +11356,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "12 مرفوع detached pronouns (أنا...هنَّ) — always مبتدأ when they open a sentence. 12 منصوب (إيّايَ...إيّاهنّ) — always مفعول به. No جر column at all.",
-      "أنتَ مولانا: أنتَ مبني على الفتح في محل رفع مبتدأ — a full worked example from your book (p. 57).",
+      "أنتَ مولانا: أنتَ مبني على الفتح في محل رفع مبتدأ — a full worked example from Mutammimat al-Ajurrumiyyah (p. 57).",
       "نَحْنُ الْوَارِثُونَ and إِيَّاكُمْ كَانُوا يَعْبُدُونَ confirm the same pattern on two more Qur'anic pronouns.",
       "Next: the first category outside الضمائر — أسماء الإشارة, the “pointing” words."
     ],
@@ -11373,14 +11373,14 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 61–62",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 61–62",
       detail: "The اسم الإشارة definition, the core forms (ذا، ذي/ذه/تي/ته، ذان/ذين، تان/تين، أولاء), the ها التنبيه / كاف الخطاب / لام البعد additions, the مكان expressions (هنا، هنالك), and the ثَمَّ worked footnote (مبني على الفتح في محل نصب ظرف مكان) are the book's own (pp. 61–62). Per your note on the attached images, the dialectal المد/القصر variant of أولاء and the full case/number paradigm are named only lightly here, not drilled — matching how the book itself treats them as a passing remark, not a table to memorize. ذَلِكَ الْكِتَابُ (2:2) is a QURRA supplementary example, clearly labeled as such, illustrating هذا's close relative ذلك."
     },
 
     intro: {
       titleAr: "اسم الإشارة",
       titleEn: "The Demonstrative Noun",
-      statement: "Meet the “pointing” word — your book's simplest definition yet, and a category you already use every day."
+      statement: "Meet the “pointing” word — Mutammimat al-Ajurrumiyyah's simplest definition yet, and a category you already use every day."
     },
 
     objective: [
@@ -11414,22 +11414,22 @@ const QG_LESSON_CONTENT = {
         termAr: "الجمع",
         termEn: "Plural",
         glossEn: "أولاء",
-        explanation: "هؤلاء. Your book notes a dialectal length variant (بالمد عند الحجازيين، بالقصر عند التميميين) — named here, not drilled."
+        explanation: "هؤلاء. Mutammimat al-Ajurrumiyyah notes a dialectal length variant (بالمد عند الحجازيين، بالقصر عند التميميين) — named here, not drilled."
       },
       {
         termAr: "ها + كاف + لام",
         termEn: "Near / far markers",
         glossEn: "ها التنبيه، كاف الخطاب، لام البعد",
-        explanation: "هَذَا (near, with ها) vs. ذَاكَ / ذَلِكَ (far, with كاف and sometimes لام) — your book's own additions (p. 62). للمكان: هُنَا/هَاهُنَا (قريب) مقابل هُنَالِكَ (بعيد)."
+        explanation: "هَذَا (near, with ها) vs. ذَاكَ / ذَلِكَ (far, with كاف and sometimes لام) — Mutammimat al-Ajurrumiyyah's own additions (p. 62). للمكان: هُنَا/هَاهُنَا (قريب) مقابل هُنَالِكَ (بعيد)."
       }
     ],
 
     example: {
       kind: "book-example",
-      kindLabel: "From your reference book's own worked example (p. 62)",
+      kindLabel: "From Mutammimat al-Ajurrumiyyah's own worked example (p. 62)",
       arabic: "وَإِذَا رَأَيْتَ ثَمَّ",
       translation: "And when you look there...",
-      explanation: "ثَمَّ here is اسم إشارة — pointing to a place, “there.” Your book's own breakdown: مبني على الفتح (its fixed form) في محل نصب ظرف مكان (its job — a مكان-type نصب role, linked to رأيت). The same two-part pattern as every مبني word: form + position.",
+      explanation: "ثَمَّ here is اسم إشارة — pointing to a place, “there.” Mutammimat al-Ajurrumiyyah's own breakdown: مبني على الفتح (its fixed form) في محل نصب ظرف مكان (its job — a مكان-type نصب role, linked to رأيت). The same two-part pattern as every مبني word: form + position.",
       contrast: {
         arabic: "هذا",
         translation: "“this”",
@@ -11447,7 +11447,7 @@ const QG_LESSON_CONTENT = {
       wordNotes: {
         "76-20-w1": { conceptLabel: "", explanation: "وَإِذَا — “and when.”" },
         "76-20-w2": { conceptLabel: "فعل", explanation: "رَأَيْتَ — “you saw / looked.”" },
-        "76-20-w3": { conceptLabel: "اسم إشارة، مبني على الفتح في محل نصب ظرف مكان", explanation: "ثَمَّ — your book's own worked example (p. 62): pointing to place, linked to رأيت." }
+        "76-20-w3": { conceptLabel: "اسم إشارة، مبني على الفتح في محل نصب ظرف مكان", explanation: "ثَمَّ — Mutammimat al-Ajurrumiyyah's own worked example (p. 62): pointing to place, linked to رأيت." }
       }
     },
 
@@ -11456,9 +11456,9 @@ const QG_LESSON_CONTENT = {
       ayahRef: "76:20",
       instanceId: "8.5-notice",
       promptContext: "Al-Insan 76:20",
-      question: "Tap the اسم إشارة in this ayah — your book's own example of مبني على الفتح في محل نصب ظرف مكان.",
+      question: "Tap the اسم إشارة in this ayah — Mutammimat al-Ajurrumiyyah's own example of مبني على الفتح في محل نصب ظرف مكان.",
       correctWordId: "76-20-w3",
-      correctFeedback: "Right — ثَمَّ. Your book's own breakdown (p. 62): مبني على الفتح في محل نصب ظرف مكان متعلق بـ”رأيت”.",
+      correctFeedback: "Right — ثَمَّ. Mutammimat al-Ajurrumiyyah's own breakdown (p. 62): مبني على الفتح في محل نصب ظرف مكان متعلق بـ”رأيت”.",
       incorrectFeedback: "Not quite — look for the word that points to a PLACE, not an action.",
       wordNotes: {
         "76-20-w1": { conceptLabel: "", explanation: "وَإِذَا." },
@@ -11471,7 +11471,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "true-false",
-        prompt: "اسم الإشارة is defined by your book as “a word set to point at something.”",
+        prompt: "اسم الإشارة is defined by Mutammimat al-Ajurrumiyyah as “a word set to point at something.”",
         correct: true,
         explanation: "Right — ما وُضِع لمشار إليه, word for word (p. 61)."
       },
@@ -11492,7 +11492,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "ذَلِكَ points to something farther away than هَذَا.",
         correct: true,
-        explanation: "Right — لام البعد (and كاف الخطاب) mark distance; هَذَا (near) vs. ذَلِكَ (far) — your book's own addition (p. 62)."
+        explanation: "Right — لام البعد (and كاف الخطاب) mark distance; هَذَا (near) vs. ذَلِكَ (far) — Mutammimat al-Ajurrumiyyah's own addition (p. 62)."
       },
       {
         id: "p4",
@@ -11504,7 +11504,7 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "الضم" }
         ],
         correctOptionId: "a",
-        explanation: "Right — your book's own worked example (p. 62): مبني على الفتح."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah's own worked example (p. 62): مبني على الفتح."
       },
       {
         id: "p5",
@@ -11515,7 +11515,7 @@ const QG_LESSON_CONTENT = {
           { id: "b", labelAr: "بعيد" }
         ],
         correctOptionId: "a",
-        explanation: "Right — هُنَا / هَاهُنَا for near, هُنَالِكَ for far — your book's own pair (p. 62)."
+        explanation: "Right — هُنَا / هَاهُنَا for near, هُنَالِكَ for far — Mutammimat al-Ajurrumiyyah's own pair (p. 62)."
       }
     ],
 
@@ -11537,7 +11537,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "اسم الإشارة: ما وُضِع لمشار إليه — every form of it مبني, from هذا to هؤلاء.",
-      "ها التنبيه marks “near” (هَذَا), كاف الخطاب + لام البعد mark “far” (ذَلِكَ) — your book's own additions.",
+      "ها التنبيه marks “near” (هَذَا), كاف الخطاب + لام البعد mark “far” (ذَلِكَ) — Mutammimat al-Ajurrumiyyah's own additions.",
       "ثَمَّ: مبني على الفتح في محل نصب ظرف مكان — a complete worked مبني + في محل example for place, not just for people or things.",
       "Next: a category that needs something extra to be complete — الاسم الموصول."
     ],
@@ -11554,7 +11554,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 63–65",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 63–65",
       detail: "The اسم موصول definition (“ما افتقر إلى صلة وعائد”), the full الخاص list (الذي، التي، اللذان/اللذين، اللتان/اللتين، الذين، اللاتي), and the fully worked footnote examples for التي (المجادلة:1) and اللذان (النساء:16) are the book's own (pp. 63–64). The الذين example (الحشر:10) and its worked footnote are also the book's own (p. 65)."
     },
 
@@ -11589,25 +11589,25 @@ const QG_LESSON_CONTENT = {
         termAr: "اللذان / اللذين",
         termEn: "Dual — a mabni word that LOOKS mu'rab",
         glossEn: "ا للرفع، ي للنصب والجر",
-        explanation: "This alternation looks exactly like the مثنى pattern from Lesson 4 (where ا/ي marks إعراب). But a موصول is مبني — this is simply how its fixed shape is built, not a changing case marker. Your book's own worked example confirms it directly: اللذان: اسم موصول مبني على الألف في محل رفع مبتدأ (النساء:16)."
+        explanation: "This alternation looks exactly like the مثنى pattern from Lesson 4 (where ا/ي marks إعراب). But a موصول is مبني — this is simply how its fixed shape is built, not a changing case marker. Mutammimat al-Ajurrumiyyah's own worked example confirms it directly: اللذان: اسم موصول مبني على الألف في محل رفع مبتدأ (النساء:16)."
       },
       {
         termAr: "الجمع المذكر",
         termEn: "Masculine plural",
         glossEn: "الذين",
-        explanation: "By far the most common plural form — your book's own worked example (الحشر:10) uses it."
+        explanation: "By far the most common plural form — Mutammimat al-Ajurrumiyyah's own worked example (الحشر:10) uses it."
       },
       {
         termAr: "الجمع المؤنث",
         termEn: "Feminine plural",
         glossEn: "اللاتي",
-        explanation: "Also said اللواتي, with its ياء sometimes dropped — your book names these lightly, without drilling every variant."
+        explanation: "Also said اللواتي, with its ياء sometimes dropped — Mutammimat al-Ajurrumiyyah names these lightly, without drilling every variant."
       }
     ],
 
     example: {
       kind: "book-example",
-      kindLabel: "From your reference book's own worked example (p. 63–64)",
+      kindLabel: "From Mutammimat al-Ajurrumiyyah's own worked example (p. 63–64)",
       arabic: "قَوْلَ الَّتِي تُجَادِلُكَ",
       transliteration: "Qawla allatī tujādiluka",
       translation: "the speech of she who pleads with you...",
@@ -11631,7 +11631,7 @@ const QG_LESSON_CONTENT = {
         "58-1-w2": { conceptLabel: "فعل", explanation: "سَمِعَ." },
         "58-1-w3": { conceptLabel: "اسم", explanation: "اللَّهُ — فاعل." },
         "58-1-w4": { conceptLabel: "اسم، مضاف", explanation: "قَوْلَ — مفعول به، مضاف." },
-        "58-1-w5": { conceptLabel: "اسم موصول، مبني على السكون في محل جر مضاف إليه", explanation: "الَّتِي — your book's own worked example (p. 63–64)." },
+        "58-1-w5": { conceptLabel: "اسم موصول، مبني على السكون في محل جر مضاف إليه", explanation: "الَّتِي — Mutammimat al-Ajurrumiyyah's own worked example (p. 63–64)." },
         "58-1-w6": { conceptLabel: "صلة الموصول", explanation: "تُجَادِلُكَ — فعل وفاعل مستتر (العائد) ومفعول؛ لا محل لها من الإعراب." },
         "58-1-w7": { conceptLabel: "", explanation: "فِي." },
         "58-1-w8": { conceptLabel: "اسم، مضاف إليه", explanation: "زَوْجِهَا." }
@@ -11643,9 +11643,9 @@ const QG_LESSON_CONTENT = {
       ayahRef: "58:1",
       instanceId: "8.6-notice",
       promptContext: "Al-Mujadilah 58:1",
-      question: "Tap the اسم موصول in this ayah — your book's own worked example of مبني على السكون في محل جر مضاف إليه.",
+      question: "Tap the اسم موصول in this ayah — Mutammimat al-Ajurrumiyyah's own worked example of مبني على السكون في محل جر مضاف إليه.",
       correctWordId: "58-1-w5",
-      correctFeedback: "Right — الَّتِي. Its صلة (تُجَادِلُكَ) and عائد (the hidden هي inside تُجَادِلُ) complete it, exactly as your book's own definition requires.",
+      correctFeedback: "Right — الَّتِي. Its صلة (تُجَادِلُكَ) and عائد (the hidden هي inside تُجَادِلُ) complete it, exactly as Mutammimat al-Ajurrumiyyah's own definition requires.",
       incorrectFeedback: "Not quite — look for the word meaning “she who” or “the one who.”",
       wordNotes: {
         "58-1-w1": { conceptLabel: "", explanation: "قَدْ." },
@@ -11665,7 +11665,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "An اسم موصول can stand alone without a صلة.",
         correct: false,
-        explanation: "No — ما افتقر إلى صلة وعائد: your book's own definition. It NEEDS both to be complete."
+        explanation: "No — ما افتقر إلى صلة وعائد: Mutammimat al-Ajurrumiyyah's own definition. It NEEDS both to be complete."
       },
       {
         id: "p2",
@@ -11682,7 +11682,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p3",
         type: "true-false",
-        prompt: "اللذان ⟷ اللذين changing shape between ا and ي is the SAME kind of change as معرب المثنى in Lesson 4.",
+        prompt: "اللذان ⟷ اللذين changing shape between ا and ي is the SAME kind of change as معرب المثنى in Part 3 (Lessons 3.3, 3.5 and 3.6).",
         correct: false,
         explanation: "No — this is important: اللذان/اللذين is still مبني. The ا/ي swap is simply how its fixed shape is built, not a changing إعراب marker, even though it looks identical to the مثنى pattern on the surface."
       },
@@ -11708,7 +11708,7 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "مفردة مؤنثة" }
         ],
         correctOptionId: "a",
-        explanation: "Right — اللاتي (و اللواتي) for feminine plural — your book's own form (p. 64)."
+        explanation: "Right — اللاتي (و اللواتي) for feminine plural — Mutammimat al-Ajurrumiyyah's own form (p. 64)."
       }
     ],
 
@@ -11725,13 +11725,13 @@ const QG_LESSON_CONTENT = {
         { id: "c", labelAr: "جمع مؤنث" }
       ],
       correctOptionId: "a",
-      explanation: "Right — your book's own worked example (p. 65): اسم موصول لجمع المذكر."
+      explanation: "Right — Mutammimat al-Ajurrumiyyah's own worked example (p. 65): اسم موصول لجمع المذكر."
     },
 
     summary: [
       "اسم موصول: مبني, and never complete alone — it always needs a صلة (completing clause) and an عائد (a link back, often a hidden pronoun).",
       "الخاص: 8 words, each locked to a gender/number — الذي، التي، اللذان/اللذين، اللتان/اللتين، الذين، اللاتي.",
-      "اللذان ⟷ اللذين LOOKS like مثنى إعراب (Lesson 4) but isn't — it's مبني; the ا/ي swap is just its fixed shape, your book's own worked example confirms this.",
+      "اللذان ⟷ اللذين LOOKS like مثنى إعراب (Lesson 4) but isn't — it's مبني; the ا/ي swap is just its fixed shape, Mutammimat al-Ajurrumiyyah's own worked example confirms this.",
       "Next: six more موصول words — this time, ones that work for everyone, singular, dual, or plural, without changing shape at all."
     ],
 
@@ -11747,8 +11747,8 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 65–68",
-      detail: "The المشترك list (مَنْ، مَا، أَيّ، أَلْ، ذُو، ذَا) and the “من غير تغيّر” rule are the book's own (p. 65). The مَنْ/مَا pairing (including the reversed-usage note) is the book's own (p. 66). The ما خلقتُ بيدي worked example and the أل الموصولة rule are the book's own (p. 67); ذو/ذا الموصولتان as dialectal/narrow forms are the book's own (p. 68), named here without drilling. IMPORTANT CITATION CORRECTION: your book's own page 67 prints [الأحزاب:٣٥] for ﴿إِنَّ الْمُصَّدِّقِينَ وَالْمُصَّدِّقَاتِ﴾ — re-checked three times against the original page image to rule out a misreading. Independent verification shows Al-Ahzab 33:35 is a different, well-known ayah containing no المصدقين/المصّدّقين at all, while Al-Hadid 57:18 is an exact character-for-character match for this quoted text (including the shadda). This looks like a printing/reference slip in the source; this lesson cites it as الحديد:18, with this correction disclosed rather than silently carried over."
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 65–68",
+      detail: "The المشترك list (مَنْ، مَا، أَيّ، أَلْ، ذُو، ذَا) and the “من غير تغيّر” rule are the book's own (p. 65). The مَنْ/مَا pairing (including the reversed-usage note) is the book's own (p. 66). The ما خلقتُ بيدي worked example and the أل الموصولة rule are the book's own (p. 67); ذو/ذا الموصولتان as dialectal/narrow forms are the book's own (p. 68), named here without drilling. IMPORTANT CITATION CORRECTION: Mutammimat al-Ajurrumiyyah's own page 67 prints [الأحزاب:٣٥] for ﴿إِنَّ الْمُصَّدِّقِينَ وَالْمُصَّدِّقَاتِ﴾ — re-checked three times against the original page image to rule out a misreading. Independent verification shows Al-Ahzab 33:35 is a different, well-known ayah containing no المصدقين/المصّدّقين at all, while Al-Hadid 57:18 is an exact character-for-character match for this quoted text (including the shadda). This looks like a printing/reference slip in the source; this lesson cites it as الحديد:18, with this correction disclosed rather than silently carried over."
     },
 
     intro: {
@@ -11776,31 +11776,31 @@ const QG_LESSON_CONTENT = {
         termAr: "مَنْ",
         termEn: "Man",
         glossEn: "عادة للعاقل",
-        explanation: "“He/she/those who” — for rational beings, normally. Your book notes it CAN flip to غير العاقل in a specific context (النور:45) — a secondary usage, mentioned only in passing here."
+        explanation: "“He/she/those who” — for rational beings, normally. Mutammimat al-Ajurrumiyyah notes it CAN flip to غير العاقل in a specific context (النور:45) — a secondary usage, mentioned only in passing here."
       },
       {
         termAr: "مَا",
         termEn: "Ma",
         glossEn: "عادة لغير العاقل",
-        explanation: "“That which” — for non-rational things, normally. Your book notes it CAN flip to العاقل too (ص:75, below) — again a secondary usage, not the default pairing."
+        explanation: "“That which” — for non-rational things, normally. Mutammimat al-Ajurrumiyyah notes it CAN flip to العاقل too (ص:75, below) — again a secondary usage, not the default pairing."
       },
       {
         termAr: "أَلْ الموصولة",
         termEn: "Al as a relative",
         glossEn: "a DIFFERENT أل from التعريف",
-        explanation: "أَمَّا «أَلْ» فَإِنَّهَا تَكُونُ مَوْصُولًا اسْمِيًّا إِذَا دَخَلَتْ عَلَى اسْمِ الفَاعِلِ أَوِ اسْمِ المَفْعُولِ — your book's own rule (p. 67). الضَّارِب = الَّذِي ضَرَبَ. Easy to mistake for ordinary أل التعريف; context (sitting on an اسم فاعل/مفعول, meaning “the one who...”) is what gives it away."
+        explanation: "أَمَّا «أَلْ» فَإِنَّهَا تَكُونُ مَوْصُولًا اسْمِيًّا إِذَا دَخَلَتْ عَلَى اسْمِ الفَاعِلِ أَوِ اسْمِ المَفْعُولِ — Mutammimat al-Ajurrumiyyah's own rule (p. 67). الضَّارِب = الَّذِي ضَرَبَ. Easy to mistake for ordinary أل التعريف; context (sitting on an اسم فاعل/مفعول, meaning “the one who...”) is what gives it away."
       },
       {
         termAr: "ذُو / ذَا",
         termEn: "Dhu / Dha",
         glossEn: "named, not drilled",
-        explanation: "ذو الموصولة: خاصة بلغة طيّئ — explicitly dialectal, your book's own note (p. 68). ذَا الموصولة has its own narrow condition. Both are real, but rare — named here for completeness, not for memorization."
+        explanation: "ذو الموصولة: خاصة بلغة طيّئ — explicitly dialectal, Mutammimat al-Ajurrumiyyah's own note (p. 68). ذَا الموصولة has its own narrow condition. Both are real, but rare — named here for completeness, not for memorization."
       }
     ],
 
     example: {
       kind: "book-example",
-      kindLabel: "From your reference book's own worked example (p. 67)",
+      kindLabel: "From Mutammimat al-Ajurrumiyyah's own worked example (p. 67)",
       arabic: "لِمَا خَلَقْتُ بِيَدَيَّ",
       transliteration: "Limā khalaqtu biyadayya",
       translation: "...to that which I created with My hands?",
@@ -11824,7 +11824,7 @@ const QG_LESSON_CONTENT = {
         "38-75-w2": { conceptLabel: "فعل", explanation: "مَنَعَكَ — “prevented you.”" },
         "38-75-w3": { conceptLabel: "", explanation: "أَن." },
         "38-75-w4": { conceptLabel: "فعل", explanation: "تَسْجُدَ." },
-        "38-75-w5": { conceptLabel: "اسم موصول بمعنى الذي، في محل جر باللام", explanation: "لِمَا — your book's own worked example (p. 67). THIS ما is the موصول." },
+        "38-75-w5": { conceptLabel: "اسم موصول بمعنى الذي، في محل جر باللام", explanation: "لِمَا — Mutammimat al-Ajurrumiyyah's own worked example (p. 67). THIS ما is the موصول." },
         "38-75-w6": { conceptLabel: "فعل وفاعل، صلة الموصول", explanation: "خَلَقْتُ." },
         "38-75-w7": { conceptLabel: "", explanation: "بِيَدَيَّ." }
       }
@@ -11878,26 +11878,26 @@ const QG_LESSON_CONTENT = {
           { id: "b", labelAr: "استفهامية" }
         ],
         correctOptionId: "a",
-        explanation: "Right — “to that which I created” — a relative noun, your book's own worked example (p. 67)."
+        explanation: "Right — “to that which I created” — a relative noun, Mutammimat al-Ajurrumiyyah's own worked example (p. 67)."
       },
       {
         id: "p4",
         type: "true-false",
         prompt: "أل can sometimes mean «الذي», when it enters on an اسم فاعل or اسم مفعول.",
         correct: true,
-        explanation: "Right — your book's own rule (p. 67). المُصَّدِّقِين = الذين صدّقوا."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah's own rule (p. 67). المُصَّدِّقِين = الذين صدّقوا."
       },
       {
         id: "p5",
         type: "multiple-choice",
-        prompt: "ذو الموصولة, per your book, belongs to...",
+        prompt: "ذو الموصولة, per Mutammimat al-Ajurrumiyyah, belongs to...",
         options: [
           { id: "a", labelAr: "لغة طيّئ خاصة" },
           { id: "b", labelAr: "الفصحى العامة" },
           { id: "c", labelAr: "لغة قريش" }
         ],
         correctOptionId: "a",
-        explanation: "Right — your book names it as specific to the dialect of طيّئ (p. 68), not general usage."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah names it as specific to the dialect of طيّئ (p. 68), not general usage."
       }
     ],
 
@@ -11913,12 +11913,12 @@ const QG_LESSON_CONTENT = {
         { id: "b", labelAr: "أل تعريف عادية" }
       ],
       correctOptionId: "a",
-      explanation: "Right — your book's own rule (p. 67): أل تكون موصولًا اسميًّا إذا دخلت على اسم الفاعل أو اسم المفعول. المُصَّدِّقِين = الذين صدّقوا. (Your book cites this quote as الأحزاب:35 — this course uses the verified reference, الحديد:18, where the text matches exactly; see this lesson's source note.)"
+      explanation: "Right — Mutammimat al-Ajurrumiyyah's own rule (p. 67): أل تكون موصولًا اسميًّا إذا دخلت على اسم الفاعل أو اسم المفعول. المُصَّدِّقِين = الذين صدّقوا. (The book cites this quote as الأحزاب:35 — this course uses the verified reference, الحديد:18, where the text matches exactly; see this lesson's source note.)"
     },
 
     summary: [
       "المشترك: 6 words — مَنْ، مَا، أيّ، أل، ذو، ذا — none of them change shape for gender or number.",
-      "مَنْ عادة للعاقل، ما عادة لغير العاقل — though your book notes both CAN flip in context (p. 66).",
+      "مَنْ عادة للعاقل، ما عادة لغير العاقل — though Mutammimat al-Ajurrumiyyah notes both CAN flip in context (p. 66).",
       "أل can mean «الذي» itself, when it attaches to an اسم فاعل or اسم مفعول — المُصَّدِّقِين = الذين صدّقوا.",
       "ذو وذا الموصولتان: real, but narrow and dialectal — named here, not drilled. Next: everything in this Part, on one map."
     ],
@@ -12068,7 +12068,7 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "أسماء الشرط" }
         ],
         correctOptionId: "a",
-        explanation: "Right — your book's own two examples of مبني أسماء استفهام (p. 16)."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah's own two examples of مبني أسماء استفهام (p. 16)."
       }
     ],
 
@@ -12092,8 +12092,8 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — the page immediately before page 18",
-      detail: "Your book's own opening classification — \"وَالْفِعْلُ ضَرْبَانِ: مَبْنِيٌّ، وَهُوَ الْأَصْلُ، وَمُعْرَبٌ، وَهُوَ الْفَرْعُ\" — and the مبني-can-still-hold-a-محل note (footnote 3: \"اعلم ... أن المبني لا محل له من الإعراب، إلا إذا سبق بعامل ... نحو: إن قام زيد قمت\") are the book's own, from the page that opens this chapter. That page carries no printed number in the scan, but its final footnote is cut off mid-sentence (\"...بضمير رفع متحرك،=\") and continues directly as the opening line of page 18 (\"والتاء = ضمير متصل...\"), which fixes it as the page immediately before 18 — referred to here as p. 17. The إن قام زيد قمت example is the book's own; connecting it explicitly back to Lesson 8.3's اسم مبني + محل pattern is QURRA's own cross-reference."
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — the page immediately before page 18",
+      detail: "Mutammimat al-Ajurrumiyyah's own opening classification — \"وَالْفِعْلُ ضَرْبَانِ: مَبْنِيٌّ، وَهُوَ الْأَصْلُ، وَمُعْرَبٌ، وَهُوَ الْفَرْعُ\" — and the مبني-can-still-hold-a-محل note (footnote 3: \"اعلم ... أن المبني لا محل له من الإعراب، إلا إذا سبق بعامل ... نحو: إن قام زيد قمت\") are the book's own, from the page that opens this chapter. That page carries no printed number in the scan, but its final footnote is cut off mid-sentence (\"...بضمير رفع متحرك،=\") and continues directly as the opening line of page 18 (\"والتاء = ضمير متصل...\"), which fixes it as the page immediately before 18 — referred to here as p. 17. The إن قام زيد قمت example is the book's own; connecting it explicitly back to Lesson 8.3's اسم مبني + محل pattern is QURRA's own cross-reference."
     },
 
     intro: {
@@ -12104,7 +12104,7 @@ const QG_LESSON_CONTENT = {
 
     objective: [
       "reactivate Part 7's الفعل المضارع معرب في الأصل and Part 8's الاسم المبني",
-      "learn your book's own classification: الفعل مبني (الأصل) أو معرب (الفرع) — the reverse of the noun's default",
+      "learn Mutammimat al-Ajurrumiyyah's own classification: الفعل مبني (الأصل) أو معرب (الفرع) — the reverse of the noun's default",
       "preview the map for this whole Part: الماضي مبني، الأمر مبني، والمضارع معرب في الأصل"
     ],
 
@@ -12113,7 +12113,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "وَالْفِعْلُ ضَرْبَانِ: مَبْنِيٌّ، وَهُوَ الْأَصْلُ، وَمُعْرَبٌ، وَهُوَ الْفَرْعُ.",
       definitionEn: "The verb is of two kinds: mabni — the origin — and mu'rab — the exception.",
-      lead: "Flip Part 8's whole premise. For nouns, معرب was the default and مبني the exception you spent a whole Part learning about. For verbs, your book states the opposite outright: البناء is الأصل, and الإعراب — everything Part 7 taught you about يَكْتُبُ — is الفرع, the exception, and even then it belongs to only one of the three verb types."
+      lead: "Flip Part 8's whole premise. For nouns, معرب was the default and مبني the exception you spent a whole Part learning about. For verbs, Mutammimat al-Ajurrumiyyah states the opposite outright: البناء is الأصل, and الإعراب — everything Part 7 taught you about يَكْتُبُ — is الفرع, the exception, and even then it belongs to only one of the three verb types."
     },
 
     definitionBreakdown: [
@@ -12139,12 +12139,12 @@ const QG_LESSON_CONTENT = {
         termAr: "قد يكون له محل",
         termEn: "Can still hold a position",
         glossEn: "when preceded by a عامل",
-        explanation: "Your book adds one more point, right where it states the rule: a مبني verb normally has لا محل له من الإعراب — but if a عامل precedes it, its position becomes محلًّا. Its own example: إِنْ قَامَ زَيْدٌ قُمْتُ — both قَامَ and قُمْتُ are مبنيان, yet both sit في محل جزم (فعل الشرط وجوابه), because إنْ (the عامل) precedes them. Exactly the same idea Lesson 8.3 taught you for مبني nouns."
+        explanation: "Mutammimat al-Ajurrumiyyah adds one more point, right where it states the rule: a مبني verb normally has لا محل له من الإعراب — but if a عامل precedes it, its position becomes محلًّا. Its own example: إِنْ قَامَ زَيْدٌ قُمْتُ — both قَامَ and قُمْتُ are مبنيان, yet both sit في محل جزم (فعل الشرط وجوابه), because إنْ (the عامل) precedes them. Exactly the same idea Lesson 8.3 taught you for مبني nouns."
       }
     ],
 
     conceptTree: {
-      root: { ar: "الفعل", en: "the verb — your book's own classification" },
+      root: { ar: "الفعل", en: "the verb — Mutammimat al-Ajurrumiyyah's own classification" },
       branches: [
         { ar: "الماضي", en: "past tense", note: "مبني دائمًا — Lesson 9.2." },
         { ar: "الأمر", en: "imperative", note: "مبني دائمًا — Lesson 9.3." },
@@ -12210,12 +12210,12 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "For nouns, البناء is الأصل and الإعراب is الفرع.",
         correct: false,
-        explanation: "No — that's the verb's rule, not the noun's. For الاسم, الإعراب is الأصل (Part 8's own premise); for الفعل, your book states the opposite: البناء هو الأصل."
+        explanation: "No — that's the verb's rule, not the noun's. For الاسم, الإعراب is الأصل (Part 8's own premise); for الفعل, Mutammimat al-Ajurrumiyyah states the opposite: البناء هو الأصل."
       },
       {
         id: "p2",
         type: "multiple-choice",
-        prompt: "Which of the three verb types is مبني دائمًا according to your book?",
+        prompt: "Which of the three verb types is مبني دائمًا according to Mutammimat al-Ajurrumiyyah?",
         options: [
           { id: "a", labelAr: "الماضي والأمر" },
           { id: "b", labelAr: "المضارع فقط" },
@@ -12229,12 +12229,12 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "A مبني verb can never hold a محل من الإعراب, under any condition.",
         correct: false,
-        explanation: "Not quite — your book's own example, إِنْ قَامَ زَيْدٌ قُمْتُ, shows a مبني verb (قَامَ) holding محل جزم once a عامل (إنْ) precedes it. Same pattern as Lesson 8.3's مبني nouns."
+        explanation: "Not quite — Mutammimat al-Ajurrumiyyah's own example, إِنْ قَامَ زَيْدٌ قُمْتُ, shows a مبني verb (قَامَ) holding محل جزم once a عامل (إنْ) precedes it. Same pattern as Lesson 8.3's مبني nouns."
       },
       {
         id: "p4",
         type: "multiple-choice",
-        prompt: "ضَرَبَ and يَكْتُبُ are both verbs. What's the key difference your book draws between them?",
+        prompt: "ضَرَبَ and يَكْتُبُ are both verbs. What's the key difference Mutammimat al-Ajurrumiyyah draws between them?",
         options: [
           { id: "a", labelAr: "ضَرَبَ مبني الأثر ثابت، ويَكْتُبُ معرب يتغيّر آخره بالعوامل" },
           { id: "b", labelAr: "لا فرق؛ كلاهما معرب" },
@@ -12274,7 +12274,7 @@ const QG_LESSON_CONTENT = {
     },
 
     summary: [
-      "Your book's own rule: الفعل ضربان — مبني (الأصل) ومعرب (الفرع). The reverse of what Part 8 established for الاسم.",
+      "Mutammimat al-Ajurrumiyyah's own rule: الفعل ضربان — مبني (الأصل) ومعرب (الفرع). The reverse of what Part 8 established for الاسم.",
       "الماضي مبني دائمًا، الأمر مبني دائمًا، والمضارع معرب في الأصل — Part 9's whole map.",
       "A مبني verb normally has لا محل له من الإعراب — unless a عامل precedes it, as in إِنْ قَامَ زَيْدٌ قُمْتُ, exactly like Lesson 8.3's مبني nouns.",
       "Next: the first full category — how الفعل الماضي is actually built."
@@ -12292,8 +12292,8 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — pages 17–18",
-      detail: "The core rule (\"أَحَدُهُمَا: الْفِعْلُ الْمَاضِي، وَبِنَاؤُهُ عَلَى الْفَتْحِ، إِلَّا إِذَا اتَّصَلَ بِهِ وَاوُ الْجَمَاعَةِ فَيُضَمُّ ... أَوِ اتَّصَلَ بِهِ ضَمِيرُ رَفْعٍ مُتَحَرِّكٌ فَيُسَكَّنُ\"), the ضَرَبَ/دَعَا ظاهر/مقدر pair, the ضَرَبُوا and ضَرَبْتَ examples, and the four-consecutive-harakat reason for the ضم exception are all the book's own (p. 17, footnotes 4–7). The Qur'anic examples (19:103:3, 5:117) are QURRA's own selections, independently verified — your book's own examples here (ضَرَبَ، دَعَا، ضَرَبُوا، ضَرَبْتَ) are not Qur'anic."
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — pages 17–18",
+      detail: "The core rule (\"أَحَدُهُمَا: الْفِعْلُ الْمَاضِي، وَبِنَاؤُهُ عَلَى الْفَتْحِ، إِلَّا إِذَا اتَّصَلَ بِهِ وَاوُ الْجَمَاعَةِ فَيُضَمُّ ... أَوِ اتَّصَلَ بِهِ ضَمِيرُ رَفْعٍ مُتَحَرِّكٌ فَيُسَكَّنُ\"), the ضَرَبَ/دَعَا ظاهر/مقدر pair, the ضَرَبُوا and ضَرَبْتَ examples, and the four-consecutive-harakat reason for the ضم exception are all the book's own (p. 17, footnotes 4–7). The Qur'anic examples (103:3, 5:117) are QURRA's own selections, independently verified — Mutammimat al-Ajurrumiyyah's own examples here (ضَرَبَ، دَعَا، ضَرَبُوا، ضَرَبْتَ) are not Qur'anic."
     },
 
     intro: {
@@ -12305,7 +12305,7 @@ const QG_LESSON_CONTENT = {
     objective: [
       "state the default بناء of الفعل الماضي: مبني على الفتح",
       "recognize the two conditions that shift it — واو الجماعة (→ ضم) and ضمير رفع متحرك (→ سكون)",
-      "distinguish فتح ظاهر from فتح مقدر, using your book's own pair"
+      "distinguish فتح ظاهر from فتح مقدر, using Mutammimat al-Ajurrumiyyah's own pair"
     ],
 
     concept: {
@@ -12313,7 +12313,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "أَحَدُهُمَا: الْفِعْلُ الْمَاضِي، وَبِنَاؤُهُ عَلَى الْفَتْحِ، إِلَّا إِذَا اتَّصَلَ بِهِ وَاوُ الْجَمَاعَةِ فَيُضَمُّ، أَوِ اتَّصَلَ بِهِ ضَمِيرُ رَفْعٍ مُتَحَرِّكٌ فَيُسَكَّنُ.",
       definitionEn: "The madi verb: its building default is الفتح — except when واو الجماعة attaches (it shifts to الضم), or a moving raf' pronoun attaches (it shifts to السكون).",
-      lead: "One verb, one default, two clear exceptions — all stated by your book in a single line. Every فعل ماضٍ starts out مبني على الفتح. Two specific attachments shift that, and nothing else does."
+      lead: "One verb, one default, two clear exceptions — all stated by Mutammimat al-Ajurrumiyyah in a single line. Every فعل ماضٍ starts out مبني على الفتح. Two specific attachments shift that, and nothing else does."
     },
 
     definitionBreakdown: [
@@ -12327,7 +12327,7 @@ const QG_LESSON_CONTENT = {
         termAr: "مبني على الضم",
         termEn: "Built on damma",
         glossEn: "with واو الجماعة",
-        explanation: "ضَرَبُوا: مبني على الضم, because واو الجماعة attached. Your book gives the reason too: avoiding four consecutive harakat in what counts as a single word (لكراهة توالي أربع حركات)."
+        explanation: "ضَرَبُوا: مبني على الضم, because واو الجماعة attached. Mutammimat al-Ajurrumiyyah gives the reason too: avoiding four consecutive harakat in what counts as a single word (لكراهة توالي أربع حركات)."
       },
       {
         termAr: "مبني على السكون",
@@ -12339,7 +12339,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Your book's own pair — p. 17",
+      kindLabel: "Mutammimat al-Ajurrumiyyah's own pair — p. 17",
       arabic: "ضَرَبَ",
       transliteration: "daraba",
       translation: "he struck — فعل ماضٍ مبني على الفتح الظاهر",
@@ -12347,7 +12347,7 @@ const QG_LESSON_CONTENT = {
       contrast: {
         arabic: "دَعَا",
         translation: "“he called” — فعل ماضٍ مبني على فتح مقدّر",
-        explanation: "Same building state, same فتح — but دَعَا ends in a weak alif, so the fatha can't actually be pronounced on it. Your book calls this a فتح مقدّر: the vowel is still there grammatically, just silent."
+        explanation: "Same building state, same فتح — but دَعَا ends in a weak alif, so the fatha can't actually be pronounced on it. Mutammimat al-Ajurrumiyyah calls this a فتح مقدّر: the vowel is still there grammatically, just silent."
       }
     },
 
@@ -12357,7 +12357,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "103:3",
       arabic: "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
       translation: "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
-      notice: "Four ماضٍ verbs in this one ayah — آمَنُوا، عَمِلُوا، تَوَاصَوْا (twice) — and every single one ends on الضم, not the default فتح. Each one has واو الجماعة attached, exactly the condition your book names.",
+      notice: "Four ماضٍ verbs in this one ayah — آمَنُوا، عَمِلُوا، تَوَاصَوْا (twice) — and every single one ends on الضم, not the default فتح. Each one has واو الجماعة attached, exactly the condition Mutammimat al-Ajurrumiyyah names.",
       wordNotes: {
         "103-3-w2": { conceptLabel: "اسم موصول، مبني", explanation: "الَّذِينَ — from Lesson 8.6, not our focus here." },
         "103-3-w3": { conceptLabel: "فعل ماضٍ، مبني على الضم", explanation: "آمَنُوا — “they believed.” واو الجماعة attached → بناء على الضم." },
@@ -12373,7 +12373,7 @@ const QG_LESSON_CONTENT = {
       promptContext: "Al-'Asr 103:3",
       question: "Tap the first ماضٍ verb in the ayah — the one built on الضم instead of the usual فتح.",
       correctWordId: "103-3-w3",
-      correctFeedback: "Right — آمَنُوا. واو الجماعة is attached, so it shifts from the default فتح to مبني على الضم — exactly as your book states.",
+      correctFeedback: "Right — آمَنُوا. واو الجماعة is attached, so it shifts from the default فتح to مبني على الضم — exactly as Mutammimat al-Ajurrumiyyah states.",
       incorrectFeedback: "Not quite — look for the verb right after الَّذِينَ, ending in و.",
       wordNotes: {
         "103-3-w3": { conceptLabel: "فعل ماضٍ، مبني على الضم", explanation: "آمَنُوا — واو الجماعة attached." },
@@ -12393,14 +12393,14 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "مبني على الكسر" }
         ],
         correctOptionId: "a",
-        explanation: "Right — الفتح is the default. الضم and السكون only appear under the two specific conditions your book names."
+        explanation: "Right — الفتح is the default. الضم and السكون only appear under the two specific conditions Mutammimat al-Ajurrumiyyah names."
       },
       {
         id: "p2",
         type: "true-false",
         prompt: "ضَرَبُوا shifts to مبني على الضم because of واو الجماعة.",
         correct: true,
-        explanation: "Correct — exactly your book's stated condition, and the reason given is avoiding four consecutive harakat."
+        explanation: "Correct — exactly Mutammimat al-Ajurrumiyyah's stated condition, and the reason given is avoiding four consecutive harakat."
       },
       {
         id: "p3",
@@ -12453,7 +12453,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "الفعل الماضي: مبني على الفتح، إلا مع واو الجماعة (→ الضم) أو ضمير رفع متحرك (→ السكون).",
-      "ضَرَبَ (فتح ظاهر) مقابل دَعَا (فتح مقدّر) — your book's own pair, same building state, different pronounceability.",
+      "ضَرَبَ (فتح ظاهر) مقابل دَعَا (فتح مقدّر) — Mutammimat al-Ajurrumiyyah's own pair, same building state, different pronounceability.",
       "The attached pronoun in ضَرَبْتَ or ضَرَبْنَا is itself مبني في محل رفع فاعل — Lesson 8.3's exact pattern, now on a verb.",
       "Next: فعل الأمر — the second verb type that's مبني دائمًا."
     ],
@@ -12470,7 +12470,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 18",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 18",
       detail: "The core rule (\"وَالثَّانِي: فِعْلُ الْأَمْرِ، وَبِنَاؤُهُ عَلَى السُّكُونِ، إِلَّا إِذَا اتَّصَلَ بِهِ ... فَعَلَى حَذْفِ النُّونِ ... وَإِلَّا الْمُعْتَلُّ، فَعَلَى حَذْفِ حَرْفِ الْعِلَّةِ\") and every example (اضرب، اضربا، اضربوا، اضربي، اضربن، اخش، اغز، ارم) are the book's own, p. 18. The fourth building state — مبني على الفتح when a نون توكيد attaches, examples اضربَنَّ / اضربِنْ — is flagged in the book itself as a تنبيه (\"هناك حالة لم يذكرها المصنف رحمه الله\"): the commentary explicitly notes the original author didn't state this case, and adds it. It's included here as that same commentary addition, not silently folded into the main rule. The Qur'anic examples (96:1, 2:21, 33:1) are QURRA's own selections, independently verified."
     },
 
@@ -12483,14 +12483,14 @@ const QG_LESSON_CONTENT = {
     objective: [
       "state فعل الأمر's default building state: مبني على السكون",
       "recognize حذف النون as the shift triggered by ألف الاثنين، واو الجماعة، أو ياء المخاطبة",
-      "recognize حذف حرف العلة as the shift for a معتل أمر, and the additional فتح state your book flags separately"
+      "recognize حذف حرف العلة as the shift for a معتل أمر, and the additional فتح state Mutammimat al-Ajurrumiyyah flags separately"
     ],
 
     concept: {
       termAr: "بناء الأمر",
       kind: "book-cited",
       definitionAr: "وَالثَّانِي: فِعْلُ الْأَمْرِ، وَبِنَاؤُهُ عَلَى السُّكُونِ، إِلَّا إِذَا اتَّصَلَ بِهِ ضَمِيرُ تَثْنِيَةٍ، أَوْ ضَمِيرُ جَمْعٍ مُذَكَّرٍ، أَوْ ضَمِيرُ الْمُؤَنَّثَةِ الْمُخَاطَبَةِ، فَعَلَى حَذْفِ النُّونِ؛ وَإِلَّا الْمُعْتَلُّ، فَعَلَى حَذْفِ حَرْفِ الْعِلَّةِ.",
-      definitionEn: "The imperative verb: its building default is السكون — except when a dual, masculine-plural, or feminine-addressee pronoun attaches (it shifts to دhذف النون), or the verb is weak (it shifts to حذف حرف العلة).",
+      definitionEn: "The imperative verb: its building default is السكون — except when a dual, masculine-plural, or feminine-addressee pronoun attaches (it shifts to حذف النون), or the verb is weak (it shifts to حذف حرف العلة).",
       lead: "الأمر has its own default — السكون, not فتح — and its own two shifts. One is about which pronoun attaches; the other is about the verb's own root letters."
     },
 
@@ -12517,12 +12517,12 @@ const QG_LESSON_CONTENT = {
         termAr: "مبني على الفتح",
         termEn: "Built on fatha",
         glossEn: "flagged separately — with a نون توكيد attached",
-        explanation: "Your book's own commentary adds a case the original author left unstated: if a نون توكيد (ثقيلة أو خفيفة) attaches to الأمر, it's built on الفتح instead — اضْرِبَنَّ، اضْرِبِنْ. You'll meet this same نون توكيد attaching to المضارع in the next lesson."
+        explanation: "Mutammimat al-Ajurrumiyyah's own commentary adds a case the original author left unstated: if a نون توكيد (ثقيلة أو خفيفة) attaches to الأمر, it's built on الفتح instead — اضْرِبَنَّ، اضْرِبِنْ. You'll meet this same نون توكيد attaching to المضارع in the next lesson."
       }
     ],
 
     conceptTree: {
-      root: { ar: "بناء فعل الأمر", en: "your book's own building states — p. 18" },
+      root: { ar: "بناء فعل الأمر", en: "Mutammimat al-Ajurrumiyyah's own building states — p. 18" },
       branches: [
         { ar: "السكون", en: "the default — اضْرِبْ" },
         { ar: "حذف النون", en: "with ألف الاثنين / واو الجماعة / ياء المخاطبة — اضْرِبَا، اضْرِبُوا، اضْرِبِي" },
@@ -12533,7 +12533,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Your book's own pair — p. 18",
+      kindLabel: "Mutammimat al-Ajurrumiyyah's own pair — p. 18",
       arabic: "اضْرِبْ",
       transliteration: "idrib",
       translation: "strike! — فعل أمر مبني على السكون",
@@ -12611,7 +12611,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "اضْرِبَنَّ's بناء على الفتح is stated by the original matn itself, with no added note.",
         correct: false,
-        explanation: "Not quite — your book's own commentary explicitly flags this as a case the original author (المصنف) didn't mention, and adds it as a تنبيه."
+        explanation: "Not quite — Mutammimat al-Ajurrumiyyah's own commentary explicitly flags this as a case the original author (المصنف) didn't mention, and adds it as a تنبيه."
       },
       {
         id: "p5",
@@ -12645,7 +12645,7 @@ const QG_LESSON_CONTENT = {
 
     summary: [
       "فعل الأمر: مبني على السكون، إلا مع ألف الاثنين / واو الجماعة / ياء المخاطبة (→ حذف النون)، أو إذا كان معتلًّا (→ حذف حرف العلة).",
-      "Your book's own flagged addition: with نون توكيد attached, الأمر shifts to مبني على الفتح — اضْرِبَنَّ، اضْرِبِنْ.",
+      "Mutammimat al-Ajurrumiyyah's own flagged addition: with نون توكيد attached, الأمر shifts to مبني على الفتح — اضْرِبَنَّ، اضْرِبِنْ.",
       "Every attached pronoun in these forms (ألف الاثنين، واو الجماعة، ياء المخاطبة) is itself ضمير متصل مبني في محل رفع فاعل.",
       "Next: المضارع — the one verb type that's معرب في الأصل, and the two cases where even it becomes مبني."
     ],
@@ -12662,7 +12662,7 @@ const QG_LESSON_CONTENT = {
 
     sourceNote: {
       status: "book-cited",
-      label: "Sourced from your reference book — page 19",
+      label: "Sourced from Mutammimat al-Ajurrumiyyah — page 19",
       detail: "The core rule (\"وَالْمُعْرَبُ مِنَ الْأَفْعَالِ: الْفِعْلُ الْمُضَارِعُ؛ بِشَرْطِ: أَلَّا يَتَّصِلَ بِهِ نُونُ التَّوْكِيدِ وَلَا نُونُ الْإِنَاثِ الْمُبَاشِرَةُ ... فَإِنِ اتَّصَلَتْ بِهِ نُونُ الْإِنَاثِ، بُنِيَ عَلَى السُّكُونِ ... فَإِنِ اتَّصَلَتْ بِنُونِ التَّوْكِيدِ الْمُبَاشِرَةِ، بُنِيَ عَلَى الْفَتْحِ\"), both its Qur'anic citations (البقرة:233 and يوسف:32), and the brief note on p. 20 that المضارع is مُعرب لمشابهته للاسم, are the book's own. The نون الإناث / نون النسوة terminology note (footnote 4, p. 19) and the two forms of نون التوكيد (ثقيلة / خفيفة, footnote 6) are also the book's own. The مرفوع contrast example (البقرة:255) is QURRA's own selection, independently verified, chosen to mirror the book's own مرفوع example يَضْرِبُ with a Qur'anic instance."
     },
 
@@ -12683,7 +12683,7 @@ const QG_LESSON_CONTENT = {
       kind: "book-cited",
       definitionAr: "وَالْمُعْرَبُ مِنَ الْأَفْعَالِ: الْفِعْلُ الْمُضَارِعُ؛ بِشَرْطِ: أَلَّا يَتَّصِلَ بِهِ نُونُ التَّوْكِيدِ وَلَا نُونُ الْإِنَاثِ الْمُبَاشِرَةُ، نَحْوُ: يَضْرِبُ، وَيَخْشَى، فَإِنِ اتَّصَلَتْ بِهِ نُونُ الْإِنَاثِ، بُنِيَ عَلَى السُّكُونِ، نَحْوُ: ﴿وَالْوَالِدَاتُ يُرْضِعْنَ﴾، فَإِنِ اتَّصَلَتْ بِنُونِ التَّوْكِيدِ الْمُبَاشِرَةِ، بُنِيَ عَلَى الْفَتْحِ، نَحْوُ: ﴿لَيُسْجَنَنَّ وَلَيَكُونًا﴾.",
       definitionEn: "Among verbs, only المضارع is mu'rab — on the condition that neither نون التوكيد nor نون الإناث attaches directly to it. If نون الإناث attaches, it's built on السكون. If نون التوكيد attaches directly, it's built on الفتح.",
-      lead: "Part 7 was correct — المضارع really is معرب, and your book even explains why: لمشابهته للاسم, because it resembles the noun. But that resemblance holds only under a condition — and two specific attachments break it."
+      lead: "Part 7 was correct — المضارع really is معرب, and Mutammimat al-Ajurrumiyyah even explains why: لمشابهته للاسم, because it resembles the noun. But that resemblance holds only under a condition — and two specific attachments break it."
     },
 
     definitionBreakdown: [
@@ -12691,13 +12691,13 @@ const QG_LESSON_CONTENT = {
         termAr: "معرب، بشرط",
         termEn: "Mu'rab — conditionally",
         glossEn: "no نون توكيد مباشرة, no نون إناث",
-        explanation: "يَضْرِبُ، يَخْشَى — your book's own مرفوع examples, exactly the territory Part 7 already mapped: مرفوع، منصوب، مجزوم, all shifting with العوامل."
+        explanation: "يَضْرِبُ، يَخْشَى — Mutammimat al-Ajurrumiyyah's own مرفوع examples, exactly the territory Part 7 already mapped: مرفوع، منصوب، مجزوم, all shifting with العوامل."
       },
       {
         termAr: "مبني على السكون",
         termEn: "Built on sukun",
         glossEn: "with نون الإناث attached",
-        explanation: "﴿وَالْوَالِدَاتُ يُرْضِعْنَ﴾ — يُرْضِعْنَ is مبني على السكون because نون الإناث attached directly. Your book prefers the term نون الإناث over نون النسوة, since it's broader — it covers even non-human feminine plurals like شَجَرَاتٍ."
+        explanation: "﴿وَالْوَالِدَاتُ يُرْضِعْنَ﴾ — يُرْضِعْنَ is مبني على السكون because نون الإناث attached directly. Mutammimat al-Ajurrumiyyah prefers the term نون الإناث over نون النسوة, since it's broader — it covers even non-human feminine plurals like شَجَرَاتٍ."
       },
       {
         termAr: "مبني على الفتح",
@@ -12718,7 +12718,7 @@ const QG_LESSON_CONTENT = {
 
     example: {
       kind: "book-example",
-      kindLabel: "Your book's own pair — p. 19",
+      kindLabel: "Mutammimat al-Ajurrumiyyah's own pair — p. 19",
       arabic: "يَضْرِبُ",
       transliteration: "yadribu",
       translation: "he strikes — فعل مضارع، معرب، مرفوع",
@@ -12736,7 +12736,7 @@ const QG_LESSON_CONTENT = {
       ayahRef: "2:233",
       arabic: "وَالْوَالِدَاتُ يُرْضِعْنَ أَوْلَادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ",
       translation: "Mothers may breastfeed their children two complete years.",
-      notice: "يُرْضِعْنَ looks like a plain مضارع verb — but نون الإناث is attached directly to it. That attachment is exactly your book's stated condition for building: مبني على السكون, not معرب.",
+      notice: "يُرْضِعْنَ looks like a plain مضارع verb — but نون الإناث is attached directly to it. That attachment is exactly Mutammimat al-Ajurrumiyyah's stated condition for building: مبني على السكون, not معرب.",
       wordNotes: {
         "2-233-w1": { conceptLabel: "اسم، مبتدأ", explanation: "وَالْوَالِدَاتُ — “and the mothers.” مبتدأ, not our focus here." },
         "2-233-w2": { conceptLabel: "فعل مضارع، مبني على السكون", explanation: "يُرْضِعْنَ — “they breastfeed.” نون الإناث attached directly → بناء على السكون، لا إعراب." }
@@ -12770,14 +12770,14 @@ const QG_LESSON_CONTENT = {
       {
         id: "p2",
         type: "multiple-choice",
-        prompt: "Why is المضارع normally معرب, according to your book?",
+        prompt: "Why is المضارع normally معرب, according to Mutammimat al-Ajurrumiyyah?",
         options: [
           { id: "a", labelAr: "لمشابهته للاسم" },
           { id: "b", labelAr: "لأنه أكثر الأفعال استعمالًا" },
           { id: "c", labelAr: "لا سبب مذكور" }
         ],
         correctOptionId: "a",
-        explanation: "Right — your book states the reason directly: المضارع resembles الاسم, and that resemblance is what earns it إعراب."
+        explanation: "Right — Mutammimat al-Ajurrumiyyah states the reason directly: المضارع resembles الاسم, and that resemblance is what earns it إعراب."
       },
       {
         id: "p3",
@@ -12796,7 +12796,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "نون التوكيد has only one form.",
         correct: false,
-        explanation: "No — your book names two: ثقيلة (heavy, doubled, like the ـنّ in لَيُسْجَنَنَّ) and خفيفة (light, like the ا in وَلَيَكُونًا)."
+        explanation: "No — Mutammimat al-Ajurrumiyyah names two: ثقيلة (heavy, doubled, like the ـنّ in لَيُسْجَنَنَّ) and خفيفة (light, like the ا in وَلَيَكُونًا)."
       },
       {
         id: "p5",
@@ -12808,7 +12808,7 @@ const QG_LESSON_CONTENT = {
           { id: "c", labelAr: "اتصلت به نون التوكيد الخفيفة" }
         ],
         correctOptionId: "a",
-        explanation: "Right — staying معرب means neither of the two building conditions applies. That's the whole shrط your book states."
+        explanation: "Right — staying معرب means neither of the two building conditions applies. That's the whole condition Mutammimat al-Ajurrumiyyah states."
       }
     ],
 
@@ -12942,7 +12942,7 @@ const QG_LESSON_CONTENT = {
       {
         id: "p1",
         type: "multiple-choice",
-        prompt: "Complete your book's own summary: الماضي مبني، الأمر مبني، والمضارع...",
+        prompt: "Complete Mutammimat al-Ajurrumiyyah's own summary: الماضي مبني، الأمر مبني، والمضارع...",
         options: [
           { id: "a", labelAr: "معرب في الأصل، ويُبنى في حالات مخصوصة" },
           { id: "b", labelAr: "مبني دائمًا بلا استثناء" },
@@ -12975,7 +12975,7 @@ const QG_LESSON_CONTENT = {
         type: "true-false",
         prompt: "الحروف (particles) are sometimes مبني and sometimes معرب, like المضارع.",
         correct: false,
-        explanation: "No — your book states الحروف are مبنية كلها, all of them, with no exception at all. That's Part 10's own topic."
+        explanation: "No — Mutammimat al-Ajurrumiyyah states الحروف are مبنية كلها, all of them, with no exception at all. That's Part 10's own topic."
       },
       {
         id: "p5",
@@ -12996,7 +12996,7 @@ const QG_LESSON_CONTENT = {
       "الماضي: مبني على الفتح / الضم (واو الجماعة) / السكون (ضمير رفع متحرك).",
       "الأمر: مبني على السكون / حذف النون (الأفعال الخمسة) / حذف حرف العلة (معتل) / الفتح (نون التوكيد).",
       "المضارع: معرب في الأصل (Part 7) — مبني على السكون (نون الإناث) أو الفتح (نون التوكيد) في حالتين فقط.",
-      "One line from your book points ahead: وأما الحروف فمبنية كلها — all particles, always mabni. That's next."
+      "One line from Mutammimat al-Ajurrumiyyah points ahead: وأما الحروف فمبنية كلها — all particles, always mabni. That's next."
     ],
 
     completion: {
@@ -13147,7 +13147,7 @@ const QG_LESSON_CONTENT = {
     sourceNote: {
       status: "qurra-synthesis",
       label: "QURRA's own organizing lens, built from facts already cited in Lessons 6.1, 4.16, 5.5, 6.4, 6.6, 7.3–7.5",
-      detail: "Your book never gives one single sentence classifying \"حروف\" in general as عاملة/غير عاملة — the same honest situation already documented for Lesson 5.1's general تابع definition. What the book DOES give, repeatedly and explicitly, is the word العامل itself: بَابُ الْعَوَامِلِ الدَّاخِلَةِ عَلَى الْمُبْتَدَأِ وَالْخَبَرِ (p. 93, Lesson 6.1's own opening citation for النواسخ), plus every individual حرف-group already taught telling you exactly what it does: يُخْفَضُ (p. 169, حروف الجر), تَنْصِبُ...وَتَرْفَعُ (p. 108, إنّ), تَنْصِبُ (p. 183, نواصب), تَجْزِمُ (pp. 190–193, جوازم) — against عطف النسق's own, different book-given description: يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ (p. ~211, a LINK, not a stated إعراب-change). This lesson's two-way split — عامل vs. غير عامل — organizes those already-verified, already-cited facts under one lens; it adds no new grammatical claim the book doesn't already support lesson by lesson. See the Part 10 final report for the full source map."
+      detail: "Mutammimat al-Ajurrumiyyah never gives one single sentence classifying \"حروف\" in general as عاملة/غير عاملة — the same honest situation already documented for Lesson 5.1's general تابع definition. What the book DOES give, repeatedly and explicitly, is the word العامل itself: بَابُ الْعَوَامِلِ الدَّاخِلَةِ عَلَى الْمُبْتَدَأِ وَالْخَبَرِ (p. 93, Lesson 6.1's own opening citation for النواسخ), plus every individual حرف-group already taught telling you exactly what it does: يُخْفَضُ (p. 169, حروف الجر), تَنْصِبُ...وَتَرْفَعُ (p. 108, إنّ), تَنْصِبُ (p. 183, نواصب), تَجْزِمُ (pp. 190–193, جوازم) — against عطف النسق's own, different book-given description: يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ (p. ~211, a LINK, not a stated إعراب-change). This lesson's two-way split — عامل vs. غير عامل — organizes those already-verified, already-cited facts under one lens; it adds no new grammatical claim the book doesn't already support lesson by lesson. See the Part 10 final report for the full source map."
     },
 
     intro: {
@@ -13584,7 +13584,7 @@ const QG_LESSON_CONTENT = {
     intro: {
       titleAr: "جوازم المضارع",
       titleEn: "The Particles That Jazm the Mudari'",
-      statement: "A second عامل on المضارع — and a boundary your book itself draws, that matters specifically here."
+      statement: "A second عامل on المضارع — and a boundary Mutammimat al-Ajurrumiyyah itself draws, that matters specifically here."
     },
 
     objective: [
@@ -13597,7 +13597,7 @@ const QG_LESSON_CONTENT = {
       termAr: "جوازم تقتصر عليها هذه الباب: ما كان منها حرفًا",
       kind: "book-cited",
       definitionAr: "وَالجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ نَوْعَانِ: جَازِمٌ لِفِعْلٍ وَاحِدٍ، وَجَازِمٌ لِفِعْلَيْنِ. ...وَهَذِهِ الأَدَوَاتُ الإِحْدَى عَشَرَ كُلُّهَا أَسْمَاءٌ، إِلَّا «إِنْ» وَ«إِذْمَا»، فَإِنَّهُمَا حَرْفَانِ.",
-      definitionEn: "Eighteen جوازم total: seven act on one verb, eleven act on two (الشرط group). Your book's own closing line (p. 198) draws a boundary this Part has to respect: of those eleven شرط tools, only إنْ and إذما are حروف — the other nine (ما، مَنْ، أينَ، مهما...) are grammatically أسماء, even though they جزم exactly the way إنْ does.",
+      definitionEn: "Eighteen جوازم total: seven act on one verb, eleven act on two (الشرط group). Mutammimat al-Ajurrumiyyah's own closing line (p. 198) draws a boundary this Part has to respect: of those eleven شرط tools, only إنْ and إذما are حروف — the other nine (ما، مَنْ، أينَ، مهما...) are grammatically أسماء, even though they جزم exactly the way إنْ does.",
       lead: "This Part is about الحروف specifically — so its subject here is: all seven single-verb جوازم (all حروف) plus إنْ alone from the شرط group. ما، مَنْ، أينَ did real work in Lesson 7.5, but they're أسماء, not this Part's material."
     },
 
@@ -13606,7 +13606,7 @@ const QG_LESSON_CONTENT = {
         termAr: "الجوازم لفعل واحد — كلها حروف",
         termEn: "7 particles, Lesson 7.4",
         glossEn: "لم، لمّا، ألم، ألمّا، لام الأمر، لا الناهية",
-        explanation: "Every single-verb جازم your book lists is a حرف — all mabni, all عاملة. لَمْ يَلِدْ: لم (العامل) ← يَلِدْ (المعمول) ← جزم بالسكون (الأثر)."
+        explanation: "Every single-verb جازم Mutammimat al-Ajurrumiyyah lists is a حرف — all mabni, all عاملة. لَمْ يَلِدْ: لم (العامل) ← يَلِدْ (المعمول) ← جزم بالسكون (الأثر)."
       },
       {
         termAr: "أدوات الشرط الجازمة — حرفان فقط",
@@ -14038,7 +14038,7 @@ const QG_LESSON_CONTENT = {
     sourceNote: {
       status: "book-cited",
       label: "Cross-references Lessons 5.5 (pp. 208–211) and 5.6 (pp. 211–215) — no new pages",
-      detail: "وَأَمَّا عَطْفُ النَّسَقِ: فَهُوَ التَّابِعُ الَّذِي يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ حَرْفٌ مِنْ حُرُوفِ الْعَشَرَةِ (p. ~211) — Lesson 5.5's own citation, reused directly, with its Qur'anic example (Al-Ahzab 33:22) and Lesson 5.6's own meaning-glosses for each particle. This lesson's point is specifically what Lessons 5.5–5.6 (written before Part 10's عامل/غير عامل distinction existed) didn't frame explicitly: حروف العطف are this Part's first — and clearest — example of عاملة الحروف ولیسَت غير عاملة: the book's own description is يَتَوَسَّطُ (mediates/links), never يَنْصِبُ or يَرْفَعُ or يَخْفِضُ."
+      detail: "وَأَمَّا عَطْفُ النَّسَقِ: فَهُوَ التَّابِعُ الَّذِي يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ حَرْفٌ مِنْ حُرُوفِ الْعَشَرَةِ (p. ~211) — Lesson 5.5's own citation, reused directly, with its Qur'anic example (Al-Ahzab 33:22) and Lesson 5.6's own meaning-glosses for each particle. This lesson's point is specifically what Lessons 5.5–5.6 (written before Part 10's عامل/غير عامل distinction existed) didn't frame explicitly: حروف العطف are this Part's first — and clearest — example of الحروف غير العاملة, not الحروف العاملة: the book's own description is يَتَوَسَّطُ (mediates/links), never يَنْصِبُ or يَرْفَعُ or يَخْفِضُ."
     },
 
     intro: {

@@ -1,0 +1,346 @@
+﻿questionId,lessonId,category,standaloneEligibility,includedInPracticeTab,reason
+1.1:p1,1.1,Identification,standalone-ready,yes,
+1.1:p2,1.1,Identification,standalone-ready,yes,
+1.1:p3,1.1,Concept check,standalone-ready,yes,
+1.1:p4,1.1,Qur'anic application,standalone-ready,yes,
+1.1:p5,1.1,Concept check,standalone-ready,yes,
+1.2:p1,1.2,Identification,standalone-ready,yes,
+1.2:p2,1.2,Identification,standalone-ready,yes,
+1.2:p3,1.2,Qur'anic application,standalone-ready,yes,
+1.2:p4,1.2,Concept check,standalone-ready,yes,
+1.2:p5,1.2,Identification,standalone-ready,yes,
+1.2:p6,1.2,Grammatical reasoning,standalone-ready,yes,
+1.3:p1,1.3,Concept check,standalone-ready,yes,
+1.3:p2,1.3,Identification,standalone-ready,yes,
+1.3:p3,1.3,Identification,standalone-ready,yes,
+1.3:p4,1.3,Concept check,standalone-ready,yes,
+1.4:p1,1.4,Concept check,standalone-ready,yes,
+1.4:p2,1.4,Identification,standalone-ready,yes,
+1.4:p3,1.4,Identification,standalone-ready,yes,
+1.4:p4,1.4,Concept check,standalone-ready,yes,
+1.5:p1,1.5,Concept check,standalone-ready,yes,
+1.5:p2,1.5,Identification,standalone-ready,yes,
+1.5:p3,1.5,Identification,standalone-ready,yes,
+1.5:p4,1.5,Qur'anic application,standalone-ready,yes,
+1.5:p5,1.5,Concept check,standalone-ready,yes,
+1.6:p1,1.6,Concept check,standalone-ready,yes,
+1.6:p2,1.6,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+1.6:p3,1.6,Identification,standalone-ready,yes,
+1.6:p4,1.6,Grammatical reasoning,standalone-ready,yes,
+1.6:p5,1.6,Identification,standalone-ready,yes,
+1.7:p1,1.7,Concept check,standalone-ready,yes,
+1.7:p2,1.7,Identification,standalone-ready,yes,
+1.7:p3,1.7,Concept check,standalone-ready,yes,
+1.7:p4,1.7,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+1.7:p5,1.7,Identification,standalone-ready,yes,
+1.8:p1,1.8,Concept check,standalone-ready,yes,
+1.8:p2,1.8,Identification,standalone-ready,yes,
+1.8:p3,1.8,Concept check,standalone-ready,yes,
+1.8:p4,1.8,Identification,standalone-ready,yes,
+1.8:p5,1.8,Concept check,standalone-ready,yes,
+2.1:p1,2.1,Concept check,standalone-ready,yes,
+2.1:p2,2.1,Grammatical reasoning,standalone-ready,yes,
+2.1:p3,2.1,Grammatical reasoning,standalone-ready,yes,
+2.1:p4,2.1,Concept check,standalone-ready,yes,
+2.2:p1,2.2,Concept check,standalone-ready,yes,
+2.2:p2,2.2,Grammatical reasoning,standalone-ready,yes,
+2.2:p3,2.2,Grammatical reasoning,standalone-ready,yes,
+2.2:p4,2.2,Grammatical reasoning,standalone-ready,yes,
+2.2:p5,2.2,Concept check,standalone-ready,yes,
+2.3:p1,2.3,Concept check,standalone-ready,yes,
+2.3:p2,2.3,Grammatical reasoning,standalone-ready,yes,
+2.3:p3,2.3,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+2.3:p4,2.3,Concept check,standalone-ready,yes,
+2.3:p5,2.3,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+2.4:p1,2.4,Concept check,standalone-ready,yes,
+2.4:p2,2.4,Concept check,standalone-ready,yes,
+2.4:p3,2.4,Grammatical reasoning,standalone-ready,yes,
+2.4:p4,2.4,Grammatical reasoning,standalone-ready,yes,
+2.4:p5,2.4,Concept check,standalone-ready,yes,
+2.5:p1,2.5,Concept check,standalone-ready,yes,
+2.5:p2,2.5,Concept check,standalone-ready,yes,
+2.5:p3,2.5,Concept check,standalone-ready,yes,
+2.5:p4,2.5,Concept check,standalone-ready,yes,
+2.5:p5,2.5,Concept check,standalone-ready,yes,
+2.6:p1,2.6,Concept check,standalone-ready,yes,
+2.6:p2,2.6,Concept check,standalone-ready,yes,
+2.6:p3,2.6,Concept check,standalone-ready,yes,
+2.6:p4,2.6,Grammatical reasoning,standalone-ready,yes,
+2.6:p5,2.6,Concept check,standalone-ready,yes,
+2.7:p1,2.7,Concept check,standalone-ready,yes,
+2.7:p2,2.7,Concept check,standalone-ready,yes,
+2.7:p3,2.7,Concept check,standalone-ready,yes,
+2.7:p4,2.7,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+2.7:p5,2.7,Concept check,standalone-ready,yes,
+3.1:p1,3.1,Concept check,standalone-ready,yes,
+3.1:p2,3.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+3.1:p3,3.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+3.1:p4,3.1,Concept check,standalone-ready,yes,
+3.1:p5,3.1,Concept check,standalone-ready,yes,
+3.2:p1,3.2,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: قَالَ أَصْحَابُ مُوسَىٰ
+3.2:p2,3.2,Concept check,standalone-ready,yes,
+3.2:p3,3.2,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: نَرْفَعُ دَرَجَاتٍ مَّن نَّشَاءُ
+3.2:p4,3.2,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ
+3.3:p1,3.3,Concept check,standalone-ready,yes,
+3.3:p2,3.3,Qur'anic application,standalone-ready,yes,
+3.3:p3,3.3,Concept check,standalone-ready,yes,
+3.3:p4,3.3,Qur'anic application,standalone-ready,yes,
+3.3:p5,3.3,Concept check,standalone-ready,yes,
+3.4:p1,3.4,Concept check,standalone-ready,yes,
+3.4:p2,3.4,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: وَتَرَى الْجِبَالَ تَحْسَبُهَا جَامِدَةً
+3.4:p3,3.4,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: لَن يَنَالَ اللَّهَ لُحُومُهَا وَلَا دِمَاؤُهَا
+3.4:p4,3.4,Concept check,standalone-ready,yes,
+3.5:p1,3.5,Concept check,standalone-ready,yes,
+3.5:p2,3.5,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ بِالْحَقِّ
+3.5:p3,3.5,Concept check,standalone-ready,yes,
+3.5:p4,3.5,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: وَأَن تَصُومُوا خَيْرٌ لَّكُمْ
+3.5:p5,3.5,Concept check,standalone-ready,yes,
+3.6:p1,3.6,Concept check,standalone-ready,yes,
+3.6:p2,3.6,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: لِّلرِّجَالِ نَصِيبٌ مِّمَّا اكْتَسَبُوا
+3.6:p3,3.6,Qur'anic application,standalone-ready,yes,
+3.6:p4,3.6,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: وَأَوْحَيْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ
+3.7:p1,3.7,Concept check,standalone-ready,yes,
+3.7:p2,3.7,Concept check,standalone-ready,yes,
+3.7:p3,3.7,Concept check,standalone-ready,yes,
+3.7:p4,3.7,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: يَكُن
+3.8:p1,3.8,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+3.8:p2,3.8,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+3.8:p3,3.8,Concept check,standalone-ready,yes,
+3.8:p4,3.8,Concept check,standalone-ready,yes,
+3.8:p5,3.8,Concept check,standalone-ready,yes,
+4.1:p1,4.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.1:p2,4.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.1:p3,4.1,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+4.1:p4,4.1,Qur'anic application,standalone-ready,yes,
+4.2:p1,4.2,Concept check,standalone-ready,yes,
+4.2:p2,4.2,Grammatical roles,standalone-ready,yes,
+4.2:p3,4.2,Concept check,standalone-ready,yes,
+4.2:p4,4.2,Qur'anic application,standalone-ready,yes,
+4.3:p1,4.3,Concept check,standalone-ready,yes,
+4.3:p2,4.3,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.3:p3,4.3,Qur'anic application,standalone-ready,yes,
+4.3:p4,4.3,Concept check,standalone-ready,yes,
+4.4:p1,4.4,Concept check,standalone-ready,yes,
+4.4:p2,4.4,Grammatical roles,standalone-ready,yes,
+4.4:p3,4.4,Concept check,standalone-ready,yes,
+4.5:p1,4.5,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.5:p2,4.5,Concept check,standalone-ready,yes,
+4.5:p3,4.5,Qur'anic application,standalone-ready,yes,
+4.5:p4,4.5,Qur'anic application,standalone-ready,yes,
+4.6:p1,4.6,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.6:p2,4.6,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+4.6:p3,4.6,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+4.7:p1,4.7,Concept check,standalone-ready,yes,
+4.7:p2,4.7,Qur'anic application,standalone-ready,yes,
+4.7:p3,4.7,Concept check,standalone-ready,yes,
+4.8:p1,4.8,Concept check,standalone-ready,yes,
+4.8:p2,4.8,Concept check,standalone-ready,yes,
+4.8:p3,4.8,Concept check,standalone-ready,yes,
+4.9:p1,4.9,Concept check,standalone-ready,yes,
+4.9:p2,4.9,Grammatical roles,standalone-ready,yes,
+4.9:p3,4.9,Grammatical roles,standalone-ready,yes,
+4.10:p1,4.10,Concept check,standalone-ready,yes,
+4.10:p2,4.10,Grammatical roles,standalone-ready,yes,
+4.10:p3,4.10,Qur'anic application,standalone-ready,yes,
+4.11:p1,4.11,Concept check,standalone-ready,yes,
+4.11:p2,4.11,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.11:p3,4.11,Qur'anic application,standalone-ready,yes,
+4.12:p1,4.12,Concept check,standalone-ready,yes,
+4.12:p2,4.12,Concept check,standalone-ready,yes,
+4.12:p3,4.12,Qur'anic application,standalone-ready,yes,
+4.13:p1,4.13,Concept check,standalone-ready,yes,
+4.13:p2,4.13,Concept check,standalone-ready,yes,
+4.13:p3,4.13,Qur'anic application,standalone-ready,yes,
+4.14:p1,4.14,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.14:p2,4.14,Concept check,standalone-ready,yes,
+4.14:p3,4.14,Qur'anic application,standalone-ready,yes,
+4.15:p1,4.15,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.15:p2,4.15,Qur'anic application,standalone-ready,yes,
+4.15:p3,4.15,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+4.16:p1,4.16,Concept check,standalone-ready,yes,
+4.16:p2,4.16,Qur'anic application,standalone-ready,yes,
+4.16:p3,4.16,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+4.17:p1,4.17,Concept check,standalone-ready,yes,
+4.17:p2,4.17,Grammatical reasoning,requires content clarification,no,Mapping: requires content clarification
+4.17:p3,4.17,Qur'anic application,standalone-ready,yes,
+5.1:p1,5.1,Concept check,standalone-ready,yes,
+5.1:p2,5.1,Grammatical roles,standalone-ready,yes,
+5.1:p3,5.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+5.2:p1,5.2,Concept check,standalone-ready,yes,
+5.2:p2,5.2,Concept check,standalone-ready,yes,
+5.2:p3,5.2,Concept check,standalone-ready,yes,
+5.3:p1,5.3,Concept check,standalone-ready,yes,
+5.3:p2,5.3,Grammatical reasoning,standalone-ready,yes,
+5.3:p3,5.3,Qur'anic application,standalone-ready,yes,
+5.4:p1,5.4,Concept check,standalone-ready,yes,
+5.4:p2,5.4,Concept check,standalone-ready,yes,
+5.4:p3,5.4,Qur'anic application,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+5.5:p1,5.5,Concept check,standalone-ready,yes,
+5.5:p2,5.5,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+5.5:p3,5.5,Qur'anic application,standalone-ready,yes,
+5.6:p1,5.6,Concept check,standalone-ready,yes,
+5.6:p2,5.6,Concept check,standalone-ready,yes,
+5.6:p3,5.6,Concept check,standalone-ready,yes,
+5.7:p1,5.7,Concept check,standalone-ready,yes,
+5.7:p2,5.7,Concept check,standalone-ready,yes,
+5.7:p3,5.7,Grammatical roles,standalone-ready,yes,
+5.8:p1,5.8,Concept check,standalone-ready,yes,
+5.8:p2,5.8,Grammatical roles,standalone-ready,yes,
+5.8:p3,5.8,Concept check,standalone-ready,yes,
+5.9:p1,5.9,Concept check,standalone-ready,yes,
+5.9:p2,5.9,Concept check,standalone-ready,yes,
+5.9:p3,5.9,Concept check,standalone-ready,yes,
+5.9:p4,5.9,Concept check,standalone-ready,yes,
+6.1:p1,6.1,Grammatical reasoning,standalone-ready,yes,
+6.1:p2,6.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+6.1:p3,6.1,Concept check,standalone-ready,yes,
+6.2:p1,6.2,Concept check,standalone-ready,yes,
+6.2:p2,6.2,Grammatical roles,standalone-ready,yes,
+6.2:p3,6.2,Concept check,standalone-ready,yes,
+6.3:p1,6.3,Concept check,standalone-ready,yes,
+6.3:p2,6.3,Concept check,standalone-ready,yes,
+6.3:p3,6.3,Qur'anic application,standalone-ready,yes,
+6.4:p1,6.4,Concept check,standalone-ready,yes,
+6.4:p2,6.4,Concept check,standalone-ready,yes,
+6.4:p3,6.4,Grammatical roles,standalone-ready,yes,
+6.5:p1,6.5,Concept check,standalone-ready,yes,
+6.5:p2,6.5,Grammatical reasoning,standalone-ready,yes,
+6.5:p3,6.5,Concept check,standalone-ready,yes,
+6.6:p1,6.6,Concept check,standalone-ready,yes,
+6.6:p2,6.6,Grammatical roles,standalone-ready,yes,
+6.6:p3,6.6,Concept check,standalone-ready,yes,
+6.7:p1,6.7,Concept check,standalone-ready,yes,
+6.7:p2,6.7,Grammatical roles,standalone-ready,yes,
+6.7:p3,6.7,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+6.8:p1,6.8,Concept check,standalone-ready,yes,
+6.8:p2,6.8,Grammatical roles,standalone-ready,yes,
+6.8:p3,6.8,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+6.9:p1,6.9,Concept check,standalone-ready,yes,
+6.9:p2,6.9,Concept check,standalone-ready,yes,
+6.9:p3,6.9,Concept check,standalone-ready,yes,
+6.9:p4,6.9,Concept check,standalone-ready,yes,
+7.1:p1,7.1,Concept check,standalone-ready,yes,
+7.1:p2,7.1,Concept check,standalone-ready,yes,
+7.1:p3,7.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+7.1:p4,7.1,Grammatical reasoning,standalone-ready,yes,
+7.2:p1,7.2,Concept check,standalone-ready,yes,
+7.2:p2,7.2,Concept check,standalone-ready,yes,
+7.2:p3,7.2,Concept check,standalone-ready,yes,
+7.2:p4,7.2,Qur'anic application,standalone-ready,yes,
+7.3:p1,7.3,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+7.3:p2,7.3,Qur'anic application,standalone-ready,yes,
+7.3:p3,7.3,Concept check,standalone-ready,yes,
+7.3:p4,7.3,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: لِّكَيْلَا تَأْسَوْا عَلَىٰ مَا فَاتَكُمْ
+7.4:p1,7.4,Concept check,standalone-ready,yes,
+7.4:p2,7.4,Concept check,standalone-ready,yes,
+7.4:p3,7.4,Concept check,standalone-ready,yes,
+7.4:p4,7.4,Concept check,standalone-ready,yes,
+7.5:p1,7.5,Concept check,standalone-ready,yes,
+7.5:p2,7.5,Concept check,standalone-ready,yes,
+7.5:p3,7.5,Concept check,requires content clarification,no,Mapping: requires content clarification
+7.5:p4,7.5,Qur'anic application,standalone-ready,yes,
+7.6:p1,7.6,Concept check,standalone-ready,yes,
+7.6:p2,7.6,Concept check,standalone-ready,yes,
+7.6:p3,7.6,Concept check,standalone-ready,yes,
+7.6:p4,7.6,Qur'anic application,standalone-ready,yes,
+7.7:p1,7.7,Concept check,standalone-ready,yes,
+7.7:p2,7.7,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+7.7:p3,7.7,Concept check,standalone-ready,yes,
+7.7:p4,7.7,Concept check,standalone-ready,yes,
+7.7:p5,7.7,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+8.1:p1,8.1,Concept check,standalone-ready,yes,
+8.1:p2,8.1,Concept check,standalone-ready,yes,
+8.1:p3,8.1,Concept check,standalone-ready,yes,
+8.1:p4,8.1,Grammatical reasoning,standalone-ready,yes,
+8.1:p5,8.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+8.2:p1,8.2,Concept check,standalone-ready,yes,
+8.2:p2,8.2,Identification,standalone-ready,yes,
+8.2:p3,8.2,Grammatical reasoning,standalone-ready,yes,
+8.2:p4,8.2,Grammatical reasoning,standalone-ready,yes,
+8.2:p5,8.2,Concept check,standalone-ready,yes,
+8.3:p1,8.3,Concept check,standalone-ready,yes,
+8.3:p2,8.3,Grammatical roles,standalone-ready,yes,
+8.3:p3,8.3,Concept check,standalone-ready,yes,
+8.3:p4,8.3,Grammatical reasoning,standalone-ready,yes,
+8.3:p5,8.3,Grammatical roles,standalone-ready,yes,
+8.4:p1,8.4,Concept check,standalone-ready,yes,
+8.4:p2,8.4,Concept check,standalone-ready,yes,
+8.4:p3,8.4,Grammatical roles,standalone-ready,yes,
+8.4:p4,8.4,Qur'anic application,standalone-ready,no,Qur'anic text not in the owner-verified set: وَنَحْنُ الْوَارِثُونَ
+8.4:p5,8.4,Qur'anic application,standalone-ready,yes,
+8.5:p1,8.5,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+8.5:p2,8.5,Identification,standalone-ready,yes,
+8.5:p3,8.5,Identification,standalone-ready,yes,
+8.5:p4,8.5,Qur'anic application,standalone-ready,yes,
+8.5:p5,8.5,Identification,standalone-ready,yes,
+8.6:p1,8.6,Concept check,standalone-ready,yes,
+8.6:p2,8.6,Identification,standalone-ready,yes,
+8.6:p3,8.6,Grammatical reasoning,requires content clarification,no,Mapping: requires content clarification
+8.6:p4,8.6,Qur'anic application,standalone-ready,yes,
+8.6:p5,8.6,Identification,standalone-ready,yes,
+8.7:p1,8.7,Concept check,standalone-ready,yes,
+8.7:p2,8.7,Qur'anic application,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+8.7:p3,8.7,Identification,must remain in lesson context,no,Mapping: must remain in lesson context
+8.7:p4,8.7,Concept check,standalone-ready,yes,
+8.7:p5,8.7,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+8.8:p1,8.8,Grammatical roles,standalone-ready,yes,
+8.8:p2,8.8,Concept check,standalone-ready,yes,
+8.8:p3,8.8,Concept check,standalone-ready,yes,
+8.8:p4,8.8,Concept check,standalone-ready,yes,
+8.8:p5,8.8,Identification,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+9.1:p1,9.1,Concept check,standalone-ready,yes,
+9.1:p2,9.1,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+9.1:p3,9.1,Concept check,standalone-ready,yes,
+9.1:p4,9.1,Grammatical reasoning,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+9.1:p5,9.1,Grammatical reasoning,standalone-ready,yes,
+9.2:p1,9.2,Concept check,standalone-ready,yes,
+9.2:p2,9.2,Grammatical reasoning,standalone-ready,yes,
+9.2:p3,9.2,Grammatical reasoning,standalone-ready,yes,
+9.2:p4,9.2,Grammatical reasoning,standalone-ready,yes,
+9.2:p5,9.2,Concept check,standalone-ready,yes,
+9.3:p1,9.3,Concept check,standalone-ready,yes,
+9.3:p2,9.3,Grammatical reasoning,standalone-ready,yes,
+9.3:p3,9.3,Grammatical reasoning,standalone-ready,yes,
+9.3:p4,9.3,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+9.3:p5,9.3,Grammatical roles,standalone-ready,yes,
+9.4:p1,9.4,Concept check,standalone-ready,yes,
+9.4:p2,9.4,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+9.4:p3,9.4,Grammatical reasoning,standalone-ready,yes,
+9.4:p4,9.4,Concept check,standalone-ready,yes,
+9.4:p5,9.4,Grammatical reasoning,requires content clarification,no,Mapping: requires content clarification
+9.5:p1,9.5,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+9.5:p2,9.5,Grammatical reasoning,must remain in lesson context,no,Mapping: must remain in lesson context
+9.5:p3,9.5,Grammatical reasoning,must remain in lesson context,no,Mapping: must remain in lesson context
+9.5:p4,9.5,Concept check,standalone-ready,yes,
+9.5:p5,9.5,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+10.1:p1,10.1,Concept check,standalone-ready,yes,
+10.1:p2,10.1,Concept check,standalone-ready,yes,
+10.1:p3,10.1,Grammatical reasoning,standalone-ready,yes,
+10.2:p1,10.2,Concept check,standalone-ready,yes,
+10.2:p2,10.2,Concept check,standalone-ready,yes,
+10.2:p3,10.2,Grammatical reasoning,standalone-ready,yes,
+10.3:p1,10.3,Concept check,standalone-ready,yes,
+10.3:p2,10.3,Grammatical reasoning,standalone-ready,yes,
+10.3:p3,10.3,Concept check,standalone-ready,yes,
+10.4:p1,10.4,Concept check,standalone-ready,yes,
+10.4:p2,10.4,Concept check,standalone-ready,yes,
+10.4:p3,10.4,Qur'anic application,standalone-ready,yes,
+10.5:p1,10.5,Concept check,standalone-ready,yes,
+10.5:p2,10.5,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+10.5:p3,10.5,Qur'anic application,standalone-ready,yes,
+10.6:p1,10.6,Concept check,standalone-ready,yes,
+10.6:p2,10.6,Concept check,standalone-ready,yes,
+10.6:p3,10.6,Concept check,standalone-ready,yes,
+10.7:p1,10.7,Concept check,standalone-ready,yes,
+10.7:p2,10.7,Grammatical reasoning,standalone-ready,yes,
+10.7:p3,10.7,Concept check,standalone-ready,yes,
+10.8:p1,10.8,Concept check,standalone-ready,yes,
+10.8:p2,10.8,Grammatical reasoning,standalone-ready,yes,
+10.8:p3,10.8,Concept check,standalone-ready,yes,
+10.9:p1,10.9,Concept check,standalone-ready,yes,
+10.9:p2,10.9,Concept check,ready after minor wording adjustment,no,Mapping: ready after minor wording adjustment
+10.9:p3,10.9,Concept check,standalone-ready,yes,
+10.10:p1,10.10,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+10.10:p2,10.10,Grammatical reasoning,must remain in lesson context,no,Mapping: must remain in lesson context
+10.10:p3,10.10,Concept check,must remain in lesson context,no,Mapping: must remain in lesson context
+10.10:p4,10.10,Concept check,standalone-ready,yes,

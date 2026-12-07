@@ -1,0 +1,1168 @@
+{
+  "note": "Proposed controlled taxonomy. Every topic is defined by the listed lessons (evidence: each lesson's concept.termAr in js/lessonContent.js). Keywords are used only to detect secondary topics in a lesson's own word-note labels; they are not vocabulary or root tags.",
+  "topics": [
+    {
+      "id": "kalam",
+      "termAr": "الكلام",
+      "labelEn": "Speech (al-Kalam)",
+      "homePart": 1,
+      "lessons": [
+        {
+          "lessonId": "1.1",
+          "part": 1,
+          "lessonConcept": "الكلام"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "كلام"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "kalimah",
+      "termAr": "الكلمة وأقسامها",
+      "labelEn": "The word and its three types",
+      "homePart": 1,
+      "lessons": [
+        {
+          "lessonId": "1.2",
+          "part": 1,
+          "lessonConcept": "الكلمة"
+        },
+        {
+          "lessonId": "1.3",
+          "part": 1,
+          "lessonConcept": "أقسام الكلمة"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "كلمة"
+      ],
+      "examples": 4
+    },
+    {
+      "id": "ism",
+      "termAr": "الاسم وعلاماته",
+      "labelEn": "The noun and its signs",
+      "homePart": 1,
+      "lessons": [
+        {
+          "lessonId": "1.4",
+          "part": 1,
+          "lessonConcept": "الاسم"
+        },
+        {
+          "lessonId": "1.7",
+          "part": 1,
+          "lessonConcept": "علامات الاسم"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "اسم"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "fil",
+      "termAr": "الفعل وعلاماته",
+      "labelEn": "The verb and its signs",
+      "homePart": 1,
+      "lessons": [
+        {
+          "lessonId": "1.5",
+          "part": 1,
+          "lessonConcept": "الفعل"
+        },
+        {
+          "lessonId": "1.8",
+          "part": 1,
+          "lessonConcept": "علامات الفعل"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "فعل"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "harf",
+      "termAr": "الحرف",
+      "labelEn": "The particle",
+      "homePart": 1,
+      "lessons": [
+        {
+          "lessonId": "1.6",
+          "part": 1,
+          "lessonConcept": "الحرف"
+        },
+        {
+          "lessonId": "10.1",
+          "part": 10,
+          "lessonConcept": "الحرف"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "حرف"
+      ],
+      "examples": 4
+    },
+    {
+      "id": "murab-mabni",
+      "termAr": "المعرب والمبني",
+      "labelEn": "Mu'rab vs. mabni",
+      "homePart": 2,
+      "lessons": [
+        {
+          "lessonId": "2.1",
+          "part": 2,
+          "lessonConcept": "معرب أم مبني؟"
+        },
+        {
+          "lessonId": "2.4",
+          "part": 2,
+          "lessonConcept": "الفرق بين المعرب والمبني"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 3
+    },
+    {
+      "id": "irab",
+      "termAr": "الإعراب والمعرب",
+      "labelEn": "I'rab and the mu'rab word",
+      "homePart": 2,
+      "lessons": [
+        {
+          "lessonId": "2.2",
+          "part": 2,
+          "lessonConcept": "الإعراب"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 3
+    },
+    {
+      "id": "bina",
+      "termAr": "البناء والمبني",
+      "labelEn": "Bina' and the mabni word",
+      "homePart": 2,
+      "lessons": [
+        {
+          "lessonId": "2.3",
+          "part": 2,
+          "lessonConcept": "البناء"
+        },
+        {
+          "lessonId": "8.1",
+          "part": 8,
+          "lessonConcept": "البناء: ثبات الآخر"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 6
+    },
+    {
+      "id": "irab-states",
+      "termAr": "حالات الإعراب",
+      "labelEn": "The states of i'rab",
+      "homePart": 2,
+      "lessons": [
+        {
+          "lessonId": "2.5",
+          "part": 2,
+          "lessonConcept": "حالات الإعراب"
+        },
+        {
+          "lessonId": "2.6",
+          "part": 2,
+          "lessonConcept": "حالات الاسم المعرب"
+        },
+        {
+          "lessonId": "2.7",
+          "part": 2,
+          "lessonConcept": "حالات الفعل المعرب"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 7
+    },
+    {
+      "id": "signs-overview",
+      "termAr": "علامات الإعراب: الأصل والنائب",
+      "labelEn": "Signs of i'rab: original and substitute",
+      "homePart": 3,
+      "lessons": [
+        {
+          "lessonId": "3.1",
+          "part": 3,
+          "lessonConcept": "الأصل والنائب"
+        },
+        {
+          "lessonId": "3.8",
+          "part": 3,
+          "lessonConcept": "قسمان: بالحركات، وبالحروف"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 2
+    },
+    {
+      "id": "signs-raf",
+      "termAr": "علامات الرفع",
+      "labelEn": "Signs of raf'",
+      "homePart": 3,
+      "lessons": [
+        {
+          "lessonId": "3.2",
+          "part": 3,
+          "lessonConcept": "مواضع الضمة"
+        },
+        {
+          "lessonId": "3.3",
+          "part": 3,
+          "lessonConcept": "نيابة الواو، والألف، والنون"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 6
+    },
+    {
+      "id": "signs-nasb",
+      "termAr": "علامات النصب",
+      "labelEn": "Signs of nasb",
+      "homePart": 3,
+      "lessons": [
+        {
+          "lessonId": "3.4",
+          "part": 3,
+          "lessonConcept": "مواضع الفتحة"
+        },
+        {
+          "lessonId": "3.5",
+          "part": 3,
+          "lessonConcept": "نيابة الألف، الكسرة، الياء، وحذف النون"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 6
+    },
+    {
+      "id": "signs-khafd",
+      "termAr": "علامات الخفض",
+      "labelEn": "Signs of khafd",
+      "homePart": 3,
+      "lessons": [
+        {
+          "lessonId": "3.6",
+          "part": 3,
+          "lessonConcept": "علامات الخفض"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 3
+    },
+    {
+      "id": "signs-jazm",
+      "termAr": "علامتا الجزم",
+      "labelEn": "Signs of jazm",
+      "homePart": 3,
+      "lessons": [
+        {
+          "lessonId": "3.7",
+          "part": 3,
+          "lessonConcept": "علامتا الجزم"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 3
+    },
+    {
+      "id": "marfuat",
+      "termAr": "المرفوعات",
+      "labelEn": "Marfu'at (overview)",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.1",
+          "part": 4,
+          "lessonConcept": "الدور، ثم الحالة، ثم العلامة"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 1
+    },
+    {
+      "id": "fail",
+      "termAr": "الفاعل",
+      "labelEn": "The doer (fa'il)",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.2",
+          "part": 4,
+          "lessonConcept": "الفاعل"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "فاعل"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "naib-fail",
+      "termAr": "نائب الفاعل",
+      "labelEn": "The substitute doer",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.3",
+          "part": 4,
+          "lessonConcept": "نائب الفاعل"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "نائب فاعل"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "mubtada",
+      "termAr": "المبتدأ",
+      "labelEn": "The topic (mubtada')",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.4",
+          "part": 4,
+          "lessonConcept": "المبتدأ"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "مبتدأ"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "khabar",
+      "termAr": "الخبر",
+      "labelEn": "The comment (khabar)",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.5",
+          "part": 4,
+          "lessonConcept": "الخبر"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "خبر"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "mansubat",
+      "termAr": "المنصوبات",
+      "labelEn": "Mansubat (overview)",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.6",
+          "part": 4,
+          "lessonConcept": "المنصوبات"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 1
+    },
+    {
+      "id": "maful-bih",
+      "termAr": "المفعول به",
+      "labelEn": "The direct object",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.7",
+          "part": 4,
+          "lessonConcept": "المفعول به"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "مفعول به"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "maful-mutlaq",
+      "termAr": "المفعول المطلق",
+      "labelEn": "The absolute object",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.8",
+          "part": 4,
+          "lessonConcept": "المفعول المطلق"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "مفعول مطلق"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "maful-fih",
+      "termAr": "المفعول فيه",
+      "labelEn": "Adverbial of time and place",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.9",
+          "part": 4,
+          "lessonConcept": "المفعول فيه"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "مفعول فيه",
+        "ظرف",
+        "ظرف زمان",
+        "ظرف مكان"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "maful-liajlih-maah",
+      "termAr": "المفعول لأجله والمفعول معه",
+      "labelEn": "Causative and comitative objects",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.10",
+          "part": 4,
+          "lessonConcept": "لأجله ومعه"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "مفعول لأجله",
+        "مفعول معه",
+        "مفعول له"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "munada",
+      "termAr": "المنادى",
+      "labelEn": "The called-to noun",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.11",
+          "part": 4,
+          "lessonConcept": "المنادى"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "منادى"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "hal",
+      "termAr": "الحال",
+      "labelEn": "The circumstantial state",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.12",
+          "part": 4,
+          "lessonConcept": "الحال"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "حال"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "tamyiz",
+      "termAr": "التمييز",
+      "labelEn": "The specifier",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.13",
+          "part": 4,
+          "lessonConcept": "التمييز"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "تمييز"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "mustathna",
+      "termAr": "المستثنى",
+      "labelEn": "The excepted noun",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.14",
+          "part": 4,
+          "lessonConcept": "المستثنى"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "مستثنى"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "majrurat",
+      "termAr": "المجرورات",
+      "labelEn": "Majrurat (overview)",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.15",
+          "part": 4,
+          "lessonConcept": "المجرورات"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 1
+    },
+    {
+      "id": "majrur-harf",
+      "termAr": "المخفوض بحرف الجر",
+      "labelEn": "Genitive after a preposition",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.16",
+          "part": 4,
+          "lessonConcept": "المخفوض بالحرف"
+        },
+        {
+          "lessonId": "10.3",
+          "part": 10,
+          "lessonConcept": "حرف الجر: العامل الأول"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "حرف جر",
+        "جار ومجرور",
+        "جار",
+        "مخفوض بحرف",
+        "مجرور بحرف"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "idafah",
+      "termAr": "المخفوض بالإضافة",
+      "labelEn": "Genitive by idafah",
+      "homePart": 4,
+      "lessons": [
+        {
+          "lessonId": "4.17",
+          "part": 4,
+          "lessonConcept": "المخفوض بالإضافة"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "مضاف",
+        "مضاف إليه",
+        "إضافة"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "tawabi",
+      "termAr": "التوابع",
+      "labelEn": "Tawabi' (overview)",
+      "homePart": 5,
+      "lessons": [
+        {
+          "lessonId": "5.1",
+          "part": 5,
+          "lessonConcept": "التابع والمتبوع"
+        },
+        {
+          "lessonId": "5.9",
+          "part": 5,
+          "lessonConcept": "التوابع الأربعة"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [
+        "تابع",
+        "متبوع"
+      ],
+      "examples": 1
+    },
+    {
+      "id": "naat",
+      "termAr": "النعت",
+      "labelEn": "The adjective (na't)",
+      "homePart": 5,
+      "lessons": [
+        {
+          "lessonId": "5.2",
+          "part": 5,
+          "lessonConcept": "النعت"
+        },
+        {
+          "lessonId": "5.3",
+          "part": 5,
+          "lessonConcept": "النعت الحقيقي"
+        },
+        {
+          "lessonId": "5.4",
+          "part": 5,
+          "lessonConcept": "النعت السببي"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "نعت",
+        "منعوت"
+      ],
+      "examples": 8
+    },
+    {
+      "id": "atf",
+      "termAr": "العطف",
+      "labelEn": "Conjunction ('atf)",
+      "homePart": 5,
+      "lessons": [
+        {
+          "lessonId": "5.5",
+          "part": 5,
+          "lessonConcept": "العطف: بيانٌ ونسق"
+        },
+        {
+          "lessonId": "5.6",
+          "part": 5,
+          "lessonConcept": "عشرة حروف، عشرة معانٍ"
+        },
+        {
+          "lessonId": "10.8",
+          "part": 10,
+          "lessonConcept": "حرف العطف: يربط، لا يُنشئ حالة"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "عطف",
+        "معطوف",
+        "معطوف عليه",
+        "حرف عطف"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "tawkid",
+      "termAr": "التوكيد",
+      "labelEn": "Emphasis (tawkid)",
+      "homePart": 5,
+      "lessons": [
+        {
+          "lessonId": "5.7",
+          "part": 5,
+          "lessonConcept": "التوكيد"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "توكيد",
+        "مؤكد"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "badal",
+      "termAr": "البدل",
+      "labelEn": "Substitution (badal)",
+      "homePart": 5,
+      "lessons": [
+        {
+          "lessonId": "5.8",
+          "part": 5,
+          "lessonConcept": "البدل"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "بدل",
+        "مبدل منه"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "nawasikh",
+      "termAr": "النواسخ",
+      "labelEn": "Nawasikh (overview)",
+      "homePart": 6,
+      "lessons": [
+        {
+          "lessonId": "6.1",
+          "part": 6,
+          "lessonConcept": "النواسخ"
+        },
+        {
+          "lessonId": "6.9",
+          "part": 6,
+          "lessonConcept": "النواسخ الثلاثة"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [
+        "ناسخ"
+      ],
+      "examples": 1
+    },
+    {
+      "id": "kana",
+      "termAr": "كان وأخواتها",
+      "labelEn": "Kana and her sisters",
+      "homePart": 6,
+      "lessons": [
+        {
+          "lessonId": "6.2",
+          "part": 6,
+          "lessonConcept": "كان وأخواتها"
+        },
+        {
+          "lessonId": "6.3",
+          "part": 6,
+          "lessonConcept": "زَالَ، بَرِحَ، فَتِئَ، انْفَكَّ — ودَامَ"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "كان",
+        "اسم كان",
+        "خبر كان"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "inna",
+      "termAr": "إنّ وأخواتها",
+      "labelEn": "Inna and her sisters",
+      "homePart": 6,
+      "lessons": [
+        {
+          "lessonId": "6.4",
+          "part": 6,
+          "lessonConcept": "إنّ وأخواتها"
+        },
+        {
+          "lessonId": "10.6",
+          "part": 10,
+          "lessonConcept": "إنّ وأخواتها: عامل على جملة كاملة"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "إنّ",
+        "اسم إنّ",
+        "خبر إنّ"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "kana-vs-inna",
+      "termAr": "المقارنة: كان ↔ إنّ",
+      "labelEn": "Kana vs. inna (comparison)",
+      "homePart": 6,
+      "lessons": [
+        {
+          "lessonId": "6.5",
+          "part": 6,
+          "lessonConcept": "كان مقابل إنّ"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 2
+    },
+    {
+      "id": "la-nafiya",
+      "termAr": "لا النافية للجنس",
+      "labelEn": "La of categorical negation",
+      "homePart": 6,
+      "lessons": [
+        {
+          "lessonId": "6.6",
+          "part": 6,
+          "lessonConcept": "لا النافية للجنس"
+        },
+        {
+          "lessonId": "10.7",
+          "part": 10,
+          "lessonConcept": "لا النافية للجنس: نفس عمل إنّ، عامل مختلف"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "لا نافية للجنس",
+        "اسم لا",
+        "خبر لا"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "zanna",
+      "termAr": "ظنّ وأخواتها",
+      "labelEn": "Zanna and her sisters",
+      "homePart": 6,
+      "lessons": [
+        {
+          "lessonId": "6.7",
+          "part": 6,
+          "lessonConcept": "ظنّ وأخواتها"
+        },
+        {
+          "lessonId": "6.8",
+          "part": 6,
+          "lessonConcept": "أفعال التصيير"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "ظنّ"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "fil-murab",
+      "termAr": "الفعل المعرب",
+      "labelEn": "The mu'rab verb (overview)",
+      "homePart": 7,
+      "lessons": [
+        {
+          "lessonId": "7.1",
+          "part": 7,
+          "lessonConcept": "الفعل المعرب"
+        },
+        {
+          "lessonId": "7.7",
+          "part": 7,
+          "lessonConcept": "الفعل المضارع — الخريطة الكاملة"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 1
+    },
+    {
+      "id": "mudari-raf",
+      "termAr": "رفع الفعل المضارع",
+      "labelEn": "Raf' of the mudari'",
+      "homePart": 7,
+      "lessons": [
+        {
+          "lessonId": "7.2",
+          "part": 7,
+          "lessonConcept": "رفع الفعل المضارع"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 3
+    },
+    {
+      "id": "mudari-nasb",
+      "termAr": "نواصب المضارع",
+      "labelEn": "Particles that nasb the mudari'",
+      "homePart": 7,
+      "lessons": [
+        {
+          "lessonId": "7.3",
+          "part": 7,
+          "lessonConcept": "نواصب المضارع"
+        },
+        {
+          "lessonId": "10.4",
+          "part": 10,
+          "lessonConcept": "نواصب المضارع: عوامل تدخل على الفعل"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "ناصب"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "mudari-jazm",
+      "termAr": "جوازم المضارع",
+      "labelEn": "Particles that jazm the mudari'",
+      "homePart": 7,
+      "lessons": [
+        {
+          "lessonId": "7.4",
+          "part": 7,
+          "lessonConcept": "الجوازم لفعل واحد"
+        },
+        {
+          "lessonId": "7.5",
+          "part": 7,
+          "lessonConcept": "أدوات الشرط الجازمة"
+        },
+        {
+          "lessonId": "10.5",
+          "part": 10,
+          "lessonConcept": "جوازم تقتصر عليها هذه الباب: ما كان منها حرفًا"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "جازم",
+        "أداة شرط",
+        "فعل شرط",
+        "جواب شرط"
+      ],
+      "examples": 9
+    },
+    {
+      "id": "afal-khamsa",
+      "termAr": "الأفعال الخمسة والمعتل الآخر",
+      "labelEn": "The five verbs and weak-final verbs",
+      "homePart": 7,
+      "lessons": [
+        {
+          "lessonId": "7.6",
+          "part": 7,
+          "lessonConcept": "الأفعال الخمسة والمعتل الآخر عبر الحالات الثلاث"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "أفعال خمسة"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "damir",
+      "termAr": "الضمير",
+      "labelEn": "Pronouns",
+      "homePart": 8,
+      "lessons": [
+        {
+          "lessonId": "8.2",
+          "part": 8,
+          "lessonConcept": "الضمير"
+        },
+        {
+          "lessonId": "8.3",
+          "part": 8,
+          "lessonConcept": "مبني + في محل"
+        },
+        {
+          "lessonId": "8.4",
+          "part": 8,
+          "lessonConcept": "الضمير المنفصل"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "ضمير",
+        "ضمير متصل",
+        "ضمير منفصل",
+        "ضمير مستتر",
+        "مضمر"
+      ],
+      "examples": 9
+    },
+    {
+      "id": "ism-isharah",
+      "termAr": "اسم الإشارة",
+      "labelEn": "Demonstrative nouns",
+      "homePart": 8,
+      "lessons": [
+        {
+          "lessonId": "8.5",
+          "part": 8,
+          "lessonConcept": "اسم الإشارة"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "اسم إشارة"
+      ],
+      "examples": 3
+    },
+    {
+      "id": "ism-mawsul",
+      "termAr": "الاسم الموصول",
+      "labelEn": "Relative nouns",
+      "homePart": 8,
+      "lessons": [
+        {
+          "lessonId": "8.6",
+          "part": 8,
+          "lessonConcept": "الاسم الموصول"
+        },
+        {
+          "lessonId": "8.7",
+          "part": 8,
+          "lessonConcept": "المشترك"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [
+        "اسم موصول",
+        "موصول",
+        "صلة",
+        "عائد"
+      ],
+      "examples": 6
+    },
+    {
+      "id": "asma-mabni",
+      "termAr": "الأسماء المبنية",
+      "labelEn": "Mabni nouns (overview)",
+      "homePart": 8,
+      "lessons": [
+        {
+          "lessonId": "8.8",
+          "part": 8,
+          "lessonConcept": "الأسماء المبنية — الخريطة الكاملة"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 1
+    },
+    {
+      "id": "bina-fil",
+      "termAr": "بناء الفعل",
+      "labelEn": "Verb building (overview)",
+      "homePart": 9,
+      "lessons": [
+        {
+          "lessonId": "9.1",
+          "part": 9,
+          "lessonConcept": "الفعل: الأصل فيه البناء"
+        },
+        {
+          "lessonId": "9.5",
+          "part": 9,
+          "lessonConcept": "الفعل: الخريطة الكاملة"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [],
+      "examples": 4
+    },
+    {
+      "id": "bina-madi",
+      "termAr": "بناء الفعل الماضي",
+      "labelEn": "Building of the past verb",
+      "homePart": 9,
+      "lessons": [
+        {
+          "lessonId": "9.2",
+          "part": 9,
+          "lessonConcept": "بناء الماضي"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 3
+    },
+    {
+      "id": "bina-amr",
+      "termAr": "بناء فعل الأمر",
+      "labelEn": "Building of the imperative",
+      "homePart": 9,
+      "lessons": [
+        {
+          "lessonId": "9.3",
+          "part": 9,
+          "lessonConcept": "بناء الأمر"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 3
+    },
+    {
+      "id": "bina-mudari",
+      "termAr": "بناء المضارع",
+      "labelEn": "When the mudari' is mabni",
+      "homePart": 9,
+      "lessons": [
+        {
+          "lessonId": "9.4",
+          "part": 9,
+          "lessonConcept": "المضارع بين الإعراب والبناء"
+        }
+      ],
+      "overview": false,
+      "secondaryKeywords": [],
+      "examples": 3
+    },
+    {
+      "id": "amil",
+      "termAr": "العامل وغير العامل",
+      "labelEn": "Operating vs. non-operating particles",
+      "homePart": 10,
+      "lessons": [
+        {
+          "lessonId": "10.2",
+          "part": 10,
+          "lessonConcept": "عامل ⁄ غير عامل"
+        },
+        {
+          "lessonId": "10.9",
+          "part": 10,
+          "lessonConcept": "معنى الحرف ≠ عمله"
+        },
+        {
+          "lessonId": "10.10",
+          "part": 10,
+          "lessonConcept": "الحروف: الخريطة الكاملة"
+        }
+      ],
+      "overview": true,
+      "secondaryKeywords": [
+        "عامل",
+        "غير عامل"
+      ],
+      "examples": 1
+    }
+  ]
+}

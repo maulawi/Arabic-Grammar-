@@ -188,7 +188,7 @@
       }
     },
     "quranExample": {
-      "notice": "Petikan asal buku rujukan (ms. 75) bagi فاعل ظاهر pada isim مفرد biasa dalam ayat مضارع. النَّاسُ melakukan perbuatan يَقُومُ — itulah الفاعل — dan ia مرفوع بالضمة, tepat tanda lalai yang diajar oleh Bahagian 3.",
+      "notice": "Petikan asal Mutammimat al-Ajurrumiyyah (ms. 75) bagi فاعل ظاهر pada isim مفرد biasa dalam ayat مضارع. النَّاسُ melakukan perbuatan يَقُومُ — itulah الفاعل — dan ia مرفوع بالضمة, tepat tanda lalai yang diajar oleh Bahagian 3.",
       "wordNotes": {
         "83-6-w3": {
           "conceptLabel": "فاعل مرفوع",
@@ -346,7 +346,7 @@
       }
     },
     "quranExample": {
-      "notice": "Petikan asal buku rujukan (ms. 83) bagi نائب الفاعل sebagai المصدر. نُفِخَ ialah مبني للمجهول (tiada peniup yang dinamakan); نَفْخَةً — bentuk kata nama kata kerja itu sendiri — dinaikkan pangkat ke dalam رفع untuk menjadi sauh ayat: نائب الفاعل مرفوع بالضمة.",
+      "notice": "Petikan asal Mutammimat al-Ajurrumiyyah (ms. 83) bagi نائب الفاعل sebagai المصدر. نُفِخَ ialah مبني للمجهول (tiada peniup yang dinamakan); نَفْخَةً — bentuk kata nama kata kerja itu sendiri — dinaikkan pangkat ke dalam رفع untuk menjadi sauh ayat: نائب الفاعل مرفوع بالضمة.",
       "wordNotes": {
         "69-13-w5": {
           "conceptLabel": "نائب الفاعل مرفوع",
@@ -399,7 +399,7 @@
       {
         "id": "p3",
         "prompt": "Dalam ﴿فَإِذَا نُفِخَ فِي الصُّورِ نَفْخَةً وَاحِدَةً﴾, نَفْخَةً ialah المصدر yang bertindak sebagai نائب الفاعل.",
-        "explanation": "Betul — tepat petikan asal buku rujukan bagi kategori itu."
+        "explanation": "Betul — tepat petikan asal Mutammimat al-Ajurrumiyyah bagi kategori itu."
       },
       {
         "id": "p4",
@@ -606,7 +606,7 @@
       }
     },
     "quranExample": {
-      "notice": "Petikan asal buku rujukan (ms. 89) bagi الخبر شبه الجملة. الرَّكْبُ ialah المبتدأ; أَسْفَلَ مِنكُمْ (satu frasa ظرف) menyempurnakannya — في محل رفع خبر, tanpa satu perkataan pun yang kelihatan مرفوع.",
+      "notice": "Petikan asal Mutammimat al-Ajurrumiyyah (ms. 89) bagi الخبر شبه الجملة. الرَّكْبُ ialah المبتدأ; أَسْفَلَ مِنكُمْ (satu frasa ظرف) menyempurnakannya — في محل رفع خبر, tanpa satu perkataan pun yang kelihatan مرفوع.",
       "wordNotes": {
         "8-42-w2": {
           "conceptLabel": "خبر شبه جملة",
@@ -659,7 +659,7 @@
       {
         "id": "p3",
         "prompt": "﴿وَاللَّهُ يَقْبِضُ وَيَبْسُطُ﴾ [البقرة:245] — يَقْبِضُ وَيَبْسُطُ bersama-sama ialah الخبر, satu جملة فعلية.",
-        "explanation": "Betul — tepat petikan asal buku rujukan bagi bentuk itu (ms. 88–89)."
+        "explanation": "Betul — tepat petikan asal Mutammimat al-Ajurrumiyyah bagi bentuk itu (ms. 88–89)."
       },
       {
         "id": "p4",
@@ -855,7 +855,7 @@
       }
     },
     "quranExample": {
-      "notice": "الصَّلَاةَ — المفعول به, menerima perbuatan يُقِيمُونَ (\"mendirikan\"), منصوبة بالفتحة الظاهرة. Petikan asal buku rujukan (ms. 137) bagi peranan ini.",
+      "notice": "الصَّلَاةَ — المفعول به, menerima perbuatan يُقِيمُونَ (\"mendirikan\"), منصوبة بالفتحة الظاهرة. Petikan asal Mutammimat al-Ajurrumiyyah (ms. 137) bagi peranan ini.",
       "wordNotes": {
         "2-3-w2": {
           "conceptLabel": "مفعول به منصوب",
@@ -972,7 +972,7 @@
       }
     },
     "quranExample": {
-      "notice": "تَكْلِيمًا ialah bentuk kata nama bagi كَلَّمَ itu sendiri, diletakkan sejurus selepas ayat itu untuk توكيد — menegaskan bahawa pertuturan itu benar dan langsung. Petikan asal buku rujukan (ms. 146) bagi peranan ini.",
+      "notice": "تَكْلِيمًا ialah bentuk kata nama bagi كَلَّمَ itu sendiri, diletakkan sejurus selepas ayat itu untuk توكيد — menegaskan bahawa pertuturan itu benar dan langsung. Petikan asal Mutammimat al-Ajurrumiyyah (ms. 146) bagi peranan ini.",
       "wordNotes": {
         "4-164-w4": {
           "conceptLabel": "مفعول مطلق منصوب",
@@ -1122,7 +1122,7 @@
       {
         "id": "p1",
         "prompt": "ظرف mewakili \"في\" (pada/di/semasa) yang tersirat.",
-        "explanation": "Betul — itulah tepatnya takrif asal buku rujukan."
+        "explanation": "Betul — itulah tepatnya takrif asal Mutammimat al-Ajurrumiyyah."
       },
       {
         "id": "p2",
@@ -1175,7 +1175,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 152–154, Mutammimat al-Ajurrumiyyah",
-      "detail": "المفعول لأجله: المَنْصُوبُ الَّذِي يُذْكَرُ بَيَانًا لِسَبَبِ وُقُوعِ الفِعْلِ (ms. 152), berserta tiga شروطnya (كونه مصدرًا، قلبيًا، واتحاد زمانه وفاعله مع عامله — ms. 152) yang dirumuskan pada tahap kepala tajuk. المفعول معه: الِاسْمُ المَنْصُوبُ الَّذِي يُذْكَرُ بَعْدَ \"وَاو\" بِمَعْنَى \"مَعَ\"؛ لِبَيَانِ مَن فُعِلَ مَعَهُ الفِعْلُ (ms. 153), berserta contoh rekaan asal buku rujukan جَاءَ الأَمِيرُ وَالجَيْشَ. Petikan al-Quran asal bagi مفعول لأجله pada muka surat ini tidak dapat dibaca dengan yakin dalam imej yang dibekalkan, justeru widget al-Quran pelajaran ini menggunakan petikan QURRA sendiri yang disahkan secara bebas bagi kategori yang sama yang dinyatakan dalam buku tersebut — lihat nota pada ayatnya."
+      "detail": "المفعول لأجله: المَنْصُوبُ الَّذِي يُذْكَرُ بَيَانًا لِسَبَبِ وُقُوعِ الفِعْلِ (ms. 152), berserta tiga شروطnya (كونه مصدرًا، قلبيًا، واتحاد زمانه وفاعله مع عامله — ms. 152) yang dirumuskan pada tahap kepala tajuk. المفعول معه: الِاسْمُ المَنْصُوبُ الَّذِي يُذْكَرُ بَعْدَ \"وَاو\" بِمَعْنَى \"مَعَ\"؛ لِبَيَانِ مَن فُعِلَ مَعَهُ الفِعْلُ (ms. 153), berserta contoh rekaan asal Mutammimat al-Ajurrumiyyah جَاءَ الأَمِيرُ وَالجَيْشَ. Petikan al-Quran asal bagi مفعول لأجله pada muka surat ini tidak dapat dibaca dengan yakin dalam imej yang dibekalkan, justeru widget al-Quran pelajaran ini menggunakan petikan QURRA sendiri yang disahkan secara bebas bagi kategori yang sama yang dinyatakan dalam buku tersebut — lihat nota pada ayatnya."
     },
     "intro": {
       "titleEn": "Objek Kausatif & Objek Penyerta",
@@ -1330,7 +1330,7 @@
       }
     },
     "quranExample": {
-      "notice": "بُنَيَّ — المنادى, المضاف إلى ياء المتكلم (\"anak kecilku\"), منصوب. Petikan asal buku rujukan (ms. 145) bagi jenis ini.",
+      "notice": "بُنَيَّ — المنادى, المضاف إلى ياء المتكلم (\"anak kecilku\"), منصوب. Petikan asal Mutammimat al-Ajurrumiyyah (ms. 145) bagi jenis ini.",
       "wordNotes": {
         "31-13-w2": {
           "conceptLabel": "منادى منصوب",
@@ -1383,7 +1383,7 @@
       {
         "id": "p3",
         "prompt": "بُنَيَّ dalam ﴿يَا بُنَيَّ﴾ ialah المضاف إلى ياء المتكلم, dan ia منصوب.",
-        "explanation": "Betul — tepat petikan asal buku rujukan (ms. 145)."
+        "explanation": "Betul — tepat petikan asal Mutammimat al-Ajurrumiyyah (ms. 145)."
       }
     ],
     "quranChallenge": {
@@ -1450,7 +1450,7 @@
       }
     },
     "quranExample": {
-      "notice": "خَائِفًا — الحال, menerangkan صاحب الحال (\"dia\" yang tersembunyi dalam خَرَجَ): keadaan apakah dia semasa keluar؟ Petikan asal buku rujukan (ms. 156).",
+      "notice": "خَائِفًا — الحال, menerangkan صاحب الحال (\"dia\" yang tersembunyi dalam خَرَجَ): keadaan apakah dia semasa keluar؟ Petikan asal Mutammimat al-Ajurrumiyyah (ms. 156).",
       "wordNotes": {
         "28-21-w3": {
           "conceptLabel": "حال منصوب",
@@ -1498,12 +1498,12 @@
       {
         "id": "p2",
         "prompt": "الحال sentiasa satu نكرة yang menerangkan isim معرفة (صاحب الحال).",
-        "explanation": "Betul — tepat ضابط asas buku rujukan (ms. 155)."
+        "explanation": "Betul — tepat ضابط asas Mutammimat al-Ajurrumiyyah (ms. 155)."
       },
       {
         "id": "p3",
         "prompt": "﴿فَخَرَجَ مِنْهَا خَائِفًا يَتَرَقَّبُ﴾ — خَائِفًا menerangkan keadaan صاحب الحال semasa keluar.",
-        "explanation": "Betul — tepat petikan asal buku rujukan."
+        "explanation": "Betul — tepat petikan asal Mutammimat al-Ajurrumiyyah."
       }
     ],
     "quranChallenge": {
@@ -1570,7 +1570,7 @@
       }
     },
     "quranExample": {
-      "notice": "عُيُونًا — التمييز, menjelaskan BAGAIMANA bumi itu terpancar keluar — khususnya, menjadi mata air. Petikan asal buku rujukan (ms. 161).",
+      "notice": "عُيُونًا — التمييز, menjelaskan BAGAIMANA bumi itu terpancar keluar — khususnya, menjadi mata air. Petikan asal Mutammimat al-Ajurrumiyyah (ms. 161).",
       "wordNotes": {
         "54-12-w3": {
           "conceptLabel": "تمييز منصوب",
@@ -1623,7 +1623,7 @@
       {
         "id": "p3",
         "prompt": "﴿وَفَجَّرْنَا الْأَرْضَ عُيُونًا﴾ — عُيُونًا ialah التمييز, menjelaskan apa yang bumi itu terpancar menjadi.",
-        "explanation": "Betul — tepat petikan asal buku rujukan (ms. 161)."
+        "explanation": "Betul — tepat petikan asal Mutammimat al-Ajurrumiyyah (ms. 161)."
       }
     ],
     "quranChallenge": {
@@ -1693,7 +1693,7 @@
       }
     },
     "quranExample": {
-      "notice": "قَلِيلًا — المستثنى, منصوب بالفتحة. الجملة تامة (فيها مستثنى منه محذوف يفهم من السياق: \"منهم\") وموجبة، فوجب النصب. Petikan asal buku rujukan (ms. 166).",
+      "notice": "قَلِيلًا — المستثنى, منصوب بالفتحة. الجملة تامة (فيها مستثنى منه محذوف يفهم من السياق: \"منهم\") وموجبة، فوجب النصب. Petikan asal Mutammimat al-Ajurrumiyyah (ms. 166).",
       "wordNotes": {
         "2-249-w4": {
           "conceptLabel": "مستثنى منصوب",
@@ -1746,7 +1746,7 @@
       {
         "id": "p3",
         "prompt": "﴿فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِّنْهُمْ﴾ ialah ayat تام موجب, maka قَلِيلًا adalah واجب النصب.",
-        "explanation": "Betul — tepat petikan asal buku rujukan (ms. 166)."
+        "explanation": "Betul — tepat petikan asal Mutammimat al-Ajurrumiyyah (ms. 166)."
       }
     ],
     "quranChallenge": {
@@ -2029,7 +2029,7 @@
       }
     ],
     "example": {
-      "kindLabel": "Contoh asal buku rujukan",
+      "kindLabel": "Contoh asal Mutammimat al-Ajurrumiyyah",
       "translation": "Budak Zaid / Hamba Zaid",
       "explanation": "غُلَامُ (مضاف — tiada تنوين) + زَيْدٍ (مضاف إليه، مجرور بالكسرة). Idafah sahaja menjadikan زَيْدٍ مجرور — tiada kata sendi langsung dalam frasa itu.",
       "contrast": {
@@ -2071,7 +2071,7 @@
       },
       {
         "id": "p2",
-        "prompt": "Dalam ﴿غُلَامُ زَيْدٍ﴾, mengapakah زَيْدٍ مجرورة؟",
+        "prompt": "Dalam «غُلَامُ زَيْدٍ», mengapakah زَيْدٍ مجرورة؟",
         "explanation": "Betul — idafah sahaja menjadikannya مجرور, tanpa kata sendi langsung dalam frasa itu.",
         "options": [
           {

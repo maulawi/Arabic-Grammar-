@@ -127,10 +127,11 @@ function renderLessonRow(lesson, part, status) {
 /**
  * The Qur'an Example Card, visual only (no word-level interaction).
  */
-function renderQuranCard(example) {
+function renderQuranCard(example, excerptLabelHtml) {
   return `
     <div class="quran-card">
       <div class="quran-card-ref">${example.surahEn} &middot; ${example.ayahRef}</div>
+      ${excerptLabelHtml || ""}
       <p class="quran-card-arabic ar-display">${example.arabic}</p>
       <p class="quran-card-translation">&ldquo;${example.translation}&rdquo;</p>
       ${example.topicLabel ? `<span class="quran-card-topic">${example.topicLabel}</span>` : ""}

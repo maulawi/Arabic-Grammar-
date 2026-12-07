@@ -1,8 +1,12 @@
 /* ==========================================================================
    QURRA Grammar — Hash router
    Phase 2 adds two dynamic routes (Part detail, Lesson preview) on top of
-   the Phase 1 static shell routes. Qur'an / Practice / Progress are still
-   placeholders — those screens belong to later phases. The dedicated
+   the Phase 1 static shell routes. Qur'an shows the learner-facing
+   Qur'anic Examples (Phase 2B, js/quranExamples.js: #/quran Discover and
+   #/quran/example/<T-id>[/<lesson id>]); the reviewer collection moved to
+   #/quran/review (js/quranCollection.js). Practice is js/practice.js
+   (#/practice landing, #/practice/<category> sessions). Progress is still
+   a placeholder — that screen belongs to a later phase. The dedicated
    Settings route/page was removed (its only content, the language
    selector, was replaced by the persistent EN|BM switch in the header —
    see index.html's .lang-switch and js/i18n.js's qgSetLanguage()).
@@ -13,17 +17,16 @@ const QG_STATIC_ROUTES = {
   "#/learning-path": { titleKey: "router.staticRouteTitles.learningPath", titleFallback: "Learning Path", render: renderLearningPathPage },
   "#/quran": {
     titleKey: "router.staticRouteTitles.quran", titleFallback: "Qur'an",
-    render: () => renderComingSoonPage(
-      qgT("router.comingSoonQuran.title", "Qur'an Explorer"),
-      qgT("router.comingSoonQuran.desc", "Browse the Qur'an alongside grammar notes.")
-    )
+    render: renderQuranDiscoverPage // js/quranExamples.js — learner-facing Qur'anic Examples (Discover)
+  },
+  "#/quran/review": {
+    titleKey: "router.staticRouteTitles.quran", titleFallback: "Qur'an",
+    render: renderQuranCollectionPage, // js/quranCollection.js — reviewer view (verification details)
+    navRoute: "#/quran"
   },
   "#/practice": {
     titleKey: "router.staticRouteTitles.practice", titleFallback: "Practice",
-    render: () => renderComingSoonPage(
-      qgT("router.comingSoonPractice.title", "Practice"),
-      qgT("router.comingSoonPractice.desc", "Targeted exercises for each grammar concept.")
-    )
+    render: renderPracticePage // js/practice.js — Practice landing (sessions at #/practice/<category>)
   },
   "#/progress": {
     titleKey: "router.staticRouteTitles.progress", titleFallback: "Progress",
@@ -96,7 +99,7 @@ function renderHomePage() {
       <div class="section-header">
         <h2 class="section-title">${qgT("router.homePage.quranConnectionHeading", "Qur'an Connection")}</h2>
       </div>
-      ${renderQuranCard(qgGetHomeQuranExample())}
+      ${renderQuranCard(qgGetHomeQuranExample(), qgQuranExcerptLabelHtml(null, "home"))}
     </section>
   `;
 }
@@ -276,7 +279,25 @@ function renderNotFoundPage() {
 function qgMatchRoute(hash) {
   if (QG_STATIC_ROUTES[hash]) {
     const route = QG_STATIC_ROUTES[hash];
-    return { title: qgT(route.titleKey, route.titleFallback), render: route.render, navRoute: hash };
+    return { title: qgT(route.titleKey, route.titleFallback), render: route.render, navRoute: route.navRoute || hash };
+  }
+
+  const exampleMatch = hash.match(/^#\/quran\/example\/(T\d{3})(?:\/(\d+\.\d+))?$/);
+  if (exampleMatch) {
+    return {
+      title: qxExampleTitle(exampleMatch[1]),
+      render: () => renderQuranExamplePage(exampleMatch[1], exampleMatch[2]),
+      navRoute: "#/quran"
+    };
+  }
+
+  const practiceMatch = hash.match(/^#\/practice\/([a-z]+)$/);
+  if (practiceMatch && QG_PRACTICE_BANK[practiceMatch[1]]) {
+    return {
+      title: pxSessionTitle(practiceMatch[1]),
+      render: () => renderPracticeSessionPage(practiceMatch[1]),
+      navRoute: "#/practice"
+    };
   }
 
   const partMatch = hash.match(/^#\/learn\/([a-z0-9-]+)$/);
@@ -295,7 +316,7 @@ function qgMatchRoute(hash) {
     const lesson = qgGetLessonInPart(part, lessonMatch[2]);
     return {
       title: lesson ? qgLocalizedLessonTitle(lesson) : qgT("router.notFoundFallbackTitle", "Not found"),
-      render: () => renderLessonPage(lessonMatch[1], lessonMatch[2]),
+      render: () => qxReturnLinkHtml(hash) + renderLessonPage(lessonMatch[1], lessonMatch[2]), // optional "Back to the Qur'anic example" link (js/quranExamples.js)
       navRoute: "#/learning-path"
     };
   }
@@ -312,6 +333,8 @@ function qgUpdateActiveNav(navRoute) {
 
 function qgRenderRoute() {
   const hash = window.location.hash || "#/home";
+  qxNoteRoute(hash);
+  pxNoteRoute(hash); // leaving a practice session ends it (js/practice.js)
   const match = qgMatchRoute(hash);
   const mount = document.getElementById("page-content");
   mount.innerHTML = match.render();

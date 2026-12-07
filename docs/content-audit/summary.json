@@ -1,0 +1,327 @@
+{
+  "generated": "2026-12-06",
+  "sourceCommit": "5cb3036",
+  "lessons": 88,
+  "parts": 10,
+  "verses": 76,
+  "surahs": 42,
+  "versesWithWordData": 65,
+  "versesUnused": [
+    "9:90",
+    "2:109",
+    "70:7"
+  ],
+  "examplesByType": {
+    "explanatory example": 81,
+    "notice (choice)": 8,
+    "challenge": 67,
+    "notice (word-tap)": 57
+  },
+  "examplesTotal": 213,
+  "nonQuranicNotices": [
+    {
+      "lessonId": "1.1",
+      "promptAr": "اللَّهُ الصَّمَدُ",
+      "promptContext": "Al-Ikhlas 112:2",
+      "inventoried": "1.1:notice:112:2"
+    },
+    {
+      "lessonId": "2.6",
+      "promptAr": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "promptContext": "Al-Fatihah 1:2",
+      "inventoried": "2.6:notice:1:2"
+    },
+    {
+      "lessonId": "2.7",
+      "promptAr": "وَالْوَالِدَاتُ يُرْضِعْنَ",
+      "promptContext": "Al-Baqarah 2:233",
+      "inventoried": "2.7:notice:2:233"
+    },
+    {
+      "lessonId": "5.2",
+      "promptAr": "وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ",
+      "promptContext": "Al-Baqarah 2:281",
+      "inventoried": "5.2:notice:2:281"
+    },
+    {
+      "lessonId": "5.4",
+      "promptAr": "جَاءَتِ امْرَأَةٌ قَائِمٌ أَبُوهَا",
+      "promptContext": "النعت السببي",
+      "inventoried": "no — no single verse-store ayah cited"
+    },
+    {
+      "lessonId": "5.8",
+      "promptAr": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ — صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+      "promptContext": "Al-Fatihah 1:6–7",
+      "inventoried": "5.8:notice:1:6–7"
+    },
+    {
+      "lessonId": "6.3",
+      "promptAr": "لَن نَّبْرَحَ عَلَيْهِ عَاكِفِينَ",
+      "promptContext": "Ta-Ha 20:91",
+      "inventoried": "6.3:notice:20:91"
+    },
+    {
+      "lessonId": "6.5",
+      "promptAr": "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا — فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+      "promptContext": "Comparing both verses",
+      "inventoried": "no — no single verse-store ayah cited"
+    },
+    {
+      "lessonId": "8.3",
+      "promptAr": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
+      "promptContext": "Al-Kawthar 108:1",
+      "inventoried": "8.3:notice:108:1"
+    },
+    {
+      "lessonId": "8.4",
+      "promptAr": "أَنتَ مَوْلَانَا",
+      "promptContext": "Al-Baqarah 2:286",
+      "inventoried": "8.4:notice:2:286"
+    }
+  ],
+  "lessonsWithoutAnyQuranicExample": [
+    "2.1",
+    "5.1",
+    "5.6",
+    "6.1",
+    "7.1",
+    "10.2",
+    "10.9"
+  ],
+  "lessonsWithoutQuranStep": [
+    "2.1",
+    "5.1",
+    "5.6",
+    "6.1",
+    "7.1",
+    "10.2",
+    "10.9"
+  ],
+  "readiness": {
+    "ready after global checks": 98,
+    "must remain in lesson context": 8,
+    "needs item review": 107
+  },
+  "completeness": {
+    "not documented — verify against a mushaf": 190,
+    "matches verse store": 5,
+    "partial (documented in source label)": 6,
+    "fragment shown without a partial-ayah label": 2,
+    "displayed text differs from verse store — verify": 9,
+    "two consecutive ayahs joined": 1
+  },
+  "sourceKinds": {
+    "QURRA supplementary example": 20,
+    "Reference-book citation": 56
+  },
+  "labelsYourBook": 54,
+  "labelsPartial": [
+    "2:233",
+    "5:117",
+    "33:1",
+    "12:32",
+    "2:255"
+  ],
+  "translations": {
+    "englishPresent": 76,
+    "malayPresent": 72,
+    "malayMissing": [
+      "9:90",
+      "2:109",
+      "70:7",
+      "12:32"
+    ],
+    "englishMultiVariant": [
+      "112:1",
+      "2:233",
+      "5:23",
+      "7:149",
+      "2:207",
+      "31:13",
+      "28:21",
+      "20:91",
+      "4:133",
+      "4:28"
+    ],
+    "malayMultiVariant": [
+      "112:2",
+      "112:1",
+      "108:1",
+      "112:3",
+      "2:233",
+      "5:23",
+      "2:207",
+      "31:13",
+      "28:21",
+      "110:2",
+      "33:22",
+      "20:91",
+      "34:51",
+      "26:50",
+      "94:1",
+      "9:40",
+      "4:28",
+      "23:112"
+    ],
+    "needsReview": 25
+  },
+  "topics": {
+    "total": 56,
+    "overview": 12,
+    "primaryCounts": {
+      "kalam": 3,
+      "kalimah": 4,
+      "ism": 6,
+      "fil": 6,
+      "harf": 4,
+      "irab": 3,
+      "bina": 6,
+      "murab-mabni": 3,
+      "irab-states": 7,
+      "signs-overview": 2,
+      "signs-raf": 6,
+      "signs-nasb": 6,
+      "signs-khafd": 3,
+      "signs-jazm": 3,
+      "marfuat": 1,
+      "fail": 3,
+      "naib-fail": 3,
+      "mubtada": 3,
+      "khabar": 3,
+      "mansubat": 1,
+      "maful-bih": 3,
+      "maful-mutlaq": 3,
+      "maful-fih": 3,
+      "maful-liajlih-maah": 3,
+      "munada": 3,
+      "hal": 3,
+      "tamyiz": 3,
+      "mustathna": 3,
+      "majrurat": 1,
+      "majrur-harf": 6,
+      "idafah": 3,
+      "naat": 8,
+      "atf": 6,
+      "tawkid": 3,
+      "badal": 3,
+      "tawabi": 1,
+      "kana": 6,
+      "inna": 6,
+      "kana-vs-inna": 2,
+      "la-nafiya": 6,
+      "zanna": 6,
+      "nawasikh": 1,
+      "mudari-raf": 3,
+      "mudari-nasb": 6,
+      "mudari-jazm": 9,
+      "afal-khamsa": 3,
+      "fil-murab": 1,
+      "damir": 9,
+      "ism-isharah": 3,
+      "ism-mawsul": 6,
+      "asma-mabni": 1,
+      "bina-fil": 4,
+      "bina-madi": 3,
+      "bina-amr": 3,
+      "bina-mudari": 3,
+      "amil": 1
+    },
+    "examplesFlagged": 30,
+    "withSecondary": 66
+  },
+  "practice": {
+    "total": 345,
+    "byType": {
+      "true-false": 158,
+      "multiple-choice": 187
+    },
+    "byCategory": {
+      "Identification": 36,
+      "Qur'anic application": 50,
+      "Grammatical reasoning": 168,
+      "Grammatical roles": 91
+    },
+    "byFit": {
+      "applied (analyses a given word/phrase)": 173,
+      "concept recall (rule or definition)": 172
+    },
+    "byEligibility": {
+      "standalone-ready": 290,
+      "ready after minor wording adjustment": 35,
+      "must remain in lesson context": 16,
+      "requires content clarification": 4
+    },
+    "malayComplete": 345,
+    "correctAnswerAvailable": 345,
+    "perLessonMin": 3,
+    "perLessonMax": 6,
+    "byPart": [
+      {
+        "part": 1,
+        "slug": "foundations",
+        "questions": 39
+      },
+      {
+        "part": 2,
+        "slug": "irab-bina",
+        "questions": 34
+      },
+      {
+        "part": 3,
+        "slug": "signs-of-irab",
+        "questions": 36
+      },
+      {
+        "part": 4,
+        "slug": "ism-murab",
+        "questions": 55
+      },
+      {
+        "part": 5,
+        "slug": "tawabi",
+        "questions": 28
+      },
+      {
+        "part": 6,
+        "slug": "nawasikh",
+        "questions": 28
+      },
+      {
+        "part": 7,
+        "slug": "fil-murab",
+        "questions": 29
+      },
+      {
+        "part": 8,
+        "slug": "asma-mabni",
+        "questions": 40
+      },
+      {
+        "part": 9,
+        "slug": "afal-mabni",
+        "questions": 25
+      },
+      {
+        "part": 10,
+        "slug": "huruf",
+        "questions": 31
+      }
+    ]
+  },
+  "quranicApplicationItems": {
+    "challenges": 67,
+    "wordTapNotices": 57
+  },
+  "checks": {
+    "example IDs unique": true,
+    "question IDs unique": true,
+    "every lesson maps to its curriculum part": true,
+    "all 88 lessons have content": true,
+    "every lesson belongs to exactly one topic": true,
+    "every primary topic is backed by the example's own lesson": true,
+    "no secondary topic is taught after the example's lesson": true,
+    "no Malay translation filled where the lesson package has none": true,
+    "every example has a verse-store entry": true
+  }
+}

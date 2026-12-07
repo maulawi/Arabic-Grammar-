@@ -120,7 +120,7 @@ const QG_QURAN_VERSES = {
     },
     // Book-cited, not a QURRA choice: this is the reference text's own
     // Qur'anic citation for the السين sign of a verb (p.12–13, footnote 7).
-    sourceLabel: "From the reference text (p. 12–13)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 12–13)",
     words: [
       { id: "111-3-w1", text: "سَيَصْلَىٰ", position: 1 },
       { id: "111-3-w2", text: "نَارًا", position: 2 },
@@ -142,7 +142,7 @@ const QG_QURAN_VERSES = {
     // Book-cited (p.19, footnote): the book's own example of a مضارع verb
     // made مبني by نون الإناث attaching to it (يُرْضِعْنَ). Quoted as a
     // fragment, exactly as the book itself cites it.
-    sourceLabel: "From your reference book (p. 19)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 19)",
     words: null
   },
 
@@ -155,7 +155,7 @@ const QG_QURAN_VERSES = {
     },
     // Book-cited (p.19, footnote): the book's own example of a مضارع verb
     // made مبني by نون التوكيد المباشرة attaching to it (لَنَسْفَعًا).
-    sourceLabel: "From your reference book (p. 19)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 19)",
     words: null
   },
 
@@ -173,7 +173,7 @@ const QG_QURAN_VERSES = {
       arabic: "قَالَ اللَّهُ",
       translation: "Allah said…"
     },
-    sourceLabel: "From your reference book (p. 21)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 21)",
     words: [
       { id: "3-55-w1", text: "قَالَ", position: 1 },
       { id: "3-55-w2", text: "اللَّهُ", position: 2 }
@@ -187,7 +187,7 @@ const QG_QURAN_VERSES = {
       arabic: "قَالَ أَبُوهُمْ",
       translation: "…their father said…"
     },
-    sourceLabel: "From your reference book (p. 24)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 24)",
     words: [
       { id: "12-94-w1", text: "قَالَ", position: 1 },
       { id: "12-94-w2", text: "أَبُوهُمْ", position: 2 }
@@ -201,7 +201,7 @@ const QG_QURAN_VERSES = {
       arabic: "قَالَ رَجُلَانِ مِنَ الَّذِينَ يَخَافُونَ",
       translation: "Two men from those who feared [Allah] said…"
     },
-    sourceLabel: "From your reference book (p. 25)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 25)",
     words: [
       { id: "5-23-w1", text: "قَالَ", position: 1 },
       { id: "5-23-w2", text: "رَجُلَانِ", position: 2 },
@@ -218,7 +218,7 @@ const QG_QURAN_VERSES = {
       arabic: "وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
       translation: "And fear Allah that you may succeed."
     },
-    sourceLabel: "From your reference book (p. 26–27)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 26–27)",
     words: [
       { id: "2-189-w1", text: "وَاتَّقُوا", position: 1 },
       { id: "2-189-w2", text: "اللَّهَ", position: 2 },
@@ -234,7 +234,7 @@ const QG_QURAN_VERSES = {
       arabic: "مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ",
       translation: "Muhammad is not the father of [any] one of your men…"
     },
-    sourceLabel: "From your reference book (p. 28–29)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 28–29)",
     words: [
       { id: "33-40-w1", text: "مَّا", position: 1 },
       { id: "33-40-w2", text: "كَانَ", position: 2 },
@@ -253,7 +253,7 @@ const QG_QURAN_VERSES = {
       arabic: "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ",
       translation: "Our Lord, and make us Muslims [in submission] to You…"
     },
-    sourceLabel: "From your reference book (p. 30)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 30)",
     words: [
       { id: "2-128-w1", text: "رَبَّنَا", position: 1 },
       { id: "2-128-w2", text: "وَاجْعَلْنَا", position: 2 },
@@ -269,7 +269,7 @@ const QG_QURAN_VERSES = {
       arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
       translation: "In the name of Allah, the Entirely Merciful, the Especially Merciful."
     },
-    sourceLabel: "From your reference book (p. 31)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 31)",
     words: [
       { id: "1-1-w1", text: "بِسْمِ", position: 1 },
       { id: "1-1-w2", text: "اللَّهِ", position: 2 },
@@ -285,7 +285,7 @@ const QG_QURAN_VERSES = {
       arabic: "ارْجِعُوا إِلَىٰ أَبِيكُمْ",
       translation: "Return to your father…"
     },
-    sourceLabel: "From your reference book (p. 32–33)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 32–33)",
     words: [
       { id: "12-81-w1", text: "ارْجِعُوا", position: 1 },
       { id: "12-81-w2", text: "إِلَىٰ", position: 2 },
@@ -324,7 +324,7 @@ const QG_QURAN_VERSES = {
     // citation for the سوف sign of a verb (p.12–13, footnote 7). Quoted as
     // a fragment, exactly as the text itself cites it — the full ayah
     // continues beyond this clause.
-    sourceLabel: "From the reference text (p. 12–13)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 12–13)",
     words: null
   },
 
@@ -341,7 +341,7 @@ const QG_QURAN_VERSES = {
     },
     // Book-cited (p. 75): the book's own example of a ظاهر فاعل that is a
     // مثنى (رَجُلَانِ) — used whole as a Challenge, no word-tap needed.
-    sourceLabel: "From your reference book (p. 75)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 75)",
     words: null
   },
 
@@ -355,7 +355,7 @@ const QG_QURAN_VERSES = {
     // Book-cited (p. 75): the book's own example of a ظاهر فاعل that is a
     // جمع (الْمُعَذِّرُونَ). Cited in lesson prose only — no widget needs it,
     // so words stay null.
-    sourceLabel: "From your reference book (p. 75)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 75)",
     words: null
   },
 
@@ -369,7 +369,7 @@ const QG_QURAN_VERSES = {
     // Book-cited (p. 75): the book's own example of a ظاهر فاعل on a plain
     // مفرد noun in a مضارع sentence (النَّاسُ). Used for Lesson 4.2's
     // word-tap Notice.
-    sourceLabel: "From your reference book (p. 75)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 75)",
     words: [
       { id: "83-6-w1", text: "يَوْمَ", position: 1 },
       { id: "83-6-w2", text: "يَقُومُ", position: 2 },
@@ -389,7 +389,7 @@ const QG_QURAN_VERSES = {
     // Book-cited (p. 83): the book's own example of نائب الفاعل as a
     // مصدر (نَفْخَةً) — the clearest of the four نائب categories on this
     // page, and the one used for Lesson 4.3's worked example and Notice.
-    sourceLabel: "From your reference book (p. 83)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 83)",
     words: [
       { id: "69-13-w1", text: "فَإِذَا", position: 1 },
       { id: "69-13-w2", text: "نُفِخَ", position: 2 },
@@ -426,7 +426,7 @@ const QG_QURAN_VERSES = {
     },
     // Book-cited (p. 89), quoted as a fragment exactly as the book itself
     // cites it — the full ayah continues well beyond this clause.
-    sourceLabel: "From your reference book (p. 89)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 89)",
     words: [
       { id: "8-42-w1", text: "وَالرَّكْبُ", position: 1 },
       { id: "8-42-w2", text: "أَسْفَلَ", position: 2 },
@@ -443,7 +443,7 @@ const QG_QURAN_VERSES = {
     },
     // Book-cited (p. 88), quoted as a fragment exactly as the book itself
     // cites it — the full ayah continues beyond this clause.
-    sourceLabel: "From your reference book (p. 88)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 88)",
     words: null
   },
 
@@ -458,7 +458,7 @@ const QG_QURAN_VERSES = {
       translation: "…and establish prayer…"
     },
     // Book-cited (p. 137), quoted as a fragment exactly as the book cites it.
-    sourceLabel: "From your reference book (p. 137)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 137)",
     words: [
       { id: "2-3-w1", text: "وَيُقِيمُونَ", position: 1 },
       { id: "2-3-w2", text: "الصَّلَاةَ", position: 2 }
@@ -473,7 +473,7 @@ const QG_QURAN_VERSES = {
       translation: "…and Allah spoke to Moses with [direct] speech."
     },
     // Book-cited (p. 146), quoted as a fragment exactly as the book cites it.
-    sourceLabel: "From your reference book (p. 146)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 146)",
     words: [
       { id: "4-164-w1", text: "وَكَلَّمَ", position: 1 },
       { id: "4-164-w2", text: "اللَّهُ", position: 2 },
@@ -535,7 +535,7 @@ const QG_QURAN_VERSES = {
     },
     // Book-cited (p. 145): the book's own example of المنادى المضاف إلى
     // ياء المتكلم (بُنَيَّ — \"my little son\").
-    sourceLabel: "From your reference book (p. 145)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 145)",
     words: [
       { id: "31-13-w1", text: "يَا", position: 1 },
       { id: "31-13-w2", text: "بُنَيَّ", position: 2 },
@@ -554,7 +554,7 @@ const QG_QURAN_VERSES = {
     },
     // Book-cited (p. 156): the book's own example of الحال as a single
     // word (خَائِفًا).
-    sourceLabel: "From your reference book (p. 156)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 156)",
     words: [
       { id: "28-21-w1", text: "فَخَرَجَ", position: 1 },
       { id: "28-21-w2", text: "مِنْهَا", position: 2 },
@@ -571,7 +571,7 @@ const QG_QURAN_VERSES = {
       translation: "And caused the earth to burst with springs…"
     },
     // Book-cited (p. 161): the book's own example of تمييز الذات.
-    sourceLabel: "From your reference book (p. 161)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 161)",
     words: [
       { id: "54-12-w1", text: "وَفَجَّرْنَا", position: 1 },
       { id: "54-12-w2", text: "الْأَرْضَ", position: 2 },
@@ -588,7 +588,7 @@ const QG_QURAN_VERSES = {
     },
     // Book-cited (p. 166): the book's own example of المستثنى بإلا in a
     // تام موجب sentence (واجب النصب).
-    sourceLabel: "From your reference book (p. 166)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 166)",
     words: [
       { id: "2-249-w1", text: "فَشَرِبُوا", position: 1 },
       { id: "2-249-w2", text: "مِنْهُ", position: 2 },
@@ -640,7 +640,7 @@ const QG_QURAN_VERSES = {
       arabic: "وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ",
       translation: "And fear a Day when you will be returned to Allah."
     },
-    sourceLabel: "From your reference book (p. 201)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 201)",
     words: [
       { id: "2-281-w1", text: "وَاتَّقُوا", position: 1 },
       { id: "2-281-w2", text: "يَوْمًا", position: 2 },
@@ -661,7 +661,7 @@ const QG_QURAN_VERSES = {
       arabic: "وَصَدَقَ اللَّهُ وَرَسُولُهُ",
       translation: "...and Allah and His Messenger spoke the truth."
     },
-    sourceLabel: "From your reference book (pp. 208–209)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (pp. 208–209)",
     words: [
       { id: "33-22-w1", text: "وَصَدَقَ", position: 1 },
       { id: "33-22-w2", text: "اللَّهُ", position: 2 },
@@ -683,7 +683,7 @@ const QG_QURAN_VERSES = {
       arabic: "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
       translation: "Guide us to the straight path."
     },
-    sourceLabel: "From your reference book (p. 222)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 222)",
     words: [
       { id: "1-6-w1", text: "اهْدِنَا", position: 1 },
       { id: "1-6-w2", text: "الصِّرَاطَ", position: 2 },
@@ -724,7 +724,7 @@ const QG_QURAN_VERSES = {
   "25:70": {
     surah: { number: 25, nameArabic: "الفرقان", nameEnglish: "Al-Furqan" },
     verse: { number: 70, arabic: "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا", translation: "And Allah is ever Forgiving and Merciful." },
-    sourceLabel: "From your reference book (p. 95)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 95)",
     words: [
       { id: "25-70-w1", text: "وَكَانَ", position: 1 },
       { id: "25-70-w2", text: "اللَّهُ", position: 2 },
@@ -736,7 +736,7 @@ const QG_QURAN_VERSES = {
   "11:118": {
     surah: { number: 11, nameArabic: "هود", nameEnglish: "Hud" },
     verse: { number: 118, arabic: "وَلَا يَزَالُونَ مُخْتَلِفِينَ", translation: "And they will not cease to differ." },
-    sourceLabel: "From your reference book (p. 96)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 96)",
     words: [
       { id: "11-118-w1", text: "وَلَا", position: 1 },
       { id: "11-118-w2", text: "يَزَالُونَ", position: 2 },
@@ -747,7 +747,7 @@ const QG_QURAN_VERSES = {
   "20:91": {
     surah: { number: 20, nameArabic: "طه", nameEnglish: "Ta-Ha" },
     verse: { number: 91, arabic: "لَن نَّبْرَحَ عَلَيْهِ عَاكِفِينَ", translation: "We will never cease to be devoted to it." },
-    sourceLabel: "From your reference book (p. 96)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 96)",
     words: [
       { id: "20-91-w1", text: "لَن", position: 1 },
       { id: "20-91-w2", text: "نَّبْرَحَ", position: 2 },
@@ -759,7 +759,7 @@ const QG_QURAN_VERSES = {
   "19:31": {
     surah: { number: 19, nameArabic: "مريم", nameEnglish: "Maryam" },
     verse: { number: 31, arabic: "وَأَوْصَانِي بِالصَّلَاةِ وَالزَّكَاةِ مَا دُمْتُ حَيًّا", translation: "And He has enjoined upon me prayer and charity as long as I remain alive." },
-    sourceLabel: "From your reference book (p. 97)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 97)",
     words: [
       { id: "19-31-w1", text: "وَأَوْصَانِي", position: 1 },
       { id: "19-31-w2", text: "بِالصَّلَاةِ", position: 2 },
@@ -773,7 +773,7 @@ const QG_QURAN_VERSES = {
   "2:192": {
     surah: { number: 2, nameArabic: "البقرة", nameEnglish: "Al-Baqarah" },
     verse: { number: 192, arabic: "فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ", translation: "Then indeed, Allah is Forgiving and Merciful." },
-    sourceLabel: "From your reference book (p. 108)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 108)",
     words: [
       { id: "2-192-w1", text: "فَإِنَّ", position: 1 },
       { id: "2-192-w2", text: "اللَّهَ", position: 2 },
@@ -785,7 +785,7 @@ const QG_QURAN_VERSES = {
   "34:51": {
     surah: { number: 34, nameArabic: "سبأ", nameEnglish: "Saba" },
     verse: { number: 51, arabic: "فَلَا فَوْتَ", translation: "There will be no escape." },
-    sourceLabel: "From your reference book (p. 124)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 124)",
     words: [
       { id: "34-51-w1", text: "فَلَا", position: 1 },
       { id: "34-51-w2", text: "فَوْتَ", position: 2 }
@@ -795,7 +795,7 @@ const QG_QURAN_VERSES = {
   "26:50": {
     surah: { number: 26, nameArabic: "الشعراء", nameEnglish: "Ash-Shu'ara" },
     verse: { number: 50, arabic: "لَا ضَيْرَ", translation: "No harm." },
-    sourceLabel: "From your reference book (p. 124)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 124)",
     words: [
       { id: "26-50-w1", text: "لَا", position: 1 },
       { id: "26-50-w2", text: "ضَيْرَ", position: 2 }
@@ -805,7 +805,7 @@ const QG_QURAN_VERSES = {
   "105:5": {
     surah: { number: 105, nameArabic: "الفيل", nameEnglish: "Al-Fil" },
     verse: { number: 5, arabic: "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍ", translation: "And He made them like eaten straw." },
-    sourceLabel: "From your reference book (p. 131)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 131)",
     words: [
       { id: "105-5-w1", text: "فَجَعَلَهُمْ", position: 1 },
       { id: "105-5-w2", text: "كَعَصْفٍ", position: 2 },
@@ -816,7 +816,7 @@ const QG_QURAN_VERSES = {
   "2:109": {
     surah: { number: 2, nameArabic: "البقرة", nameEnglish: "Al-Baqarah" },
     verse: { number: 109, arabic: "لَوْ يَرُدُّونَكُم مِّن بَعْدِ إِيمَانِكُمْ كُفَّارًا", translation: "...that they might turn you back to disbelief after your belief." },
-    sourceLabel: "From your reference book (p. 131)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 131)",
     words: [
       { id: "2-109-w1", text: "لَوْ", position: 1 },
       { id: "2-109-w2", text: "يَرُدُّونَكُم", position: 2 },
@@ -830,7 +830,7 @@ const QG_QURAN_VERSES = {
   "4:125": {
     surah: { number: 4, nameArabic: "النساء", nameEnglish: "An-Nisa" },
     verse: { number: 125, arabic: "وَاتَّخَذَ اللَّهُ إِبْرَاهِيمَ خَلِيلًا", translation: "And Allah took Abraham as an intimate friend." },
-    sourceLabel: "From your reference book (p. 131)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 131)",
     words: [
       { id: "4-125-w1", text: "وَاتَّخَذَ", position: 1 },
       { id: "4-125-w2", text: "اللَّهُ", position: 2 },
@@ -842,7 +842,7 @@ const QG_QURAN_VERSES = {
   "70:6": {
     surah: { number: 70, nameArabic: "المعارج", nameEnglish: "Al-Ma'arij" },
     verse: { number: 6, arabic: "إِنَّهُمْ يَرَوْنَهُ بَعِيدًا", translation: "Indeed, they see it [as] distant." },
-    sourceLabel: "From your reference book (p. 126)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 126)",
     words: [
       { id: "70-6-w1", text: "إِنَّهُمْ", position: 1 },
       { id: "70-6-w2", text: "يَرَوْنَهُ", position: 2 },
@@ -853,7 +853,7 @@ const QG_QURAN_VERSES = {
   "70:7": {
     surah: { number: 70, nameArabic: "المعارج", nameEnglish: "Al-Ma'arij" },
     verse: { number: 7, arabic: "وَنَرَاهُ قَرِيبًا", translation: "But We see it [as] near." },
-    sourceLabel: "From your reference book (p. 126)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 126)",
     words: [
       { id: "70-7-w1", text: "وَنَرَاهُ", position: 1 },
       { id: "70-7-w2", text: "قَرِيبًا", position: 2 }
@@ -872,7 +872,7 @@ const QG_QURAN_VERSES = {
   "1:5": {
     surah: { number: 1, nameArabic: "الفاتحة", nameEnglish: "Al-Fatihah" },
     verse: { number: 5, arabic: "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", translation: "It is You we worship and You we ask for help." },
-    sourceLabel: "From your reference book (p. 182)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 182)",
     words: [
       { id: "1-5-w1", text: "إِيَّاكَ", position: 1 },
       { id: "1-5-w2", text: "نَعْبُدُ", position: 2 },
@@ -884,7 +884,7 @@ const QG_QURAN_VERSES = {
   "55:6": {
     surah: { number: 55, nameArabic: "الرحمن", nameEnglish: "Ar-Rahman" },
     verse: { number: 6, arabic: "وَالنَّجْمُ وَالشَّجَرُ يَسْجُدَانِ", translation: "And the stars and trees prostrate." },
-    sourceLabel: "From your reference book (p. 26)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 26)",
     words: [
       { id: "55-6-w1", text: "وَالنَّجْمُ", position: 1 },
       { id: "55-6-w2", text: "وَالشَّجَرُ", position: 2 },
@@ -895,7 +895,7 @@ const QG_QURAN_VERSES = {
   "20:91": {
     surah: { number: 20, nameArabic: "طه", nameEnglish: "Taha" },
     verse: { number: 91, arabic: "قَالُوا لَن نَّبْرَحَ عَلَيْهِ عَاكِفِينَ حَتَّىٰ يَرْجِعَ إِلَيْنَا مُوسَىٰ", translation: "They said, \"We will never cease being devoted to it, until Moses returns to us.\"" },
-    sourceLabel: "From your reference book (p. 183)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 183)",
     words: [
       { id: "20-91-w1", text: "قَالُوا", position: 1 },
       { id: "20-91-w2", text: "لَن", position: 2 },
@@ -908,7 +908,7 @@ const QG_QURAN_VERSES = {
   "94:1": {
     surah: { number: 94, nameArabic: "الشرح", nameEnglish: "Ash-Sharh" },
     verse: { number: 1, arabic: "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ", translation: "Did We not expand for you, [O Muhammad], your breast?" },
-    sourceLabel: "From your reference book (p. 191)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 191)",
     words: [
       { id: "94-1-w1", text: "أَلَمْ", position: 1 },
       { id: "94-1-w2", text: "نَشْرَحْ", position: 2 },
@@ -920,7 +920,7 @@ const QG_QURAN_VERSES = {
   "4:133": {
     surah: { number: 4, nameArabic: "النساء", nameEnglish: "An-Nisa" },
     verse: { number: 133, arabic: "إِن يَشَأْ يُذْهِبْكُمْ أَيُّهَا النَّاسُ وَيَأْتِ بِآخَرِينَ", translation: "If He wills, he can do away with you, O people, and bring others [in your place]." },
-    sourceLabel: "From your reference book (p. 193)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 193)",
     words: [
       { id: "4-133-w1", text: "إِن", position: 1 },
       { id: "4-133-w2", text: "يَشَأْ", position: 2 },
@@ -933,7 +933,7 @@ const QG_QURAN_VERSES = {
   "4:123": {
     surah: { number: 4, nameArabic: "النساء", nameEnglish: "An-Nisa" },
     verse: { number: 123, arabic: "مَن يَعْمَلْ سُوءًا يُجْزَ بِهِ", translation: "Whoever does a wrong will be recompensed for it." },
-    sourceLabel: "From your reference book (p. 193)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 193)",
     words: [
       { id: "4-123-w1", text: "مَن", position: 1 },
       { id: "4-123-w2", text: "يَعْمَلْ", position: 2 },
@@ -946,7 +946,7 @@ const QG_QURAN_VERSES = {
   "80:23": {
     surah: { number: 80, nameArabic: "عبس", nameEnglish: "Abasa" },
     verse: { number: 23, arabic: "كَلَّا لَمَّا يَقْضِ مَا أَمَرَهُ", translation: "No! He has not yet accomplished what He commanded him." },
-    sourceLabel: "From your reference book (p. 191)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 191)",
     words: [
       { id: "80-23-w1", text: "كَلَّا", position: 1 },
       { id: "80-23-w2", text: "لَمَّا", position: 2 },
@@ -959,7 +959,7 @@ const QG_QURAN_VERSES = {
   "9:40": {
     surah: { number: 9, nameArabic: "التوبة", nameEnglish: "At-Tawbah" },
     verse: { number: 40, arabic: "إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا", translation: "[Remember] when he said to his companion, \"Do not grieve; indeed Allah is with us.\"" },
-    sourceLabel: "From your reference book (p. 192)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 192)",
     words: [
       { id: "9-40-w1", text: "إِذْ", position: 1 },
       { id: "9-40-w2", text: "يَقُولُ", position: 2 },
@@ -975,7 +975,7 @@ const QG_QURAN_VERSES = {
   "4:28": {
     surah: { number: 4, nameArabic: "النساء", nameEnglish: "An-Nisa" },
     verse: { number: 28, arabic: "يُرِيدُ اللَّهُ أَن يُخَفِّفَ عَنكُمْ وَخُلِقَ الْإِنسَانُ ضَعِيفًا", translation: "Allah wants to lighten for you [your difficulties]; and mankind was created weak." },
-    sourceLabel: "From your reference book (p. 183)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 183)",
     words: [
       { id: "4-28-w1", text: "يُرِيدُ", position: 1 },
       { id: "4-28-w2", text: "اللَّهُ", position: 2 },
@@ -990,7 +990,7 @@ const QG_QURAN_VERSES = {
   "23:112": {
     surah: { number: 23, nameArabic: "المؤمنون", nameEnglish: "Al-Mu'minun" },
     verse: { number: 112, arabic: "قَالَ كَمْ لَبِثْتُمْ", translation: "He will say, How long did you remain..." },
-    sourceLabel: "From your reference book (p. 16)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 16)",
     words: [
       { id: "23-112-w1", text: "قَالَ", position: 1 },
       { id: "23-112-w2", text: "كَمْ", position: 2 },
@@ -1001,7 +1001,7 @@ const QG_QURAN_VERSES = {
   "6:22": {
     surah: { number: 6, nameArabic: "الأنعام", nameEnglish: "Al-An'am" },
     verse: { number: 22, arabic: "أَيْنَ شُرَكَاؤُكُمُ", translation: "Where are your [claimed] partners?" },
-    sourceLabel: "From your reference book (p. 16)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 16)",
     words: [
       { id: "6-22-w1", text: "أَيْنَ", position: 1 },
       { id: "6-22-w2", text: "شُرَكَاؤُكُمُ", position: 2 }
@@ -1011,7 +1011,7 @@ const QG_QURAN_VERSES = {
   "2:286": {
     surah: { number: 2, nameArabic: "البقرة", nameEnglish: "Al-Baqarah" },
     verse: { number: 286, arabic: "أَنتَ مَوْلَانَا", translation: "You are our Protector." },
-    sourceLabel: "From your reference book (p. 57)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 57)",
     words: [
       { id: "2-286-w1", text: "أَنتَ", position: 1 },
       { id: "2-286-w2", text: "مَوْلَانَا", position: 2 }
@@ -1021,7 +1021,7 @@ const QG_QURAN_VERSES = {
   "34:40": {
     surah: { number: 34, nameArabic: "سبأ", nameEnglish: "Saba'" },
     verse: { number: 40, arabic: "إِيَّاكُمْ كَانُوا يَعْبُدُونَ", translation: "Was it you they used to worship?" },
-    sourceLabel: "From your reference book (p. 57)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 57)",
     words: [
       { id: "34-40-w1", text: "إِيَّاكُمْ", position: 1 },
       { id: "34-40-w2", text: "كَانُوا", position: 2 },
@@ -1032,7 +1032,7 @@ const QG_QURAN_VERSES = {
   "76:20": {
     surah: { number: 76, nameArabic: "الإنسان", nameEnglish: "Al-Insan" },
     verse: { number: 20, arabic: "وَإِذَا رَأَيْتَ ثَمَّ", translation: "And when you look there..." },
-    sourceLabel: "From your reference book (p. 62)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 62)",
     words: [
       { id: "76-20-w1", text: "وَإِذَا", position: 1 },
       { id: "76-20-w2", text: "رَأَيْتَ", position: 2 },
@@ -1050,7 +1050,7 @@ const QG_QURAN_VERSES = {
   "58:1": {
     surah: { number: 58, nameArabic: "المجادلة", nameEnglish: "Al-Mujadilah" },
     verse: { number: 1, arabic: "قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا", translation: "Allah has heard the speech of the one who pleads with you concerning her husband." },
-    sourceLabel: "From your reference book (p. 63–64)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 63–64)",
     words: [
       { id: "58-1-w1", text: "قَدْ", position: 1 },
       { id: "58-1-w2", text: "سَمِعَ", position: 2 },
@@ -1066,14 +1066,14 @@ const QG_QURAN_VERSES = {
   "59:10": {
     surah: { number: 59, nameArabic: "الحشر", nameEnglish: "Al-Hashr" },
     verse: { number: 10, arabic: "وَالَّذِينَ جَآءُو مِن بَعْدِهِمْ", translation: "And those who came after them..." },
-    sourceLabel: "From your reference book (p. 65)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 65)",
     words: null
   },
 
   "38:75": {
     surah: { number: 38, nameArabic: "ص", nameEnglish: "Sad" },
     verse: { number: 75, arabic: "مَا مَنَعَكَ أَن تَسْجُدَ لِمَا خَلَقْتُ بِيَدَيَّ", translation: "What prevented you from prostrating to that which I created with My hands?" },
-    sourceLabel: "From your reference book (p. 67)",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 67)",
     words: [
       { id: "38-75-w1", text: "مَا", position: 1 },
       { id: "38-75-w2", text: "مَنَعَكَ", position: 2 },
@@ -1088,7 +1088,7 @@ const QG_QURAN_VERSES = {
   "57:18": {
     surah: { number: 57, nameArabic: "الحديد", nameEnglish: "Al-Hadid" },
     verse: { number: 18, arabic: "إِنَّ الْمُصَّدِّقِينَ وَالْمُصَّدِّقَاتِ", translation: "Indeed, the men who give charity and the women who give charity..." },
-    sourceLabel: "From your reference book (p. 67) — your book itself prints this citation as [الأحزاب:35]; independent verification shows the quoted text is an exact match for الحديد:18 instead, not Al-Ahzab 33:35 (a different, unrelated ayah). Cited here as الحديد:18, with the correction disclosed rather than silently carried over.",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 67) — Mutammimat al-Ajurrumiyyah itself prints this citation as [الأحزاب:35]; independent verification shows the quoted text is an exact match for الحديد:18 instead, not Al-Ahzab 33:35 (a different, unrelated ayah). Cited here as الحديد:18, with the correction disclosed rather than silently carried over.",
     words: null
   },
 
@@ -1202,7 +1202,7 @@ const QG_QURAN_VERSES = {
   "2:233": {
     surah: { number: 2, nameArabic: "البقرة", nameEnglish: "Al-Baqarah" },
     verse: { number: 233, arabic: "وَالْوَالِدَاتُ يُرْضِعْنَ أَوْلَادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ", translation: "Mothers may breastfeed their children two complete years." },
-    sourceLabel: "From your reference book (p. 19) — cited there as ﴿وَالْوَالِدَاتُ يُرْضِعْنَ﴾; shown here with the next clause (أَوْلَادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ) for context. The full ayah 233 continues well beyond this.",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 19) — cited there as ﴿وَالْوَالِدَاتُ يُرْضِعْنَ﴾; shown here with the next clause (أَوْلَادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ) for context. The full ayah 233 continues well beyond this.",
     words: [
       { id: "2-233-w1", text: "وَالْوَالِدَاتُ", position: 1 },
       { id: "2-233-w2", text: "يُرْضِعْنَ", position: 2 },
@@ -1215,7 +1215,7 @@ const QG_QURAN_VERSES = {
   "12:32": {
     surah: { number: 12, nameArabic: "يوسف", nameEnglish: "Yusuf" },
     verse: { number: 32, arabic: "وَلَئِنْ لَمْ يَفْعَلْ مَا آمُرُهُ لَيُسْجَنَنَّ وَلَيَكُونًا مِنَ الصَّاغِرِينَ", translation: "And if he does not do what I order him, he will surely be imprisoned and will be of those debased." },
-    sourceLabel: "From your reference book (p. 19) — cited there as ﴿لَيُسْجَنَنَّ وَلَيَكُونًا﴾; shown here with the preceding clause for context. This is a portion of ayah 32, spoken by al-'Aziz's wife.",
+    sourceLabel: "From Mutammimat al-Ajurrumiyyah (p. 19) — cited there as ﴿لَيُسْجَنَنَّ وَلَيَكُونًا﴾; shown here with the preceding clause for context. This is a portion of ayah 32, spoken by al-'Aziz's wife.",
     words: [
       { id: "12-32-w1", text: "وَلَئِنْ", position: 1 },
       { id: "12-32-w2", text: "لَمْ", position: 2 },

@@ -44,19 +44,19 @@
       }
     },
     "example": {
-      "kindLabel": "Pratonton daripada teks rujukan (ms. 16–17)",
+      "kindLabel": "Pratonton daripada Mutammimat al-Ajurrumiyyah (ms. 16–17)",
       "translation": "Zayd (nama)",
       "explanation": "Hujungnya berubah bergantung kepada peranannya: زَيْدٌ (sebagai pelaku), زَيْدًا (sebagai objek), زَيْدٍ (selepas “daripada/dari”). Hujung yang berubah inilah yang menjadikannya مُعرب — anda akan melihat bagaimana tepatnya dalam pelajaran seterusnya.",
       "contrast": {
         "translation": "“siapa / sesiapa”",
-        "explanation": "Walau bagaimanapun ia digunakan dalam ayat, مَنْ tidak pernah berubah bentuknya. Bentuk yang tetap inilah yang menjadikannya مبني — contoh asal daripada teks rujukan (ms. 16)."
+        "explanation": "Walau bagaimanapun ia digunakan dalam ayat, مَنْ tidak pernah berubah bentuknya. Bentuk yang tetap inilah yang menjadikannya مبني — contoh asal daripada Mutammimat al-Ajurrumiyyah (ms. 16)."
       }
     },
     "practiceQuestions": [
       {
         "id": "p1",
         "prompt": "Setiap kalimah Arab adalah sama ada معرب atau مبني.",
-        "explanation": "Betul — teks rujukan menerangkan baik الاسم mahupun الفعل sedemikian: كل منهما ضربان، معرب ومبني."
+        "explanation": "Betul — Mutammimat al-Ajurrumiyyah menerangkan baik الاسم mahupun الفعل sedemikian: كل منهما ضربان، معرب ومبني."
       },
       {
         "id": "p2",
@@ -87,12 +87,12 @@
       {
         "id": "p4",
         "prompt": "Hanya isim yang boleh menjadi مبني — setiap fi'il adalah معرب.",
-        "explanation": "Tidak tepat — teks rujukan menyatakan الفعل ضربان أيضًا: مبني (yang asal/lalai) ومعرب (pengecualian). Anda akan melihat dengan tepat jenis fi'il yang menjadi معرب dalam Pelajaran 7."
+        "explanation": "Tidak tepat — Mutammimat al-Ajurrumiyyah menyatakan الفعل ضربان أيضًا: مبني (yang asal/lalai) ومعرب (pengecualian). Anda akan melihat dengan tepat jenis fi'il yang menjadi معرب dalam Pelajaran 7."
       }
     ],
     "summary": [
       "Setiap كلمة — isim atau fi'il — adalah salah satu daripada dua jenis: معرب (hujungnya berubah) atau مبني (hujungnya kekal tetap).",
-      "زَيْدٌ ialah معرب — hujungnya berubah mengikut peranannya. مَنْ ialah مبني — ia tidak pernah berubah, contoh asal teks rujukan.",
+      "زَيْدٌ ialah معرب — hujungnya berubah mengikut peranannya. مَنْ ialah مبني — ia tidak pernah berubah, contoh asal Mutammimat al-Ajurrumiyyah.",
       "الاسم ضربان: معرب ومبني. والفعل ضربان أيضًا: مبني ومعرب — perhatikan susunannya terbalik, suatu petunjuk tentang yang mana “lalai” bagi setiap satu.",
       "Seterusnya: apa sebenarnya maksud الإعراب, dan bagaimana mengenali perkataan معرب."
     ],
@@ -104,7 +104,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 15–16, Mutammimat al-Ajurrumiyyah",
-      "detail": "Definisi الإعراب dan perbezaan antara لفظًا/تقديرًا adalah daripada teks rujukan, ms. 15 (berserta nota kaki 3–4). زَيْدٌ، مُوسَى، dan الْفَتَى merupakan contoh asal teks rujukan, ms. 16."
+      "detail": "Definisi الإعراب dan perbezaan antara لفظًا/تقديرًا adalah daripada Mutammimat al-Ajurrumiyyah, ms. 15 (berserta nota kaki 3–4). زَيْدٌ، مُوسَى، dan الْفَتَى merupakan contoh asal kitab itu, ms. 16."
     },
     "intro": {
       "titleEn": "I'rab dan Perkataan Mu'rab",
@@ -112,7 +112,7 @@
     },
     "objective": [
       "menjelaskan الإعراب: apa yang berubah, dan mengapa",
-      "membezakan تغيير لفظًا daripada تغيير تقديرًا menggunakan contoh daripada teks rujukan",
+      "membezakan تغيير لفظًا daripada تغيير تقديرًا menggunakan contoh daripada Mutammimat al-Ajurrumiyyah",
       "mengenali bahawa perkataan معرب tidak memerlukan تنوين untuk layak dianggap sedemikian"
     ],
     "concept": {
@@ -130,11 +130,11 @@
       },
       {
         "glossEn": "pada prinsipnya sahaja",
-        "explanation": "Perubahan itu difahami berlaku, tetapi tidak disebut atau ditulis — kerana bentuk perkataan itu sendiri tidak membenarkannya. Contoh daripada teks rujukan: مُوسَى dan الْفَتَى mengekalkan ejaan yang sama persis dalam setiap peranan; perubahan itu “ada” dari segi tatabahasa, cuma tidak kelihatan."
+        "explanation": "Perubahan itu difahami berlaku, tetapi tidak disebut atau ditulis — kerana bentuk perkataan itu sendiri tidak membenarkannya. Contoh daripada Mutammimat al-Ajurrumiyyah: مُوسَى dan الْفَتَى mengekalkan ejaan yang sama persis dalam setiap peranan; perubahan itu “ada” dari segi tatabahasa, cuma tidak kelihatan."
       }
     ],
     "example": {
-      "kindLabel": "Contoh daripada teks rujukan (ms. 16)",
+      "kindLabel": "Contoh daripada Mutammimat al-Ajurrumiyyah (ms. 16)",
       "translation": "Zayd",
       "explanation": "Perkataan مُعرب: تغيّر آخره لفظًا — anda boleh mendengar dan melihat hujungnya berubah: زَيْدٌ (sebagai pelaku), زَيْدًا (sebagai objek), زَيْدٍ (selepas kata sendi nama).",
       "contrast": {
@@ -269,7 +269,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 15–17, Mutammimat al-Ajurrumiyyah",
-      "detail": "Definisi leksikal البناء (الثبوت واللزوم) adalah daripada teks rujukan, ms. 15, nota kaki 5. Empat tanda (ضم/فتح/كسر/سكون) serta contoh حَيْثُ، أَيْنَ، أَمْسِ، كَمْ, ditambah pula المضمرات sebagai kategori مبني yang pertama, diambil terus daripada ms. 16–17. Satu klausa dalam definisi teknikal penuh بناء pada ms. 15 tidak dapat dibaca dengan yakin dalam imej yang dibekalkan, maka pelajaran ini bergantung kepada definisi leksikal teks rujukan yang jelas serta contoh yang telah dikerjakan, dan bukannya meneka klausa tersebut."
+      "detail": "Definisi leksikal البناء (الثبوت واللزوم) adalah daripada Mutammimat al-Ajurrumiyyah, ms. 15, nota kaki 5. Empat tanda (ضم/فتح/كسر/سكون) serta contoh حَيْثُ، أَيْنَ، أَمْسِ، كَمْ, ditambah pula المضمرات sebagai kategori مبني yang pertama, diambil terus daripada ms. 16–17. Satu klausa dalam definisi teknikal penuh بناء pada ms. 15 tidak dapat dibaca dengan yakin dalam imej yang dibekalkan, maka pelajaran ini bergantung kepada definisi leksikal kitab itu yang jelas serta contoh yang telah dikerjakan, dan bukannya meneka klausa tersebut."
     },
     "intro": {
       "titleEn": "Bina' dan Perkataan Mabni",
@@ -291,11 +291,11 @@
       },
       {
         "glossEn": "ضمّ، فتح، كسر، سكون",
-        "explanation": "Perkataan مبني menetap secara kekal pada salah satu daripada empat tanda: ضمّ (seperti: كَمْ), فتح (seperti: أَيْنَ), كسر (seperti: أَمْسِ), atau سكون — yang paling lazim, yang disebut oleh teks rujukan sebagai الأصل في المبني, “yang asal/lalai.”"
+        "explanation": "Perkataan مبني menetap secara kekal pada salah satu daripada empat tanda: ضمّ (seperti: كَمْ), فتح (seperti: أَيْنَ), كسر (seperti: أَمْسِ), atau سكون — yang paling lazim, yang disebut oleh Mutammimat al-Ajurrumiyyah sebagai الأصل في المبني, “yang asal/lalai.”"
       }
     ],
     "example": {
-      "kindLabel": "Contoh daripada teks rujukan (ms. 16–17)",
+      "kindLabel": "Contoh daripada Mutammimat al-Ajurrumiyyah (ms. 16–17)",
       "translation": "di mana (tetap pada ـُ)",
       "explanation": "حَيْثُ sentiasa berakhir dengan cara yang sama — ضمّ — tidak kira apa peranannya. Itulah بناء: satu tanda yang tetap, secara kekal.",
       "contrast": {
@@ -304,11 +304,11 @@
       }
     },
     "quranExample": {
-      "notice": "هُوَ ialah kata ganti nama — contoh pertama kategori مبني daripada teks rujukan (المضمرات, “kata ganti nama,” ms. 16). Bentuknya tidak pernah berubah, tidak kira apa peranannya dalam ayat. Bandingkan dengan اللَّهُ dan أَحَدٌ di sebelahnya, yang kedua-duanya معرب.",
+      "notice": "هُوَ ialah kata ganti nama — contoh pertama kategori مبني daripada Mutammimat al-Ajurrumiyyah (المضمرات, “kata ganti nama,” ms. 16). Bentuknya tidak pernah berubah, tidak kira apa peranannya dalam ayat. Bandingkan dengan اللَّهُ dan أَحَدٌ di sebelahnya, yang kedua-duanya معرب.",
       "wordNotes": {
         "112-1-w2": {
           "conceptLabel": "مبني — ضمير",
-          "explanation": "هُوَ tidak pernah berubah bentuk. Satu kata ganti nama — kategori مبني pertama daripada teks rujukan (ms. 16)."
+          "explanation": "هُوَ tidak pernah berubah bentuk. Satu kata ganti nama — kategori مبني pertama daripada Mutammimat al-Ajurrumiyyah (ms. 16)."
         }
       },
       "translation": "Katakanlah: Dia-lah Allah, Yang Maha Esa."
@@ -361,8 +361,8 @@
       },
       {
         "id": "p3",
-        "prompt": "Yang manakah merupakan contoh daripada teks rujukan bagi kata ganti nama (ضمير) yang مبني?",
-        "explanation": "Betul — هُوَ ialah kata ganti nama, kategori مبني pertama daripada teks rujukan.",
+        "prompt": "Yang manakah merupakan contoh daripada Mutammimat al-Ajurrumiyyah bagi kata ganti nama (ضمير) yang مبني?",
+        "explanation": "Betul — هُوَ ialah kata ganti nama, kategori مبني pertama daripada Mutammimat al-Ajurrumiyyah.",
         "options": [
           {
             "id": "a"
@@ -382,7 +382,7 @@
       },
       {
         "id": "p5",
-        "prompt": "Menurut teks rujukan, apakah tanda “lalai” yang menjadi tempat tetap bagi kebanyakan perkataan مبني?",
+        "prompt": "Menurut Mutammimat al-Ajurrumiyyah, apakah tanda “lalai” yang menjadi tempat tetap bagi kebanyakan perkataan مبني?",
         "explanation": "Betul — الأصل في المبني أن يُبنى على السكون: yang lalai ialah سكون; ضمّ/فتح/كسر adalah pengecualian.",
         "options": [
           {
@@ -417,8 +417,8 @@
     },
     "summary": [
       "البناء: hujung yang KEKAL tetap — satu tanda, secara kekal, tidak kira apa peranan perkataan itu.",
-      "Perkataan مبني menetap pada salah satu daripada empat tanda: ضمّ، فتح، كسر، atau (paling lazim) سكون — “lalai” menurut teks rujukan.",
-      "المضمرات (kata ganti nama) ialah kategori مبني pertama menurut teks rujukan — هُوَ tidak pernah berubah, di mana jua ia muncul.",
+      "Perkataan مبني menetap pada salah satu daripada empat tanda: ضمّ، فتح، كسر، atau (paling lazim) سكون — “lalai” menurut Mutammimat al-Ajurrumiyyah.",
+      "المضمرات (kata ganti nama) ialah kategori مبني pertama menurut Mutammimat al-Ajurrumiyyah — هُوَ tidak pernah berubah, di mana jua ia muncul.",
       "حَيْثُ (ضمّ) dan أَيْنَ (فتح) menunjukkan bahawa perkataan مبني tidak semuanya berkongsi tanda yang sama — masing-masing hanya tetap pada tandanya sendiri."
     ],
     "completion": {
@@ -429,7 +429,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 15–20, Mutammimat al-Ajurrumiyyah",
-      "detail": "Pelajaran ini merupakan perbandingan sebelah-menyebelah hasil QURRA sendiri, dibina sepenuhnya daripada fakta yang telah dinyatakan dalam Pelajaran 2 dan 3 — ditambah satu fakta baharu: وأما الحروف فمبنية كلها (“adapun huruf, kesemuanya مبني”), peraturan penutup daripada teks rujukan pada ms. 20, tepat di penghujung bab الإعراب والبناء."
+      "detail": "Pelajaran ini merupakan perbandingan sebelah-menyebelah hasil QURRA sendiri, dibina sepenuhnya daripada fakta yang telah dinyatakan dalam Pelajaran 2 dan 3 — ditambah satu fakta baharu: وأما الحروف فمبنية كلها (“adapun huruf, kesemuanya مبني”), peraturan penutup daripada Mutammimat al-Ajurrumiyyah pada ms. 20, tepat di penghujung bab الإعراب والبناء."
     },
     "intro": {
       "titleEn": "Membezakan Mu'rab daripada Mabni",
@@ -462,7 +462,7 @@
       "branches": [
         {
           "en": "sentiasa — tiada pengecualian",
-          "note": "وأما الحروف فمبنية كلها — peraturan daripada teks rujukan, ms. 20."
+          "note": "وأما الحروف فمبنية كلها — peraturan daripada Mutammimat al-Ajurrumiyyah, ms. 20."
         }
       ],
       "root": {
@@ -470,7 +470,7 @@
       }
     },
     "example": {
-      "kindLabel": "Membandingkan contoh daripada teks rujukan (ms. 16, 20)",
+      "kindLabel": "Membandingkan contoh daripada Mutammimat al-Ajurrumiyyah (ms. 16, 20)",
       "translation": "معرب",
       "explanation": "Hujungnya berubah: زَيْدٌ، زَيْدًا، زَيْدٍ — tiga peranan berbeza, tiga hujung berbeza.",
       "contrast": {
@@ -605,7 +605,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 15, Mutammimat al-Ajurrumiyyah",
-      "detail": "Empat keadaan (رفع، نصب، خفض، جزم) merupakan senarai daripada teks rujukan, ms. 15 — pelajaran ini memperkenalkannya mengikut nama serta jenis kalimah yang memilikinya, tanpa mengajar tanda-tandanya (علامات) buat masa ini, yang dibincangkan oleh teks rujukan dalam bab seterusnya (Bahagian 3 projek ini)."
+      "detail": "Empat keadaan (رفع، نصب، خفض، جزم) merupakan senarai daripada Mutammimat al-Ajurrumiyyah, ms. 15 — pelajaran ini memperkenalkannya mengikut nama serta jenis kalimah yang memilikinya, tanpa mengajar tanda-tandanya (علامات) buat masa ini, yang dibincangkan oleh kitab itu dalam bab seterusnya (Bahagian 3 projek ini)."
     },
     "intro": {
       "titleEn": "Keadaan-Keadaan I'rab",
@@ -658,9 +658,9 @@
       }
     },
     "example": {
-      "kindLabel": "Senarai daripada teks rujukan (ms. 15)",
+      "kindLabel": "Senarai daripada Mutammimat al-Ajurrumiyyah (ms. 15)",
       "translation": "empat أقسام bagi الإعراب",
-      "explanation": "Teks rujukan menyenaraikan kesemua empat bersama-sama, kemudian terus menentukan yang mana terpakai kepada jenis kalimah yang mana — itulah tepatnya yang akan dilakukan oleh Pelajaran 6 dan 7.",
+      "explanation": "Mutammimat al-Ajurrumiyyah menyenaraikan kesemua empat bersama-sama, kemudian terus menentukan yang mana terpakai kepada jenis kalimah yang mana — itulah tepatnya yang akan dilakukan oleh Pelajaran 6 dan 7.",
       "contrast": {
         "translation": "مبني — tiada satu pun daripada keempat-empat ini terpakai",
         "explanation": "Perkataan مبني tidak mempunyai “keadaan” رفع/نصب/خفض/جزم untuk dibincangkan — hujungnya hanya tetap, titik. Keempat-empat keadaan ini HANYA menjadi persoalan bagi perkataan معرب."
@@ -720,7 +720,7 @@
       }
     ],
     "summary": [
-      "الإعراب mempunyai tepat empat keadaan: رفع، نصب، خفض، جزم — senarai daripada teks rujukan (ms. 15).",
+      "الإعراب mempunyai tepat empat keadaan: رفع، نصب، خفض، جزم — senarai daripada Mutammimat al-Ajurrumiyyah (ms. 15).",
       "Hanya perkataan معرب yang pernah berada DALAM salah satu keadaan ini; hujung perkataan مبني langsung tidak terlibat.",
       "خفض hanya milik isim; جزم hanya milik fi'il — رفع dan نصب dikongsi oleh kedua-duanya.",
       "Seterusnya: dengan tepat yang mana terpakai kepada isim (Pelajaran 6), kemudian kepada fi'il (Pelajaran 7)."
@@ -733,7 +733,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 15, Mutammimat al-Ajurrumiyyah",
-      "detail": "فللأسماء من ذلك: الرفع، والنصب، والخفض، ولا جزم فيها merupakan ayat asal daripada teks rujukan, ms. 15, dinyatakan sejurus selepas ia menyenaraikan keempat-empat keadaan tersebut."
+      "detail": "فللأسماء من ذلك: الرفع، والنصب، والخفض، ولا جزم فيها merupakan ayat asal daripada Mutammimat al-Ajurrumiyyah, ms. 15, dinyatakan sejurus selepas ia menyenaraikan keempat-empat keadaan tersebut."
     },
     "intro": {
       "titleEn": "Keadaan I'rab bagi Isim",
@@ -763,7 +763,7 @@
       },
       {
         "glossEn": "TIDAK SEKALI-KALI bagi isim",
-        "explanation": "Tidak — ولا جزمَ فيها: teks rujukan menyatakan ini secara langsung. جزم adalah milik eksklusif fi'il (Pelajaran 7)."
+        "explanation": "Tidak — ولا جزمَ فيها: Mutammimat al-Ajurrumiyyah menyatakan ini secara langsung. جزم adalah milik eksklusif fi'il (Pelajaran 7)."
       }
     ],
     "conceptTree": {
@@ -783,7 +783,7 @@
       }
     },
     "example": {
-      "kindLabel": "Daripada pengelasan teks rujukan (ms. 15)",
+      "kindLabel": "Daripada pengelasan Mutammimat al-Ajurrumiyyah (ms. 15)",
       "translation": "satu isim معرب",
       "explanation": "Sebagai pelaku: زَيْدٌ (مرفوع). Sebagai objek: زَيْدًا (منصوب). Selepas kata sendi nama: زَيْدٍ (مجرور/خفض). Tiga peranan berbeza, tiga hujung berbeza — dan perhatikan: tidak pernah ada hujung keempat berbentuk جزم. Pilihan itu memang tidak wujud bagi isim.",
       "contrast": {
@@ -799,7 +799,7 @@
       "promptContext": "Al-Fatihah 1:2",
       "question": "رَبِّ ialah isim معرب. Bolehkah keadaannya menjadi جزم pada bila-bila masa?",
       "correctFeedback": "Betul — ولا جزمَ فيها: جزم memang tidak wujud sebagai pilihan bagi mana-mana isim, sama sekali. رَبِّ semestinya رفع، نصب، أو خفض.",
-      "incorrectFeedback": "Tidak tepat — teks rujukan menyatakan secara langsung bahawa isim tidak pernah mengambil جزم. Walau apa pun keadaan sebenar رَبِّ, جزم bukanlah suatu kemungkinan.",
+      "incorrectFeedback": "Tidak tepat — Mutammimat al-Ajurrumiyyah menyatakan secara langsung bahawa isim tidak pernah mengambil جزم. Walau apa pun keadaan sebenar رَبِّ, جزم bukanlah suatu kemungkinan.",
       "options": [
         {
           "id": "no",
@@ -820,7 +820,7 @@
       {
         "id": "p2",
         "prompt": "Isim معرب boleh menjadi مجزومًا.",
-        "explanation": "Tidak — ولا جزمَ فيها: teks rujukan menyatakan ini secara langsung. جزم adalah keadaan eksklusif bagi fi'il."
+        "explanation": "Tidak — ولا جزمَ فيها: Mutammimat al-Ajurrumiyyah menyatakan ini secara langsung. جزم adalah keadaan eksklusif bagi fi'il."
       },
       {
         "id": "p3",
@@ -884,7 +884,7 @@
     },
     "summary": [
       "أسماء معربة mengambil tepat tiga keadaan: رفع، نصب، خفض.",
-      "ولا جزمَ فيها — kata-kata asal teks rujukan: isim TIDAK PERNAH mengambil جزم. Bukan jarang — mustahil.",
+      "ولا جزمَ فيها — kata-kata asal Mutammimat al-Ajurrumiyyah: isim TIDAK PERNAH mengambil جزم. Bukan jarang — mustahil.",
       "زَيْدٌ / زَيْدًا / زَيْدٍ menunjukkan ketiga-tiga keadaan isim pada perkataan yang sama.",
       "Seterusnya: gambaran bertentangan — keadaan yang boleh diambil oleh fi'il معرب, dan yang mustahil BAGInya."
     ],
@@ -896,7 +896,7 @@
     "sourceNote": {
       "status": "book-cited",
       "label": "Berdasarkan ms. 15, 17, 19–20, Mutammimat al-Ajurrumiyyah",
-      "detail": "وللأفعال من ذلك: الرفع، والنصب، والجزم، ولا خفض فيها (ms. 15); الفعل ضربان: مبني وهو الأصل، ومعرب وهو الفرع (ms. 17); syarat المضارع serta kedua-dua pengecualiannya, berserta petikan al-Quran daripada teks rujukan sendiri (وَالْوَالِدَاتُ يُرْضِعْنَ — Al-Baqarah 233; لَنَسْفَعًا بِالنَّاصِيَةِ — Al-'Alaq 15) (ms. 19); dan وإنما أُعرب المضارع؛ لمشابهته للاسم (ms. 20) — kesemuanya daripada teks rujukan, bukan hasil QURRA."
+      "detail": "وللأفعال من ذلك: الرفع، والنصب، والجزم، ولا خفض فيها (ms. 15); الفعل ضربان: مبني وهو الأصل، ومعرب وهو الفرع (ms. 17); syarat المضارع serta kedua-dua pengecualiannya, berserta petikan al-Quran daripada Mutammimat al-Ajurrumiyyah sendiri (وَالْوَالِدَاتُ يُرْضِعْنَ — Al-Baqarah 233; لَنَسْفَعًا بِالنَّاصِيَةِ — Al-'Alaq 15) (ms. 19); dan وإنما أُعرب المضارع؛ لمشابهته للاسم (ms. 20) — kesemuanya daripada kitab itu, bukan hasil QURRA."
     },
     "intro": {
       "titleEn": "Keadaan I'rab bagi Fi'il",
@@ -904,8 +904,8 @@
     },
     "objective": [
       "menyatakan tiga daripada empat keadaan الإعراب yang terpakai kepada fi'il",
-      "menjelaskan mengapa hanya المضارع yang biasanya معرب, menggunakan sebab daripada teks rujukan",
-      "mengenali dua pengecualian مبني bagi المضارع dalam petikan al-Quran daripada teks rujukan"
+      "menjelaskan mengapa hanya المضارع yang biasanya معرب, menggunakan sebab daripada Mutammimat al-Ajurrumiyyah",
+      "mengenali dua pengecualian مبني bagi المضارع dalam petikan al-Quran daripada Mutammimat al-Ajurrumiyyah"
     ],
     "concept": {
       "definitionEn": "Fi'il juga mengambil tiga daripada empat keadaan — tetapi tiga yang BERBEZA: raf', nasab, dan jazam — tidak sekali-kali khafad.",
@@ -949,23 +949,23 @@
       }
     },
     "example": {
-      "kindLabel": "Contoh daripada teks rujukan (ms. 17, 19)",
+      "kindLabel": "Contoh daripada Mutammimat al-Ajurrumiyyah (ms. 17, 19)",
       "translation": "dia telah memukul — ماضٍ, sentiasa مبني",
       "explanation": "بناؤه على الفتح — tetap pada فتح, secara kekal, tidak kira apa peranannya. Fi'il kala lampau tidak pernah mengambil رفع/نصب/جزم langsung.",
       "contrast": {
         "translation": "“dia memukul / sedang memukul” — مضارع, biasanya معرب",
-        "explanation": "Akar kata yang sama, bentuk yang berbeza — dan yang INI MEMANG معرب: مرفوع di sini, dengan hujung ـُ yang kelihatan (الضمة الظاهرة), contoh daripada teks rujukan (ms. 19)."
+        "explanation": "Akar kata yang sama, bentuk yang berbeza — dan yang INI MEMANG معرب: مرفوع di sini, dengan hujung ـُ yang kelihatan (الضمة الظاهرة), contoh daripada Mutammimat al-Ajurrumiyyah (ms. 19)."
       }
     },
     "quranExample": {
-      "notice": "يُرْضِعْنَ ialah فعل مضارع — biasanya معرب. Tetapi perhatikan dengan teliti: نون الإناث (ـْنَ) bercantum dengannya. Teks rujukan menyatakan secara langsung: apabila نون الإناث bercantum, المضارع menjadi مبني sebaliknya — tetap pada سكون. Ini ialah petikan daripada teks rujukan sendiri bagi pengecualian tersebut (ms. 19).",
+      "notice": "يُرْضِعْنَ ialah فعل مضارع — biasanya معرب. Tetapi perhatikan dengan teliti: نون الإناث (ـْنَ) bercantum dengannya. Mutammimat al-Ajurrumiyyah menyatakan secara langsung: apabila نون الإناث bercantum, المضارع menjadi مبني sebaliknya — tetap pada سكون. Ini ialah petikan daripada kitab itu sendiri bagi pengecualian tersebut (ms. 19).",
       "translation": "Dan ibu-ibu menyusukan anak-anak mereka."
     },
     "noticeInteraction": {
       "promptContext": "Al-Baqarah 2:233",
       "question": "يُرْضِعْنَ mempunyai نون الإناث yang bercantum dengannya. Apakah yang menjadikannya sedemikian di sini?",
-      "correctFeedback": "Betul — percantuman نون الإناث menjadikan walaupun المضارع itu مبني, tetap pada سكون. Ini ialah contoh daripada teks rujukan bagi pengecualian tersebut (ms. 19).",
-      "incorrectFeedback": "Tidak tepat — teks rujukan menyatakan bahawa percantuman نون الإناث dengan المضارع menjadikannya مبني dan bukannya معرب. Itulah tepatnya yang berlaku di sini.",
+      "correctFeedback": "Betul — percantuman نون الإناث menjadikan walaupun المضارع itu مبني, tetap pada سكون. Ini ialah contoh daripada Mutammimat al-Ajurrumiyyah bagi pengecualian tersebut (ms. 19).",
+      "incorrectFeedback": "Tidak tepat — Mutammimat al-Ajurrumiyyah menyatakan bahawa percantuman نون الإناث dengan المضارع menjadikannya مبني dan bukannya معرب. Itulah tepatnya yang berlaku di sini.",
       "options": [
         {
           "id": "mabni",
@@ -1002,11 +1002,11 @@
       {
         "id": "p3",
         "prompt": "الماضي dan الأمر sentiasa مبني, tanpa sebarang pengecualian.",
-        "explanation": "Betul — daripada teks rujukan: الفعل الأصل مبني؛ hanya المضارع merupakan الفرع (pengecualian) yang biasanya معرب."
+        "explanation": "Betul — daripada Mutammimat al-Ajurrumiyyah: الفعل الأصل مبني؛ hanya المضارع merupakan الفرع (pengecualian) yang biasanya معرب."
       },
       {
         "id": "p4",
-        "prompt": "Menurut teks rujukan, MENGAPA المضارع menjadi satu-satunya jenis fi'il yang معرب؟",
+        "prompt": "Menurut Mutammimat al-Ajurrumiyyah, MENGAPA المضارع menjadi satu-satunya jenis fi'il yang معرب؟",
         "explanation": "Betul — ms. 20: وإنما أُعرب المضارع؛ لمشابهته للاسم.",
         "options": [
           {
@@ -1030,11 +1030,11 @@
       {
         "id": "p5",
         "prompt": "Tiada apa-apa yang boleh menjadikan fi'il مضارع itu مبني — ia sentiasa معرب, dijamin.",
-        "explanation": "Tidak tepat — teks rujukan memberikan dua pengecualian: percantuman نون الإناث (→ مبني على السكون) dan percantuman نون التوكيد المباشرة (→ مبني على الفتح)."
+        "explanation": "Tidak tepat — Mutammimat al-Ajurrumiyyah memberikan dua pengecualian: percantuman نون الإناث (→ مبني على السكون) dan percantuman نون التوكيد المباشرة (→ مبني على الفتح)."
       }
     ],
     "quranChallenge": {
-      "question": "نَسْفَعًا mempunyai نون التوكيد المباشرة yang bercantum dengannya (hujung ـًا yang menegaskan). Teks rujukan menyatakan bahawa ini menjadikan المضارع مبني على الفتح di sini. Adakah ini sepadan dengan apa yang baru anda pelajari?",
+      "question": "نَسْفَعًا mempunyai نون التوكيد المباشرة yang bercantum dengannya (hujung ـًا yang menegaskan). Mutammimat al-Ajurrumiyyah menyatakan bahawa ini menjadikan المضارع مبني على الفتح di sini. Adakah ini sepadan dengan apa yang baru anda pelajari?",
       "explanation": "Ya — tepat pengecualian kedua daripada pelajaran ini: percantuman نون التوكيد المباشرة dengan المضارع menjadikannya مبني على الفتح, sama seperti نون الإناث menjadikannya مبني على السكون. Dua percantuman berbeza, dua tanda tetap berbeza, satu peraturan asas yang sama: pengecualian mengatasi yang lalai.",
       "translation": "Sesungguhnya Kami akan menyentap ubun-ubunnya.",
       "options": [
@@ -1051,8 +1051,8 @@
     "summary": [
       "أفعال معربة mengambil رفع، نصب، جزم — tidak sekali-kali خفض (gambaran bertentangan daripada isim).",
       "Namun hanya SATU jenis fi'il sahaja yang biasanya معرب: المضارع. الماضي dan الأمر sentiasa مبني.",
-      "لماذا؟ وإنما أُعرب المضارع لمشابهته للاسم — sebab daripada teks rujukan, ms. 20.",
-      "Malah المضارع juga boleh menjadi مبني: percantuman نون الإناث → مبني على السكون (وَالْوَالِدَاتُ يُرْضِعْنَ); percantuman نون التوكيد المباشرة → مبني على الفتح (لَنَسْفَعًا) — kedua-duanya petikan al-Quran daripada teks rujukan sendiri."
+      "لماذا؟ وإنما أُعرب المضارع لمشابهته للاسم — sebab daripada Mutammimat al-Ajurrumiyyah, ms. 20.",
+      "Malah المضارع juga boleh menjadi مبني: percantuman نون الإناث → مبني على السكون (وَالْوَالِدَاتُ يُرْضِعْنَ); percantuman نون التوكيد المباشرة → مبني على الفتح (لَنَسْفَعًا) — kedua-duanya petikan al-Quran daripada Mutammimat al-Ajurrumiyyah sendiri."
     ],
     "completion": {
       "statement": "Bahagian 2 selesai — anda kini memahami keseluruhan sistem معرب/مبني, bagi setiap jenis kalimah."

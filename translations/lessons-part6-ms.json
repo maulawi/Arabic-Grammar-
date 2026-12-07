@@ -686,22 +686,22 @@
       "translation": "Dan Allah Maha Pengampun, lagi Maha Mengasihani."
     },
     "noticeInteraction": {
-      "promptContext": "Membandingkan kedua-dua ayat",
-      "question": "لماذا جاءت «اللَّهُ» مرفوعة في الأولى و«اللَّهَ» منصوبة في الثانية؟",
-      "correctFeedback": "Betul — كان رفعت اسمها، وإنّ نصبت اسمها. نفس الكلمة، ناسخ مختلف، إعراب مختلف.",
-      "incorrectFeedback": "Belum tepat — lihat ناسخ mana yang membuka setiap ayat: كان في الأولى، إنّ في الثانية.",
+      "promptContext": "Membandingkan dua contoh",
+      "question": "Mengapakah perkataan الله berada dalam keadaan marfū‘ (مرفوع) dalam contoh pertama, tetapi manṣūb (منصوب) dalam contoh kedua?",
+      "correctFeedback": "كان dan إنّ mempunyai kesan tatabahasa yang berbeza. كان menjadikan isimnya marfū‘, manakala إنّ menjadikan isimnya manṣūb. Oleh itu, perkataan الله mempunyai keadaan i‘rab yang berbeza dalam kedua-dua contoh.",
+      "incorrectFeedback": "Perhatikan perkataan yang memulakan setiap contoh: كان dalam contoh pertama dan إنّ dalam contoh kedua. Setiap satu mempunyai kesan tatabahasa yang berbeza terhadap isimnya.",
       "options": [
         {
           "id": "a",
-          "labelEn": "ناسخ yang berbeza memasuki setiap ayat"
+          "labelEn": "Kerana amil yang mempengaruhinya berbeza: كان menjadikan isimnya marfū‘, manakala إنّ menjadikan isimnya manṣūb."
         },
         {
           "id": "b",
-          "labelEn": "kesilapan ejaan"
+          "labelEn": "Terdapat kesalahan ejaan."
         },
         {
           "id": "c",
-          "labelEn": "tiada perbezaan yang sebenar"
+          "labelEn": "Tiada perbezaan tatabahasa antara kedua-duanya."
         }
       ]
     },

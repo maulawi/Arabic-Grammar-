@@ -162,7 +162,7 @@ const QG_CURRICULUM = {
       titleEn: "Asma' Mabni",
       desc: "Pronouns, demonstratives, and the relative nouns — every noun whose ending stays fixed, and the grammatical position it can still carry.",
       lessons: [
-        { id: "8.1", number: "01", titleAr: "من المعرب إلى المبني", titleEn: "From Mu'rab to Mabni", desc: "Reactivating Part 2's distinction, and your book's own complete map of mabni noun categories.", durationMin: 6 },
+        { id: "8.1", number: "01", titleAr: "من المعرب إلى المبني", titleEn: "From Mu'rab to Mabni", desc: "Reactivating Part 2's distinction, and Mutammimat al-Ajurrumiyyah's own complete map of mabni noun categories.", durationMin: 6 },
         { id: "8.2", number: "02", titleAr: "الضمير المستتر", titleEn: "The Hidden Pronoun", desc: "The pronoun with no visible letters at all — hidden by obligation or by choice.", durationMin: 6 },
         { id: "8.3", number: "03", titleAr: "الضمير المتصل", titleEn: "The Attached Pronoun", desc: "Mabni plus fi mahall — the central pattern behind every lesson in this Part.", durationMin: 6 },
         { id: "8.4", number: "04", titleAr: "الضمير المنفصل", titleEn: "The Detached Pronoun", desc: "24 standalone pronouns, split cleanly between raf' and nasb, proven with four Qur'anic examples.", durationMin: 6 },
@@ -179,7 +179,7 @@ const QG_CURRICULUM = {
       titleEn: "Af'al Mabni",
       desc: "The madi and amr verbs, always mabni — and the two situations where even the mudari' loses its i'rab.",
       lessons: [
-        { id: "9.1", number: "01", titleAr: "من بناء الاسم إلى بناء الفعل", titleEn: "From Noun-Building to Verb-Building", desc: "Your book's own classification: for verbs, building is the default and i'rab is the exception.", durationMin: 5 },
+        { id: "9.1", number: "01", titleAr: "من بناء الاسم إلى بناء الفعل", titleEn: "From Noun-Building to Verb-Building", desc: "Mutammimat al-Ajurrumiyyah's own classification: for verbs, building is the default and i'rab is the exception.", durationMin: 5 },
         { id: "9.2", number: "02", titleAr: "بناء الفعل الماضي", titleEn: "How the Past-Tense Verb Is Built", desc: "The default fatha, and the two attachments that shift it to damma or sukun.", durationMin: 6 },
         { id: "9.3", number: "03", titleAr: "بناء فعل الأمر", titleEn: "How the Imperative Verb Is Built", desc: "The default sukun, dropping the nun, dropping the weak letter — and the book's own flagged fourth case.", durationMin: 6 },
         { id: "9.4", number: "04", titleAr: "حالات بناء الفعل المضارع", titleEn: "When the Mudari' Verb Becomes Mabni", desc: "Why the present tense is normally mu'rab, and the two attachments that build it instead.", durationMin: 6 },

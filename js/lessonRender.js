@@ -251,11 +251,12 @@ function renderQuranConnectionStep(content) {
     // the shared verse data — see js/quranData.js for why word-level
     // "meaning" lives in lesson content, not in the Qur'an data itself.
     const mergedWords = q.wordNotes ? qgMergeWordNotes(verseData.words, q.wordNotes) : verseData.words;
-    quranVerseHtml = qgRenderQuranVerse(instanceId, { ...verseData, words: mergedWords });
+    quranVerseHtml = qgRenderQuranVerse(instanceId, { ...verseData, words: mergedWords }, { excerptLabels: qgQuranExcerptLabelsByView(content.id, "example") });
   } else {
     quranVerseHtml = `
       <div class="quran-card">
         <div class="quran-card-ref">${q.surahEn} &middot; ${q.ayahRef}</div>
+        ${qgQuranExcerptLabelHtml(content.id, "example")}
         <p class="quran-card-arabic ar-display">${q.arabic}</p>
         <p class="quran-card-translation">&ldquo;${q.translation}&rdquo;</p>
       </div>
@@ -333,6 +334,7 @@ function renderNoticeStepChoice(content) {
       <span class="eyebrow">${qgT("lessonRender.noticeStep.eyebrow", "Notice")}</span>
       <h2>${qgT("lessonRender.noticeStep.choiceHeading", "Look at this expression.")}</h2>
       <p class="notice-context">${n.promptContext}</p>
+      ${qgQuranExcerptLabelHtml(content.id, "notice")}
       <p class="notice-prompt-ar ar-display">${n.promptAr}</p>
       <p class="lesson-step-lead">${n.question}</p>
 
@@ -365,7 +367,7 @@ function renderNoticeStepWordTap(content) {
   if (!qgGetQuranView(instanceId)) qgInitQuranView(instanceId, { mode: "explore" });
 
   const mergedWords = qgMergeWordNotes(verseData.words, n.wordNotes);
-  const verseHtml = qgRenderQuranVerse(instanceId, { ...verseData, words: mergedWords });
+  const verseHtml = qgRenderQuranVerse(instanceId, { ...verseData, words: mergedWords }, { excerptLabels: qgQuranExcerptLabelsByView(content.id, "notice") });
 
   const hasTapped = qgLessonSession.noticeAnswer !== null;
   const isTargeted = !!n.correctWordId;
@@ -511,6 +513,7 @@ function renderChallengeStep(content) {
 
       <div class="quran-card">
         <div class="quran-card-ref">${c.surahEn} &middot; ${c.ayahRef}</div>
+        ${qgQuranExcerptLabelHtml(content.id, "challenge")}
         <p class="quran-card-arabic ar-display">${c.arabic}</p>
         <p class="quran-card-translation">&ldquo;${c.translation}&rdquo;</p>
       </div>
@@ -591,12 +594,55 @@ function renderCompletionStep(part, lesson, content) {
 /* Shared: answer feedback                                                */
 /* ---------------------------------------------------------------------- */
 
+/* Openings that already say what the badge says. When the feedback text
+   itself starts with one of these (for the matching state), the badge's
+   words are not repeated: the correct state keeps only its ✓ mark, the
+   incorrect state shows the text alone. The feedback text is never edited.
+   "Yes" / "No" (Ya / Tidak) are answers, not lead-ins, so they keep the badge. */
+const QG_FEEDBACK_SAME_OPENING = {
+  correct: /^(Right|Exactly|Correct|Betul|Tepat sekali|Tepat)(?=[\s—–.,!:]|$)/,
+  incorrect: /^(Not quite|Belum tepat|Tidak tepat)(?=[\s—–.,!:]|$)/
+};
+
+function qgFeedbackHasOwnOpening(isCorrect, text) {
+  const plain = String(text == null ? "" : text).replace(/<[^>]*>/g, "").trim();
+  return QG_FEEDBACK_SAME_OPENING[isCorrect ? "correct" : "incorrect"].test(plain);
+}
+
+/* Owner decision F-1 (2026-12-07). Challenge and Quick Practice questions
+   store ONE explanation, shown after either answer. When that text opens
+   with a lead-in that contradicts the outcome ("Right — " / "Betul — " after
+   a wrong answer; "Not quite — " / "Belum tepat — " / "Tidak tepat — " after
+   a right one), only that lead-in (with the " — " after it) is left out of
+   the display. The rest is shown exactly as stored: no capitalisation or
+   punctuation change. The stored text is never changed. Only a lead-in at
+   the very start, followed by " — ", is matched. */
+const QG_FEEDBACK_CONTRADICTING_OPENING = {
+  correct: /^(Not quite|Belum tepat|Tidak tepat) — /,
+  incorrect: /^(Right|Correct|Exactly|Betul|Tepat sekali|Tepat) — /
+};
+
+function qgFeedbackDisplayText(isCorrect, text) {
+  const s = String(text == null ? "" : text);
+  const m = s.match(QG_FEEDBACK_CONTRADICTING_OPENING[isCorrect ? "correct" : "incorrect"]);
+  return m ? s.slice(m[0].length) : s;
+}
+
 function renderAnswerFeedback(isCorrect, correctText, incorrectText) {
   const cls = isCorrect ? "is-correct" : "is-incorrect";
-  const lead = isCorrect
+  const text = qgFeedbackDisplayText(isCorrect, isCorrect ? correctText : incorrectText);
+  const ownOpening = qgFeedbackHasOwnOpening(isCorrect, text);
+  let lead = isCorrect
     ? qgT("lessonRender.answerFeedback.correctLead", "&#10003; Exactly.")
     : qgT("lessonRender.answerFeedback.incorrectLead", "Not quite.");
-  const text = isCorrect ? correctText : incorrectText;
+  if (ownOpening) lead = isCorrect ? "&#10003;" : "";
+  if (!lead) {
+    return `
+    <div class="answer-feedback ${cls}">
+      ${text}
+    </div>
+  `;
+  }
   return `
     <div class="answer-feedback ${cls}">
       <strong>${lead}</strong> ${text}

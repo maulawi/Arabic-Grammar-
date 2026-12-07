@@ -31,22 +31,25 @@ function qgRenderQuranVerse(instanceId, data, options = {}) {
   const mode = hasWords ? view.mode : "read";
 
   const modeToggle = hasWords ? `
-    <div class="qv-mode-toggle" role="group" aria-label="Verse display mode">
+    <div class="qv-mode-toggle" role="group" aria-label="${qgT("quranRender.modeToggleAriaLabel", "Verse display mode")}">
       <button type="button" class="qv-mode-btn ${mode === "read" ? "is-active" : ""}"
         data-action="quran-set-mode" data-instance="${instanceId}" data-mode="read"
-        aria-pressed="${mode === "read"}">Read</button>
+        aria-pressed="${mode === "read"}">${qgT("quranRender.modeReadButton", "Read")}</button>
       <button type="button" class="qv-mode-btn ${mode === "explore" ? "is-active" : ""}"
         data-action="quran-set-mode" data-instance="${instanceId}" data-mode="explore"
-        aria-pressed="${mode === "explore"}">Explore</button>
+        aria-pressed="${mode === "explore"}">${qgT("quranRender.modeExploreButton", "Explore")}</button>
     </div>
   ` : "";
+  // UI strings come from translations/ui-ms.json "quranRender" (Malay); the
+  // English fallbacks are the original literal strings, so English output is
+  // unchanged.
 
   const wordsHtml = mode === "explore"
     ? data.words.map((w) => {
         const isSelected = view.selectedWordId === w.id;
         const isFocused = (view.focusWordIds || []).includes(w.id);
         const cls = ["qv-word", isSelected ? "is-selected" : "", isFocused ? "is-focused" : ""].filter(Boolean).join(" ");
-        return `<button type="button" class="${cls}" data-action="quran-word-select" data-instance="${instanceId}" data-word-id="${w.id}" aria-pressed="${isSelected}" aria-label="${w.text} — tap to explore this word">${w.text}</button>`;
+        return `<button type="button" class="${cls}" data-action="quran-word-select" data-instance="${instanceId}" data-word-id="${w.id}" aria-pressed="${isSelected}" aria-label="${qgT("quranRender.wordTapAriaLabel", `${w.text} — tap to explore this word`, { word: w.text })}">${w.text}</button>`;
       }).join(" ")
     : `<span class="qv-static">${data.verse.arabic}</span>`;
 
@@ -59,7 +62,7 @@ function qgRenderQuranVerse(instanceId, data, options = {}) {
     : "";
 
   const helperText = mode === "explore"
-    ? `<p class="qv-helper">Tap a word to explore it.</p>`
+    ? `<p class="qv-helper">${qgT("quranRender.exploreHelperText", "Tap a word to explore it.")}</p>`
     : "";
 
   const selectedWord = (mode === "explore" && view.selectedWordId)
@@ -70,6 +73,7 @@ function qgRenderQuranVerse(instanceId, data, options = {}) {
     <div class="quran-verse" data-quran-instance="${instanceId}">
       <div class="qv-header">
         <span class="qv-ref">${data.surah.nameEnglish} &middot; ${data.surah.number}:${data.verse.number}</span>
+        ${options.excerptLabels ? (options.excerptLabels[mode] || "") : ""}
         ${sourceLabelHtml}
       </div>
       <div class="qv-body ${selectedWord ? "has-detail" : ""}">
@@ -94,12 +98,12 @@ function qgRenderQuranVerse(instanceId, data, options = {}) {
  */
 function qgRenderQuranWordDetail(word) {
   return `
-    <div class="qv-word-detail" role="region" aria-label="Word detail">
+    <div class="qv-word-detail" role="region" aria-label="${qgT("quranRender.wordDetailAriaLabel", "Word detail")}">
       <p class="qv-word-detail-ar ar-display" dir="rtl">${word.text}</p>
       ${word.meaningEn ? `<p class="qv-word-detail-meaning">${word.meaningEn}</p>` : ""}
       ${word.conceptLabel ? `<p class="qv-word-detail-concept">${word.conceptLabel}</p>` : ""}
       ${word.explanation ? `<p class="qv-word-detail-explanation">${word.explanation}</p>` : ""}
-      ${word.whyMatters ? `<p class="qv-word-detail-why"><strong>Why does this matter?</strong> ${word.whyMatters}</p>` : ""}
+      ${word.whyMatters ? `<p class="qv-word-detail-why"><strong>${qgT("quranRender.whyDoesThisMatter", "Why does this matter?")}</strong> ${word.whyMatters}</p>` : ""}
     </div>
   `;
 }

@@ -147,18 +147,62 @@ function qgBuildQuranVerseMsLayer(msRawById) {
 }
 
 /**
+ * Book-cited verse source labels in js/quranData.js all begin with
+ * "From Mutammimat al-Ajurrumiyyah (p. N)". In Malay mode only that leading
+ * book attribution and its page abbreviation are swapped (ui-ms.json
+ * quranRender.sourceLabelBook / sourceLabelPage). The book title itself is
+ * identical in both languages. A further explanatory note in the label is
+ * swapped only when ui-ms.json quranRender.sourceLabelNotes has an entry for
+ * the ayah whose "en" text matches the label's note exactly; otherwise the
+ * note is left as is. Labels that don't start with the attribution are
+ * returned unchanged.
+ */
+const QG_SOURCE_LABEL_BOOK_EN = "From Mutammimat al-Ajurrumiyyah";
+/* The "QURRA supplementary example" label (owner-approved Malay: "Contoh
+   tambahan QURRA", ui-ms.json quranRender.sourceLabelSupplementary). The
+   leading phrase is swapped; a note after it is swapped by the same exact-
+   match quranRender.sourceLabelNotes lookup as the book label (owner-approved
+   Malay for 5:117, 33:1 and 2:255, 2026-12-07), otherwise left as is. */
+const QG_SOURCE_LABEL_SUPPLEMENTARY_EN = "QURRA supplementary example";
+
+/** Swaps a label's trailing note for its Malay version when ui-ms.json has
+ *  one for this ayah whose "en" matches the note exactly. */
+function qgLocalizeSourceLabelNote(rest, ayahRef) {
+  const note = qgGetLanguage() === "ms" && ayahRef ? qgUiStringsFlat[`quranRender.sourceLabelNotes.${ayahRef}`] : null;
+  if (note && note.ms && rest.endsWith(note.en)) return rest.slice(0, rest.length - note.en.length) + note.ms;
+  return rest;
+}
+
+function qgLocalizeQuranSourceLabel(label, ayahRef) {
+  if (typeof label === "string" && label.startsWith(QG_SOURCE_LABEL_SUPPLEMENTARY_EN)) {
+    return qgT("quranRender.sourceLabelSupplementary", QG_SOURCE_LABEL_SUPPLEMENTARY_EN) + qgLocalizeSourceLabelNote(label.slice(QG_SOURCE_LABEL_SUPPLEMENTARY_EN.length), ayahRef);
+  }
+  if (typeof label !== "string" || !label.startsWith(QG_SOURCE_LABEL_BOOK_EN)) return label;
+  const rest = label
+    .slice(QG_SOURCE_LABEL_BOOK_EN.length)
+    .replace(/^ \(pp?\. /, () => ` (${qgT("quranRender.sourceLabelPage", "p.")} `);
+  return qgT("quranRender.sourceLabelBook", QG_SOURCE_LABEL_BOOK_EN) + qgLocalizeSourceLabelNote(rest, ayahRef);
+}
+
+/**
  * Returns the same shape as qgGetQuranVerse(ayahRef), with verse.translation
  * swapped to the derived Malay translation when the active language is
- * "ms" and one is available; otherwise returns the English verse data
- * completely unchanged. Never mutates js/quranData.js's own objects.
+ * "ms" and one is available, and the book source label localized; otherwise
+ * returns the English verse data completely unchanged. Never mutates
+ * js/quranData.js's own objects.
  */
 function qgGetLocalizedQuranVerse(ayahRef) {
   const base = qgGetQuranVerse(ayahRef);
   if (!base) return base;
   if (qgGetLanguage() !== "ms") return base;
   const msTranslation = qgQuranVerseMsTranslations[ayahRef];
-  if (!msTranslation) return base;
-  return { ...base, verse: { ...base.verse, translation: msTranslation } };
+  const sourceLabel = qgLocalizeQuranSourceLabel(base.sourceLabel, ayahRef);
+  if (!msTranslation && sourceLabel === base.sourceLabel) return base;
+  return {
+    ...base,
+    sourceLabel,
+    verse: msTranslation ? { ...base.verse, translation: msTranslation } : base.verse
+  };
 }
 
 /* ---------------------------------------------------------------------- */
