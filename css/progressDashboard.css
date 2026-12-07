@@ -1,0 +1,575 @@
+/* ==========================================================================
+   QURRA Grammar — Progress dashboard (#/progress)
+   Black & Gold scholarly style; existing tokens only. Reuses .qg-progress-*
+   bars, .qg-badge status badges and the Practice link button (.px-link-btn).
+   ========================================================================== */
+
+/* ---------------------------------------------------------------------- */
+/* Summary                                                                 */
+/* ---------------------------------------------------------------------- */
+
+.pg-summary {
+  max-width: 1180px;
+  margin-bottom: var(--space-7);
+}
+
+.pg-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.pg-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: var(--space-4) var(--space-5);
+  background: linear-gradient(180deg, rgba(9, 45, 32, 0.45), var(--qg-surface) 75%);
+  border: 1px solid var(--qg-line);
+  border-radius: var(--radius-md);
+}
+
+.pg-stat-num {
+  font-family: var(--qg-font-serif);
+  font-size: 2.25rem;
+  line-height: 1.1;
+  color: var(--qg-gold);
+}
+
+.pg-stat-of {
+  font-size: 1.125rem;
+  color: var(--qg-text-3);
+}
+
+.pg-stat-label {
+  font-size: 0.8125rem;
+  color: var(--qg-text-2);
+  overflow-wrap: anywhere;
+}
+
+.pg-stat-sub {
+  font-size: 0.75rem;
+  color: var(--qg-text-3);
+}
+
+.pg-overall {
+  padding: var(--space-4) var(--space-5);
+  background: var(--qg-surface);
+  border: 1px solid var(--qg-line-faint);
+  border-radius: var(--radius-md);
+}
+
+.pg-overall-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: var(--space-2);
+}
+
+.pg-overall-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--qg-gold);
+}
+
+.pg-overall-pct {
+  font-family: var(--qg-font-serif);
+  font-size: 1.375rem;
+  color: var(--qg-text);
+}
+
+.pg-overall .pg-bar {
+  height: 8px;
+}
+
+.pg-welcome {
+  max-width: 1180px;
+  margin-bottom: var(--space-7);
+  padding: var(--space-6);
+  background: linear-gradient(180deg, rgba(9, 45, 32, 0.55), var(--qg-surface));
+  border: 1px solid var(--qg-line);
+  border-top: 3px solid var(--qg-gold-2);
+  border-radius: var(--radius-lg);
+}
+
+.pg-welcome-title {
+  font-family: var(--qg-font-serif);
+  font-size: 1.75rem;
+  margin: 0 0 var(--space-2);
+}
+
+.pg-welcome p {
+  max-width: 640px;
+  color: var(--qg-text-2);
+  margin: 0 0 var(--space-4);
+}
+
+.pg-welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Layout                                                                  */
+/* ---------------------------------------------------------------------- */
+
+.pg-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: var(--space-6);
+  max-width: 1180px;
+  align-items: start;
+}
+
+.pg-main,
+.pg-side {
+  min-width: 0;
+}
+
+.pg-side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.pg-section .qx-section-title {
+  margin-top: 0;
+}
+
+.pg-bar {
+  display: block;
+  flex: none;
+  width: 100%;
+}
+
+.pg-empty {
+  padding: var(--space-4) var(--space-5);
+  background: var(--qg-surface);
+  border: 1px solid var(--qg-line-faint);
+  border-radius: var(--radius-md);
+  color: var(--qg-text-2);
+}
+
+.pg-empty p {
+  margin: 0 0 var(--space-3);
+}
+
+.pg-empty p:last-child {
+  margin-bottom: 0;
+}
+
+.pg-empty-line {
+  font-size: 0.875rem;
+  color: var(--qg-text-2);
+}
+
+.pg-empty-line a {
+  color: var(--qg-gold);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Curriculum                                                              */
+/* ---------------------------------------------------------------------- */
+
+.pg-parts,
+.pg-lessons,
+.pg-cats,
+.pg-acts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pg-parts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.pg-part {
+  background: var(--qg-surface);
+  border: 1px solid var(--qg-line-faint);
+  border-radius: var(--radius-md);
+}
+
+.pg-part[open] {
+  border-color: var(--qg-line);
+}
+
+.pg-part-summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(140px, 200px) auto;
+  gap: var(--space-4);
+  align-items: center;
+  min-height: 56px;
+  padding: var(--space-3) var(--space-4);
+  cursor: pointer;
+  list-style: none;
+}
+
+.pg-part-summary::-webkit-details-marker {
+  display: none;
+}
+
+.pg-part-summary:focus-visible {
+  outline: 2px solid var(--qg-gold);
+  outline-offset: 2px;
+  border-radius: var(--radius-md);
+}
+
+.pg-part-num {
+  font-family: var(--qg-font-serif);
+  font-size: 1.375rem;
+  color: var(--qg-gold);
+  min-width: 2ch;
+}
+
+.pg-part-titles,
+.pg-lesson-titles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px var(--space-3);
+  min-width: 0;
+}
+
+.pg-part-title {
+  font-weight: 600;
+  color: var(--qg-text);
+}
+
+.pg-part-ar {
+  font-size: 1.0625rem;
+  color: var(--qg-text-2);
+}
+
+.pg-part-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.pg-part-count {
+  font-size: 0.75rem;
+  color: var(--qg-text-2);
+  text-align: right;
+}
+
+.pg-part-count strong {
+  color: var(--qg-gold);
+}
+
+.pg-part.is-complete .pg-part-num {
+  color: var(--qg-state-completed);
+}
+
+.pg-part-chevron {
+  width: 10px;
+  height: 10px;
+  border-right: 1.5px solid var(--qg-gold);
+  border-bottom: 1.5px solid var(--qg-gold);
+  transform: rotate(45deg) translate(-2px, -2px);
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.pg-part[open] .pg-part-chevron {
+  transform: rotate(-135deg) translate(-2px, -2px);
+}
+
+.pg-lessons {
+  border-top: 1px solid var(--qg-hairline);
+  padding: var(--space-2) var(--space-3) var(--space-3);
+}
+
+.pg-lesson {
+  display: grid;
+  grid-template-columns: 3.2em minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  align-items: center;
+  min-height: 48px;
+  padding: var(--space-2);
+  border-radius: var(--radius-sm, 6px);
+  color: var(--qg-text);
+  text-decoration: none;
+}
+
+.pg-lesson:hover {
+  background: rgba(216, 175, 78, 0.06);
+}
+
+.pg-lesson:focus-visible {
+  outline: 2px solid var(--qg-gold);
+  outline-offset: 1px;
+}
+
+.pg-lesson.is-next {
+  background: rgba(216, 175, 78, 0.08);
+  box-shadow: inset 2px 0 0 var(--qg-gold);
+}
+
+.pg-lesson-num {
+  font-size: 0.8125rem;
+  color: var(--qg-text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.pg-lesson-title {
+  font-size: 0.9375rem;
+}
+
+.pg-lesson-ar {
+  font-size: 1rem;
+  color: var(--qg-text-2);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Practice performance                                                    */
+/* ---------------------------------------------------------------------- */
+
+.pg-practice-totals {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin: 0 0 var(--space-4);
+}
+
+.pg-practice-totals > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pg-practice-totals dt {
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--qg-text-3);
+}
+
+.pg-practice-totals dd {
+  margin: 2px 0 0;
+  font-family: var(--qg-font-serif);
+  font-size: 1.5rem;
+  color: var(--qg-text);
+}
+
+.pg-cats {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--qg-hairline);
+}
+
+.pg-cat {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--qg-hairline);
+}
+
+.pg-cat-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+  margin-bottom: 6px;
+}
+
+.pg-cat-name {
+  font-weight: 600;
+}
+
+.pg-cat-acc {
+  font-family: var(--qg-font-serif);
+  font-size: 1.25rem;
+  color: var(--qg-gold);
+}
+
+.pg-cat-meta {
+  margin: 6px 0 0;
+  font-size: 0.75rem;
+  color: var(--qg-text-3);
+}
+
+.pg-cat.is-new .pg-cat-name {
+  color: var(--qg-text-2);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Recent activity                                                         */
+/* ---------------------------------------------------------------------- */
+
+.pg-sub {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--qg-gold);
+}
+
+.pg-acts {
+  border-top: 1px solid var(--qg-hairline);
+}
+
+.pg-act {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px var(--space-3);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--qg-hairline);
+  font-size: 0.875rem;
+}
+
+.pg-act[hidden] {
+  display: none;
+}
+
+.pg-act-type {
+  grid-row: 1;
+  grid-column: 1;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--qg-text-3);
+}
+
+.pg-act-date {
+  grid-row: 1;
+  grid-column: 2;
+  font-size: 0.75rem;
+  color: var(--qg-text-3);
+  text-align: right;
+}
+
+.pg-act-what {
+  grid-row: 2;
+  grid-column: 1;
+  color: var(--qg-text);
+}
+
+a.pg-act-what {
+  text-decoration: none;
+  grid-column: 1 / -1;
+}
+
+a.pg-act-what:hover {
+  color: var(--qg-gold-bright);
+}
+
+.pg-act-result {
+  grid-row: 2;
+  grid-column: 2;
+  text-align: right;
+  color: var(--qg-text-2);
+}
+
+.pg-act-result strong {
+  color: var(--qg-gold);
+}
+
+.pg-more {
+  margin-top: var(--space-2);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Recommendation + privacy note                                           */
+/* ---------------------------------------------------------------------- */
+
+.pg-rec {
+  max-width: 1180px;
+  margin-top: var(--space-7);
+  padding: var(--space-5) var(--space-6);
+  background: linear-gradient(180deg, rgba(9, 45, 32, 0.55), var(--qg-surface));
+  border: 1px solid var(--qg-line);
+  border-left: 3px solid var(--qg-gold-2);
+  border-radius: var(--radius-lg);
+}
+
+.pg-rec-title {
+  font-family: var(--qg-font-serif);
+  font-size: 1.625rem;
+  margin: var(--space-1) 0 var(--space-2);
+}
+
+.pg-rec-text {
+  color: var(--qg-text-2);
+  margin: 0 0 var(--space-4);
+}
+
+.pg-rec-ar {
+  color: var(--qg-gold);
+  font-size: 1.125rem;
+}
+
+.pg-privacy {
+  margin-top: var(--space-5);
+  font-size: 0.75rem;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Responsive                                                              */
+/* ---------------------------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .pg-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .pg-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2);
+  }
+
+  .pg-stat {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .pg-stat-num {
+    font-size: 1.75rem;
+  }
+
+  .pg-welcome,
+  .pg-rec {
+    padding: var(--space-4);
+  }
+
+  .pg-welcome-actions .btn,
+  .pg-rec .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .pg-part-summary {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .pg-part-meta {
+    grid-column: 2 / 3;
+    grid-row: 2;
+  }
+
+  .pg-part-count {
+    text-align: left;
+  }
+
+  .pg-lesson {
+    grid-template-columns: 2.6em minmax(0, 1fr);
+  }
+
+  .pg-lesson .qg-badge {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .pg-practice-totals dd {
+    font-size: 1.25rem;
+  }
+}

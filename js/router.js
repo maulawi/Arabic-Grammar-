@@ -5,8 +5,9 @@
    Qur'anic Examples (Phase 2B, js/quranExamples.js: #/quran Discover and
    #/quran/example/<T-id>[/<lesson id>]); the reviewer collection moved to
    #/quran/review (js/quranCollection.js). Practice is js/practice.js
-   (#/practice landing, #/practice/<category> sessions). Progress is still
-   a placeholder — that screen belongs to a later phase. The dedicated
+   (#/practice landing, #/practice/<category> sessions). Progress is
+   js/progressDashboard.js, a read-only dashboard over the lesson and
+   practice records. The dedicated
    Settings route/page was removed (its only content, the language
    selector, was replaced by the persistent EN|BM switch in the header —
    see index.html's .lang-switch and js/i18n.js's qgSetLanguage()).
@@ -30,10 +31,7 @@ const QG_STATIC_ROUTES = {
   },
   "#/progress": {
     titleKey: "router.staticRouteTitles.progress", titleFallback: "Progress",
-    render: () => renderComingSoonPage(
-      qgT("router.comingSoonProgress.title", "Progress"),
-      qgT("router.comingSoonProgress.desc", `Track mastery across all ${QG_CURRICULUM.parts.length} parts of the curriculum.`, { parts: QG_CURRICULUM.parts.length })
-    )
+    render: renderProgressPage // js/progressDashboard.js — read-only dashboard over lesson and practice records
   }
 };
 
